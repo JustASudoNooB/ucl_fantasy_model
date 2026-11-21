@@ -1,0 +1,37 @@
+name: daily
+on:
+  schedule:
+    - cron: "17 5,15 * * *"      # 10:47 and 20:47 IST: freezes forecasts for kick-offs in the next 30 hours
+  workflow_dispatch:
+    inputs:
+      history: { description: "also fetch past seasons' odds (once)", type: boolean, default: false }
+permissions:
+  contents: write
+concurrency: { group: daily, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 0 }     # full history: Zero's picks are timed by when each line was committed
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Sync fixtures, results and odds
+        run: python -m elp sync ${{ inputs.history && '--history' || '' }}
+        continue-on-error: true      # a source being down must not stop the forecasts
+      - name: Grade finished matches, then freeze new forecasts
+        run: |
+          python -m elp grade
+          python -m elp predict
+      - name: Backtest (Mondays, and when past odds were fetched)
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.history }}" = "true" ]; then python -m elp backtest; fi
+      - name: Commit
+        run: |
+          git config user.name "elp-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data ledger picks reports
+          git diff --cached --quiet || git commit -m "data: forecasts and grades $(date -u +%F)"
+          git push

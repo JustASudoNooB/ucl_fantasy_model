@@ -1,0 +1,139 @@
+{
+ "xi": 0.0019,
+ "shrink": 2.0,
+ "n": 2251,
+ "by_season": [
+  {
+   "season": "2025-26",
+   "rps": 0.2035,
+   "ll": 0.9974,
+   "hit": 0.5157,
+   "rps_third": 0.2354,
+   "rps_base": 0.2294,
+   "over_hit": 0.5597,
+   "score_hit": 0.1268
+  },
+  {
+   "season": "2026-27",
+   "rps": 0.1984,
+   "ll": 0.9621,
+   "hit": 0.56,
+   "rps_third": 0.2398,
+   "rps_base": 0.233,
+   "over_hit": 0.582,
+   "score_hit": 0.108
+  }
+ ],
+ "by_league": [
+  {
+   "season": "2025-26",
+   "league": "de.1",
+   "rps": 0.1965,
+   "ll": 0.9756,
+   "hit": 0.5425,
+   "rps_third": 0.2369,
+   "rps_base": 0.2318,
+   "over_hit": 0.598,
+   "score_hit": 0.1013
+  },
+  {
+   "season": "2025-26",
+   "league": "en.1",
+   "rps": 0.209,
+   "ll": 1.0273,
+   "hit": 0.4711,
+   "rps_third": 0.2322,
+   "rps_base": 0.2279,
+   "over_hit": 0.5605,
+   "score_hit": 0.1158
+  },
+  {
+   "season": "2025-26",
+   "league": "es.1",
+   "rps": 0.2009,
+   "ll": 0.98,
+   "hit": 0.5237,
+   "rps_third": 0.237,
+   "rps_base": 0.2239,
+   "over_hit": 0.5421,
+   "score_hit": 0.1789
+  },
+  {
+   "season": "2025-26",
+   "league": "fr.1",
+   "rps": 0.2087,
+   "ll": 1.0035,
+   "hit": 0.5279,
+   "rps_third": 0.2373,
+   "rps_base": 0.2297,
+   "over_hit": 0.5607,
+   "score_hit": 0.0984
+  },
+  {
+   "season": "2025-26",
+   "league": "it.1",
+   "rps": 0.2022,
+   "ll": 0.9974,
+   "hit": 0.5211,
+   "rps_third": 0.2344,
+   "rps_base": 0.2343,
+   "over_hit": 0.5447,
+   "score_hit": 0.1289
+  },
+  {
+   "season": "2026-27",
+   "league": "de.1",
+   "rps": 0.2078,
+   "ll": 0.9785,
+   "hit": 0.5679,
+   "rps_third": 0.2428,
+   "rps_base": 0.2312,
+   "over_hit": 0.7037,
+   "score_hit": 0.0864
+  },
+  {
+   "season": "2026-27",
+   "league": "en.1",
+   "rps": 0.2086,
+   "ll": 1.0226,
+   "hit": 0.52,
+   "rps_third": 0.2328,
+   "rps_base": 0.2289,
+   "over_hit": 0.57,
+   "score_hit": 0.13
+  },
+  {
+   "season": "2026-27",
+   "league": "es.1",
+   "rps": 0.1876,
+   "ll": 0.9456,
+   "hit": 0.5294,
+   "rps_third": 0.2344,
+   "rps_base": 0.229,
+   "over_hit": 0.6134,
+   "score_hit": 0.1008
+  },
+  {
+   "season": "2026-27",
+   "league": "fr.1",
+   "rps": 0.2015,
+   "ll": 0.9682,
+   "hit": 0.5667,
+   "rps_third": 0.2407,
+   "rps_base": 0.232,
+   "over_hit": 0.5556,
+   "score_hit": 0.1
+  },
+  {
+   "season": "2026-27",
+   "league": "it.1",
+   "rps": 0.1914,
+   "ll": 0.908,
+   "hit": 0.6182,
+   "rps_third": 0.249,
+   "rps_base": 0.2431,
+   "over_hit": 0.4909,
+   "score_hit": 0.1182
+  }
+ ]
+}

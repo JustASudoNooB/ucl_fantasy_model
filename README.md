@@ -1,0 +1,60 @@
+# Euro League Predictor
+
+Forecasts for every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, saved before
+kick-off and graded after the final whistle. Separate from the UCL Fantasy Engine. Free to run:
+free data sources, no API keys, the free GitHub Actions allowance.
+
+## How it works
+
+1. `python -m elp sync` refreshes fixtures and results (openfootball, football-data.co.uk) and the
+   bookmakers' odds for the coming week (football-data.co.uk `fixtures.csv`).
+2. `python -m elp predict` fits a Dixon-Coles team model per league and freezes forecasts for every
+   match kicking off in the next 30 hours: home/draw/away probabilities, expected goals, over 2.5,
+   both teams to score, most likely score. The market's prices at that moment are recorded beside it.
+3. `python -m elp grade` scores every finished match and writes `reports/summary.md`.
+4. `.github/workflows/daily.yml` runs all three at 10:47 and 20:47 IST and commits the results.
+
+## The ledger
+
+`ledger/predictions.csv` is append-only. Each match gets one row per source, written before
+kick-off and never changed afterwards; the git history shows when each row was committed.
+
+| source | what it is |
+|---|---|
+| model | this engine |
+| market | bookmakers' average odds when the forecast was frozen, margin removed |
+| zero | Zero's own picks |
+
+## Adding your picks
+
+`picks/next_matches.csv` lists the next eight days of fixtures with empty columns and no model
+numbers. Copy the rows you want into `picks/zero.csv` and fill in:
+
+- `pick`: H, D or A (required)
+- `score`: e.g. `2-1` (optional)
+- `scorer`: a player you expect to score (optional, graded later)
+- `note`: why, in a few words (optional, useful when we review the misses)
+
+A pick counts only if the line was committed to GitHub before kick-off (checked with `git blame`).
+Editing the file in the GitHub app or website works.
+
+## Grades
+
+Probability forecasts get the ranked probability score (RPS), log loss and Brier score (lower is
+better), plus hit rates. Each model miss gets a verdict from the probability it gave the actual
+result: close (30% or more), miss (20-30%) or upset (under 20%).
+
+## Backtest (walk-forward, refitted every week)
+
+| season | matches | RPS | log loss | favourite won | RPS, league base rates | RPS, one-third each |
+|---|---|---|---|---|---|---|
+| 2025-26 | full season | 0.2035 | 0.9974 | 51.6% | 0.2294 | 0.2354 |
+| 2026-27 | to 8 Nov | 0.1984 | 0.9621 | 56.0% | 0.233 | 0.2398 |
+
+Closing-odds comparison: run the `daily` workflow once by hand with "history" ticked; the next
+backtest then adds the market's RPS on the same matches.
+
+## Planned
+
+Goalscorer and assist probabilities, lineups and injuries, the matchday top scorer across the five
+leagues, the Golden Shoe race and final-table simulations. See `ROADMAP.md`.

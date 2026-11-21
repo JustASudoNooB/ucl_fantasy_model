@@ -1,0 +1,139 @@
+"""Dixon-Coles team model, fitted per league.
+
+log(home goals rate) = home + attack[home] - defence[away]
+log(away goals rate) =        attack[away] - defence[home]
+with the Dixon-Coles correction (rho) for 0-0, 1-0, 0-1 and 1-1, and older matches down-weighted by
+exp(-xi * days). Each team's attack and defence are pulled toward a prior: zero for clubs that played
+the previous top-flight season, and a weaker prior for newly promoted clubs, which would otherwise be
+rated as average on a handful of matches.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+import numpy as np
+import pandas as pd
+from scipy.optimize import minimize
+from scipy.stats import poisson
+
+XI = 0.0019               # per day: a match a year old counts half (tuned in the backtest, see DECISIONS.md)
+SHRINK = 2.0              # strength of the pull toward the prior (in weighted matches)
+PROMOTED_PRIOR = (-0.25, -0.20)   # (attack, defence) prior for a club new to the division
+MAX_GOALS = 10
+
+
+@dataclass
+class Fit:
+    league: str
+    teams: list[str]
+    attack: np.ndarray
+    defence: np.ndarray
+    home: float
+    rho: float
+    asof: str
+    n: int
+    index: dict[str, int] = field(default_factory=dict)
+
+    def rates(self, home: str, away: str) -> tuple[float, float]:
+        a = self._ad(home)
+        b = self._ad(away)
+        return float(np.exp(self.home + a[0] - b[1])), float(np.exp(b[0] - a[1]))
+
+    def _ad(self, team: str) -> tuple[float, float]:
+        i = self.index.get(team)
+        if i is None:                                    # never seen: rate as a promoted club
+            return PROMOTED_PRIOR
+        return float(self.attack[i]), float(self.defence[i])
+
+    def scores(self, home: str, away: str) -> np.ndarray:
+        lh, la = self.rates(home, away)
+        g = np.arange(MAX_GOALS + 1)
+        m = np.outer(poisson.pmf(g, lh), poisson.pmf(g, la))
+        m[0, 0] *= 1 - lh * la * self.rho
+        m[0, 1] *= 1 + lh * self.rho
+        m[1, 0] *= 1 + la * self.rho
+        m[1, 1] *= 1 - self.rho
+        return m / m.sum()
+
+
+def _tau(hg, ag, lh, la, rho):
+    t = np.ones_like(lh)
+    t = np.where((hg == 0) & (ag == 0), 1 - lh * la * rho, t)
+    t = np.where((hg == 0) & (ag == 1), 1 + lh * rho, t)
+    t = np.where((hg == 1) & (ag == 0), 1 + la * rho, t)
+    t = np.where((hg == 1) & (ag == 1), 1 - rho, t)
+    return np.clip(t, 1e-6, None)
+
+
+def fit(league: str, matches: pd.DataFrame, asof: str, promoted: set[str] | None = None,
+        xi: float = XI, shrink: float = SHRINK) -> Fit:
+    """Fit on played matches of this league dated before `asof` (YYYY-MM-DD)."""
+    d = matches[(matches.league == league) & matches.hg.notna() & (matches.date < asof)]
+    d = d[d.date >= str(pd.Timestamp(asof) - pd.Timedelta(days=3 * 365))[:10]]
+    teams = sorted(set(d.home) | set(d.away))
+    idx = {t: i for i, t in enumerate(teams)}
+    n = len(teams)
+    hi = d.home.map(idx).to_numpy()
+    ai = d.away.map(idx).to_numpy()
+    hg = d.hg.to_numpy(dtype=float)
+    ag = d.ag.to_numpy(dtype=float)
+    age = (pd.Timestamp(asof) - pd.to_datetime(d.date)).dt.days.to_numpy()
+    w = np.exp(-xi * age)
+    promoted = promoted or set()
+    pa = np.array([PROMOTED_PRIOR[0] if t in promoted else 0.0 for t in teams])
+    pd_ = np.array([PROMOTED_PRIOR[1] if t in promoted else 0.0 for t in teams])
+
+    def nll(x):
+        att, de, home, rho = x[:n], x[n:2 * n], x[2 * n], x[2 * n + 1]
+        lh = np.exp(home + att[hi] - de[ai])
+        la = np.exp(att[ai] - de[hi])
+        ll = (hg * np.log(lh) - lh) + (ag * np.log(la) - la) + np.log(_tau(hg, ag, lh, la, rho))
+        pen = shrink * (np.sum((att - pa) ** 2) + np.sum((de - pd_) ** 2)) + 50 * att.mean() ** 2
+        return -np.sum(w * ll) + pen
+
+    def grad(x):  # analytic for the Poisson part; rho by finite difference
+        att, de, home, rho = x[:n], x[n:2 * n], x[2 * n], x[2 * n + 1]
+        lh = np.exp(home + att[hi] - de[ai])
+        la = np.exp(att[ai] - de[hi])
+        rh = w * (hg - lh)
+        ra = w * (ag - la)
+        g = np.zeros_like(x)
+        np.add.at(g, hi, -rh)
+        np.add.at(g, ai, -ra)
+        np.add.at(g, n + ai, rh)
+        np.add.at(g, n + hi, ra)
+        g[2 * n] = -rh.sum()
+        g[:n] += 2 * shrink * (att - pa) + 100 * att.mean() / n
+        g[n:2 * n] += 2 * shrink * (de - pd_)
+        e = 1e-5
+        x2 = x.copy(); x2[2 * n + 1] += e
+        g[2 * n + 1] = (nll(x2) - nll(x)) / e
+        return g
+
+    x0 = np.concatenate([pa, pd_, [0.25, -0.05]])
+    bounds = [(-3, 3)] * (2 * n) + [(-1, 1), (-0.3, 0.3)]
+    r = minimize(nll, x0, jac=grad, method="L-BFGS-B", bounds=bounds, options=dict(maxiter=500))
+    x = r.x
+    return Fit(league, teams, x[:n], x[n:2 * n], float(x[2 * n]), float(x[2 * n + 1]), asof, len(d), idx)
+
+
+def promoted_clubs(matches: pd.DataFrame, league: str, season: str) -> set[str]:
+    """Clubs in this season's division that were not in it the season before."""
+    y = int(season[:4])
+    prev = f"{y - 1}-{str(y)[2:]}"
+    now = matches[(matches.league == league) & (matches.season == season)]
+    before = matches[(matches.league == league) & (matches.season == prev)]
+    if before.empty:
+        return set()
+    return (set(now.home) | set(now.away)) - (set(before.home) | set(before.away))
+
+
+def summarise(m: np.ndarray) -> dict:
+    """Market-style numbers from a scoreline matrix."""
+    g = np.arange(m.shape[0])
+    tot = g[:, None] + g[None, :]
+    i, j = np.unravel_index(np.argmax(m), m.shape)
+    return dict(p_home=float(np.tril(m, -1).sum()), p_draw=float(np.trace(m)), p_away=float(np.triu(m, 1).sum()),
+                xg_home=float((m.sum(1) * g).sum()), xg_away=float((m.sum(0) * g).sum()),
+                p_over25=float(m[tot >= 3].sum()), p_btts=float(m[1:, 1:].sum()), top_score=f"{i}-{j}",
+                p_top_score=float(m[i, j]))

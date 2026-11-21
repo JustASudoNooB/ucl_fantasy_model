@@ -1,0 +1,36 @@
+"""python -m elp sync [--history] | predict [--hours 30] | grade | backtest | daily"""
+from __future__ import annotations
+
+import argparse
+
+from . import backtest, grade, predict, sync
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(prog="elp")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    s = sub.add_parser("sync"); s.add_argument("--history", action="store_true")
+    p = sub.add_parser("predict"); p.add_argument("--hours", type=int, default=30)
+    sub.add_parser("grade")
+    sub.add_parser("backtest")
+    d = sub.add_parser("daily"); d.add_argument("--no-sync", action="store_true")
+    a = ap.parse_args()
+    if a.cmd == "sync":
+        print(sync.run(history=a.history))
+    elif a.cmd == "predict":
+        print(predict.run(hours=a.hours))
+    elif a.cmd == "grade":
+        print(grade.run())
+    elif a.cmd == "backtest":
+        o = backtest.run()
+        for r in o["by_season"]:
+            print(r)
+    elif a.cmd == "daily":
+        if not a.no_sync:
+            print(sync.run())
+        print(grade.run())
+        print(predict.run())
+
+
+if __name__ == "__main__":
+    main()
