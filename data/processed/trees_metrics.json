@@ -1,5 +1,5 @@
 {
- "trained_at": "2026-11-23T15:54:17+00:00",
+ "trained_at": "2026-11-30T16:50:04+00:00",
  "library": "lightgbm 4.7.0",
  "params": {
   "learning_rate": 0.05,
@@ -38,8 +38,8 @@
  "rows": {
   "train": 75344,
   "val": 29757,
-  "test": 3883,
-  "all": 108984
+  "test": 6562,
+  "all": 111663
  },
  "seasons": {
   "train": [
@@ -57,68 +57,68 @@
  "results": {
   "trees": {
    "best_iter": {
-    "start": 211,
-    "goals": 307,
-    "assists": 268
+    "start": 214,
+    "goals": 285,
+    "assists": 236
    },
    "val": {
     "n": 29757,
-    "start_ll": 0.27932,
-    "start_brier": 0.08578,
+    "start_ll": 0.27936,
+    "start_brier": 0.08581,
     "n_played": 11498,
-    "goal_poisson_ll": 0.25955,
-    "goal_brier": 0.06642,
-    "goal_pred": 1059.29548,
+    "goal_poisson_ll": 0.25956,
+    "goal_brier": 0.06639,
+    "goal_pred": 1075.58185,
     "goal_actual": 1009.0,
-    "assist_poisson_ll": 0.26715,
-    "assist_brier": 0.06839,
-    "assist_pred": 986.94744,
+    "assist_poisson_ll": 0.26732,
+    "assist_brier": 0.06843,
+    "assist_pred": 997.48398,
     "assist_actual": 942.0
    },
    "test": {
-    "n": 3883,
-    "start_ll": 0.34315,
-    "start_brier": 0.10399,
-    "n_played": 1853,
-    "goal_poisson_ll": 0.27943,
-    "goal_brier": 0.07053,
-    "goal_pred": 155.71414,
-    "goal_actual": 170.0,
-    "assist_poisson_ll": 0.27169,
-    "assist_brier": 0.07033,
-    "assist_pred": 149.96052,
-    "assist_actual": 162.0
+    "n": 6562,
+    "start_ll": 0.32226,
+    "start_brier": 0.09735,
+    "n_played": 3084,
+    "goal_poisson_ll": 0.25334,
+    "goal_brier": 0.0646,
+    "goal_pred": 265.43008,
+    "goal_actual": 260.0,
+    "assist_poisson_ll": 0.25367,
+    "assist_brier": 0.06574,
+    "assist_pred": 254.50051,
+    "assist_actual": 243.0
    }
   },
   "network": {
    "best_epoch": 30,
    "val": {
     "n": 29757,
-    "start_ll": 0.28186,
-    "start_brier": 0.08613,
+    "start_ll": 0.28179,
+    "start_brier": 0.08612,
     "n_played": 11498,
     "goal_poisson_ll": 0.25806,
-    "goal_brier": 0.0661,
-    "goal_pred": 981.26071,
+    "goal_brier": 0.06609,
+    "goal_pred": 990.1017,
     "goal_actual": 1009.0,
-    "assist_poisson_ll": 0.2665,
-    "assist_brier": 0.06835,
-    "assist_pred": 908.11198,
+    "assist_poisson_ll": 0.26664,
+    "assist_brier": 0.06836,
+    "assist_pred": 905.59739,
     "assist_actual": 942.0
    },
    "test": {
-    "n": 3883,
-    "start_ll": 0.34533,
-    "start_brier": 0.10458,
-    "n_played": 1853,
-    "goal_poisson_ll": 0.27738,
-    "goal_brier": 0.07047,
-    "goal_pred": 149.07359,
-    "goal_actual": 170.0,
-    "assist_poisson_ll": 0.27285,
-    "assist_brier": 0.07052,
-    "assist_pred": 140.36786,
-    "assist_actual": 162.0
+    "n": 6562,
+    "start_ll": 0.32453,
+    "start_brier": 0.09773,
+    "n_played": 3084,
+    "goal_poisson_ll": 0.25309,
+    "goal_brier": 0.06467,
+    "goal_pred": 253.25801,
+    "goal_actual": 260.0,
+    "assist_poisson_ll": 0.25325,
+    "assist_brier": 0.06567,
+    "assist_pred": 234.32642,
+    "assist_actual": 243.0
    }
   },
   "linear": {
@@ -130,52 +130,52 @@
     "n_played": 11498,
     "goal_poisson_ll": 0.26025,
     "goal_brier": 0.06654,
-    "goal_pred": 995.03342,
+    "goal_pred": 995.05169,
     "goal_actual": 1009.0,
     "assist_poisson_ll": 0.26761,
     "assist_brier": 0.06856,
-    "assist_pred": 945.49194,
+    "assist_pred": 945.50378,
     "assist_actual": 942.0
    },
    "test": {
-    "n": 3883,
-    "start_ll": 0.35451,
-    "start_brier": 0.10725,
-    "n_played": 1853,
-    "goal_poisson_ll": 0.28219,
-    "goal_brier": 0.07082,
-    "goal_pred": 160.54785,
-    "goal_actual": 170.0,
-    "assist_poisson_ll": 0.27531,
-    "assist_brier": 0.07141,
-    "assist_pred": 146.49881,
-    "assist_actual": 162.0
+    "n": 6562,
+    "start_ll": 0.3345,
+    "start_brier": 0.10039,
+    "n_played": 3084,
+    "goal_poisson_ll": 0.25694,
+    "goal_brier": 0.06508,
+    "goal_pred": 263.10901,
+    "goal_actual": 260.0,
+    "assist_poisson_ll": 0.25507,
+    "assist_brier": 0.06631,
+    "assist_pred": 243.50182,
+    "assist_actual": 243.0
    }
   }
  },
  "importance": {
   "start": {
-   "started_last1": 0.708,
-   "start_rate": 0.187,
-   "log_n90": 0.021,
-   "has_start_hist": 0.02,
-   "started_last2": 0.019,
+   "started_last1": 0.709,
+   "start_rate": 0.186,
+   "log_n90": 0.022,
+   "has_start_hist": 0.019,
+   "started_last2": 0.018,
    "log_price": 0.008
   },
   "goals": {
-   "xg_share": 0.457,
-   "price_rank": 0.101,
+   "xg_share": 0.471,
+   "price_rank": 0.1,
    "lam_for": 0.072,
-   "pos_FWD": 0.061,
-   "log_price": 0.043,
-   "pos_GK": 0.042
+   "pos_FWD": 0.062,
+   "pos_GK": 0.043,
+   "pos_MID": 0.04
   },
   "assists": {
-   "xa_share": 0.268,
-   "price_rank": 0.168,
+   "xa_share": 0.274,
+   "price_rank": 0.181,
    "lam_for": 0.109,
-   "pos_GK": 0.085,
-   "lam_against": 0.056,
+   "pos_GK": 0.093,
+   "lam_against": 0.053,
    "xg_share": 0.052
   }
  }
