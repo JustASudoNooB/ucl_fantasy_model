@@ -2,8 +2,12 @@
 #   /         home page (league/site/home.html), plus the app manifest, service worker and icons
 #   /league/  the top-5 leagues app (league/site/index.html + data.json, rebuilt by the league workflow)
 #   /ucl/     the UCL Fantasy Engine's public page (docs/index.html, rebuilt by the matchday workflow)
-# Neither page holds a saved team or anything private. Redeployed after every run of either workflow.
+# No page holds a saved team or anything private. Redeployed after every run of either workflow.
 # One-time setup by the repository owner: Settings > Pages > Build and deployment > Source: GitHub Actions.
+#
+# Two jobs, as in GitHub's own Pages workflow: the deploy job starts only once the uploaded site is
+# fully stored (deploying in the same job as the upload once failed with "No artifacts named
+# github-pages"), and it retries once after a pause if GitHub's artifact service hiccups.
 name: pages
 on:
   workflow_run:
@@ -17,14 +21,13 @@ permissions:
   contents: read
   pages: write
   id-token: write
-concurrency: { group: pages, cancel-in-progress: true }
+concurrency: { group: pages, cancel-in-progress: false }
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      enabled: ${{ steps.on.outputs.enabled }}
     steps:
       - name: Is GitHub Pages switched on?
         id: on
@@ -55,6 +58,22 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         if: steps.on.outputs.enabled == 'true'
         with: { path: _site }
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.enabled == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - id: deploy
-        if: steps.on.outputs.enabled == 'true'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
