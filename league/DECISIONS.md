@@ -45,3 +45,12 @@ real table. Tie-breaks: points, goal difference, goals scored (La Liga and Serie
 so close calls there are approximate). Champions League places counted: 4 (3 in Ligue 1); relegation 3,
 or 2 plus a play-off place in the Bundesliga and Ligue 1. Frozen copies every Monday in ledger/season/,
 graded by log loss on the final positions when each season ends.
+
+**2026-12-01 · Scorer race and Golden Shoe (v0.4.0).**
+football-data.org's free plan (tested: key in the UFE_FOOTBALL_DATA_KEY secret) serves the 100 leading scorers
+of each league this season (goals, assists, penalties, matches played) and full squads, but no line-ups or
+minutes. In each simulated season every future goal of a club is credited to one of its scorers, in
+proportion to his share of the club's goals so far, scaled by matches played / club matches (floor 0.3), with
+the shares pulled toward 0.10 with the weight of 12 club goals (hot streaks regress), and at least 5% left to
+other players. That weighting is a judgement, not yet validated: the free plan has no past seasons to test on,
+so it is graded on this season's outcome. The Golden Shoe here counts the top five leagues only.

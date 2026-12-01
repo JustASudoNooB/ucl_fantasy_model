@@ -15,8 +15,19 @@ free data sources, no API keys, the free GitHub Actions allowance.
    both teams to score, most likely score. The market's prices at that moment are recorded beside it.
 3. `python -m elp grade` scores every finished match and writes `reports/summary.md`.
    `python -m elp season` simulates the rest of each season 10,000 times: each club's chance of the title,
-   the Champions League places and relegation (`reports/season.json`; a frozen copy every Monday).
+   the Champions League places and relegation, each scorer's chance of the league's top-scorer prize and
+   a Golden Shoe race across the five leagues (`reports/season.json`; a frozen copy every Monday).
 4. The repository's `.github/workflows/league.yml` runs all three at 10:47 and 20:47 IST and commits the results.
+
+## Data sources
+
+| Source | Gives | Terms |
+|---|---|---|
+| openfootball | Fixtures and results | Public domain |
+| football-data.co.uk | Results, shots, bookmakers' odds | Free |
+| football-data.org (free plan, key as the `UFE_FOOTBALL_DATA_KEY` secret) | Top 100 scorers per league: goals, assists, penalties, matches | Free; attribution below |
+
+Football data provided by the Football-Data.org API.
 
 ## The ledger
 

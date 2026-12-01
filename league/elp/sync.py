@@ -155,7 +155,12 @@ def upcoming() -> str:
 
 
 def run(history: bool = False) -> str:
+    from . import scorers
     msgs = [f"openfootball: {', '.join(openfootball())}", f"results: {', '.join(results())}"]
+    try:
+        msgs.append(scorers.sync())
+    except Exception as e:  # noqa: BLE001
+        msgs.append(f"scorers failed: {type(e).__name__}")
     if history:
         for s in ("2023-24", "2024-25", "2025-26"):
             msgs.append(f"{s}: {', '.join(results(s))}")

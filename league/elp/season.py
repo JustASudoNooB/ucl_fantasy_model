@@ -18,7 +18,7 @@ import json
 import numpy as np
 import pandas as pd
 
-from . import __version__, ledger, model
+from . import __version__, ledger, model, scorers
 from .config import LEAGUES, ROOT, SEASON
 from .data import load
 
@@ -33,6 +33,7 @@ PLACES = {
     "fr.1": dict(ucl=3, down=2, playoff=1),
 }
 SEASONS_DIR = ROOT / "ledger" / "season"
+PRIOR_SHARE, PRIOR_GOALS = 0.10, 12.0       # scorer-share shrinkage (see _scorers)
 
 
 def table(played: pd.DataFrame, teams: list[str]) -> pd.DataFrame:
@@ -73,6 +74,7 @@ def simulate(league: str, df: pd.DataFrame, asof: str, n: int = N, seed: int = 7
         pts[:, i] += np.where(hg > ag, 3, np.where(hg == ag, 1, 0))
         pts[:, j] += np.where(ag > hg, 3, np.where(hg == ag, 1, 0))
     gd = gf - ga
+    players = _scorers(league, teams, now, gf - now.gf.to_numpy(float)[None, :], rng)
     # rank within each simulated season: points, then goal difference, then goals scored
     key = pts * 1e6 + (gd + 500) * 1e3 + gf
     order = np.argsort(-key, axis=1)
@@ -92,15 +94,77 @@ def simulate(league: str, df: pd.DataFrame, asof: str, n: int = N, seed: int = 7
                          playoff=round(float(np.mean((p >= k - rules["down"] - rules["playoff"]) & (p < k - rules["down"]))), 4),
                          positions=np.bincount(p, minlength=k).round(0).astype(int).tolist()))
     rows.sort(key=lambda r: -r["exp_points"])
-    return dict(league=league, name=LEAGUES[league][0], played=int(len(played)), left=int(len(left)),
-                ucl_places=rules["ucl"], relegation_places=rules["down"], playoff_places=rules["playoff"], teams=rows)
+    out = dict(league=league, name=LEAGUES[league][0], played=int(len(played)), left=int(len(left)),
+               ucl_places=rules["ucl"], relegation_places=rules["down"], playoff_places=rules["playoff"], teams=rows)
+    if players is not None:
+        names, goals_now, final = players
+        top = final.max(axis=1, keepdims=True)
+        win = (final == top) / np.maximum(1, (final == top).sum(axis=1, keepdims=True))   # ties share the prize
+        order = np.argsort(-final.mean(axis=0))[:20]
+        out["scorers"] = [dict(player=names[c][0], team=names[c][1], goals=int(goals_now[c]),
+                               exp_goals=round(float(final[:, c].mean()), 1), top_scorer=round(float(win[:, c].mean()), 4))
+                          for c in order]
+        out["_final_goals"] = (names, final)          # for the Golden Shoe across leagues; dropped before saving
+    return out
+
+
+def _scorers(league: str, teams: list[str], now: pd.DataFrame, future_gf: np.ndarray, rng):
+    """Credit every simulated future goal of a club to one of its scorers (or to 'others'), in
+    proportion to each player's share of the club's goals so far, scaled by how often he has
+    played (matches played / club matches), so a regular starter keeps his share and a player
+    back from injury is not over-credited. Returns names, goals so far and final goals per sim."""
+    sc = scorers.load(league)
+    if sc.empty:
+        return None
+    sc = sc.dropna(subset=["team"])
+    sc = sc[sc.team.isin(teams)]
+    names, now_goals, cols = [], [], []
+    n = future_gf.shape[0]
+    final = []
+    for t_i, t in enumerate(teams):
+        g = sc[sc.team == t]
+        if g.empty:
+            continue
+        club_goals = max(1.0, float(now.loc[t, "gf"]))
+        club_games = max(1.0, float(now.loc[t, "p"]))
+        # Hot streaks regress: each share is pulled toward a typical scorer's share (PRIOR_SHARE) with
+        # the weight of PRIOR_GOALS club goals. Not yet validated (no past scorer data on the free
+        # plan); graded once the season's scorer forecasts can be checked.
+        raw = (g.goals.to_numpy(float) + PRIOR_SHARE * PRIOR_GOALS) / (club_goals + PRIOR_GOALS)
+        share = raw * np.clip(g.played.to_numpy(float) / club_games, 0.3, 1.0)
+        share = share / max(1.0, share.sum() / 0.95)                       # leave room for other scorers
+        p = np.append(share, max(0.0, 1 - share.sum()))
+        goals = future_gf[:, t_i].astype(int)
+        alloc = rng.multinomial(goals, p / p.sum())                        # (n, players + others)
+        for k, r in enumerate(g.itertuples()):
+            names.append((r.player, t))
+            now_goals.append(int(r.goals))
+            final.append(int(r.goals) + alloc[:, k])
+    if not final:
+        return None
+    return names, np.array(now_goals), np.stack(final, axis=1).reshape(n, -1)
 
 
 def run(n: int = N, freeze: bool | None = None) -> str:
     df = load()
     asof = str(ledger.now().date())
+    leagues = [simulate(lg, df, asof, n) for lg in LEAGUES]
+    # Golden Shoe (top-5 leagues only; every goal there counts double, so the ranking is by goals)
+    pool = [(lg["_final_goals"], lg["name"]) for lg in leagues if "_final_goals" in lg]
+    shoe = []
+    if pool:
+        names = [(p, t, name) for (nm, _), name in pool for (p, t) in nm]
+        allg = np.concatenate([f for (_, f), _ in pool], axis=1)
+        top = allg.max(axis=1, keepdims=True)
+        win = (allg == top) / np.maximum(1, (allg == top).sum(axis=1, keepdims=True))
+        for c in np.argsort(-allg.mean(axis=0))[:15]:
+            shoe.append(dict(player=names[c][0], team=names[c][1], league=names[c][2],
+                             exp_goals=round(float(allg[:, c].mean()), 1), win=round(float(win[:, c].mean()), 4)))
+    for lg in leagues:
+        lg.pop("_final_goals", None)
     out = dict(asof=asof, made_at=ledger.now().isoformat(timespec="seconds"), version=__version__, sims=n,
-               leagues=[simulate(lg, df, asof, n) for lg in LEAGUES])
+               leagues=leagues, golden_shoe=shoe,
+               source_note="Scorers: football data provided by the Football-Data.org API. Golden Shoe here counts the top five leagues only.")
     path = ROOT / "reports" / "season.json"
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
@@ -111,7 +175,7 @@ def run(n: int = N, freeze: bool | None = None) -> str:
         f = SEASONS_DIR / f"{asof}.json"
         if not f.exists():                     # frozen copies are never overwritten
             f.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
-    lines = []
+    lines = [("Golden Shoe: " + ", ".join(f"{x['player']} {x['win']:.0%}" for x in shoe[:3])) if shoe else "Golden Shoe: no scorer data"]
     for lg in out["leagues"]:
         top = lg["teams"][:3]
         lines.append(f"{lg['name']}: " + ", ".join(f"{t['team']} {t['title']:.0%}" for t in top))
