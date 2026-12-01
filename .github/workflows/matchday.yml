@@ -34,7 +34,7 @@ jobs:
     timeout-minutes: 40
     env:
       UFE_ODDS_API_KEY: ${{ secrets.UFE_ODDS_API_KEY }}
-      UFE_API_FOOTBALL_KEY: ${{ secrets.UFE_API_FOOTBALL_KEY }}
+      UFE_API_FOOTBALL_KEY: ${{ secrets.UFE_API_FOOTBALL_KEY || secrets.UEFA_API_FOOTBALL_KEY }}
       UFE_FOOTBALL_DATA_KEY: ${{ secrets.UFE_FOOTBALL_DATA_KEY }}
       UFE_TELEGRAM_TOKEN: ${{ secrets.UFE_TELEGRAM_TOKEN }}
       UFE_TELEGRAM_CHAT: ${{ secrets.UFE_TELEGRAM_CHAT }}

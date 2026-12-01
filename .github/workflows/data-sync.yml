@@ -25,13 +25,13 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Sync results, form and game feed
         env:
-          UFE_API_FOOTBALL_KEY: ${{ secrets.UFE_API_FOOTBALL_KEY }}     # optional: league form outside the Premier League
+          UFE_API_FOOTBALL_KEY: ${{ secrets.UFE_API_FOOTBALL_KEY || secrets.UEFA_API_FOOTBALL_KEY }}     # optional: league form outside the Premier League
         run: |
           python -m ufe sync --results --form --feed --penalties --apifootball 2>&1 | tee sync.txt
           sed 's/^/::notice::sync: /' sync.txt | cut -c1-900
       - name: Confirmed line-ups of the last matchday played (start-probability history)
         env:
-          UFE_API_FOOTBALL_KEY: ${{ secrets.UFE_API_FOOTBALL_KEY }}
+          UFE_API_FOOTBALL_KEY: ${{ secrets.UFE_API_FOOTBALL_KEY || secrets.UEFA_API_FOOTBALL_KEY }}
         run: |
           if [ -z "$UFE_API_FOOTBALL_KEY" ]; then echo "::notice::line-ups: no UFE_API_FOOTBALL_KEY secret"; exit 0; fi
           MD=$(python -c "from ufe.cli import _live_md; print(_live_md() - 1)")
