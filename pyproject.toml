@@ -29,3 +29,6 @@ include = ["ufe*"]
 
 [tool.setuptools.package-data]
 "ufe.report" = ["*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]          # league/ has its own tests: cd league && pytest

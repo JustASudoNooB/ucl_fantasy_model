@@ -1,7 +1,8 @@
 # Euro League Predictor
 
 Forecasts for every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, saved before
-kick-off and graded after the final whistle. Separate from the UCL Fantasy Engine. Free to run:
+kick-off and graded after the final whistle. It lives in `league/` of the ucl_fantasy_model repository
+but shares no code or data with the UCL Fantasy Engine; run every command from this folder. Free to run:
 free data sources, no API keys, the free GitHub Actions allowance.
 
 ## How it works
@@ -13,7 +14,7 @@ free data sources, no API keys, the free GitHub Actions allowance.
    match kicking off in the next 30 hours: home/draw/away probabilities, expected goals, over 2.5,
    both teams to score, most likely score. The market's prices at that moment are recorded beside it.
 3. `python -m elp grade` scores every finished match and writes `reports/summary.md`.
-4. `.github/workflows/daily.yml` runs all three at 10:47 and 20:47 IST and commits the results.
+4. The repository's `.github/workflows/league.yml` runs all three at 10:47 and 20:47 IST and commits the results.
 
 ## The ledger
 

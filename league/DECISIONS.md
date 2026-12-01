@@ -32,3 +32,9 @@ With shots in, the stretch now improves both seasons (it did not with goals only
 calibration of favourites (60-70% band: 64% forecast vs 74% won before; 65% vs 68% after).
 Held-out season 2024-25, not used for any tuning: 0.2018 (v0.1), 0.2010 (shots), 0.2005 (shots + stretch).
 Time decay rechecked with shots (0.0013 / 0.0019 / 0.0026): no meaningful difference, kept 0.0019.
+
+**2026-12-01 · Moved into league/ of ucl_fantasy_model.**
+Zero chose a folder in the existing repository over a new one. History kept (git subtree). The project still
+shares no code or data with the UCL engine; its workflow (.github/workflows/league.yml) only commits league/.
+API-Football's free plan was tested the same day: it refuses the current season ("try from 2022 to 2024"),
+so player-level league data needs another free source with terms that allow use.
