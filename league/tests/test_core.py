@@ -41,3 +41,11 @@ def test_ledger_is_append_only(tmp_path, monkeypatch):
     assert ledger.append([r]) == 1
     assert ledger.append([dict(r, p_home=0.9)]) == 0          # a second forecast for the same match is refused
     assert ledger.read()[0]["p_home"] == "0.5000"
+
+
+def test_table_counts_points_and_goals():
+    from elp.season import table
+    played = pd.DataFrame([dict(home="A", away="B", hg=2, ag=0), dict(home="B", away="C", hg=1, ag=1), dict(home="C", away="A", hg=0, ag=1)])
+    t = table(played, ["A", "B", "C"])
+    assert t.loc["A", "pts"] == 6 and t.loc["B", "pts"] == 1 and t.loc["C", "pts"] == 1
+    assert t.loc["A", "gf"] == 3 and t.loc["B", "ga"] == 3

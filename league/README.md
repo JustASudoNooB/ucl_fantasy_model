@@ -14,6 +14,8 @@ free data sources, no API keys, the free GitHub Actions allowance.
    match kicking off in the next 30 hours: home/draw/away probabilities, expected goals, over 2.5,
    both teams to score, most likely score. The market's prices at that moment are recorded beside it.
 3. `python -m elp grade` scores every finished match and writes `reports/summary.md`.
+   `python -m elp season` simulates the rest of each season 10,000 times: each club's chance of the title,
+   the Champions League places and relegation (`reports/season.json`; a frozen copy every Monday).
 4. The repository's `.github/workflows/league.yml` runs all three at 10:47 and 20:47 IST and commits the results.
 
 ## The ledger

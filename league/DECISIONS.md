@@ -38,3 +38,10 @@ Zero chose a folder in the existing repository over a new one. History kept (git
 shares no code or data with the UCL engine; its workflow (.github/workflows/league.yml) only commits league/.
 API-Football's free plan was tested the same day: it refuses the current season ("try from 2022 to 2024"),
 so player-level league data needs another free source with terms that allow use.
+
+**2026-12-01 · Final-table forecasts (v0.3.0).**
+`elp season` simulates every unplayed fixture 10,000 times from the match model and adds the results to the
+real table. Tie-breaks: points, goal difference, goals scored (La Liga and Serie A use head-to-head first,
+so close calls there are approximate). Champions League places counted: 4 (3 in Ligue 1); relegation 3,
+or 2 plus a play-off place in the Bundesliga and Ligue 1. Frozen copies every Monday in ledger/season/,
+graded by log loss on the final positions when each season ends.

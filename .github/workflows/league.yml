@@ -31,6 +31,7 @@ jobs:
         run: |
           python -m elp grade
           python -m elp predict
+          python -m elp season          # final-table forecasts; a frozen copy every Monday in ledger/season/
       - name: Backtest (Mondays, or when past odds were fetched)
         run: |
           if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.history }}" = "true" ]; then python -m elp backtest; fi
