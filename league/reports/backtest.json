@@ -1,0 +1,319 @@
+{
+ "xi": 0.0019,
+ "shrink": 2.0,
+ "n": 2379,
+ "by_season": [
+  {
+   "season": "2025-26",
+   "rps": 0.2018,
+   "ll": 0.9919,
+   "hit": 0.519,
+   "rps_third": 0.2354,
+   "rps_base": 0.2294,
+   "over_hit": 0.561,
+   "score_hit": 0.1288,
+   "rps_market": 0.1977,
+   "ll_market": 0.978,
+   "hit_market": 0.536
+  },
+  {
+   "season": "2026-27",
+   "rps": 0.2003,
+   "ll": 0.9696,
+   "hit": 0.5396,
+   "rps_third": 0.2396,
+   "rps_base": 0.2341,
+   "over_hit": 0.602,
+   "score_hit": 0.1062,
+   "rps_market": 0.1965,
+   "ll_market": 0.9552,
+   "hit_market": 0.5514
+  }
+ ],
+ "by_league": [
+  {
+   "season": "2025-26",
+   "league": "de.1",
+   "rps": 0.194,
+   "ll": 0.967,
+   "hit": 0.5471,
+   "rps_third": 0.2371,
+   "rps_base": 0.2318,
+   "over_hit": 0.6088,
+   "score_hit": 0.0912,
+   "rps_market": 0.1899,
+   "ll_market": 0.9503,
+   "hit_market": 0.5686
+  },
+  {
+   "season": "2025-26",
+   "league": "en.1",
+   "rps": 0.2077,
+   "ll": 1.0239,
+   "hit": 0.4816,
+   "rps_third": 0.2322,
+   "rps_base": 0.2279,
+   "over_hit": 0.5711,
+   "score_hit": 0.1211,
+   "rps_market": 0.2051,
+   "ll_market": 1.0139,
+   "hit_market": 0.4868
+  },
+  {
+   "season": "2025-26",
+   "league": "es.1",
+   "rps": 0.1999,
+   "ll": 0.9765,
+   "hit": 0.5289,
+   "rps_third": 0.237,
+   "rps_base": 0.2239,
+   "over_hit": 0.5395,
+   "score_hit": 0.1842,
+   "rps_market": 0.1958,
+   "ll_market": 0.965,
+   "hit_market": 0.5474
+  },
+  {
+   "season": "2025-26",
+   "league": "fr.1",
+   "rps": 0.2067,
+   "ll": 0.998,
+   "hit": 0.5131,
+   "rps_third": 0.2369,
+   "rps_base": 0.2294,
+   "over_hit": 0.5784,
+   "score_hit": 0.1176,
+   "rps_market": 0.201,
+   "ll_market": 0.9774,
+   "hit_market": 0.5359
+  },
+  {
+   "season": "2025-26",
+   "league": "it.1",
+   "rps": 0.2006,
+   "ll": 0.9923,
+   "hit": 0.5263,
+   "rps_third": 0.2344,
+   "rps_base": 0.2339,
+   "over_hit": 0.5158,
+   "score_hit": 0.1237,
+   "rps_market": 0.196,
+   "ll_market": 0.9777,
+   "hit_market": 0.5474
+  },
+  {
+   "season": "2026-27",
+   "league": "de.1",
+   "rps": 0.2103,
+   "ll": 1.0158,
+   "hit": 0.5152,
+   "rps_third": 0.2391,
+   "rps_base": 0.2294,
+   "over_hit": 0.6768,
+   "score_hit": 0.0707,
+   "rps_market": 0.205,
+   "ll_market": 0.9898,
+   "hit_market": 0.5455
+  },
+  {
+   "season": "2026-27",
+   "league": "en.1",
+   "rps": 0.2126,
+   "ll": 1.0356,
+   "hit": 0.5,
+   "rps_third": 0.2319,
+   "rps_base": 0.2284,
+   "over_hit": 0.55,
+   "score_hit": 0.1083,
+   "rps_market": 0.211,
+   "ll_market": 1.0338,
+   "hit_market": 0.475
+  },
+  {
+   "season": "2026-27",
+   "league": "es.1",
+   "rps": 0.1937,
+   "ll": 0.9537,
+   "hit": 0.5,
+   "rps_third": 0.2367,
+   "rps_base": 0.2363,
+   "over_hit": 0.6449,
+   "score_hit": 0.1232,
+   "rps_market": 0.1874,
+   "ll_market": 0.9272,
+   "hit_market": 0.5507
+  },
+  {
+   "season": "2026-27",
+   "league": "fr.1",
+   "rps": 0.2042,
+   "ll": 0.9682,
+   "hit": 0.5648,
+   "rps_third": 0.2423,
+   "rps_base": 0.2352,
+   "over_hit": 0.5463,
+   "score_hit": 0.1111,
+   "rps_market": 0.1987,
+   "ll_market": 0.9524,
+   "hit_market": 0.5463
+  },
+  {
+   "season": "2026-27",
+   "league": "it.1",
+   "rps": 0.1849,
+   "ll": 0.8905,
+   "hit": 0.6172,
+   "rps_third": 0.2478,
+   "rps_base": 0.24,
+   "over_hit": 0.5938,
+   "score_hit": 0.1094,
+   "rps_market": 0.1841,
+   "ll_market": 0.8875,
+   "hit_market": 0.6328
+  }
+ ],
+ "calibration": [
+  {
+   "band": "0-10%",
+   "n": 185,
+   "predicted": 0.0715,
+   "observed": 0.0486
+  },
+  {
+   "band": "10-20%",
+   "n": 984,
+   "predicted": 0.1607,
+   "observed": 0.1596
+  },
+  {
+   "band": "20-30%",
+   "n": 2806,
+   "predicted": 0.2514,
+   "observed": 0.2612
+  },
+  {
+   "band": "30-40%",
+   "n": 1164,
+   "predicted": 0.3461,
+   "observed": 0.3265
+  },
+  {
+   "band": "40-50%",
+   "n": 805,
+   "predicted": 0.4498,
+   "observed": 0.4398
+  },
+  {
+   "band": "50-60%",
+   "n": 612,
+   "predicted": 0.546,
+   "observed": 0.5376
+  },
+  {
+   "band": "60-70%",
+   "n": 374,
+   "predicted": 0.6466,
+   "observed": 0.6765
+  },
+  {
+   "band": "70-80%",
+   "n": 143,
+   "predicted": 0.7467,
+   "observed": 0.7762
+  },
+  {
+   "band": "80-90%",
+   "n": 55,
+   "predicted": 0.8382,
+   "observed": 0.8727
+  },
+  {
+   "band": "90-100%",
+   "n": 9,
+   "predicted": 0.9242,
+   "observed": 0.5556
+  }
+ ],
+ "vs_market": {
+  "n": 2345,
+  "rps_model": 0.2016,
+  "rps_market": 0.1974,
+  "ll_model": 0.9872,
+  "ll_market": 0.9722,
+  "gap": 0.0042,
+  "by_season": [
+   {
+    "season": "2025-26",
+    "rps": 0.2021,
+    "rps_market": 0.1977
+   },
+   {
+    "season": "2026-27",
+    "rps": 0.2003,
+    "rps_market": 0.1965
+   }
+  ],
+  "calibration_market": [
+   {
+    "band": "0-10%",
+    "n": 180,
+    "predicted": 0.0768,
+    "observed": 0.0444
+   },
+   {
+    "band": "10-20%",
+    "n": 1011,
+    "predicted": 0.1582,
+    "observed": 0.1395
+   },
+   {
+    "band": "20-30%",
+    "n": 2625,
+    "predicted": 0.2554,
+    "observed": 0.2552
+   },
+   {
+    "band": "30-40%",
+    "n": 1294,
+    "predicted": 0.3398,
+    "observed": 0.3346
+   },
+   {
+    "band": "40-50%",
+    "n": 795,
+    "predicted": 0.4474,
+    "observed": 0.4679
+   },
+   {
+    "band": "50-60%",
+    "n": 540,
+    "predicted": 0.5473,
+    "observed": 0.5278
+   },
+   {
+    "band": "60-70%",
+    "n": 348,
+    "predicted": 0.6459,
+    "observed": 0.6782
+   },
+   {
+    "band": "70-80%",
+    "n": 191,
+    "predicted": 0.7456,
+    "observed": 0.8115
+   },
+   {
+    "band": "80-90%",
+    "n": 50,
+    "predicted": 0.8376,
+    "observed": 0.88
+   },
+   {
+    "band": "90-100%",
+    "n": 1,
+    "predicted": 0.9235,
+    "observed": 1.0
+   }
+  ]
+ }
+}
