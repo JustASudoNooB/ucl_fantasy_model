@@ -1,0 +1,101 @@
+read_at,player,team,goals,assists,penalties,played
+2026-12-01T20:36:02+00:00,Amine Gouiri,Olympique de Marseille,9,4,1,12
+2026-12-01T20:36:02+00:00,Esteban Lepaul,Stade Rennais FC 1901,9,0,5,9
+2026-12-01T20:36:02+00:00,Lassine Sinayoko,Paris FC,9,5,3,12
+2026-12-01T20:36:02+00:00,Sepe Elye Wahi,OGC Nice,9,2,2,11
+2026-12-01T20:36:02+00:00,Louis Mafouta,Le Mans FC,6,0,1,12
+2026-12-01T20:36:02+00:00,Cameron Archer,AJ Auxerre,6,0,0,10
+2026-12-01T20:36:02+00:00,Casper Tengstedt,Toulouse FC,6,2,3,10
+2026-12-01T20:36:02+00:00,Abdallah Sima,Racing Club de Lens,6,1,0,7
+2026-12-01T20:36:02+00:00,Boulaye Dia,Stade Rennais FC 1901,6,0,1,10
+2026-12-01T20:36:02+00:00,Florian Thauvin,Racing Club de Lens,5,9,3,12
+2026-12-01T20:36:02+00:00,Ferrán Torres,Paris Saint-Germain FC,5,1,0,12
+2026-12-01T20:36:02+00:00,Ludovic Ajorque,Stade Brestois 29,5,1,1,12
+2026-12-01T20:36:02+00:00,Josh Maja,Le Havre AC,5,0,1,12
+2026-12-01T20:36:02+00:00,Kamory Doumbia,Stade Brestois 29,4,3,1,11
+2026-12-01T20:36:02+00:00,Sebastian Szymański,Stade Rennais FC 1901,4,1,0,12
+2026-12-01T20:36:02+00:00,Gessime Yassine,RC Strasbourg Alsace,4,4,0,12
+2026-12-01T20:36:02+00:00,Amine El Ouazzani,Angers SCO,4,1,1,10
+2026-12-01T20:36:02+00:00,Paris Brunner,AS Monaco FC,4,0,0,9
+2026-12-01T20:36:02+00:00,Ernest Nuamah,Olympique Lyonnais,4,1,0,12
+2026-12-01T20:36:02+00:00,Thomas Jørgensen,Toulouse FC,4,1,0,12
+2026-12-01T20:36:02+00:00,Igor Paixão,Olympique de Marseille,4,1,1,12
+2026-12-01T20:36:02+00:00,Senny Mayulu,Paris Saint-Germain FC,4,2,1,8
+2026-12-01T20:36:02+00:00,Daniel Namaso,AJ Auxerre,3,2,1,10
+2026-12-01T20:36:02+00:00,Olivier Giroud,Lille OSC,3,2,1,12
+2026-12-01T20:36:02+00:00,Marquinhos,Paris Saint-Germain FC,3,0,0,8
+2026-12-01T20:36:02+00:00,Jacen Russell-Rowe,Toulouse FC,3,0,0,12
+2026-12-01T20:36:02+00:00,Ayase Ueda,Lille OSC,3,0,0,6
+2026-12-01T20:36:02+00:00,Adil Bourabaa,Le Mans FC,3,2,0,5
+2026-12-01T20:36:02+00:00,Antoine Mille,ES Troyes AC,3,1,0,12
+2026-12-01T20:36:02+00:00,Gio Reyna,RC Strasbourg Alsace,3,0,0,11
+2026-12-01T20:36:02+00:00,Conrad Harder,RC Strasbourg Alsace,3,1,1,10
+2026-12-01T20:36:02+00:00,Mohammed Amoura,OGC Nice,3,3,0,10
+2026-12-01T20:36:02+00:00,Edan Diop,AS Monaco FC,3,1,0,9
+2026-12-01T20:36:02+00:00,Jonathan Clauss,OGC Nice,3,4,0,12
+2026-12-01T20:36:02+00:00,Amine Harit,Olympique de Marseille,3,2,0,12
+2026-12-01T20:36:02+00:00,Himad Abdelli,Olympique de Marseille,3,0,1,12
+2026-12-01T20:36:02+00:00,Maxime López,Paris FC,3,2,0,12
+2026-12-01T20:36:02+00:00,Achraf Hakimi,Paris Saint-Germain FC,3,3,0,10
+2026-12-01T20:36:02+00:00,Noah Edjouma,Stade Brestois 29,3,0,0,8
+2026-12-01T20:36:02+00:00,Keyliane Abdallah,Olympique de Marseille,2,0,0,11
+2026-12-01T20:36:02+00:00,Franjo Ivanovic,Racing Club de Lens,2,0,0,10
+2026-12-01T20:36:02+00:00,Tiago Santos,Lille OSC,2,0,0,6
+2026-12-01T20:36:02+00:00,Dilane Bakwa,Lille OSC,2,1,0,11
+2026-12-01T20:36:02+00:00,Renaud Ripart,ES Troyes AC,2,0,2,12
+2026-12-01T20:36:02+00:00,Jean-Victor Makengo,FC Lorient,2,1,0,12
+2026-12-01T20:36:02+00:00,Mbwana Samatta,Le Havre AC,2,0,0,12
+2026-12-01T20:36:02+00:00,Zachary Athekame,Olympique Lyonnais,2,3,0,12
+2026-12-01T20:36:02+00:00,Rayan Fofana,Le Havre AC,2,1,1,12
+2026-12-01T20:36:02+00:00,Samuel Amo-Ameyaw,RC Strasbourg Alsace,2,1,0,11
+2026-12-01T20:36:02+00:00,Adrien Thomasson,Stade Rennais FC 1901,2,2,0,11
+2026-12-01T20:36:02+00:00,Ethan Mbappé,Lille OSC,2,0,0,11
+2026-12-01T20:36:02+00:00,Matthieu Udol,Racing Club de Lens,2,1,0,11
+2026-12-01T20:36:02+00:00,Pablo Pagis,Paris FC,2,3,0,12
+2026-12-01T20:36:02+00:00,Prosper Peter,Angers SCO,2,0,0,12
+2026-12-01T20:36:02+00:00,Corentin Tolisso,Olympique Lyonnais,2,3,0,12
+2026-12-01T20:36:02+00:00,Pathé Mboup,Stade Brestois 29,2,1,0,12
+2026-12-01T20:36:02+00:00,Mama Baldé,Stade Brestois 29,2,1,0,11
+2026-12-01T20:36:02+00:00,Matthis Abline,AS Monaco FC,2,1,0,11
+2026-12-01T20:36:02+00:00,Sion Oppong,Toulouse FC,2,1,0,10
+2026-12-01T20:36:02+00:00,Dario Essugo,RC Strasbourg Alsace,2,1,0,9
+2026-12-01T20:36:02+00:00,Illia Zabarnyi,Paris Saint-Germain FC,2,0,0,11
+2026-12-01T20:36:02+00:00,Ousmane Dembélé,Paris Saint-Germain FC,2,3,0,7
+2026-12-01T20:36:02+00:00,Desire Doue,Paris Saint-Germain FC,2,1,0,11
+2026-12-01T20:36:02+00:00,Romain Faivre,AJ Auxerre,2,3,0,12
+2026-12-01T20:36:02+00:00,Sofiane Diop,OGC Nice,2,3,0,12
+2026-12-01T20:36:02+00:00,Luca Koleosho,Paris FC,2,1,0,10
+2026-12-01T20:36:02+00:00,Mika Godts,Paris Saint-Germain FC,2,2,0,12
+2026-12-01T20:36:02+00:00,Mouhamed Diop,ES Troyes AC,2,1,0,12
+2026-12-01T20:36:02+00:00,Folarin Balogun,AS Monaco FC,2,0,0,9
+2026-12-01T20:36:02+00:00,Erwan Colas,Le Mans FC,2,0,0,4
+2026-12-01T20:36:02+00:00,Pierre Emile Højbjerg,Olympique de Marseille,1,0,0,9
+2026-12-01T20:36:02+00:00,Saud Abdulhamid,Racing Club de Lens,1,1,0,8
+2026-12-01T20:36:02+00:00,Pierre Ganiou,Racing Club de Lens,1,0,0,7
+2026-12-01T20:36:02+00:00,Lamine Sy,AJ Auxerre,1,0,0,11
+2026-12-01T20:36:02+00:00,Romain Del Castillo,Stade Brestois 29,1,0,0,2
+2026-12-01T20:36:02+00:00,Dame Guèye,Le Mans FC,1,0,0,12
+2026-12-01T20:36:02+00:00,Noah Nartey,Olympique Lyonnais,1,0,0,12
+2026-12-01T20:36:02+00:00,Malick Fofana,Olympique Lyonnais,1,0,0,2
+2026-12-01T20:36:02+00:00,Eric Dier,AS Monaco FC,1,1,0,10
+2026-12-01T20:36:02+00:00,Hákon Haraldsson,Lille OSC,1,0,0,12
+2026-12-01T20:36:02+00:00,Vitinha,Paris Saint-Germain FC,1,1,0,12
+2026-12-01T20:36:02+00:00,Lucas Maronnier,ES Troyes AC,1,0,0,12
+2026-12-01T20:36:02+00:00,Loïs Openda,Olympique Lyonnais,1,1,0,6
+2026-12-01T20:36:02+00:00,Branco van den Boomen,Angers SCO,1,2,0,12
+2026-12-01T20:36:02+00:00,Rémy Labeau Lascary,AJ Auxerre,1,0,0,8
+2026-12-01T20:36:02+00:00,Harouna Djibirin,Angers SCO,1,0,0,11
+2026-12-01T20:36:02+00:00,Christ Tapé,Toulouse FC,1,0,0,12
+2026-12-01T20:36:02+00:00,Samir Chergui,Paris FC,1,0,0,9
+2026-12-01T20:36:02+00:00,Vincent Marchetti,Paris FC,1,0,0,9
+2026-12-01T20:36:02+00:00,Valentin Rongier,Stade Rennais FC 1901,1,1,0,12
+2026-12-01T20:36:02+00:00,Felix Bacher,Olympique Lyonnais,1,0,0,12
+2026-12-01T20:36:02+00:00,Flávio Nazinho,AS Monaco FC,1,2,0,12
+2026-12-01T20:36:02+00:00,Stanis Idumbo-Muzambo,AS Monaco FC,1,0,0,5
+2026-12-01T20:36:02+00:00,Mamadou Koné,FC Lorient,1,1,0,11
+2026-12-01T20:36:02+00:00,Jacobo Ortega,RC Strasbourg Alsace,1,1,0,12
+2026-12-01T20:36:02+00:00,Diogo Lobão,RC Strasbourg Alsace,1,1,0,12
+2026-12-01T20:36:02+00:00,Jérémy Le Douaron,ES Troyes AC,1,0,0,10
+2026-12-01T20:36:02+00:00,Przemysław Frankowski,Stade Rennais FC 1901,1,2,0,11
+2026-12-01T20:36:02+00:00,Carlens Arcus,Angers SCO,1,0,0,12
+2026-12-01T20:36:02+00:00,Ibrahima Baldé,FC Lorient,1,0,0,9

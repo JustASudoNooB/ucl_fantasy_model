@@ -1,0 +1,101 @@
+read_at,player,team,goals,assists,penalties,played
+2026-12-01T20:36:02+00:00,Donyell Malen,AS Roma,13,3,0,12
+2026-12-01T20:36:02+00:00,Gustavo Varela,AC Monza,11,1,3,12
+2026-12-01T20:36:02+00:00,Nikola Krstović,Atalanta BC,8,2,0,13
+2026-12-01T20:36:02+00:00,Antonio Raimondo,Frosinone Calcio,8,0,0,11
+2026-12-01T20:36:02+00:00,Marcus Thuram-Ulien,FC Internazionale Milano,8,3,0,13
+2026-12-01T20:36:02+00:00,Anastasios Douvikas,Como 1907,7,0,0,13
+2026-12-01T20:36:02+00:00,Francesco Esposito,FC Internazionale Milano,6,1,0,13
+2026-12-01T20:36:02+00:00,Alphadjo Cisse,AC Milan,6,0,0,13
+2026-12-01T20:36:02+00:00,Adrien Rabiot,AC Milan,6,6,0,11
+2026-12-01T20:36:02+00:00,Milutin Osmajić,Genoa CFC,6,1,0,12
+2026-12-01T20:36:02+00:00,Tijjani Noslin,SS Lazio,6,4,0,13
+2026-12-01T20:36:02+00:00,Che Adams,Torino FC,5,0,0,11
+2026-12-01T20:36:02+00:00,Davide Frattesi,SS Lazio,5,0,0,13
+2026-12-01T20:36:02+00:00,Matias Soule,AS Roma,5,3,0,13
+2026-12-01T20:36:02+00:00,Rodrigo Mora,AS Roma,5,1,0,13
+2026-12-01T20:36:02+00:00,Lautaro Martínez,FC Internazionale Milano,5,1,0,8
+2026-12-01T20:36:02+00:00,Daniel Maldini,Cagliari Calcio,5,0,1,13
+2026-12-01T20:36:02+00:00,Giacomo Calò,Frosinone Calcio,5,1,1,13
+2026-12-01T20:36:02+00:00,Christian Pulisic,AC Milan,5,1,0,13
+2026-12-01T20:36:02+00:00,Gustav Isaksen,SS Lazio,5,2,0,13
+2026-12-01T20:36:02+00:00,Kevin De Bruyne,SSC Napoli,4,1,1,12
+2026-12-01T20:36:02+00:00,Nico Paz,Como 1907,4,4,0,13
+2026-12-01T20:36:02+00:00,Mateo Pellegrino,ACF Fiorentina,4,0,0,13
+2026-12-01T20:36:02+00:00,Franco Mastantuono,ACF Fiorentina,4,0,0,13
+2026-12-01T20:36:02+00:00,Diego Moreira,AC Milan,4,4,0,11
+2026-12-01T20:36:02+00:00,Hakan Çalhanoğlu,FC Internazionale Milano,3,0,1,10
+2026-12-01T20:36:02+00:00,Bremer,Juventus FC,3,0,0,13
+2026-12-01T20:36:02+00:00,Niccolo Pisilli,AS Roma,3,0,0,13
+2026-12-01T20:36:02+00:00,Gonçalo Ramos,AC Milan,3,2,1,13
+2026-12-01T20:36:02+00:00,Jurgen Ekkelenkamp,Udinese Calcio,3,1,0,13
+2026-12-01T20:36:02+00:00,Martin Baturina,Como 1907,3,1,0,13
+2026-12-01T20:36:02+00:00,Rasmus Højlund,SSC Napoli,3,0,0,12
+2026-12-01T20:36:02+00:00,Jay Robinson,AC Monza,3,1,0,13
+2026-12-01T20:36:02+00:00,Simone Lontani,Parma Calcio 1913,3,0,0,13
+2026-12-01T20:36:02+00:00,Giorgi Kvernadze,Frosinone Calcio,3,4,0,13
+2026-12-01T20:36:02+00:00,Vasilije Adzic,US Sassuolo Calcio,3,1,0,11
+2026-12-01T20:36:02+00:00,Jacobo Ramón,Como 1907,3,0,0,13
+2026-12-01T20:36:02+00:00,Federico Bernardeschi,Bologna FC 1909,3,0,2,13
+2026-12-01T20:36:02+00:00,Petar Sucic,FC Internazionale Milano,3,0,2,13
+2026-12-01T20:36:02+00:00,Scott McTominay,SSC Napoli,3,0,0,10
+2026-12-01T20:36:02+00:00,Eljif Elmas,Atalanta BC,3,1,0,12
+2026-12-01T20:36:02+00:00,Samuel Mbangula,Bologna FC 1909,3,0,0,10
+2026-12-01T20:36:02+00:00,Charles De Ketelaere,Atalanta BC,3,3,0,13
+2026-12-01T20:36:02+00:00,Alieu Njie,ACF Fiorentina,3,2,0,13
+2026-12-01T20:36:02+00:00,Tomáš Bobček,Frosinone Calcio,3,0,0,11
+2026-12-01T20:36:02+00:00,Hassane Kamara,Udinese Calcio,2,2,0,13
+2026-12-01T20:36:02+00:00,Piotr Zieliński,FC Internazionale Milano,2,2,1,12
+2026-12-01T20:36:02+00:00,Tiago Gabriel,US Lecce,2,1,0,11
+2026-12-01T20:36:02+00:00,Cas Odenthal,US Sassuolo Calcio,2,0,0,13
+2026-12-01T20:36:02+00:00,Domenico Berardi,US Sassuolo Calcio,2,0,0,11
+2026-12-01T20:36:02+00:00,Teun Koopmeiners,Juventus FC,2,1,0,13
+2026-12-01T20:36:02+00:00,Assane Diao,Como 1907,2,1,0,7
+2026-12-01T20:36:02+00:00,Matteo Politano,SSC Napoli,2,3,0,13
+2026-12-01T20:36:02+00:00,Éderson,Atalanta BC,2,0,1,13
+2026-12-01T20:36:02+00:00,Mario Hermoso,AS Roma,2,0,0,13
+2026-12-01T20:36:02+00:00,Akor Adams,Venezia FC,2,0,0,13
+2026-12-01T20:36:02+00:00,Antoine Hainaut,Venezia FC,2,2,0,13
+2026-12-01T20:36:02+00:00,Lassana Coulibaly,US Lecce,2,2,0,10
+2026-12-01T20:36:02+00:00,Sebastiano Esposito,US Sassuolo Calcio,2,2,0,11
+2026-12-01T20:36:02+00:00,Edon Zhegrova,Juventus FC,2,3,0,12
+2026-12-01T20:36:02+00:00,José Romero,Parma Calcio 1913,2,0,0,11
+2026-12-01T20:36:02+00:00,Carlos Augusto Lobaton,FC Internazionale Milano,2,2,0,13
+2026-12-01T20:36:02+00:00,Ange-Yoan Bonny,FC Internazionale Milano,2,0,0,11
+2026-12-01T20:36:02+00:00,Sandro Kulenović,Torino FC,2,0,0,13
+2026-12-01T20:36:02+00:00,Manu Koné,AS Roma,2,1,0,9
+2026-12-01T20:36:02+00:00,Mattia Zaccagni,SS Lazio,2,7,1,11
+2026-12-01T20:36:02+00:00,Álex Jiménez,ACF Fiorentina,2,2,0,13
+2026-12-01T20:36:02+00:00,Junior Messias,Genoa CFC,2,2,0,13
+2026-12-01T20:36:02+00:00,Riccardo Orsolini,Bologna FC 1909,2,0,1,8
+2026-12-01T20:36:02+00:00,Andrea Pinamonti,SS Lazio,2,1,0,11
+2026-12-01T20:36:02+00:00,Randal Kolo Muani,Juventus FC,2,2,1,13
+2026-12-01T20:36:02+00:00,Franck Kessié,Atalanta BC,2,0,1,7
+2026-12-01T20:36:02+00:00,Kristian Thorstvedt,US Sassuolo Calcio,2,0,0,12
+2026-12-01T20:36:02+00:00,Tommaso Pobega,Bologna FC 1909,2,0,0,13
+2026-12-01T20:36:02+00:00,Santiago Castro,AS Roma,2,2,0,13
+2026-12-01T20:36:02+00:00,Emanuele Lulli,AS Roma,2,2,0,13
+2026-12-01T20:36:02+00:00,Konan N'Dri,US Lecce,2,0,0,13
+2026-12-01T20:36:02+00:00,Oliver Nielsen,SS Lazio,2,0,0,13
+2026-12-01T20:36:02+00:00,Giovanni Simeone,Torino FC,2,1,0,13
+2026-12-01T20:36:02+00:00,Leonardo Balerdi,AS Roma,2,0,0,12
+2026-12-01T20:36:02+00:00,Kenneth Taylor,SS Lazio,2,2,0,12
+2026-12-01T20:36:02+00:00,Romano Schmid,Frosinone Calcio,2,4,0,13
+2026-12-01T20:36:02+00:00,Mikael Egill Ellertsson,Genoa CFC,2,1,0,13
+2026-12-01T20:36:02+00:00,M'Bala Nzola,Cagliari Calcio,2,0,1,7
+2026-12-01T20:36:02+00:00,Daniel Birligea,Frosinone Calcio,2,0,0,10
+2026-12-01T20:36:02+00:00,Nicolò Zaniolo,Udinese Calcio,2,1,0,8
+2026-12-01T20:36:02+00:00,Lucas Da Cunha,Como 1907,2,0,1,13
+2026-12-01T20:36:02+00:00,Armand Lauriente,US Sassuolo Calcio,2,1,0,13
+2026-12-01T20:36:02+00:00,Nick Woltemade,Juventus FC,2,1,0,11
+2026-12-01T20:36:02+00:00,Yann Aurel Bisseck,FC Internazionale Milano,1,1,0,13
+2026-12-01T20:36:02+00:00,Antonio Vergara,SSC Napoli,1,0,0,10
+2026-12-01T20:36:02+00:00,Alessandro Romano,Cagliari Calcio,1,0,0,13
+2026-12-01T20:36:02+00:00,Olaf Gorter,US Lecce,1,1,0,13
+2026-12-01T20:36:02+00:00,Giacomo Raspadori,Atalanta BC,1,0,0,7
+2026-12-01T20:36:02+00:00,Cristian Volpato,US Sassuolo Calcio,1,0,0,8
+2026-12-01T20:36:02+00:00,Pietro Comuzzo,Torino FC,1,0,0,13
+2026-12-01T20:36:02+00:00,Jakub Piotrowski,Udinese Calcio,1,0,0,9
+2026-12-01T20:36:02+00:00,Andrea Colpani,AC Monza,1,0,0,13
+2026-12-01T20:36:02+00:00,Gabriele Bracaglia,Frosinone Calcio,1,1,0,12
+2026-12-01T20:36:02+00:00,Nicolás González,Juventus FC,1,0,0,7

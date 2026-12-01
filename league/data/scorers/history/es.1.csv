@@ -1,0 +1,101 @@
+read_at,player,team,goals,assists,penalties,played
+2026-12-01T20:36:02+00:00,Raphinha,FC Barcelona,18,2,3,13
+2026-12-01T20:36:02+00:00,Kylian Mbappé,Real Madrid CF,14,3,3,14
+2026-12-01T20:36:02+00:00,Yassir Zabiri,Real Racing Club de Santander,12,0,0,14
+2026-12-01T20:36:02+00:00,Lamine Yamal,FC Barcelona,11,11,1,14
+2026-12-01T20:36:02+00:00,Ante Budimir,CA Osasuna,9,0,4,14
+2026-12-01T20:36:02+00:00,Fermín López,FC Barcelona,8,5,0,13
+2026-12-01T20:36:02+00:00,Roberto Fernández,RCD Espanyol de Barcelona,7,0,0,14
+2026-12-01T20:36:02+00:00,Sergio Camello,Rayo Vallecano de Madrid,7,2,0,14
+2026-12-01T20:36:02+00:00,Adrián,Málaga CF,7,1,0,10
+2026-12-01T20:36:02+00:00,Pierre-Emerick Aubameyang,RC Deportivo La Coruña,6,2,0,11
+2026-12-01T20:36:02+00:00,Álex Baena,Club Atlético de Madrid,6,4,0,14
+2026-12-01T20:36:02+00:00,Fer Niño,Elche CF,6,0,1,14
+2026-12-01T20:36:02+00:00,Lucas Boyé,Deportivo Alavés,6,1,1,13
+2026-12-01T20:36:02+00:00,Alejandro Grimaldo,Club Atlético de Madrid,6,2,4,14
+2026-12-01T20:36:02+00:00,Jude Bellingham,Real Madrid CF,5,4,0,14
+2026-12-01T20:36:02+00:00,Georges Mikautadze,Villarreal CF,5,1,2,14
+2026-12-01T20:36:02+00:00,Luka Sučić,Real Sociedad de Fútbol,5,0,0,14
+2026-12-01T20:36:02+00:00,Brugui,Levante UD,5,1,0,13
+2026-12-01T20:36:02+00:00,Álex Berenguer,Athletic Club,5,4,2,14
+2026-12-01T20:36:02+00:00,Mariano Díaz,Deportivo Alavés,4,5,0,14
+2026-12-01T20:36:02+00:00,Isaac,Sevilla FC,4,2,0,13
+2026-12-01T20:36:02+00:00,Giuliano Simeone,Club Atlético de Madrid,4,2,0,14
+2026-12-01T20:36:02+00:00,Pablo García,Real Racing Club de Santander,4,0,0,14
+2026-12-01T20:36:02+00:00,Orri Oskarsson,Real Sociedad de Fútbol,4,0,0,13
+2026-12-01T20:36:02+00:00,Iván Romero,Levante UD,4,0,0,14
+2026-12-01T20:36:02+00:00,Álvaro García,Rayo Vallecano de Madrid,3,2,0,13
+2026-12-01T20:36:02+00:00,Pape Gueye,Villarreal CF,3,0,1,13
+2026-12-01T20:36:02+00:00,Kang-in Lee,Club Atlético de Madrid,3,1,0,14
+2026-12-01T20:36:02+00:00,Rodrigo Riquelme,Real Betis Balompié,3,0,0,14
+2026-12-01T20:36:02+00:00,Carlos Espí,Real Madrid CF,3,0,0,14
+2026-12-01T20:36:02+00:00,Bartra,Real Betis Balompié,3,0,0,14
+2026-12-01T20:36:02+00:00,Arda Guler,Real Madrid CF,3,4,0,14
+2026-12-01T20:36:02+00:00,Nico Williams,Athletic Club,3,2,0,12
+2026-12-01T20:36:02+00:00,Martin Satriano,Getafe CF,3,2,0,14
+2026-12-01T20:36:02+00:00,Iñaki Williams,Athletic Club,3,3,0,14
+2026-12-01T20:36:02+00:00,Ferran Jutglà,RC Celta de Vigo,3,0,0,14
+2026-12-01T20:36:02+00:00,Jonathan David,Club Atlético de Madrid,3,2,0,11
+2026-12-01T20:36:02+00:00,Gabriel Jesus,FC Barcelona,3,1,0,11
+2026-12-01T20:36:02+00:00,Abdessamad Ezzalzouli,Real Betis Balompié,3,0,0,11
+2026-12-01T20:36:02+00:00,Pablo Duran,RC Celta de Vigo,3,0,0,13
+2026-12-01T20:36:02+00:00,Yan Diomandé,Real Madrid CF,3,2,0,14
+2026-12-01T20:36:02+00:00,Gonçalo Guedes,Real Sociedad de Fútbol,3,1,0,13
+2026-12-01T20:36:02+00:00,Félix Correia,Sevilla FC,3,2,0,11
+2026-12-01T20:36:02+00:00,Mikel Oyarzabal,Real Sociedad de Fútbol,3,4,0,13
+2026-12-01T20:36:02+00:00,Jorge de Frutos,Rayo Vallecano de Madrid,3,2,0,12
+2026-12-01T20:36:02+00:00,Nicolas Pépé,Villarreal CF,2,1,0,11
+2026-12-01T20:36:02+00:00,Aitor Paredes Casamichana,Athletic Club,2,0,0,13
+2026-12-01T20:36:02+00:00,Gerard Moreno,Villarreal CF,2,0,1,12
+2026-12-01T20:36:02+00:00,Enes Ünal,Getafe CF,2,1,0,13
+2026-12-01T20:36:02+00:00,Karim Adeyemi,FC Barcelona,2,2,0,14
+2026-12-01T20:36:02+00:00,Buba,Elche CF,2,0,0,12
+2026-12-01T20:36:02+00:00,Adrián de la Fuente,Levante UD,2,0,0,12
+2026-12-01T20:36:02+00:00,Ander Barrenetxea,Real Sociedad de Fútbol,2,2,0,12
+2026-12-01T20:36:02+00:00,Miguel Ángel Sierra,Sevilla FC,2,0,0,8
+2026-12-01T20:36:02+00:00,Umar Sadiq,Valencia CF,2,0,0,7
+2026-12-01T20:36:02+00:00,Roberto Navarro,Athletic Club,2,0,0,14
+2026-12-01T20:36:02+00:00,Oihan Sancet,Athletic Club,2,0,0,10
+2026-12-01T20:36:02+00:00,Canales,Real Racing Club de Santander,2,1,1,14
+2026-12-01T20:36:02+00:00,Cucho Hernández,Real Betis Balompié,2,2,0,11
+2026-12-01T20:36:02+00:00,Carlos Dotor,Málaga CF,2,0,0,13
+2026-12-01T20:36:02+00:00,Alberto Moleiro,Villarreal CF,2,5,0,14
+2026-12-01T20:36:02+00:00,Germán Valera,Elche CF,2,2,0,14
+2026-12-01T20:36:02+00:00,Youssouf Fofana,Sevilla FC,2,3,0,11
+2026-12-01T20:36:02+00:00,Anthony Gordon,FC Barcelona,2,5,0,14
+2026-12-01T20:36:02+00:00,Mario Soriano,RC Deportivo La Coruña,2,2,0,14
+2026-12-01T20:36:02+00:00,Isco,Real Betis Balompié,2,2,1,14
+2026-12-01T20:36:02+00:00,Nsongo Tonfack,RC Deportivo La Coruña,2,0,0,14
+2026-12-01T20:36:02+00:00,Dani Requena,Levante UD,2,1,0,13
+2026-12-01T20:36:02+00:00,Dani Olmo,FC Barcelona,2,3,0,11
+2026-12-01T20:36:02+00:00,Julián Álvarez,Club Atlético de Madrid,2,4,0,10
+2026-12-01T20:36:02+00:00,Kike Salas,Sevilla FC,2,0,0,12
+2026-12-01T20:36:02+00:00,Tajon Buchanan,Villarreal CF,2,0,0,12
+2026-12-01T20:36:02+00:00,Ángel Pérez,Deportivo Alavés,2,4,0,13
+2026-12-01T20:36:02+00:00,Nahuel Tenaglia,Deportivo Alavés,1,0,0,14
+2026-12-01T20:36:02+00:00,Mikel Rodríguez,Deportivo Alavés,1,0,0,3
+2026-12-01T20:36:02+00:00,Jon Guridi,Sevilla FC,1,0,1,13
+2026-12-01T20:36:02+00:00,Peque,Sevilla FC,1,1,1,13
+2026-12-01T20:36:02+00:00,Andrés Martín,Real Racing Club de Santander,1,0,1,6
+2026-12-01T20:36:02+00:00,Sergio Martínez,Real Racing Club de Santander,1,0,0,4
+2026-12-01T20:36:02+00:00,Tyrhys Dolan,RCD Espanyol de Barcelona,1,1,0,14
+2026-12-01T20:36:02+00:00,Marc Aguado,Elche CF,1,0,0,10
+2026-12-01T20:36:02+00:00,Oso,Sevilla FC,1,1,0,2
+2026-12-01T20:36:02+00:00,Chidera Ejuke,Sevilla FC,1,0,0,14
+2026-12-01T20:36:02+00:00,Álex Calatrava,RCD Espanyol de Barcelona,1,0,0,11
+2026-12-01T20:36:02+00:00,Marc Pubill,Club Atlético de Madrid,1,0,0,13
+2026-12-01T20:36:02+00:00,Chupete,Málaga CF,1,0,1,14
+2026-12-01T20:36:02+00:00,Vinicius Junior,Real Madrid CF,1,3,0,10
+2026-12-01T20:36:02+00:00,Iago Aspas,RC Celta de Vigo,1,1,0,13
+2026-12-01T20:36:02+00:00,Kike Barja,CA Osasuna,1,0,0,13
+2026-12-01T20:36:02+00:00,Enzo Bardeli,Levante UD,1,1,0,11
+2026-12-01T20:36:02+00:00,Jon Olasagasti,Levante UD,1,2,0,14
+2026-12-01T20:36:02+00:00,Ademola Lookman,Club Atlético de Madrid,1,0,0,12
+2026-12-01T20:36:02+00:00,Troy Parrott,Real Betis Balompié,1,1,0,13
+2026-12-01T20:36:02+00:00,Andrei Rațiu,Rayo Vallecano de Madrid,1,1,0,11
+2026-12-01T20:36:02+00:00,Luismi Cruz,RC Deportivo La Coruña,1,2,0,14
+2026-12-01T20:36:02+00:00,Zakaria Eddahchouri,RC Deportivo La Coruña,1,0,0,8
+2026-12-01T20:36:02+00:00,Pedri,FC Barcelona,1,4,0,14
+2026-12-01T20:36:02+00:00,Pablo Ibáñez Tébar,Deportivo Alavés,1,0,0,14
+2026-12-01T20:36:02+00:00,Lucas Stassin,Sevilla FC,1,1,0,9
+2026-12-01T20:36:02+00:00,Marcos Fernández,RCD Espanyol de Barcelona,1,1,0,13

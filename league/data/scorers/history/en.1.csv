@@ -1,0 +1,101 @@
+read_at,player,team,goals,assists,penalties,played
+2026-12-01T20:36:02+00:00,Erling Haaland,Manchester City FC,10,0,0,12
+2026-12-01T20:36:02+00:00,Alexander Isak,Liverpool FC,7,0,0,11
+2026-12-01T20:36:02+00:00,Thierno Barry,Everton FC,6,1,0,12
+2026-12-01T20:36:02+00:00,Marcus Tavernier,AFC Bournemouth,6,1,0,12
+2026-12-01T20:36:02+00:00,Nicolas Jackson,Aston Villa FC,6,1,0,11
+2026-12-01T20:36:02+00:00,Evanilson,AFC Bournemouth,6,5,0,12
+2026-12-01T20:36:02+00:00,João Pedro,Chelsea FC,5,3,0,6
+2026-12-01T20:36:02+00:00,Morgan Rogers,Chelsea FC,5,2,0,12
+2026-12-01T20:36:02+00:00,Rayan Cherki,Manchester City FC,5,2,0,11
+2026-12-01T20:36:02+00:00,Dominic Calvert-Lewin,Leeds United FC,5,2,1,12
+2026-12-01T20:36:02+00:00,Oliver McBurnie,Hull City AFC,5,3,1,12
+2026-12-01T20:36:02+00:00,Kai Havertz,Arsenal FC,4,1,0,12
+2026-12-01T20:36:02+00:00,Keane Lewis-Potter,Brentford FC,4,1,0,12
+2026-12-01T20:36:02+00:00,Pascal Groß,Brighton & Hove Albion FC,4,4,2,12
+2026-12-01T20:36:02+00:00,Kevin Schade,Brentford FC,4,0,0,12
+2026-12-01T20:36:02+00:00,Bruno Fernandes,Manchester United FC,4,2,2,12
+2026-12-01T20:36:02+00:00,Bryan Mbeumo,Manchester United FC,4,0,0,12
+2026-12-01T20:36:02+00:00,Harvey Barnes,Newcastle United FC,4,2,1,12
+2026-12-01T20:36:02+00:00,Noah Okafor,Leeds United FC,4,0,0,11
+2026-12-01T20:36:02+00:00,Bukayo Saka,Arsenal FC,3,0,1,7
+2026-12-01T20:36:02+00:00,Martin Ødegaard,Arsenal FC,3,1,0,12
+2026-12-01T20:36:02+00:00,Emersonn,Ipswich Town FC,3,1,0,13
+2026-12-01T20:36:02+00:00,Kiernan Dewsbury Hall,Everton FC,3,1,0,12
+2026-12-01T20:36:02+00:00,Vitaly Janelt,Brentford FC,3,0,0,11
+2026-12-01T20:36:02+00:00,Jack Hinshelwood,Brighton & Hove Albion FC,3,0,0,7
+2026-12-01T20:36:02+00:00,Dominik Szoboszlai,Liverpool FC,3,1,1,10
+2026-12-01T20:36:02+00:00,Cole Palmer,Chelsea FC,3,3,1,12
+2026-12-01T20:36:02+00:00,Morgan Gibbs-White,Nottingham Forest FC,3,3,2,11
+2026-12-01T20:36:02+00:00,Víctor Muñoz,Liverpool FC,3,0,0,11
+2026-12-01T20:36:02+00:00,Pedro Neto,Chelsea FC,3,2,0,12
+2026-12-01T20:36:02+00:00,Leif Davis,Ipswich Town FC,3,1,0,13
+2026-12-01T20:36:02+00:00,Enzo Le Fée,Sunderland AFC,3,1,3,12
+2026-12-01T20:36:02+00:00,Jørgen Strand Larsen,Crystal Palace FC,3,1,0,10
+2026-12-01T20:36:02+00:00,Liam Delap,Nottingham Forest FC,3,0,0,11
+2026-12-01T20:36:02+00:00,Alysson,Aston Villa FC,3,0,0,11
+2026-12-01T20:36:02+00:00,Justin Kluivert,AFC Bournemouth,3,2,0,10
+2026-12-01T20:36:02+00:00,Mohamed Belloumi,Hull City AFC,3,3,0,11
+2026-12-01T20:36:02+00:00,Charalampos Kostoulas,Brighton & Hove Albion FC,3,2,0,12
+2026-12-01T20:36:02+00:00,Yasin Ayari,Brighton & Hove Albion FC,3,1,0,11
+2026-12-01T20:36:02+00:00,Brian Brobbey,Sunderland AFC,3,0,0,8
+2026-12-01T20:36:02+00:00,Jack Rudoni,Coventry City FC,3,2,1,13
+2026-12-01T20:36:02+00:00,James Maddison,Tottenham Hotspur FC,3,0,0,10
+2026-12-01T20:36:02+00:00,Rodrigo Muniz,Fulham FC,3,0,1,12
+2026-12-01T20:36:02+00:00,Emanuel Emegha,Chelsea FC,3,0,0,4
+2026-12-01T20:36:02+00:00,Jack Clarke,Ipswich Town FC,2,1,1,13
+2026-12-01T20:36:02+00:00,Maxim De Cuyper,Brighton & Hove Albion FC,2,3,0,12
+2026-12-01T20:36:02+00:00,Anthony Elanga,Newcastle United FC,2,0,0,8
+2026-12-01T20:36:02+00:00,Joe Willock,Newcastle United FC,2,1,0,12
+2026-12-01T20:36:02+00:00,Joshua King,Fulham FC,2,1,0,12
+2026-12-01T20:36:02+00:00,Dan Ndoye,Nottingham Forest FC,2,0,0,12
+2026-12-01T20:36:02+00:00,Malick Yalcouyé,Brighton & Hove Albion FC,2,0,0,10
+2026-12-01T20:36:02+00:00,Jayden Bogle,Leeds United FC,2,0,0,12
+2026-12-01T20:36:02+00:00,Tyrick Mitchell,Crystal Palace FC,2,0,0,12
+2026-12-01T20:36:02+00:00,Zian Flemming,Ipswich Town FC,2,0,1,11
+2026-12-01T20:36:02+00:00,Igor Jesus,Nottingham Forest FC,2,0,0,8
+2026-12-01T20:36:02+00:00,Bruno Guimarães,Arsenal FC,2,0,0,11
+2026-12-01T20:36:02+00:00,Thiago,Brentford FC,2,2,0,10
+2026-12-01T20:36:02+00:00,Fabio Carvalho,Brentford FC,2,0,0,8
+2026-12-01T20:36:02+00:00,Johan Manzambi,Aston Villa FC,2,4,0,9
+2026-12-01T20:36:02+00:00,Jan Paul van Hecke,Tottenham Hotspur FC,2,0,0,12
+2026-12-01T20:36:02+00:00,Enzo Fernández,Manchester City FC,2,0,0,11
+2026-12-01T20:36:02+00:00,Antoine Semenyo,Manchester City FC,2,3,0,7
+2026-12-01T20:36:02+00:00,Jordan Henderson,Chelsea FC,2,1,0,7
+2026-12-01T20:36:02+00:00,John McGinn,Aston Villa FC,2,4,1,12
+2026-12-01T20:36:02+00:00,Kristoffer Ajer,Brentford FC,2,0,0,12
+2026-12-01T20:36:02+00:00,Dominic Solanke,Tottenham Hotspur FC,2,1,0,12
+2026-12-01T20:36:02+00:00,Yeremi Pino,Crystal Palace FC,2,1,0,11
+2026-12-01T20:36:02+00:00,Diego Gómez,Brighton & Hove Albion FC,2,2,0,12
+2026-12-01T20:36:02+00:00,Noni Madueke,Arsenal FC,2,0,0,12
+2026-12-01T20:36:02+00:00,Julio Enciso,Ipswich Town FC,2,3,0,13
+2026-12-01T20:36:02+00:00,Tatsuhiro Sakamoto,Coventry City FC,2,0,0,13
+2026-12-01T20:36:02+00:00,Taiwo Awoniyi,Coventry City FC,2,0,0,9
+2026-12-01T20:36:02+00:00,Florian Wirtz,Liverpool FC,2,5,0,12
+2026-12-01T20:36:02+00:00,Sean Longstaff,Leeds United FC,2,1,0,12
+2026-12-01T20:36:02+00:00,Callum Wilson,Brentford FC,2,0,0,12
+2026-12-01T20:36:02+00:00,Semi Ajayi,Hull City AFC,1,0,0,12
+2026-12-01T20:36:02+00:00,Nobel Mendy,Hull City AFC,1,0,0,9
+2026-12-01T20:36:02+00:00,Nilson Angulo,Sunderland AFC,1,1,0,12
+2026-12-01T20:36:02+00:00,Anton Stach,Leeds United FC,1,0,0,11
+2026-12-01T20:36:02+00:00,Michael Kayode,Brentford FC,1,1,0,12
+2026-12-01T20:36:02+00:00,Marc Guéhi,Manchester City FC,1,1,0,12
+2026-12-01T20:36:02+00:00,Joško Gvardiol,Manchester City FC,1,4,0,12
+2026-12-01T20:36:02+00:00,Cody Gakpo,Liverpool FC,1,3,0,9
+2026-12-01T20:36:02+00:00,Gonzalo García,Fulham FC,1,0,0,12
+2026-12-01T20:36:02+00:00,Alex Scott,AFC Bournemouth,1,1,0,8
+2026-12-01T20:36:02+00:00,James Tarkowski,Everton FC,1,1,0,11
+2026-12-01T20:36:02+00:00,Liam Millar,Hull City AFC,1,0,0,2
+2026-12-01T20:36:02+00:00,Yoane Wissa,Newcastle United FC,1,1,0,12
+2026-12-01T20:36:02+00:00,Wilson Isidor,Sunderland AFC,1,0,0,10
+2026-12-01T20:36:02+00:00,Romeo Lavia,Chelsea FC,1,1,0,12
+2026-12-01T20:36:02+00:00,Chuba Akpom,Ipswich Town FC,1,0,0,12
+2026-12-01T20:36:02+00:00,Jacob Ramsey,Newcastle United FC,1,0,0,8
+2026-12-01T20:36:02+00:00,Luka Vušković,Brighton & Hove Albion FC,1,0,0,12
+2026-12-01T20:36:02+00:00,César Palacios,Fulham FC,1,0,0,12
+2026-12-01T20:36:02+00:00,Ben Chilwell,Crystal Palace FC,1,0,0,8
+2026-12-01T20:36:02+00:00,Tyrique George,Everton FC,1,0,0,12
+2026-12-01T20:36:02+00:00,Benjamin Šeško,Manchester United FC,1,0,0,4
+2026-12-01T20:36:02+00:00,Ainsley Maitland-Niles,Everton FC,1,1,0,10
+2026-12-01T20:36:02+00:00,Anan Khalaili,Crystal Palace FC,1,0,0,12
+2026-12-01T20:36:02+00:00,Lewis Dunk,Brighton & Hove Albion FC,1,0,0,10
