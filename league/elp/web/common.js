@@ -22,9 +22,9 @@ function shield(club, size) {
   size = size || 20;
   const c = (club && club.c) || ["#8b97a8", "#ffffff"];
   const light = (hex) => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) > 186; };
-  const txt = light(c[0]) ? (light(c[1]) ? "#142033" : c[1]) : (c[1] === c[0] ? "#ffffff" : (light(c[1]) ? c[1] : "#ffffff"));
+  const txt = light(c[0]) ? (light(c[1]) ? "#0f1b2d" : c[1]) : (c[1] === c[0] ? "#ffffff" : (light(c[1]) ? c[1] : "#ffffff"));
   const stroke = light(c[0]) ? "#8f9bb0" : "none";
-  const code = size >= 30 && club && club.tla ? `<text x="12" y="16.2" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="7.2" fill="${txt}">${esc(club.tla)}</text>` : "";
+  const code = size >= 30 && club && club.tla ? `<text x="12" y="16.2" text-anchor="middle" font-family="Archivo, Arial Narrow, sans-serif" style="font-stretch:75%" font-weight="800" font-size="7.2" fill="${txt}">${esc(club.tla)}</text>` : "";
   return `<svg class="shield" width="${size}" height="${Math.round(size * 1.15)}" viewBox="0 0 24 27.6" aria-hidden="true">
     <path d="M12 1.2 22.4 4.6v8.3c0 6.6-4.5 11.1-10.4 13.5C6.1 24 1.6 19.5 1.6 12.9V4.6Z" fill="${c[0]}" stroke="${stroke}" stroke-width="1.4"/>
     <path d="M1.6 9.4h20.8v3.6H1.6Z" fill="${c[1]}" opacity="${code ? 0 : 1}"/>${code}</svg>`;
@@ -94,12 +94,16 @@ async function shareCard(f, clubs, leagueName, url) {
   try { await document.fonts.ready; } catch (e) { /* fonts optional */ }
   const cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1080;
   const g = cv.getContext("2d");
-  const C = { bg: "#142033", ink: "#ffffff", muted: "#9fb0c8", h: "#7c9cff", d: "#6b7a90", a: "#b391f0" };
+  const C = { bg: "#0f1b2d", ink: "#ffffff", muted: "#9fb0c8", h: "#7c9cff", d: "#6b7a90", a: "#b391f0" };
   g.fillStyle = C.bg; g.fillRect(0, 0, 1080, 1080);
-  const cond = (w, s) => `${w} ${s}px "Barlow Condensed", "Arial Narrow", sans-serif`;
-  const sans = (w, s) => `${w} ${s}px Inter, "Segoe UI", sans-serif`;
-  g.fillStyle = C.ink; g.font = cond(700, 64); g.fillText("Zero xG", 72, 120);
-  g.fillStyle = C.h; g.beginPath(); g.arc(72 + g.measureText("Zero xG").width + 18, 108, 9, 0, 7); g.fill();
+  const cond = (w, s) => { g.fontStretch = "condensed"; return `${w} ${s}px Archivo, "Arial Narrow", sans-serif`; };
+  const wide = (w, s) => { g.fontStretch = "expanded"; return `${w} ${s}px Archivo, "Arial", sans-serif`; };
+  const sans = (w, s) => { g.fontStretch = "normal"; return `${w} ${s}px Archivo, "Segoe UI", sans-serif`; };
+  g.fillStyle = C.ink; g.font = wide(800, 58); g.fillText("Zero", 72, 122);
+  const zw = g.measureText("Zero").width;
+  g.font = "italic " + cond(800, 58); const xw = g.measureText("xG").width;
+  g.fillStyle = "#ffd84d"; g.beginPath(); if (g.roundRect) g.roundRect(72 + zw + 14, 70, xw + 26, 66, 8); else g.rect(72 + zw + 14, 70, xw + 26, 66); g.fill();
+  g.fillStyle = "#0f1b2d"; g.fillText("xG", 72 + zw + 25, 122);
   const ko = new Date(f.ko);
   g.fillStyle = C.muted; g.font = sans(500, 30); g.fillText(`${leagueName}, ${fmtDay.format(ko)} ${fmtTime.format(ko)}`, 72, 178);
   const hc = clubs[f.home] || {}, ac = clubs[f.away] || {};
@@ -108,16 +112,16 @@ async function shareCard(f, clubs, leagueName, url) {
     g.save(); g.translate(cx - 12 * s, cy - 14 * s); g.scale(s, s);
     const p = new Path2D("M12 1.2 22.4 4.6v8.3c0 6.6-4.5 11.1-10.4 13.5C6.1 24 1.6 19.5 1.6 12.9V4.6Z");
     g.fillStyle = c[0]; g.fill(p); g.strokeStyle = "rgba(255,255,255,.35)"; g.lineWidth = 0.6; g.stroke(p);
-    g.fillStyle = c[1] === c[0] ? "#ffffff" : c[1]; g.font = cond(700, 7); g.textAlign = "center"; g.fillText(club.tla || "", 12, 16.5);
+    g.fillStyle = c[1] === c[0] ? "#ffffff" : c[1]; g.font = cond(800, 7); g.textAlign = "center"; g.fillText(club.tla || "", 12, 16.5);
     g.restore(); g.textAlign = "left";
   };
   drawShield(hc, 200, 330, 7); drawShield(ac, 880, 330, 7);
-  g.textAlign = "center"; g.fillStyle = C.ink; g.font = cond(700, 58);
+  g.textAlign = "center"; g.fillStyle = C.ink; g.font = cond(800, 60);
   g.fillText(hc.short || f.home, 200, 500); g.fillText(ac.short || f.away, 880, 500);
   g.fillStyle = C.muted; g.font = cond(600, 44); g.fillText("v", 540, 340);
   const p = f.p, labels = [hc.short || "Home", "Draw", ac.short || "Away"], cols = [C.h, C.d, C.a], xs = [200, 540, 880];
   for (let i = 0; i < 3; i++) {
-    g.fillStyle = cols[i] === C.d ? C.ink : cols[i]; g.font = cond(700, 120); g.fillText(pct(p[i]), xs[i], 660);
+    g.fillStyle = cols[i] === C.d ? C.ink : cols[i]; g.font = cond(800, 128); g.fillText(pct(p[i]), xs[i], 660);
     g.fillStyle = C.muted; g.font = sans(500, 28); g.fillText(labels[i], xs[i], 705);
   }
   g.textAlign = "left";
