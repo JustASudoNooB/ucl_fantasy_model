@@ -380,10 +380,11 @@ and errors):
   before every round): RPS 0.1966 (2024-25) and 0.1945 (2025-26) against 0.2403 and 0.2345 for the
   competition's base rates; log loss 0.884 and 0.909 (base 1.006 and 1.024). Expected goals per match 3.22
   against 3.27 scored, and 3.41 against 3.44: goal totals were calibrated in both seasons.
-- This season's frozen pre-deadline forecasts, MD2 / MD3 / MD4: match RPS 0.232 / 0.190 / 0.168 against base
-  rates 0.245 / 0.217 / 0.264; 11, 12 and 15 of 18 results called. Brier skill against the base rate: player
-  goals 0.15 / 0.07 / 0.13, starts 0.37 / 0.31 / 0.42. (Assist grades for MD3 and MD4 are not usable: the
-  hand-entered events name assisters for only 10 and 12 goals.)
+- This season's frozen pre-deadline forecasts, MD2 / MD3 / MD4 / MD5: match RPS 0.232 / 0.190 / 0.168 / 0.175
+  against base rates 0.245 / 0.217 / 0.264 / 0.236; 11, 12, 15 and 11 of 18 results called. Brier skill against
+  the base rate, MD2-MD4 (MD5 has no events or line-ups on file yet): player goals 0.15 / 0.07 / 0.13, starts
+  0.37 / 0.31 / 0.42. (Assist grades for MD3 and MD4 are not usable: the hand-entered events name assisters for
+  only 10 and 12 goals.)
 - Points against UEFA's matchday points, MD2 / MD3 / MD4 / MD5: mean absolute error 1.96 / 1.67 / 1.41 / 1.23,
   correlation 0.47 / 0.42 / 0.54 / 0.58.
 - Leaderboard, today's code rebuilt at MD1-MD4 with the inputs saved before each deadline: the combined model
@@ -396,8 +397,13 @@ and errors):
   line-ups not yet entered): injured 15 of 90, doubtful 10 of 21, "unlikely to start" with no status 5 of 16
   (forecast 26%). Injured-flagged players were forecast at 4-6% on average, and the two matchdays disagree (0%
   and 17%), so the multipliers stay until MD6 is in; then they are refitted on three matchdays.
-Not changed: the goal level (two past seasons calibrated; this season's +8% is 1.4 standard deviations over 72
-matches) and position scaling (144 keeper-matches).
+Goal level, rechecked once MD5's results arrived: MD5 had 47 goals against 72 forecast, after MD2-MD4 ran above
+forecast. Walk-forward over MD1-MD5 with the current terms, 347 goals forecast against 338 scored (+0.10 a
+match). Season / UEFA-season prior sd (current 0.2 / 0.2) against 0.2 / 0.1, 0.2 / 0.0, 0.1 / 0.1, 0.1 / 0.2:
+UCL 2026-27 result log loss 0.8331 against 0.8336, 0.8348, 0.8338, 0.8332 (no terms: 0.8390); total-goals log
+score 2.0854 against 2.0833, 2.0764, 2.0835, 2.0855; UCL 2024-26 result log loss 0.8969 against 0.8971, 0.8974,
+0.8971, 0.8969. A smaller UEFA-season term scores goal totals better and results worse, by less than 0.002 either
+way, so the terms stay as they are. Not changed either: position scaling (144 keeper-matches).
 Fixed: grading a matchday that has UEFA points crashed ("cannot insert xpts"): the points bands were named
 like the column they bin. MD2-MD5 points grades now run.
 Fixed: MD5 results never reached the engine. The football-data.org results sync existed, but the daily

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:14:38+00:00",
+ "generated_at": "2026-12-01T13:32:26+00:00",
  "models": [
   "statistical",
   "network",
@@ -2621,6 +2621,251 @@
     "goals_abs_err": 5.6,
     "n_matches": 18
    }
+  },
+  "5": {
+   "statistical": {
+    "points_source": "UEFA matchday points",
+    "points_corr": 0.4984,
+    "points_rmse": 2.164,
+    "points_bias": -0.0297,
+    "top20_points": 91,
+    "n_players": 1155,
+    "cal_points": [
+     [
+      513,
+      75.42,
+      231.0
+     ],
+     [
+      68,
+      57.285,
+      45.0
+     ],
+     [
+      162,
+      240.741,
+      238.0
+     ],
+     [
+      188,
+      474.866,
+      452.0
+     ],
+     [
+      146,
+      500.169,
+      472.0
+     ],
+     [
+      55,
+      242.857,
+      216.0
+     ],
+     [
+      12,
+      64.212,
+      70.0
+     ],
+     [
+      10,
+      65.395,
+      39.0
+     ],
+     [
+      1,
+      8.762,
+      1.0
+     ]
+    ],
+    "result_ll": 0.8887,
+    "goals_exp": 72.1,
+    "goals_actual": 47,
+    "goals_abs_err": 25.1,
+    "n_matches": 18
+   },
+   "network": {
+    "points_source": "UEFA matchday points",
+    "points_corr": 0.5031,
+    "points_rmse": 2.1596,
+    "points_bias": -0.0357,
+    "top20_points": 103,
+    "n_players": 1155,
+    "cal_points": [
+     [
+      509,
+      59.329,
+      225.0
+     ],
+     [
+      95,
+      67.477,
+      83.0
+     ],
+     [
+      125,
+      192.342,
+      197.0
+     ],
+     [
+      192,
+      489.931,
+      450.0
+     ],
+     [
+      155,
+      527.283,
+      469.0
+     ],
+     [
+      53,
+      234.638,
+      217.0
+     ],
+     [
+      18,
+      98.309,
+      91.0
+     ],
+     [
+      8,
+      53.434,
+      32.0
+     ],
+     [
+      0,
+      0.0,
+      0.0
+     ]
+    ],
+    "result_ll": 0.8887,
+    "goals_exp": 72.1,
+    "goals_actual": 47,
+    "goals_abs_err": 25.1,
+    "n_matches": 18
+   },
+   "bookmaker": {
+    "skipped": "no bookmaker prices on file for MD5"
+   },
+   "trees": {
+    "points_source": "UEFA matchday points",
+    "points_corr": 0.5011,
+    "points_rmse": 2.1631,
+    "points_bias": -0.031,
+    "top20_points": 86,
+    "n_players": 1155,
+    "cal_points": [
+     [
+      492,
+      53.503,
+      184.0
+     ],
+     [
+      112,
+      82.356,
+      123.0
+     ],
+     [
+      125,
+      189.544,
+      211.0
+     ],
+     [
+      193,
+      486.449,
+      434.0
+     ],
+     [
+      147,
+      498.578,
+      442.0
+     ],
+     [
+      59,
+      261.062,
+      245.0
+     ],
+     [
+      19,
+      101.767,
+      97.0
+     ],
+     [
+      8,
+      54.925,
+      28.0
+     ],
+     [
+      0,
+      0.0,
+      0.0
+     ]
+    ],
+    "result_ll": 0.8887,
+    "goals_exp": 72.1,
+    "goals_actual": 47,
+    "goals_abs_err": 25.1,
+    "n_matches": 18
+   },
+   "combined": {
+    "points_source": "UEFA matchday points",
+    "points_corr": 0.5038,
+    "points_rmse": 2.1563,
+    "points_bias": -0.0299,
+    "top20_points": 107,
+    "n_players": 1155,
+    "cal_points": [
+     [
+      502,
+      64.484,
+      207.0
+     ],
+     [
+      95,
+      73.616,
+      86.0
+     ],
+     [
+      138,
+      208.702,
+      216.0
+     ],
+     [
+      188,
+      474.115,
+      433.0
+     ],
+     [
+      148,
+      501.287,
+      454.0
+     ],
+     [
+      58,
+      255.076,
+      235.0
+     ],
+     [
+      18,
+      97.14,
+      105.0
+     ],
+     [
+      7,
+      47.043,
+      27.0
+     ],
+     [
+      1,
+      8.005,
+      1.0
+     ]
+    ],
+    "result_ll": 0.8887,
+    "goals_exp": 72.1,
+    "goals_actual": 47,
+    "goals_abs_err": 25.1,
+    "n_matches": 18
+   }
   }
  },
  "summary": {
@@ -2768,11 +3013,11 @@
    ]
   },
   "wins": {
-   "statistical": 3.75,
-   "network": 7.25,
+   "statistical": 4.25,
+   "network": 7.75,
    "bookmaker": 7.5,
-   "trees": 4.75,
-   "combined": 7.75
+   "trees": 5.25,
+   "combined": 11.25
   }
  },
  "forecasts": [
