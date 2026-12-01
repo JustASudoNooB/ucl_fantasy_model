@@ -1,2 +1,2 @@
 """Euro League Predictor: top-5 league forecasts, frozen before kick-off and graded after."""
-__version__ = "0.5.0"
+__version__ = "0.6.0"

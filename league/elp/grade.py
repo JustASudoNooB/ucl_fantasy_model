@@ -67,6 +67,13 @@ def run() -> str:
                   "## Biggest upsets (lowest probability given to what happened)", ""]
         up = m.sort_values("p_result").head(10)
         lines += [f"- {r.date} {r.home} {r.result} {r.away}: result rated {r.p_result:.0%}" for r in up.itertuples()]
+    from . import players                            # scorer forecasts, graded from the scorer lists
+    sg = players.summary()
+    if sg:
+        lines += ["", "## Goalscorer forecasts", "",
+                  f"{sg['n']} player forecasts in {sg['matches']} matches: {sg['scored']} scored against "
+                  f"{sg['expected']} expected. Brier {sg['brier']} (season-rate baseline {sg['brier_base']}).", "",
+                  pd.DataFrame(sg["calibration"]).to_markdown(index=False)]
     (REPORTS / "summary.md").write_text("\n".join(lines) + "\n")
     (REPORTS / "summary.json").write_text(json.dumps(dict(by_source=by_src.reset_index().to_dict("records")), indent=1))
     return f"graded {len(g)} ledger rows"

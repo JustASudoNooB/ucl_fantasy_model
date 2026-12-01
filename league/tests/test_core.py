@@ -87,3 +87,31 @@ def test_short_club_names_and_page_template():
     assert site.short("1. FSV Mainz 05") == "Mainz"
     assert site.short("Aston Villa FC") == "Aston Villa"
     assert site.TEMPLATE.count("__DATA__") == 1
+
+
+def test_scorer_forecast_respects_club_total():
+    from elp import players
+    sc = pd.DataFrame(dict(player=["A", "B", "C"], team=["Strong"] * 3, position=["Offence", "Midfield", "Defence"],
+                           goals=[12, 5, 2], played=[12, 12, 10]))
+    f = players.forecast("en.1", "Strong", "Weak", 2.2, 0.8, sc, {"Strong": (12, 26), "Weak": (12, 10)})
+    assert f and all(0 < x["p_score"] < 1 for x in f)
+    assert sum(x["xg"] for x in f) <= 0.95 * 2.2 + 1e-9
+    assert f[0]["player"] == "A"
+
+
+def test_football_week_runs_tuesday_to_monday():
+    from datetime import datetime, timezone
+    from elp import players
+    assert players.week_of(datetime(2026, 12, 7, 20, tzinfo=timezone.utc)) == "2026-12-01"   # Monday night
+    assert players.week_of(datetime(2026, 12, 8, 19, tzinfo=timezone.utc)) == "2026-12-08"   # Tuesday
+
+
+def test_scorer_history_keeps_only_changes(tmp_path, monkeypatch):
+    from elp import players
+    monkeypatch.setattr(players, "HISTORY", tmp_path)
+    d = pd.DataFrame(dict(player=["A", "B"], team=["X", "X"], goals=[3, 1], assists=[0, 0], penalties=[0, 0], played=[5, 5]))
+    assert players.history_append("en.1", d, "2026-12-01T05:00:00+00:00") == 2
+    assert players.history_append("en.1", d, "2026-12-01T15:00:00+00:00") == 0
+    d.loc[0, ["goals", "played"]] = [4, 6]
+    assert players.history_append("en.1", d, "2026-12-02T05:00:00+00:00") == 1
+    assert len(pd.read_csv(tmp_path / "reads.csv")) == 3

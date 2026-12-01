@@ -2,15 +2,64 @@
 from __future__ import annotations
 
 import csv
+import json
 from datetime import timedelta
 
+import numpy as np
 import pandas as pd
 
-from . import __version__, ledger, model
+from . import __version__, ledger, model, players
 from .config import LEAGUES, ODDS, PICKS, ROOT, SEASON
 from .data import kickoff_utc, load
 
 TEMPLATE = ROOT / "picks" / "next_matches.csv"
+DETAILS = ROOT / "ledger" / "details.jsonl"
+GRID = 7                                   # scorelines 0-6 goals a side are kept for the match page
+
+
+def detail(fit: "model.Fit", home: str, away: str) -> dict:
+    """What a match page shows besides the headline numbers: the score grid, each side's scoring
+    rate, and the ratings behind them (multiples of an average club in the league)."""
+    m = fit.scores(home, away)
+    lh, la = fit.rates(home, away)
+    ah, dh = fit._ad(home)
+    aa, da = fit._ad(away)
+    return dict(grid=np.round(m[:GRID, :GRID], 4).tolist(), lam=[round(lh, 3), round(la, 3)],
+                home_adv=round(float(np.exp(fit.home)), 3),
+                attack=[round(float(np.exp(ah)), 3), round(float(np.exp(aa)), 3)],
+                concede=[round(float(np.exp(-dh)), 3), round(float(np.exp(-da)), 3)], rho=round(fit.rho, 4))
+
+
+def read_details() -> dict[str, dict]:
+    if not DETAILS.exists():
+        return {}
+    out = {}
+    for line in DETAILS.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            d = json.loads(line)
+            out.setdefault(d["id"], d)                 # first record wins: append-only, like the ledger
+    return out
+
+
+def save_details(df: pd.DataFrame, fits: dict) -> int:
+    """Details for every saved match forecast that has not kicked off and has none yet."""
+    have = read_details()
+    now = ledger.now()
+    todo = [r for r in ledger.read() if r["source"] == "model" and r["id"] not in have
+            and kickoff_utc(r["league"], r["date"], r["time"]) > now]
+    if not todo:
+        return 0
+    asof = str(now.date())
+    DETAILS.parent.mkdir(parents=True, exist_ok=True)
+    with open(DETAILS, "a", encoding="utf-8") as f:
+        for r in todo:
+            lg = r["league"]
+            if lg not in fits:
+                fits[lg] = model.fit(lg, df, asof, model.promoted_clubs(df, lg, SEASON))
+            d = dict(id=r["id"], made_at=now.isoformat(timespec="seconds"), version=__version__,
+                     **detail(fits[lg], r["home"], r["away"]))
+            f.write(json.dumps(d, separators=(",", ":")) + "\n")
+    return len(todo)
 
 
 def upcoming(df: pd.DataFrame, hours: int) -> pd.DataFrame:
@@ -59,7 +108,10 @@ def run(hours: int = 30, template_days: int = 8) -> str:
             q = mk[g.id]
             rows.append(dict(base, source="market", p_home=q[0], p_draw=q[1], p_away=q[2], pick="HDA"[q.index(max(q))]))
     n = ledger.append(rows)
-    return f"{len(up)} matches in the next {hours} hours: {n} new ledger rows; {nz} of Zero's picks recorded"
+    nd = save_details(df, fits)
+    sc = players.freeze(df)
+    return (f"{len(up)} matches in the next {hours} hours: {n} new ledger rows, {nd} match details; {sc}; "
+            f"{nz} of Zero's picks recorded")
 
 
 def add_zero(df: pd.DataFrame) -> int:

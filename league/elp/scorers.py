@@ -58,6 +58,8 @@ def sync(key: str | None = None) -> str:
         nm = name_map(sorted(df.team_fd.unique()), _clubs(code), [])
         df["team"] = df.team_fd.map(nm)
         df.to_csv(OUT / f"{code}.csv", index=False)
+        from .players import history_append          # local import: players imports this module
+        history_append(code, df, read_at)
         done.append(f"{comp}:{len(df)}")
     return "scorers: " + ", ".join(done)
 
