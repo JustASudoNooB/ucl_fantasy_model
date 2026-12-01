@@ -1,0 +1,16 @@
+# Manual check of what the football-data.org key's plan serves (scorers, line-ups, squads). Prints
+# notices only; never prints the key.
+name: probe-football-data
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install httpx
+      - run: python scripts/fd_probe.py
+        env:
+          UFE_FOOTBALL_DATA_KEY: ${{ secrets.UFE_FOOTBALL_DATA_KEY }}
