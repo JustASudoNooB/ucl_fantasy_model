@@ -410,3 +410,16 @@ Fixed: MD5 results never reached the engine. The football-data.org results sync 
 data-sync never ran it (MD1-MD4 results were typed in). data-sync now runs `sync --fixtures` with the
 UFE_FOOTBALL_DATA_KEY secret and commits fixtures.csv, so results arrive the morning after each match night
 and the team model refits on them.
+
+**2026-12-02 · Rotation from fixture congestion: tested, not adopted.**
+The MD5 review blamed line-ups (three projected starters benched the same night), so the plan was a rotation
+term: lower start chances when a club's next league match is close. Test on the frozen pre-deadline
+forecasts, MD2-MD5 (4,001 player-matchdays, 36 clubs; MD2-MD4 starts from the line-ups, MD5 from 60+ minutes):
+players forecast 25-97% to start whose next league match was 3 days after the Champions League game started
+64.5% against 68.7% forecast (349 player-matchdays); 4 days: 64.9% against 66.2%; 5 or more: 68.8% against
+68.5%. By days since the previous league match: 3 days, -2.6 points; 4 days, -0.8; 5 or more, +2.2. A
+logistic term on top of the forecast (all matchdays: -0.20 next match within 3 days, -0.11 previous within 3
+days) improved held-out log loss on MD2 and MD5 and worsened it on MD3 and MD4, so it fails change control.
+Retest with MD6-MD8; rotation once a club's league-phase place is settled (MD7-MD8) is a separate question
+with no data yet. The line-up fix stays a deadline-day step: UEFA.com's predicted line-ups are read into
+data/processed/news_md{N}.txt before each deadline (in the MD6 pre-deadline routine).
