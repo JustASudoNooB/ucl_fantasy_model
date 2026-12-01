@@ -14,25 +14,27 @@ md2:
        Jude Bellingham, Rayan Cherki, Luis Suárez, Harry Kane]
   points: 71               # final (Zero, 3 Nov)
 md4:
-  # final after the day-2 subs (4 Nov 22:40 IST): 4 subs used (Suárez->Mbappé, Suzuki->Sommer,
-  # Grimaldo->Cherki, Guéhi->Isco), armband moved Yamal -> Mbappé. Day-1 XI as saved: Suzuki; Dimarco,
-  # Guéhi, Hakimi, Grimaldo, Jacquet; Bellingham, Yamal (C), Doué; Suárez, Malen (52 before the -4).
+  # armband moved Yamal -> Mbappé after day 1 (Yamal 8 banked; Mbappé 6 x2 counted)
   hits: -4
+  transfers: {out: [Luis Díaz, Nicolò Tresoldi, Joško Gvardiol], in: [Désiré Doué, Donyell Malen, Achraf Hakimi]}
   captain: Kylian Mbappé
-  xi: [Yann Sommer, Jeremy Jacquet, Federico Dimarco, Achraf Hakimi, Jude Bellingham, Lamine Yamal,
-       Désiré Doué, Rayan Cherki, Isco, Kylian Mbappé, Donyell Malen]
-  bench: [Zion Suzuki, Luis Suárez, Grimaldo, Marc Guéhi]
-  points_banked_day1: 36   # Yamal 8, Doué 9, Dimarco 7, Hakimi 7, Malen 5 (Suárez, Suzuki, Grimaldo subbed out)
-  expected_final: 74.0     # statistical model, 20,000 sims: P(80+) 0.32, P(90+) 0.14
-  points: 63               # final, after the -4 (67 in the app): Sommer 4, Jacquet 2, Dimarco 7, Hakimi 7, Bellingham 11,
-                           # Yamal 8, Doué 9, Cherki 2, Isco 0, Mbappé 6 x2, Malen 5
-  note: the deadline forecast (forecast_zero.json) was made for the XI assumed then, not the one played
+  xi: [Zion Suzuki, Federico Dimarco, Marc Guéhi, Achraf Hakimi, Grimaldo, Jeremy Jacquet, Jude Bellingham,
+       Lamine Yamal, Désiré Doué, Luis Suárez, Donyell Malen]
+  bench: [Yann Sommer, Rayan Cherki, Isco, Kylian Mbappé]
+  subs_out: [Luis Suárez, Zion Suzuki, Grimaldo, Marc Guéhi]
+  subs_in: [Kylian Mbappé, Yann Sommer, Rayan Cherki, Isco]
+  expected_final: 74.0     # statistical model after day 1, 20,000 sims: P(80+) 0.32, P(90+) 0.14
+  points: 63               # final, after the -4 (67 in the app)
 md5:
   hits: -4
+  transfers: {out: [Lamine Yamal, Désiré Doué, Rayan Cherki], in: [Raphinha, Nicolás Paz, Fabián Ruiz]}
   captain: Kylian Mbappé
-  xi: [Zion Suzuki, Grimaldo, Achraf Hakimi, Marc Guéhi, Raphinha, Nicolás Paz, Jude Bellingham, Isco,
-       Fabián Ruiz, Kylian Mbappé, Luis Suárez]
-  bench: [Federico Dimarco, Donyell Malen, Jeremy Jacquet, Yann Sommer]
+  # the XI confirmed at the deadline (5-4-1, from Zero's screenshot), then 4 subs after day 1
+  xi: [Zion Suzuki, Federico Dimarco, Marc Guéhi, Achraf Hakimi, Grimaldo, Jeremy Jacquet, Jude Bellingham,
+       Raphinha, Isco, Nicolás Paz, Kylian Mbappé]
+  bench: [Yann Sommer, Donyell Malen, Luis Suárez, Fabián Ruiz]
+  subs_out: [Zion Suzuki, Marc Guéhi, Raphinha, Nicolás Paz]
+  subs_in: [Yann Sommer, Luis Suárez, Donyell Malen, Fabián Ruiz]
 md3:
   chip: wildcard
   captain: Kylian Mbappé   # switched to him after day 1

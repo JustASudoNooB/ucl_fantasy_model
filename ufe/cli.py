@@ -428,6 +428,13 @@ def cmd_myteam(args):
         print(f"  {t['n']} transfer(s): OUT {', '.join(t['sell']) or '-'} | IN {', '.join(t['buy']) or '-'}  gain {t['gain']:+}")
 
 
+def cmd_review(args):
+    """Post-matchday review: expected against actual, causes of misses, value of transfers, subs, captain."""
+    from .report import review
+    path = review.write(args.md, args.manager)
+    print(open(path, encoding="utf-8").read())
+
+
 def cmd_retro(args):
     from .report.export import retro_snapshot
     eng = _engine(args)
@@ -610,6 +617,10 @@ def main(argv=None):
     mt.add_argument("--next-md", dest="next_md", type=int, required=True)
     mt.add_argument("--after-day", dest="after_day", type=int, default=1)
     mt.set_defaults(fn=cmd_myteam)
+    rv = sub.add_parser("review", help="post-matchday review for a manager: expected vs actual, causes, decisions")
+    rv.add_argument("--md", type=int, required=True)
+    rv.add_argument("--manager", default="zero")
+    rv.set_defaults(fn=cmd_review)
     rt = sub.add_parser("retro", help="re-forecast a played matchday with today's code (pre-match inputs only)")
     rt.add_argument("--md", type=int, required=True)
     rt.add_argument("--tag", required=True)

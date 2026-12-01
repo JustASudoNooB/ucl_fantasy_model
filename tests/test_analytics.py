@@ -72,3 +72,12 @@ def test_shared_page_reads_the_owners_team_from_its_private_store_only():
     assert 'db.doc("owner/myteam")' in html and "isOwner()" in html
     assert html.index("isOwner()") < html.index('db.doc("owner/myteam")')
     assert "let ME =" in html and "function bindMine" in html
+
+
+def test_review_causes():
+    from ufe.report.review import cause
+    assert cause(0.85, 0, 0, 5.0) == "expected to start, did not play"
+    assert cause(0.85, 15, 1, 8.2) == "came on or went off early"
+    assert cause(0.84, 90, 13, 5.4) == "big return"
+    assert cause(0.84, 90, 2, 7.0) == "played, low return"
+    assert cause(0.30, 0, 0, 1.0) == "did not play"

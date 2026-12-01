@@ -1,0 +1,296 @@
+{
+ "md": 5,
+ "manager": "Zero",
+ "team_name": "ONETEAMONEDREAM",
+ "forecast_made": "2026-11-24T16:14:54+00:00",
+ "model_version": "0.20.1+e317ae0",
+ "points": 93.0,
+ "reported_points": null,
+ "hits": -4,
+ "expected_deadline_xi": 65.8,
+ "deadline_xi_points": 83.0,
+ "subs": {
+  "out": [
+   "Zion Suzuki",
+   "Marc Guéhi",
+   "Raphinha",
+   "Nico Paz"
+  ],
+  "into": [
+   "Yann Sommer",
+   "Luis Suárez",
+   "Donyell Malen",
+   "Fabián Ruiz"
+  ],
+  "gain": 10.0
+ },
+ "captain": {
+  "name": "Kylian Mbappé",
+  "points": 32.0,
+  "best_in_final_xi": "Kylian Mbappé",
+  "best_points": 32.0
+ },
+ "transfers": {
+  "out": [
+   "Lamine Yamal",
+   "Désiré Doué",
+   "Rayan Cherki"
+  ],
+  "into": [
+   "Raphinha",
+   "Nico Paz",
+   "Fabián Ruiz"
+  ],
+  "points_in": 6.0,
+  "points_out": 10.0,
+  "expected_gain": 7.4,
+  "net": -8.0
+ },
+ "bench_points_left": 7.0,
+ "players": [
+  {
+   "id": "AVL-zion-suzuki",
+   "name": "Zion Suzuki",
+   "pos": "GK",
+   "role": "subbed out",
+   "captain": false,
+   "p_start": 0.9,
+   "expected": 2.8,
+   "minutes": 90.0,
+   "points": 2.0,
+   "diff": -0.8,
+   "cause": "about as expected"
+  },
+  {
+   "id": "INT-federico-dimarco",
+   "name": "Federico Dimarco",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.69,
+   "expected": 4.3,
+   "minutes": 50.0,
+   "points": 4.0,
+   "diff": -0.3,
+   "cause": "came on or went off early"
+  },
+  {
+   "id": "MCI-marc-guehi",
+   "name": "Marc Guéhi",
+   "pos": "DEF",
+   "role": "subbed out",
+   "captain": false,
+   "p_start": 0.81,
+   "expected": 4.4,
+   "minutes": 90.0,
+   "points": 2.0,
+   "diff": -2.4,
+   "cause": "about as expected"
+  },
+  {
+   "id": "PSG-achraf-hakimi",
+   "name": "Achraf Hakimi",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 4.9,
+   "minutes": 90.0,
+   "points": 4.0,
+   "diff": -0.9,
+   "cause": "about as expected"
+  },
+  {
+   "id": "ATM-grimaldo",
+   "name": "Grimaldo",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.84,
+   "expected": 5.4,
+   "minutes": 90.0,
+   "points": 13.0,
+   "diff": 7.6,
+   "cause": "big return"
+  },
+  {
+   "id": "LIV-jeremy-jacquet",
+   "name": "Jeremy Jacquet",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 3.2,
+   "minutes": 90.0,
+   "points": 7.0,
+   "diff": 3.8,
+   "cause": "about as expected"
+  },
+  {
+   "id": "RMA-jude-bellingham",
+   "name": "Jude Bellingham",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 5.9,
+   "minutes": 45.0,
+   "points": 10.0,
+   "diff": 4.1,
+   "cause": "came on or went off early"
+  },
+  {
+   "id": "BAR-raphinha",
+   "name": "Raphinha",
+   "pos": "MID",
+   "role": "subbed out",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 8.2,
+   "minutes": 15.0,
+   "points": 1.0,
+   "diff": -7.2,
+   "cause": "came on or went off early"
+  },
+  {
+   "id": "BET-isco",
+   "name": "Isco",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.71,
+   "expected": 5.4,
+   "minutes": 63.0,
+   "points": 6.0,
+   "diff": 0.6,
+   "cause": "about as expected"
+  },
+  {
+   "id": "COM-nico-paz",
+   "name": "Nico Paz",
+   "pos": "MID",
+   "role": "subbed out",
+   "captain": false,
+   "p_start": 0.84,
+   "expected": 7.0,
+   "minutes": 90.0,
+   "points": 2.0,
+   "diff": -5.0,
+   "cause": "played, low return"
+  },
+  {
+   "id": "RMA-kylian-mbappe",
+   "name": "Kylian Mbappé",
+   "pos": "FWD",
+   "role": "XI",
+   "captain": true,
+   "p_start": 0.85,
+   "expected": 7.2,
+   "minutes": 90.0,
+   "points": 16.0,
+   "diff": 8.8,
+   "cause": "big return"
+  },
+  {
+   "id": "CLB-yann-sommer",
+   "name": "Yann Sommer",
+   "pos": "GK",
+   "role": "subbed in",
+   "captain": false,
+   "p_start": 0.93,
+   "expected": 2.7,
+   "minutes": 90.0,
+   "points": 1.0,
+   "diff": -1.7,
+   "cause": "about as expected"
+  },
+  {
+   "id": "ROM-donyell-malen",
+   "name": "Donyell Malen",
+   "pos": "FWD",
+   "role": "subbed in",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 3.6,
+   "minutes": 23.0,
+   "points": 5.0,
+   "diff": 1.4,
+   "cause": "came on or went off early"
+  },
+  {
+   "id": "SCP-luis-suarez",
+   "name": "Luis Suárez",
+   "pos": "FWD",
+   "role": "subbed in",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 5.3,
+   "minutes": 86.0,
+   "points": 8.0,
+   "diff": 2.7,
+   "cause": "about as expected"
+  },
+  {
+   "id": "PSG-fabian-ruiz",
+   "name": "Fabián Ruiz",
+   "pos": "MID",
+   "role": "subbed in",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 4.9,
+   "minutes": 90.0,
+   "points": 3.0,
+   "diff": -1.9,
+   "cause": "about as expected"
+  }
+ ],
+ "game": {
+  "players_with_points": 531,
+  "mae_expected_points": 1.91,
+  "correlation": 0.327,
+  "start_calibration": [
+   {
+    "band": "0-10%",
+    "players": 501,
+    "predicted": 0.046,
+    "played_60": 0.048
+   },
+   {
+    "band": "10-30%",
+    "players": 193,
+    "predicted": 0.186,
+    "played_60": 0.233
+   },
+   {
+    "band": "30-50%",
+    "players": 87,
+    "predicted": 0.378,
+    "played_60": 0.31
+   },
+   {
+    "band": "50-70%",
+    "players": 76,
+    "predicted": 0.613,
+    "played_60": 0.526
+   },
+   {
+    "band": "70-80%",
+    "players": 73,
+    "predicted": 0.759,
+    "played_60": 0.726
+   },
+   {
+    "band": "80-90%",
+    "players": 205,
+    "predicted": 0.842,
+    "played_60": 0.815
+   },
+   {
+    "band": "90-100%",
+    "players": 22,
+    "predicted": 0.936,
+    "played_60": 0.955
+   }
+  ]
+ }
+}

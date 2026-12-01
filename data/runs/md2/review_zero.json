@@ -1,0 +1,183 @@
+{
+ "md": 2,
+ "manager": "Zero",
+ "team_name": "ONETEAMONEDREAM",
+ "forecast_made": "2026-10-13T13:15:01+00:00",
+ "model_version": "0.10.0+d239346",
+ "points": 71.0,
+ "reported_points": null,
+ "hits": 0,
+ "expected_deadline_xi": 66.5,
+ "deadline_xi_points": 71.0,
+ "subs": {
+  "out": [],
+  "into": [],
+  "gain": 0
+ },
+ "captain": {
+  "name": "Harry Kane",
+  "points": 26.0,
+  "best_in_final_xi": "Harry Kane",
+  "best_points": 26.0
+ },
+ "transfers": {
+  "out": [],
+  "into": [],
+  "points_in": 0,
+  "points_out": 0,
+  "expected_gain": 0,
+  "net": 0
+ },
+ "bench_points_left": 0,
+ "players": [
+  {
+   "id": "MUN-senne-lammens",
+   "name": "Senne Lammens",
+   "pos": "GK",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.97,
+   "expected": 3.5,
+   "minutes": NaN,
+   "points": 2.0,
+   "diff": -1.5,
+   "cause": "about as expected"
+  },
+  {
+   "id": "BAR-gerard-martin",
+   "name": "Gerard Martín",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.55,
+   "expected": 2.4,
+   "minutes": NaN,
+   "points": 3.0,
+   "diff": 0.6,
+   "cause": "about as expected"
+  },
+  {
+   "id": "ARS-ezri-konsa",
+   "name": "Ezri Konsa",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.94,
+   "expected": 5.4,
+   "minutes": NaN,
+   "points": 7.0,
+   "diff": 1.6,
+   "cause": "about as expected"
+  },
+  {
+   "id": "PSG-marquinhos",
+   "name": "Marquinhos",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.95,
+   "expected": 3.4,
+   "minutes": NaN,
+   "points": 3.0,
+   "diff": -0.4,
+   "cause": "about as expected"
+  },
+  {
+   "id": "BAY-luis-diaz",
+   "name": "Luis Díaz",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.99,
+   "expected": 6.9,
+   "minutes": NaN,
+   "points": 7.0,
+   "diff": 0.1,
+   "cause": "about as expected"
+  },
+  {
+   "id": "BAY-michael-olise",
+   "name": "Michael Olise",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.98,
+   "expected": 8.8,
+   "minutes": NaN,
+   "points": -1.0,
+   "diff": -9.8,
+   "cause": "played, low return"
+  },
+  {
+   "id": "BAR-lamine-yamal",
+   "name": "Lamine Yamal",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.99,
+   "expected": 8.2,
+   "minutes": NaN,
+   "points": 11.0,
+   "diff": 2.8,
+   "cause": "about as expected"
+  },
+  {
+   "id": "RMA-jude-bellingham",
+   "name": "Jude Bellingham",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.98,
+   "expected": 5.1,
+   "minutes": NaN,
+   "points": 2.0,
+   "diff": -3.1,
+   "cause": "played, low return"
+  },
+  {
+   "id": "MCI-rayan-cherki",
+   "name": "Rayan Cherki",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.97,
+   "expected": 5.0,
+   "minutes": NaN,
+   "points": 1.0,
+   "diff": -4.0,
+   "cause": "played, low return"
+  },
+  {
+   "id": "SCP-luis-suarez",
+   "name": "Luis Suárez",
+   "pos": "FWD",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.98,
+   "expected": 4.0,
+   "minutes": NaN,
+   "points": 10.0,
+   "diff": 6.0,
+   "cause": "big return"
+  },
+  {
+   "id": "BAY-harry-kane",
+   "name": "Harry Kane",
+   "pos": "FWD",
+   "role": "XI",
+   "captain": true,
+   "p_start": 0.99,
+   "expected": 6.9,
+   "minutes": NaN,
+   "points": 13.0,
+   "diff": 6.1,
+   "cause": "big return"
+  }
+ ],
+ "game": {
+  "players_with_points": 413,
+  "mae_expected_points": 2.43,
+  "correlation": 0.241,
+  "start_calibration": null
+ }
+}

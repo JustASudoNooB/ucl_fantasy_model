@@ -44,13 +44,16 @@ jobs:
         run: |
           python -m ufe sync --freeodds "${{ inputs.odds_md }}" --odds-urls "${{ inputs.odds_urls }}" 2>&1 | tail -3 | sed 's/^/::notice::odds backfill: /'
         continue-on-error: true
+      - name: Post-matchday reviews (once a matchday's points are published)
+        run: python scripts/auto_review.py
+        continue-on-error: true
       - name: Commit changed data
         run: |
           git config user.name "ucl-data-bot"
           git config user.email "actions@users.noreply.github.com"
           for f in data/raw/openfootball/*.json data/processed/domestic_form.csv data/processed/players_feed.csv \
                    data/processed/feed_meta.json data/processed/feed_md_points.csv data/processed/feed_pre_md*.csv data/processed/lineups_md*.csv data/processed/api_football_teams.json \
-                   data/processed/penalty_takers.csv data/processed/odds_md*.csv; do
+                   data/processed/penalty_takers.csv data/processed/odds_md*.csv data/runs/md*/review_*.md data/runs/md*/review_*.json; do
             [ -e "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then
