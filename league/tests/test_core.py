@@ -78,3 +78,12 @@ def test_season_backtest_scores_a_perfect_forecast_as_zero():
                                     for t, p in zip("ABCD", (80, 60, 40, 20))])
     s = evaluate.score(sim, final)
     assert s["title"] == 0 and s["points_mae"] == 0 and s["champion"] == "A" and s["p_champion"] == 1.0
+
+
+def test_short_club_names_and_page_template():
+    from elp import site
+    assert site.short("FC Internazionale Milano") == "Inter"
+    assert site.short("US Sassuolo Calcio") == "Sassuolo"
+    assert site.short("1. FSV Mainz 05") == "Mainz"
+    assert site.short("Aston Villa FC") == "Aston Villa"
+    assert site.TEMPLATE.count("__DATA__") == 1

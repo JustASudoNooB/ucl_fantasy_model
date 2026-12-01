@@ -17,7 +17,10 @@ free data sources, no API keys, the free GitHub Actions allowance.
    `python -m elp season` simulates the rest of each season 10,000 times: each club's chance of the title,
    the Champions League places and relegation, each scorer's chance of the league's top-scorer prize and
    a Golden Shoe race across the five leagues (`reports/season.json`; a frozen copy every Monday).
-4. The repository's `.github/workflows/league.yml` runs all three at 10:47 and 20:47 IST and commits the results.
+4. `python -m elp site` writes the web page, `site/index.html`: final-table forecasts, the next matches,
+   graded results, the scorer races and the track record, in one self-contained file. It is published at
+   https://justasudonoob.github.io/ucl_fantasy_model/league/ by the repository's `pages.yml`.
+5. The repository's `.github/workflows/league.yml` runs all of these at 10:47 and 20:47 IST and commits the results.
 
 ## Data sources
 

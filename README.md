@@ -10,6 +10,13 @@ Open `data/runs/dashboard.html` in a browser for the Matchday Command Center.
 
 ---
 
+## Website
+
+Public pages, free on GitHub Pages: [the UCL Fantasy Engine](https://justasudonoob.github.io/ucl_fantasy_model/) and
+[the Euro League Predictor](https://justasudonoob.github.io/ucl_fantasy_model/league/). `.github/workflows/pages.yml`
+redeploys both after every matchday and league run. Neither page holds a saved team: a visitor's own squad is
+kept in that visitor's browser only. One-time setup by the repository owner: Settings > Pages > Source: GitHub Actions.
+
 ## Quick start
 
 ```bash
