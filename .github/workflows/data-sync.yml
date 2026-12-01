@@ -1,7 +1,8 @@
 # Daily data refresh that is saved back to the repo, so laptop runs and every later workflow
 # start from the same fresh inputs: current-season domestic results (football-data.co.uk merged
-# into the openfootball files), Premier League form (FPL API), the official game feed (and its
-# pre-deadline copy for live points) and this season's league penalty takers (starting11.com).
+# into the openfootball files), Champions League kick-off times and results (football-data.org),
+# Premier League form (FPL API), the official game feed (and its pre-deadline copy for live points)
+# and this season's league penalty takers (starting11.com).
 # Commits only when a file actually changed.
 name: data-sync
 on:
@@ -26,8 +27,9 @@ jobs:
       - name: Sync results, form and game feed
         env:
           UFE_API_FOOTBALL_KEY: ${{ secrets.UFE_API_FOOTBALL_KEY }}     # optional: league form outside the Premier League
+          UFE_FOOTBALL_DATA_KEY: ${{ secrets.UFE_FOOTBALL_DATA_KEY }}   # Champions League results (free plan)
         run: |
-          python -m ufe sync --results --form --feed --penalties --apifootball 2>&1 | tee sync.txt
+          python -m ufe sync --results --fixtures --form --feed --penalties --apifootball 2>&1 | tee sync.txt
           sed 's/^/::notice::sync: /' sync.txt | cut -c1-900
       - name: Confirmed line-ups of the last matchday played (start-probability history)
         env:
@@ -51,7 +53,7 @@ jobs:
         run: |
           git config user.name "ucl-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          for f in data/raw/openfootball/*.json data/processed/domestic_form.csv data/processed/players_feed.csv \
+          for f in data/raw/openfootball/*.json data/processed/fixtures.csv data/processed/domestic_form.csv data/processed/players_feed.csv \
                    data/processed/feed_meta.json data/processed/feed_md_points.csv data/processed/feed_pre_md*.csv data/processed/lineups_md*.csv data/processed/api_football_teams.json \
                    data/processed/penalty_takers.csv data/processed/odds_md*.csv data/runs/md*/review_*.md data/runs/md*/review_*.json; do
             [ -e "$f" ] && git add "$f"

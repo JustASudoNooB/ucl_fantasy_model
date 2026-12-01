@@ -419,7 +419,8 @@ def points_grade(snap: dict, actual: pd.Series) -> dict:
     pl = pl[pl.id.isin(actual.index)].assign(actual=lambda x: x.id.map(actual))
     if pl.empty:
         return {}
-    bins = pd.cut(pl.xpts, [-1, 1, 2, 3, 4, 5, 6, 8, 99], labels=["<1", "1-2", "2-3", "3-4", "4-5", "5-6", "6-8", "8+"])
+    bins = pd.cut(pl.xpts, [-1, 1, 2, 3, 4, 5, 6, 8, 99],
+                  labels=["<1", "1-2", "2-3", "3-4", "4-5", "5-6", "6-8", "8+"]).rename("bin")   # not "xpts": reset_index would clash
     cal = pl.groupby(bins, observed=True).agg(n=("id", "size"), xpts=("xpts", "mean"), actual=("actual", "mean")).round(2)
     top = pl.sort_values("actual", ascending=False).head(10)
     return dict(n=int(len(pl)), xpts=_r(pl.xpts.sum(), 1), actual=_r(pl.actual.sum(), 1),

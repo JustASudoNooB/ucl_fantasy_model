@@ -371,3 +371,36 @@ is viewing; for the owner only it reads the team from the page's own store under
 db rules let nobody else read, and shows it in My team mode and on the My team tab. Everyone else sees the
 best possible squad for the matchday, labelled as such. The store copy is written by Claude after each
 team change (squad, bank, free transfers and the engine's transfer and chip advice), not by the page.
+
+
+**2026-12-01 · Backtest of the whole engine; points grading fixed; Champions League results synced daily (v0.20.2).**
+Zero asked for a backtest of everything before any more changes. Results (lower is better for RPS, log loss
+and errors):
+- Match model, walk-forward over the last two full Champions League seasons (189 matches each, refitted
+  before every round): RPS 0.1966 (2024-25) and 0.1945 (2025-26) against 0.2403 and 0.2345 for the
+  competition's base rates; log loss 0.884 and 0.909 (base 1.006 and 1.024). Expected goals per match 3.22
+  against 3.27 scored, and 3.41 against 3.44: goal totals were calibrated in both seasons.
+- This season's frozen pre-deadline forecasts, MD2 / MD3 / MD4: match RPS 0.232 / 0.190 / 0.168 against base
+  rates 0.245 / 0.217 / 0.264; 11, 12 and 15 of 18 results called. Brier skill against the base rate: player
+  goals 0.15 / 0.07 / 0.13, starts 0.37 / 0.31 / 0.42. (Assist grades for MD3 and MD4 are not usable: the
+  hand-entered events name assisters for only 10 and 12 goals.)
+- Points against UEFA's matchday points, MD2 / MD3 / MD4 / MD5: mean absolute error 1.96 / 1.67 / 1.41 / 1.23,
+  correlation 0.47 / 0.42 / 0.54 / 0.58.
+- Leaderboard, today's code rebuilt at MD1-MD4 with the inputs saved before each deadline: the combined model
+  (in use since 11 Nov) has the best start log loss (0.4065; statistical 0.4136) and points correlation (0.535;
+  statistical 0.528). The bookmaker prices are best on results (log loss 0.732 against 0.747 on MD1, MD3, MD4).
+  Goals: 291 scored against 268 expected (the prices expected fewer still: 184 against 213 on three
+  matchdays). Points by position, actual over forecast: defenders 0.98, forwards 1.01, midfielders 1.00,
+  goalkeepers 0.93.
+- UEFA flags against who played. MD4 (line-ups): injured 0 of 85 started, doubtful 8 of 25. MD5 (60+ minutes;
+  line-ups not yet entered): injured 15 of 90, doubtful 10 of 21, "unlikely to start" with no status 5 of 16
+  (forecast 26%). Injured-flagged players were forecast at 4-6% on average, and the two matchdays disagree (0%
+  and 17%), so the multipliers stay until MD6 is in; then they are refitted on three matchdays.
+Not changed: the goal level (two past seasons calibrated; this season's +8% is 1.4 standard deviations over 72
+matches) and position scaling (144 keeper-matches).
+Fixed: grading a matchday that has UEFA points crashed ("cannot insert xpts"): the points bands were named
+like the column they bin. MD2-MD5 points grades now run.
+Fixed: MD5 results never reached the engine. The football-data.org results sync existed, but the daily
+data-sync never ran it (MD1-MD4 results were typed in). data-sync now runs `sync --fixtures` with the
+UFE_FOOTBALL_DATA_KEY secret and commits fixtures.csv, so results arrive the morning after each match night
+and the team model refits on them.

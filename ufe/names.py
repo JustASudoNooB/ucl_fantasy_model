@@ -28,8 +28,11 @@ def norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+_YEAR = re.compile(r"^(18|19|20)\d\d$")          # founding years: "FC St. Pauli 1910" is "St Pauli"
+
+
 def club_key(name: str) -> str:
-    toks = [t for t in norm(name).split() if t not in _CLUB_TOKENS]
+    toks = [t for t in norm(name).split() if t not in _CLUB_TOKENS and not _YEAR.match(t)]
     return " ".join(toks) or norm(name)
 
 
