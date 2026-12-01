@@ -20,6 +20,7 @@ XI = 0.0019               # per day: a match a year old counts half (tuned in th
 SHRINK = 2.0              # strength of the pull toward the prior (in weighted matches)
 PROMOTED_PRIOR = (-0.25, -0.20)   # (attack, defence) prior for a club new to the division
 MAX_GOALS = 10
+STRETCH = 1.0             # multiplies the fitted strength gaps; >1 trusts them more (tuned in the backtest)
 
 
 @dataclass
@@ -42,8 +43,8 @@ class Fit:
     def _ad(self, team: str) -> tuple[float, float]:
         i = self.index.get(team)
         if i is None:                                    # never seen: rate as a promoted club
-            return PROMOTED_PRIOR
-        return float(self.attack[i]), float(self.defence[i])
+            return STRETCH * PROMOTED_PRIOR[0], STRETCH * PROMOTED_PRIOR[1]
+        return STRETCH * float(self.attack[i]), STRETCH * float(self.defence[i])
 
     def scores(self, home: str, away: str) -> np.ndarray:
         lh, la = self.rates(home, away)

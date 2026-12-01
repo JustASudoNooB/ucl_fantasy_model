@@ -11,3 +11,11 @@ Forecasts freeze 30 hours before kick-off, so they use the latest results while 
 cannot miss a match. Zero's picks are timed by commit, never by when the bot read them.
 Not in v0.1: lineups, injuries, xG, player markets. Misses are graded by probability only until
 lineup data is added.
+
+**2026-12-01 · Closing-odds benchmark and calibration table; strength stretch rejected.**
+The backtest now compares the model with the bookmakers' closing prices (Pinnacle where the file has it,
+else the market average, else Bet365) on the same matches, and prints a calibration table.
+Calibration showed strong favourites winning more often than forecast (60-70% band: 68% won; 80-90%:
+91%, n=35). Tested multiplying the strength gaps by 1.1 to 1.4: RPS 2026-27 improved (0.1984 to 0.1974 at
+1.2) but 2025-26 got worse (0.2035 to 0.2045). It fails change control (must improve both seasons), so
+STRETCH stays 1.0. The top bands hold few matches; recheck once the season has more.
