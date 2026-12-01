@@ -19,3 +19,16 @@ Calibration showed strong favourites winning more often than forecast (60-70% ba
 91%, n=35). Tested multiplying the strength gaps by 1.1 to 1.4: RPS 2026-27 improved (0.1984 to 0.1974 at
 1.2) but 2025-26 got worse (0.2035 to 0.2045). It fails change control (must improve both seasons), so
 STRETCH stays 1.0. The top bands hold few matches; recheck once the season has more.
+
+**2026-12-01 · v0.2.0: shots on target in the team model, strength stretch 1.15.**
+With the bookmakers' files synced (results, odds, shots), the model now learns team strength from a blend
+of goals and a goal proxy from shots on target (0.34 goals per shot on target across the five leagues;
+off-target shots added nothing). The low-score correction stays on real goals.
+Walk-forward RPS, 2025-26 / 2026-27 (gap to closing odds):
+- v0.1, goals only: 0.2032 / 0.2021 (0.0057)
+- shots weight 0.4: 0.2021 / 0.2016 (0.0048); 0.3 and 0.5 within 0.0002; 0.9: 0.2028 / 0.2029
+- shots 0.4 + stretch 1.15: 0.2018 / 0.2003 (0.0042); stretch 1.08: 0.2018 / 0.2008; 1.25: 0.2021 / 0.2000
+With shots in, the stretch now improves both seasons (it did not with goals only) and fixes the
+calibration of favourites (60-70% band: 64% forecast vs 74% won before; 65% vs 68% after).
+Held-out season 2024-25, not used for any tuning: 0.2018 (v0.1), 0.2010 (shots), 0.2005 (shots + stretch).
+Time decay rechecked with shots (0.0013 / 0.0019 / 0.0026): no meaningful difference, kept 0.0019.

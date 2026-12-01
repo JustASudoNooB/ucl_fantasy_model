@@ -8,7 +8,8 @@ free data sources, no API keys, the free GitHub Actions allowance.
 
 1. `python -m elp sync` refreshes fixtures and results (openfootball, football-data.co.uk) and the
    bookmakers' odds for the coming week (football-data.co.uk `fixtures.csv`).
-2. `python -m elp predict` fits a Dixon-Coles team model per league and freezes forecasts for every
+2. `python -m elp predict` fits a Dixon-Coles team model per league (strength learned from goals and
+   shots on target) and freezes forecasts for every
    match kicking off in the next 30 hours: home/draw/away probabilities, expected goals, over 2.5,
    both teams to score, most likely score. The market's prices at that moment are recorded beside it.
 3. `python -m elp grade` scores every finished match and writes `reports/summary.md`.
@@ -46,13 +47,17 @@ result: close (30% or more), miss (20-30%) or upset (under 20%).
 
 ## Backtest (walk-forward, refitted every week)
 
-| season | matches | RPS | log loss | favourite won | RPS, league base rates | RPS, one-third each |
-|---|---|---|---|---|---|---|
-| 2025-26 | full season | 0.2035 | 0.9974 | 51.6% | 0.2294 | 0.2354 |
-| 2026-27 | to 8 Nov | 0.1984 | 0.9621 | 56.0% | 0.233 | 0.2398 |
+Each week the model is refitted on matches before that Monday and forecasts the week, so no forecast sees
+its own result. The market is the bookmakers' closing price (Pinnacle where available, else the market
+average), margin removed, on the same matches.
 
-Closing-odds comparison: run the `daily` workflow once by hand with "history" ticked; the next
-backtest then adds the market's RPS on the same matches.
+| Season | Matches | Model RPS | Market RPS | Gap | Model log loss | Favourite won | RPS, league base rates |
+|---|---|---|---|---|---|---|---|
+| 2025-26 | full season | 0.2021 | 0.1977 | 0.0044 | 0.9919 | 51.9% | 0.2294 |
+| 2026-27 | to 30 Nov | 0.2003 | 0.1965 | 0.0038 | 0.9696 | 54.0% | 0.2341 |
+
+Lower is better for RPS and log loss. Held-out check on 2024-25 (not used for tuning): RPS 0.2018 with
+v0.1, 0.2005 with v0.2. The calibration table is in `reports/backtest.json`.
 
 ## Planned
 

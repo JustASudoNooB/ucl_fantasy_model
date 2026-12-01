@@ -20,7 +20,8 @@ XI = 0.0019               # per day: a match a year old counts half (tuned in th
 SHRINK = 2.0              # strength of the pull toward the prior (in weighted matches)
 PROMOTED_PRIOR = (-0.25, -0.20)   # (attack, defence) prior for a club new to the division
 MAX_GOALS = 10
-STRETCH = 1.0             # multiplies the fitted strength gaps; >1 trusts them more (tuned in the backtest)
+SHOT_W = 0.4              # weight of the shots-on-target goal proxy in the fit (0 = goals only; tuned in the backtest)
+STRETCH = 1.15            # multiplies the fitted strength gaps; >1 trusts them more (tuned in the backtest)
 
 
 @dataclass
@@ -67,7 +68,7 @@ def _tau(hg, ag, lh, la, rho):
 
 
 def fit(league: str, matches: pd.DataFrame, asof: str, promoted: set[str] | None = None,
-        xi: float = XI, shrink: float = SHRINK) -> Fit:
+        xi: float = XI, shrink: float = SHRINK, shot_w: float | None = None) -> Fit:
     """Fit on played matches of this league dated before `asof` (YYYY-MM-DD)."""
     d = matches[(matches.league == league) & matches.hg.notna() & (matches.date < asof)]
     d = d[d.date >= str(pd.Timestamp(asof) - pd.Timedelta(days=3 * 365))[:10]]
@@ -78,8 +79,19 @@ def fit(league: str, matches: pd.DataFrame, asof: str, promoted: set[str] | None
     ai = d.away.map(idx).to_numpy()
     hg = d.hg.to_numpy(dtype=float)
     ag = d.ag.to_numpy(dtype=float)
+    # Strength is learned from a blend of goals and a shots-on-target goal proxy (shots on target carry
+    # most of a side's chance quality; goals carry finishing luck). The low-score correction (rho)
+    # stays on the real goals.
+    w = SHOT_W if shot_w is None else shot_w
+    yh, ya = hg, ag
+    if w > 0 and "hst" in d:
+        ok = d.hst.notna().to_numpy() & d.ast.notna().to_numpy()
+        if ok.any():
+            k = (hg[ok].sum() + ag[ok].sum()) / max(1.0, d.hst[ok].sum() + d.ast[ok].sum())
+            yh = np.where(ok, (1 - w) * hg + w * k * d.hst.fillna(0).to_numpy(), hg)
+            ya = np.where(ok, (1 - w) * ag + w * k * d.ast.fillna(0).to_numpy(), ag)
     age = (pd.Timestamp(asof) - pd.to_datetime(d.date)).dt.days.to_numpy()
-    w = np.exp(-xi * age)
+    wt = np.exp(-xi * age)
     promoted = promoted or set()
     pa = np.array([PROMOTED_PRIOR[0] if t in promoted else 0.0 for t in teams])
     pd_ = np.array([PROMOTED_PRIOR[1] if t in promoted else 0.0 for t in teams])
@@ -88,16 +100,16 @@ def fit(league: str, matches: pd.DataFrame, asof: str, promoted: set[str] | None
         att, de, home, rho = x[:n], x[n:2 * n], x[2 * n], x[2 * n + 1]
         lh = np.exp(home + att[hi] - de[ai])
         la = np.exp(att[ai] - de[hi])
-        ll = (hg * np.log(lh) - lh) + (ag * np.log(la) - la) + np.log(_tau(hg, ag, lh, la, rho))
+        ll = (yh * np.log(lh) - lh) + (ya * np.log(la) - la) + np.log(_tau(hg, ag, lh, la, rho))
         pen = shrink * (np.sum((att - pa) ** 2) + np.sum((de - pd_) ** 2)) + 50 * att.mean() ** 2
-        return -np.sum(w * ll) + pen
+        return -np.sum(wt * ll) + pen
 
     def grad(x):  # analytic for the Poisson part; rho by finite difference
         att, de, home, rho = x[:n], x[n:2 * n], x[2 * n], x[2 * n + 1]
         lh = np.exp(home + att[hi] - de[ai])
         la = np.exp(att[ai] - de[hi])
-        rh = w * (hg - lh)
-        ra = w * (ag - la)
+        rh = wt * (yh - lh)
+        ra = wt * (ya - la)
         g = np.zeros_like(x)
         np.add.at(g, hi, -rh)
         np.add.at(g, ai, -ra)

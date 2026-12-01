@@ -62,7 +62,8 @@ def calibration(res: pd.DataFrame, col: str = "p") -> list[dict]:
     return g.round(4).to_dict("records")
 
 
-def run(seasons=("2025-26", "2026-27"), xi: float = model.XI, shrink: float = model.SHRINK, quiet: bool = False) -> dict:
+def run(seasons=("2025-26", "2026-27"), xi: float = model.XI, shrink: float = model.SHRINK, quiet: bool = False,
+        shot_w: float | None = None) -> dict:
     df = load()
     mk = market_close()
     rows = []
@@ -76,7 +77,7 @@ def run(seasons=("2025-26", "2026-27"), xi: float = model.XI, shrink: float = mo
                 games = df[(df.league == league) & (df.season == season) & df.hg.notna() & (df.date >= wk) & (df.date < end)]
                 if games.empty:
                     continue
-                f = model.fit(league, df, wk, prom, xi=xi, shrink=shrink)
+                f = model.fit(league, df, wk, prom, xi=xi, shrink=shrink, shot_w=shot_w)
                 for g in games.itertuples():
                     s = model.summarise(f.scores(g.home, g.away))
                     p = (s["p_home"], s["p_draw"], s["p_away"])

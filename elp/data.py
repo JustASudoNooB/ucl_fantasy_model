@@ -36,7 +36,25 @@ def load(codes: list[str] | None = None) -> pd.DataFrame:
     df["ag"] = df["ag"].astype("Int64")
     df["id"] = [match_id(*r) for r in df[["league", "date", "home", "away"]].itertuples(index=False)]
     df = df.drop_duplicates("id", keep="last").sort_values(["date", "time", "league"]).reset_index(drop=True)
-    return df
+    return _shots(df)
+
+
+def _shots(df: pd.DataFrame) -> pd.DataFrame:
+    """Shots on target per side (hst, ast) from the football-data.co.uk files in data/odds, joined by
+    match id. Missing where the files are not synced; the model then uses goals alone."""
+    from .config import ODDS
+    parts = []
+    for p in ODDS.glob("*_*.csv"):
+        try:
+            d = pd.read_csv(p, usecols=lambda c: c in ("id", "HST", "AST"))
+        except Exception:  # noqa: BLE001
+            continue
+        if {"id", "HST", "AST"} <= set(d.columns):
+            parts.append(d.dropna())
+    if not parts:
+        return df.assign(hst=float("nan"), ast=float("nan"))
+    sh = pd.concat(parts).drop_duplicates("id").rename(columns={"HST": "hst", "AST": "ast"})
+    return df.merge(sh, on="id", how="left")
 
 
 def kickoff_utc(league: str, date: str, time: str) -> datetime:
