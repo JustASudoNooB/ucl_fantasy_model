@@ -11,6 +11,18 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install httpx
+      - name: Which names hold a key (never prints values)
+        env:
+          A: ${{ secrets.UFE_FOOTBALL_DATA_KEY }}
+          B: ${{ secrets.UEFA_FOOTBALL_DATA_KEY }}
+          C: ${{ secrets.FOOTBALL_DATA_KEY }}
+          D: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+          E: ${{ secrets.UFE_FOOTBALL_DATA_API_KEY }}
+          F: ${{ vars.UFE_FOOTBALL_DATA_KEY }}
+          G: ${{ secrets.API_TOKEN }}
+          H: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: |
+          for v in A B C D E F G H; do [ -n "${!v}" ] && echo "::notice::key found in slot $v (A=UFE_FOOTBALL_DATA_KEY B=UEFA_FOOTBALL_DATA_KEY C=FOOTBALL_DATA_KEY D=FOOTBALL_DATA_API_KEY E=UFE_FOOTBALL_DATA_API_KEY F=variable UFE_FOOTBALL_DATA_KEY G=API_TOKEN H=FOOTBALL_DATA_TOKEN)"; done; true
       - run: python scripts/fd_probe.py
         env:
-          UFE_FOOTBALL_DATA_KEY: ${{ secrets.UFE_FOOTBALL_DATA_KEY }}
+          UFE_FOOTBALL_DATA_KEY: ${{ secrets.UFE_FOOTBALL_DATA_KEY || secrets.UEFA_FOOTBALL_DATA_KEY || secrets.FOOTBALL_DATA_KEY || secrets.FOOTBALL_DATA_API_KEY || secrets.UFE_FOOTBALL_DATA_API_KEY || vars.UFE_FOOTBALL_DATA_KEY || secrets.FOOTBALL_DATA_TOKEN }}
