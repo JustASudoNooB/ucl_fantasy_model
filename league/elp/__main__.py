@@ -1,9 +1,9 @@
-"""python -m elp sync [--history] | predict [--hours 30] | grade | backtest | season [--freeze] | daily"""
+"""python -m elp sync [--history] | predict [--hours 30] | grade | backtest | season-backtest [--sims] | season [--freeze] | daily"""
 from __future__ import annotations
 
 import argparse
 
-from . import backtest, grade, predict, season, sync
+from . import backtest, evaluate, grade, predict, season, sync
 
 
 def main() -> None:
@@ -13,6 +13,7 @@ def main() -> None:
     p = sub.add_parser("predict"); p.add_argument("--hours", type=int, default=30)
     sub.add_parser("grade")
     sub.add_parser("backtest")
+    sb = sub.add_parser("season-backtest"); sb.add_argument("--sims", type=int, default=2000)
     se = sub.add_parser("season"); se.add_argument("--freeze", action="store_true"); se.add_argument("--sims", type=int, default=season.N)
     d = sub.add_parser("daily"); d.add_argument("--no-sync", action="store_true")
     a = ap.parse_args()
@@ -27,6 +28,10 @@ def main() -> None:
     elif a.cmd == "backtest":
         o = backtest.run()
         for r in o["by_season"]:
+            print(r)
+    elif a.cmd == "season-backtest":
+        o = evaluate.run(sigmas=(season.SIGMA,), n=a.sims)
+        for r in o["summary"]:
             print(r)
     elif a.cmd == "daily":
         if not a.no_sync:

@@ -54,3 +54,34 @@ proportion to his share of the club's goals so far, scaled by matches played / c
 the shares pulled toward 0.10 with the weight of 12 club goals (hot streaks regress), and at least 5% left to
 other players. That weighting is a judgement, not yet validated: the free plan has no past seasons to test on,
 so it is graded on this season's outcome. The Golden Shoe here counts the top five leagues only.
+
+**2026-12-01 · v0.5.0: goal totals pulled toward the league average; backtest of the final tables.**
+Zero asked for a backtest of everything before more changes. The match backtest now also grades the goal
+markets (over/under 2.5, both teams to score, exact score) against base rates and the closing over/under prices.
+Over 2.5 forecasts were too spread out: in the 30-40% band 47% of matches went over, in the 70-80% band 67%.
+Change: each match's expected total goals is pulled toward the league average, total' = average^(1-k) x total^k;
+who is favoured does not change. k = 1.0 / 0.8 / 0.6 / 0.4 on the tuning seasons (2025-26 and 2026-27), then the
+held-out 2024-25:
+- over 2.5 Brier: 0.2440 / 0.2428 / 0.2424 / 0.2428; held out 0.2427 / 0.2417 / 0.2415 / 0.2424
+- both teams score Brier: 0.2464 / 0.2456 / 0.2453 / 0.2454; held out 0.2488 / 0.2482 / 0.2482 / 0.2487
+- exact-score log loss: 2.936 / 2.932 / 2.931 / 2.933; held out 2.925 / 2.920 / 2.918 / 2.919
+- result RPS, 2025-26 / 2026-27: 0.2019/0.1997, 0.2019/0.1998, 0.2020/0.1999, 0.2020/0.2001; held out 0.2002,
+  0.2003, 0.2003, 0.2005
+k = 0.6 adopted: best on all three goal markets in every season, for a result RPS 0.0001-0.0002 worse (noise).
+The closing over/under prices still score 0.2375 (0.2359 held out).
+Fixed: the Dixon-Coles low-score correction could turn negative in a very lopsided match; it is now clipped at
+0 (it showed only in season simulations with extra strength noise).
+Final tables (`python -m elp season-backtest`, elp/evaluate.py): from 1 Nov, 1 Jan and 1 Mar of 2024-25 and
+2025-26, the rest of the season simulated from what was known on the date and scored on the final table. Brier
+summed over the clubs, averaged over 30 league-dates; no-skill rates every club the same: title 0.311 (no-skill
+0.387), Champions League places 0.977 (1.156), relegation 0.825 (1.158), final points error per club 4.9 (7.4).
+Strength spread per simulated season, sigma 0 / 0.1 / 0.2: title 0.311 / 0.313 / 0.321, CL places 0.977 / 0.968
+/ 0.978, relegation 0.825 / 0.846 / 0.896. No setting is better in both seasons; sigma stays 0.
+Faster time decay for the simulations, 0.0019 / 0.0030 / 0.0045: title 0.311 / 0.298 / 0.282, CL places 0.977 /
+0.958 / 0.936, relegation 0.825 / 0.823 / 0.829, points error 4.86 / 4.84 / 4.84. Better on average, but title,
+CL places and relegation each improve in one season and get worse in the other (most of the gain is Serie A
+2024-25), so it fails change control. Kept 0.0019; retest when 2026-27's final tables add a third season.
+Title misses: Serie A 2024-25 (Inter 73%, 79%, 69% on the three dates; Napoli won), La Liga 2024-25 on 1 Jan
+(Real Madrid 64%, Barcelona 14%), Premier League 2024-25 on 1 Nov (Manchester City 62%, Liverpool 20%), La Liga
+2025-26 on 1 Nov (Real Madrid 67%, Barcelona 29%). Each time the model backed the club with the stronger record
+over the two previous seasons.

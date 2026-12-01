@@ -63,17 +63,41 @@ result: close (30% or more), miss (20-30%) or upset (under 20%).
 
 Each week the model is refitted on matches before that Monday and forecasts the week, so no forecast sees
 its own result. The market is the bookmakers' closing price (Pinnacle where available, else the market
-average), margin removed, on the same matches.
+average), margin removed, on the same matches. `python -m elp backtest` writes `reports/backtest.json`.
 
 | Season | Matches | Model RPS | Market RPS | Gap | Model log loss | Favourite won | RPS, league base rates |
 |---|---|---|---|---|---|---|---|
-| 2025-26 | full season | 0.2021 | 0.1977 | 0.0044 | 0.9919 | 51.9% | 0.2294 |
-| 2026-27 | to 30 Nov | 0.2003 | 0.1965 | 0.0038 | 0.9696 | 54.0% | 0.2341 |
+| 2025-26 | 1,752 (full season) | 0.2024 | 0.1979 | 0.0045 | 0.9926 | 52.1% | 0.2293 |
+| 2026-27 | 596 (to 30 Nov) | 0.1999 | 0.1961 | 0.0038 | 0.9689 | 54.0% | 0.2342 |
 
-Lower is better for RPS and log loss. Held-out check on 2024-25 (not used for tuning): RPS 0.2018 with
-v0.1, 0.2005 with v0.2. The calibration table is in `reports/backtest.json`.
+Goal markets over both seasons (lower is better): over 2.5 goals, Brier 0.2424 against 0.2375 for the
+closing over/under prices and 0.2470 for the league's base rate; both teams to score, 0.2453 against
+0.2478 for the base rate; exact score, log loss 2.931 against 3.105 for the base rate, with the likeliest
+score right 12.5% of the time. Held-out check on 2024-25 (not used for tuning): RPS 0.2003, over 2.5 Brier
+0.2415, exact-score log loss 2.918.
+
+## Backtest of the final tables
+
+`python -m elp season-backtest` goes back to 1 November, 1 January and 1 March of 2024-25 and 2025-26,
+simulates the rest of each season from what was known on that date, and scores the forecasts against
+the final tables (`reports/season_backtest.json`). The no-skill comparison rates every club the same for
+the rest of the season, so only the table so far counts.
+
+| Averages over 5 leagues and 6 dates (lower is better) | Model | No-skill |
+|---|---|---|
+| Title, Brier summed over the clubs | 0.311 | 0.387 |
+| Champions League places | 0.977 | 1.156 |
+| Relegation | 0.825 | 1.158 |
+| Final points, mean error per club | 4.9 | 7.4 |
+
+Points error by date: 6.3 on 1 November, 4.9 on 1 January, 3.4 on 1 March (no-skill 9.9, 7.6, 4.9).
+Title misses: Serie A 2024-25 (Inter 73%, 79% and 69% on the three dates; Napoli won), La Liga 2024-25 on
+1 January (Real Madrid 64%, Barcelona 14%), Premier League 2024-25 on 1 November (Manchester City 62%,
+Liverpool 20%) and La Liga 2025-26 on 1 November (Real Madrid 67%, Barcelona 29%). Each time the model
+backed the club with the stronger record over the two previous seasons. The scorer race cannot be
+backtested: the free data has no past seasons' scorer lists.
 
 ## Planned
 
-Goalscorer and assist probabilities, lineups and injuries, the matchday top scorer across the five
-leagues, the Golden Shoe race and final-table simulations. See `ROADMAP.md`.
+Goalscorer and assist probabilities per match, lineups and injuries, the matchday top scorer across the
+five leagues. See `ROADMAP.md`.

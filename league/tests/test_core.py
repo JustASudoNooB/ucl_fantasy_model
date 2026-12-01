@@ -49,3 +49,32 @@ def test_table_counts_points_and_goals():
     t = table(played, ["A", "B", "C"])
     assert t.loc["A", "pts"] == 6 and t.loc["B", "pts"] == 1 and t.loc["C", "pts"] == 1
     assert t.loc["A", "gf"] == 3 and t.loc["B", "ga"] == 3
+
+
+def test_lopsided_match_has_no_negative_probabilities():
+    from dataclasses import replace
+    f = model.fit("en.1", _toy(), "2025-12-31")
+    i = f.index["Strong"]
+    att = f.attack.copy(); att[i] += 2.5                     # an extreme scoring rate, as strength noise can give
+    m = replace(f, attack=att, rho=-0.3).scores("Strong", "Weak")
+    assert (m >= 0).all() and abs(m.sum() - 1) < 1e-9
+
+
+def test_total_goals_pulled_toward_league_average(monkeypatch):
+    f = model.fit("en.1", _toy(), "2025-12-31")
+    monkeypatch.setattr(model, "TOTAL_K", 1.0)
+    lh1, la1 = f.rates("Strong", "Weak")
+    monkeypatch.setattr(model, "TOTAL_K", 0.5)
+    lh2, la2 = f.rates("Strong", "Weak")
+    assert abs(lh2 / la2 - lh1 / la1) < 1e-9                 # the split between the clubs is kept
+    assert abs(lh2 + la2 - f.avg_total) < abs(lh1 + la1 - f.avg_total)
+
+
+def test_season_backtest_scores_a_perfect_forecast_as_zero():
+    from elp import evaluate
+    final = pd.DataFrame(dict(pts=[80, 60, 40, 20]), index=["A", "B", "C", "D"]).assign(pos=[0, 1, 2, 3])
+    sim = dict(league="fr.1", teams=[dict(team=t, title=float(t == "A"), ucl=float(t in ("A", "B", "C")),
+                                         relegated=float(t in ("C", "D")), exp_points=float(p))
+                                    for t, p in zip("ABCD", (80, 60, 40, 20))])
+    s = evaluate.score(sim, final)
+    assert s["title"] == 0 and s["points_mae"] == 0 and s["champion"] == "A" and s["p_champion"] == 1.0

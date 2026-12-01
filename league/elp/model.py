@@ -21,6 +21,7 @@ SHRINK = 2.0              # strength of the pull toward the prior (in weighted m
 PROMOTED_PRIOR = (-0.25, -0.20)   # (attack, defence) prior for a club new to the division
 MAX_GOALS = 10
 SHOT_W = 0.4              # weight of the shots-on-target goal proxy in the fit (0 = goals only; tuned in the backtest)
+TOTAL_K = 0.6             # 1 = expected total goals as fitted; <1 pulls each match's total toward the league average (tuned)
 STRETCH = 1.15            # multiplies the fitted strength gaps; >1 trusts them more (tuned in the backtest)
 
 
@@ -36,10 +37,17 @@ class Fit:
     n: int
     index: dict[str, int] = field(default_factory=dict)
 
+    avg_total: float = 2.7
+
     def rates(self, home: str, away: str) -> tuple[float, float]:
         a = self._ad(home)
         b = self._ad(away)
-        return float(np.exp(self.home + a[0] - b[1])), float(np.exp(b[0] - a[1]))
+        lh, la = float(np.exp(self.home + a[0] - b[1])), float(np.exp(b[0] - a[1]))
+        if TOTAL_K != 1.0:                    # keep who is favoured, damp how many goals in total
+            t = lh + la
+            t2 = self.avg_total ** (1 - TOTAL_K) * t ** TOTAL_K
+            lh, la = lh * t2 / t, la * t2 / t
+        return lh, la
 
     def _ad(self, team: str) -> tuple[float, float]:
         i = self.index.get(team)
@@ -51,10 +59,12 @@ class Fit:
         lh, la = self.rates(home, away)
         g = np.arange(MAX_GOALS + 1)
         m = np.outer(poisson.pmf(g, lh), poisson.pmf(g, la))
-        m[0, 0] *= 1 - lh * la * self.rho
-        m[0, 1] *= 1 + lh * self.rho
-        m[1, 0] *= 1 + la * self.rho
-        m[1, 1] *= 1 - self.rho
+        # Dixon-Coles low-score correction; clipped at 0 so a lopsided match (very high scoring rate)
+        # cannot produce a negative probability
+        m[0, 0] *= max(0.0, 1 - lh * la * self.rho)
+        m[0, 1] *= max(0.0, 1 + lh * self.rho)
+        m[1, 0] *= max(0.0, 1 + la * self.rho)
+        m[1, 1] *= max(0.0, 1 - self.rho)
         return m / m.sum()
 
 
@@ -127,7 +137,8 @@ def fit(league: str, matches: pd.DataFrame, asof: str, promoted: set[str] | None
     bounds = [(-3, 3)] * (2 * n) + [(-1, 1), (-0.3, 0.3)]
     r = minimize(nll, x0, jac=grad, method="L-BFGS-B", bounds=bounds, options=dict(maxiter=500))
     x = r.x
-    return Fit(league, teams, x[:n], x[n:2 * n], float(x[2 * n]), float(x[2 * n + 1]), asof, len(d), idx)
+    avg = float(np.average(hg + ag, weights=wt)) if len(d) else 2.7
+    return Fit(league, teams, x[:n], x[n:2 * n], float(x[2 * n]), float(x[2 * n + 1]), asof, len(d), idx, avg)
 
 
 def promoted_clubs(matches: pd.DataFrame, league: str, season: str) -> set[str]:

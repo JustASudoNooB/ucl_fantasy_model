@@ -14,6 +14,7 @@ ledger/season/{date}.json, so the season forecasts can be graded once the season
 from __future__ import annotations
 
 import json
+from dataclasses import replace
 
 import numpy as np
 import pandas as pd
@@ -34,6 +35,7 @@ PLACES = {
 }
 SEASONS_DIR = ROOT / "ledger" / "season"
 PRIOR_SHARE, PRIOR_GOALS = 0.10, 12.0       # scorer-share shrinkage (see _scorers)
+SIGMA = 0.0                                  # club-strength spread per simulated season (tuned in evaluate.season_backtest)
 
 
 def table(played: pd.DataFrame, teams: list[str]) -> pd.DataFrame:
@@ -51,13 +53,25 @@ def table(played: pd.DataFrame, teams: list[str]) -> pd.DataFrame:
     return t
 
 
-def simulate(league: str, df: pd.DataFrame, asof: str, n: int = N, seed: int = 7) -> dict:
-    season = df[(df.league == league) & (df.season == SEASON)]
+def simulate(league: str, df: pd.DataFrame, asof: str, n: int = N, seed: int = 7, season_id: str = SEASON,
+             sigma: float | None = None, groups: int = 100, equal: bool = False, with_scorers: bool = True,
+             fitted: model.Fit | None = None) -> dict:
+    """Simulate the rest of `season_id` from `asof`: matches dated before `asof` with a result count
+    as played; everything else is drawn from the model fitted on matches before `asof`.
+    sigma: spread of each club's strength around its estimate for the rest of the season (log
+    scale; drawn once per simulated season, in `groups` blocks), so the forecast allows for clubs
+    getting better or worse. equal: every club rated the same (the no-skill baseline).
+    fitted: a model already fitted on matches before `asof` (saves refitting in backtests)."""
+    sigma = SIGMA if sigma is None else sigma
+    season = df[(df.league == league) & (df.season == season_id)]
     teams = sorted(set(season.home) | set(season.away))
-    played = season[season.hg.notna()]
-    left = season[season.hg.isna()]
+    is_played = season.hg.notna() & (season.date < asof)
+    played = season[is_played]
+    left = season[~is_played]
     now = table(played, teams)
-    fit = model.fit(league, df, asof, model.promoted_clubs(df, league, SEASON))
+    fit = fitted or model.fit(league, df, asof, model.promoted_clubs(df, league, season_id))
+    if equal:
+        fit = replace(fit, attack=np.zeros_like(fit.attack), defence=np.zeros_like(fit.defence))
     rng = np.random.default_rng(seed)
     idx = {t: i for i, t in enumerate(teams)}
     k = len(teams)
@@ -65,16 +79,26 @@ def simulate(league: str, df: pd.DataFrame, asof: str, n: int = N, seed: int = 7
     gf = np.tile(now.gf.to_numpy(float), (n, 1))
     ga = np.tile(now.ga.to_numpy(float), (n, 1))
     size = model.MAX_GOALS + 1
-    for g in left.itertuples():
-        m = fit.scores(g.home, g.away).ravel()
-        draw = rng.choice(m.size, size=n, p=m / m.sum())
-        hg, ag = draw // size, draw % size
-        i, j = idx[g.home], idx[g.away]
-        gf[:, i] += hg; ga[:, i] += ag; gf[:, j] += ag; ga[:, j] += hg
-        pts[:, i] += np.where(hg > ag, 3, np.where(hg == ag, 1, 0))
-        pts[:, j] += np.where(ag > hg, 3, np.where(hg == ag, 1, 0))
+    groups = groups if sigma > 0 else 1
+    edges = np.linspace(0, n, groups + 1).astype(int)
+    for b in range(groups):
+        lo, hi = edges[b], edges[b + 1]
+        if hi <= lo:
+            continue
+        f = fit
+        if sigma > 0:                          # one strength draw per block of simulated seasons
+            f = replace(fit, attack=fit.attack + rng.normal(0, sigma, fit.attack.shape),
+                        defence=fit.defence + rng.normal(0, sigma, fit.defence.shape))
+        for g in left.itertuples():
+            m = f.scores(g.home, g.away).ravel()
+            draw = rng.choice(m.size, size=hi - lo, p=m / m.sum())
+            hg, ag = draw // size, draw % size
+            i, j = idx[g.home], idx[g.away]
+            gf[lo:hi, i] += hg; ga[lo:hi, i] += ag; gf[lo:hi, j] += ag; ga[lo:hi, j] += hg
+            pts[lo:hi, i] += np.where(hg > ag, 3, np.where(hg == ag, 1, 0))
+            pts[lo:hi, j] += np.where(ag > hg, 3, np.where(hg == ag, 1, 0))
     gd = gf - ga
-    players = _scorers(league, teams, now, gf - now.gf.to_numpy(float)[None, :], rng)
+    players = _scorers(league, teams, now, gf - now.gf.to_numpy(float)[None, :], rng) if with_scorers else None
     # rank within each simulated season: points, then goal difference, then goals scored
     key = pts * 1e6 + (gd + 500) * 1e3 + gf
     order = np.argsort(-key, axis=1)
