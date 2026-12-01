@@ -1,7 +1,8 @@
-# Euro League Predictor
+# Zero xG: top-5 leagues
 
-Forecasts for every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, saved before
-kick-off and graded after the final whistle. It lives in `league/` of the ucl_fantasy_model repository
+Forecasts for every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match and its likeliest
+scorers, saved before kick-off and graded after the final whistle, plus the title, Champions League and
+relegation races. Published as the Zero xG app: https://justasudonoob.github.io/ucl_fantasy_model/ It lives in `league/` of the ucl_fantasy_model repository
 but shares no code or data with the UCL Fantasy Engine; run every command from this folder. Free to run:
 free data sources, no API keys, the free GitHub Actions allowance.
 
@@ -17,10 +18,16 @@ free data sources, no API keys, the free GitHub Actions allowance.
    `python -m elp season` simulates the rest of each season 10,000 times: each club's chance of the title,
    the Champions League places and relegation, each scorer's chance of the league's top-scorer prize and
    a Golden Shoe race across the five leagues (`reports/season.json`; a frozen copy every Monday).
-4. `python -m elp site` writes the web page, `site/index.html`: final-table forecasts, the next matches,
-   graded results, the scorer races and the track record, in one self-contained file. It is published at
-   https://justasudonoob.github.io/ucl_fantasy_model/league/ by the repository's `pages.yml`.
-5. The repository's `.github/workflows/league.yml` runs all of these at 10:47 and 20:47 IST and commits the results.
+4. With each saved match forecast, `predict` also saves the score grid and ratings (`ledger/details.jsonl`)
+   and every likely scorer's chance to score (`ledger/scorers.csv`, append-only; see `elp/players.py`).
+   Scorer forecasts are graded from the changes in the scorer lists, which every sync records
+   (`data/scorers/history/`).
+5. `python -m elp history` records each Monday's title, Champions League and relegation chances and club
+   strength (`reports/history.json`); Mondays before the frozen weekly copies began are reconstructed.
+6. `python -m elp site` builds the Zero xG app in `site/`: home page, league view, match pages (score grid,
+   reasons, scorers, share image), Europe's top scorers of the week, track record and club pages, with
+   `data.json`, an offline service worker and app icons. Published by the repository's `pages.yml`.
+7. The repository's `.github/workflows/league.yml` runs all of these at 10:47 and 20:47 IST and commits the results.
 
 ## Data sources
 

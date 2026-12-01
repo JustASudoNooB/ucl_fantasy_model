@@ -1,9 +1,9 @@
-"""python -m elp sync [--history] | predict [--hours 30] | grade | backtest | season-backtest [--sims] | season [--freeze] | site | daily"""
+"""python -m elp sync [--history] | predict [--hours 30] | grade | backtest | season-backtest [--sims] | season [--freeze] | history | site | daily"""
 from __future__ import annotations
 
 import argparse
 
-from . import backtest, evaluate, grade, predict, season, site, sync
+from . import backtest, evaluate, grade, history, predict, season, site, sync
 
 
 def main() -> None:
@@ -16,6 +16,7 @@ def main() -> None:
     sb = sub.add_parser("season-backtest"); sb.add_argument("--sims", type=int, default=2000)
     se = sub.add_parser("season"); se.add_argument("--freeze", action="store_true"); se.add_argument("--sims", type=int, default=season.N)
     sub.add_parser("site")
+    sub.add_parser("history")
     d = sub.add_parser("daily"); d.add_argument("--no-sync", action="store_true")
     a = ap.parse_args()
     if a.cmd == "sync":
@@ -36,6 +37,8 @@ def main() -> None:
             print(r)
     elif a.cmd == "site":
         print(site.build())
+    elif a.cmd == "history":
+        print(history.run())
     elif a.cmd == "daily":
         if not a.no_sync:
             print(sync.run())

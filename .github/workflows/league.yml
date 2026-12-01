@@ -1,6 +1,7 @@
 # Euro League Predictor (league/): an independent project in this repository. It shares no code or
 # data with the UCL engine. Twice a day it syncs results and odds, grades finished matches, freezes
-# forecasts for the next 30 hours and rebuilds its web page (league/site/, published by pages.yml);
+# forecasts (matches and scorers) for the next 30 hours and rebuilds the Zero xG app (league/site/,
+# published by pages.yml);
 # on Mondays it reruns the backtest. It only changes files in league/.
 name: league
 on:
@@ -38,7 +39,9 @@ jobs:
       - name: Backtest (Mondays, or when past odds were fetched)
         run: |
           if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.history }}" = "true" ]; then python -m elp backtest; fi
-      - name: Web page
+      - name: Weekly history (adds any Monday not yet recorded)
+        run: python -m elp history
+      - name: Web app
         run: python -m elp site
       - name: Commit league/ only
         run: |

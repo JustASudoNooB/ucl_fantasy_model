@@ -85,3 +85,23 @@ Title misses: Serie A 2024-25 (Inter 73%, 79%, 69% on the three dates; Napoli wo
 (Real Madrid 64%, Barcelona 14%), Premier League 2024-25 on 1 Nov (Manchester City 62%, Liverpool 20%), La Liga
 2025-26 on 1 Nov (Real Madrid 67%, Barcelona 29%). Each time the model backed the club with the stronger record
 over the two previous seasons.
+
+**2026-12-02 · v0.6.0: goalscorer forecasts; the Zero xG app.**
+Zero asked for weekly scorer predictions per match, per league round and across the five leagues, graded
+like the match forecasts, and named the project Zero xG.
+- Scorer model (elp/players.py): expected goals = P(plays) x share of club goals while he plays x the club's
+  expected goals from the frozen match forecast; P(scores) = 1 - exp(-xG). Share is pulled toward a position
+  prior (forwards 0.20, midfielders 0.08, defenders 0.035) with the weight of 10 club goals; P(plays) =
+  appearances / club matches, capped at 0.95. Listed players take at most 95% of a club's expected goals.
+  Starting values, not tuned: no past seasons of scorer lists exist on the free plan, so there is no
+  backtest. Graded live from the first saved forecasts (2 December, Premier League) against a season-rate
+  baseline (1 - exp(-goals / club matches)).
+- Grading: each sync keeps the scorer-list rows whose goals or appearances changed and logs the read; goals
+  in a match = goals after - goals before, taken from the first read after the match in which the club's
+  appearance counts moved. Two matches between reads, or a correction, leave the row ungraded.
+- Weeks run Tuesday to Monday, so a weekend round and its Monday game stay together and a midweek round
+  joins the weekend after it.
+- The app shows matches more than a day ahead as provisional (today's model) and marks saved forecasts;
+  only saved ones are graded. Zero's own picks stay off the public site.
+- Title-race history: Mondays from the start of 2026-27 to 30 November reconstructed with the current model
+  and the results known on each date (marked dashed on the charts); frozen weekly copies from December on.

@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zero xG: top-5 leagues</title>
+<meta name="description" content="Forecasts for every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, scorer and season race, saved before kick-off and graded after.">
+<meta name="theme-color" content="#142033">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/*BASE_CSS*/
+.tabs { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid var(--line); margin-top: 18px; }
+.tab { appearance: none; border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 21px; padding: 10px 12px 8px;
+  border-bottom: 3px solid transparent; white-space: nowrap; text-decoration: none; }
+.tab[aria-current="true"] { color: var(--ink); border-bottom-color: var(--cobalt); }
+.lead { font-size: 17px; margin: 14px 0 0; max-width: 70ch; }
+.matches { display: grid; gap: 10px; }
+a.match { display: grid; grid-template-columns: 92px minmax(0, 1fr) minmax(0, 1.25fr) auto; gap: 6px 18px; align-items: center;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; color: inherit; text-decoration: none; box-shadow: var(--shadow); }
+a.match:hover { border-color: var(--cobalt); }
+.when { color: var(--muted); font-size: 13px; line-height: 1.3; }
+.when b { display: block; color: var(--ink); font-weight: 600; font-size: 14px; }
+.teams { display: grid; gap: 4px; font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: 20px; line-height: 1.1; min-width: 0; }
+.meta { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.two > div { min-width: 0; }
+td.club-c { text-align: left; position: sticky; left: 0; background: var(--surface); font-weight: 600; }
+th.club-h { position: sticky; left: 0; z-index: 1; }
+td.rank { color: var(--muted); width: 2.5em; }
+td.heat { padding: 6px 10px 6px 14px; }
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: 15px; gap: 2px; }
+.strip i { display: block; height: 18px; border-radius: 2px; }
+.strip.head i { height: auto; font-style: normal; font-size: 10.5px; color: var(--muted); text-align: center; border-top: 3px solid transparent; padding-top: 2px; }
+.strip.head i.z-ucl { border-top-color: var(--cobalt); } .strip.head i.z-down { border-top-color: var(--red); } .strip.head i.z-po { border-top-color: var(--amber); }
+.key { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 13px; margin: 10px 2px 0; }
+.key b { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; }
+.res { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 4px 18px; align-items: center; color: inherit; text-decoration: none;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.score { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: 21px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.back { display: inline-block; margin-top: 16px; text-decoration: none; font-weight: 500; }
+.mhead { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin-top: 12px; }
+.mhead .side { display: grid; justify-items: center; gap: 8px; text-align: center; font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: clamp(22px, 4vw, 34px); line-height: 1.05; color: inherit; text-decoration: none; }
+.mhead .mid { text-align: center; color: var(--muted); font-size: 13.5px; }
+.mhead .mid b { display: block; color: var(--ink); font-size: 16px; }
+.bigp { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; margin: 4px 0 10px; }
+.bigp .big { font-size: clamp(34px, 7vw, 54px); line-height: 1; }
+.bigp span { display: block; color: var(--muted); font-size: 13px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 12px; }
+.kpi .big { font-size: 34px; line-height: 1; }
+.kpi p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.grid { border-collapse: separate; border-spacing: 3px; width: auto; margin: 0 auto; }
+.grid td, .grid th { width: 46px; height: 38px; padding: 0; text-align: center; border: 0; font-size: 12.5px; border-radius: 6px; }
+.grid th { color: var(--muted); font-weight: 600; }
+.grid td.top { outline: 2px solid var(--ink); outline-offset: -2px; font-weight: 700; }
+.why td, .why th { white-space: normal; }
+.mini { display: inline-block; height: 8px; border-radius: 4px; background: var(--cobalt); vertical-align: middle; margin-right: 8px; }
+.form { display: inline-flex; gap: 3px; }
+.form i { font-style: normal; width: 20px; height: 20px; border-radius: 4px; display: inline-grid; place-items: center; font-size: 11.5px; font-weight: 700; color: #fff; }
+.form .W { background: var(--green); } .form .D { background: var(--draw); color: var(--ink); } .form .L { background: var(--red); }
+.sc-list { display: grid; gap: 6px; }
+.sc { display: grid; grid-template-columns: minmax(0, 1fr) 54px; align-items: center; gap: 10px; font-size: 14px; }
+.sc .b { height: 6px; border-radius: 3px; background: var(--soft); margin-top: 4px; overflow: hidden; }
+.sc .b i { display: block; height: 100%; background: var(--cobalt); }
+.btn { appearance: none; border: 1.5px solid var(--cobalt); background: var(--cobalt); color: #fff; border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
+.btn.ghost { background: none; color: var(--cobalt); }
+.weeks { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.weeks button { appearance: none; border: 1.5px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; cursor: pointer; font-weight: 500; }
+.weeks button[aria-pressed="true"] { border-color: var(--cobalt); color: var(--cobalt); }
+.lgs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+.fact .big { font-size: 38px; line-height: 1; }
+.fact p { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }
+ul.plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.loading { padding: 60px 0; color: var(--muted); }
+@media (max-width: 760px) {
+  .two { grid-template-columns: 1fr; }
+  a.match { grid-template-columns: minmax(0, 1fr) auto; }
+  a.match .when { grid-column: 1 / 2; display: flex; gap: 8px; }
+  a.match .when b { display: inline; }
+  a.match .st { grid-column: 2; grid-row: 1; justify-self: end; }
+  a.match .pick { grid-column: 1 / -1; }
+  .res { grid-template-columns: minmax(0, 1fr) auto; }
+  .res .when { grid-column: 1 / -1; display: flex; gap: 8px; }
+  .res .when b { display: inline; }
+  .tab { font-size: 19px; padding: 8px 8px 6px; }
+  .strip { grid-auto-columns: 12px; }
+  .grid td, .grid th { width: 40px; height: 34px; font-size: 11.5px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="../">Zero xG<span class="dot"></span></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/l/en" data-n="l">Leagues</a><a href="#/scorers" data-n="scorers">Scorers</a><a href="#/record" data-n="record">Record</a><a href="../ucl/">UCL Fantasy</a>
+  </nav>
+</div></header>
+<main class="wrap" id="view"><p class="loading">Loading forecasts…</p></main>
+<footer class="wrap foot">
+  <p>Probabilities, not promises, and not betting advice. Match forecasts come from a Dixon-Coles team model per league that learns from goals and shots on target; scorer forecasts from each player's share of his club's goals. Every forecast is saved before kick-off and graded after. <span id="stamp"></span></p>
+  <p>Data: fixtures and results from <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a> and <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a> (also shots and bookmakers' odds). Top scorers: football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API. Club badges are plain shields in club colours, not the clubs' crests.</p>
+</footer>
+<script>
+/*COMMON_JS*/
+(function () {
+  let D = null;
+  const CODES = { en: "en.1", es: "es.1", de: "de.1", it: "it.1", fr: "fr.1" };
+  const KEY = Object.fromEntries(Object.entries(CODES).map(([k, v]) => [v, k]));
+  const SER = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s4)", "var(--s5)"];
+  const THE = { "en.1": "the Premier League", "es.1": "La Liga", "de.1": "the Bundesliga", "it.1": "Serie A", "fr.1": "Ligue 1" };
+  const view = $("#view");
+  const club = (name) => (D.clubs[name] || { name, short: name, c: ["#8b97a8", "#ffffff"], tla: "" });
+  const cname = (name, size, link) => {
+    const c = club(name);
+    const inner = `${shield(c, size || 18)}<span class="nm">${esc(c.short)}</span>`;
+    return link === false ? `<span class="club">${inner}</span>` : `<a class="club" href="#/c/${c.slug}">${inner}</a>`;
+  };
+  const when = (iso) => { const t = new Date(iso); return `<div class="when"><b>${fmtDay.format(t)}</b>${fmtTime.format(t)}</div>`; };
+  const statusChip = (f) => f.status === "saved" ? `<span class="chip c-saved">Saved</span>` : f.status === "started" ? `<span class="chip c-live">Kicked off</span>` : `<span class="chip c-prov">Provisional</span>`;
+  const cls = (p, c) => (p == null || p < 0.005) ? "zero" : c;
+  const league = (code) => D.leagues.find((l) => l.code === code);
+  const enc = (id) => encodeURIComponent(id);
+
+  function setNav(n) { $$(".nav a").forEach((a) => a.dataset.n === n ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")); }
+
+  function bar(p) {
+    return `<div class="bar" role="img" aria-label="Home ${pct(p[0])}, draw ${pct(p[1])}, away ${pct(p[2])}"><span class="h" style="width:${p[0] * 100}%"></span><span class="d" style="width:${p[1] * 100}%"></span><span class="a" style="width:${p[2] * 100}%"></span></div>`;
+  }
+
+  function matchCard(f) {
+    const hc = club(f.home), ac = club(f.away);
+    return `<a class="match" href="#/m/${enc(f.id)}">${when(f.ko)}
+      <div class="teams">${cname(f.home, 18, false)}${cname(f.away, 18, false)}</div>
+      <div class="pick">${bar(f.p)}
+        <div class="probs"><span><strong>${pct(f.p[0])}</strong> ${esc(hc.short)}</span><span><strong>${pct(f.p[1])}</strong> draw</span><span class="pa"><strong>${pct(f.p[2])}</strong> ${esc(ac.short)}</span></div>
+        <div class="meta">xG ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}, likeliest ${esc(f.score)}${f.scorers && f.scorers[0] ? `, scorer pick ${esc(f.scorers[0].player)} ${pct(f.scorers[0].p)}` : ""}</div></div>
+      <div class="st">${statusChip(f)}</div></a>`;
+  }
+
+  function resultRow(r) {
+    const [hg, ag] = r.result.split("-");
+    const mk = r.market != null ? ` Bookmakers ${pct(r.market)}.` : "";
+    const sc = r.scorers && r.scorers.length ? ` Scored: ${r.scorers.map((s) => `${esc(s.player)} (${pct(s.p)})`).join(", ")}.` : "";
+    return `<a class="res" href="#/m/${enc(r.id)}">${when(r.ko)}<div><div class="score">${cname(r.home, 18, false)}<span>${hg}-${ag}</span>${cname(r.away, 18, false)}</div>
+      <div class="meta">Model gave this result ${pct(r.p_result)}.${mk}${sc}</div></div><span class="chip v-${esc(r.verdict || "hit")}">${esc(r.verdict || "hit")}</span></a>`;
+  }
+
+  /* ---------------------------------------------------------------- league view */
+  function leagueView(key) {
+    const code = CODES[key] || "en.1";
+    const L = league(code);
+    store.set("league", key);
+    setNav("l");
+    if (!L) { view.innerHTML = `<div class="empty">No data for this league yet.</div>`; return; }
+    const tabs = D.leagues.map((l) => `<a class="tab" href="#/l/${KEY[l.code]}" aria-current="${l.code === code}">${esc(l.name)}</a>`).join("");
+    const fav = L.teams.slice().sort((a, b) => b.title - a.title)[0];
+    const fx = D.fixtures.filter((f) => f.league === code).slice(0, 12);
+    const res = D.results.filter((r) => r.league === code).slice(0, 10);
+    view.innerHTML = `<nav class="tabs" aria-label="League">${tabs}</nav>
+      <p class="lead">${fav ? `${esc(club(fav.name).short)} are ${pct(fav.title)} to win ${esc(THE[code] || L.name)}. ` : ""}${L.left} of ${L.played + L.left} matches left.</p>
+      <section><h2>Next matches</h2><p class="sub">Saved: the forecast was frozen about a day before kick-off and is graded after. Provisional: today's numbers, frozen the day before. Times in your time zone; tap a match for the score grid, scorers and reasons.</p>
+        <div class="matches">${fx.length ? fx.map(matchCard).join("") : `<div class="empty">No ${esc(L.name)} fixtures in the next eight days.</div>`}</div></section>
+      <section><h2>Title race</h2><p class="sub" id="tr-sub"></p><div id="tr"></div></section>
+      <section><h2>Who finishes where</h2><p class="sub">Each club's chances from ${(D.sims || 10000).toLocaleString()} simulated seasons, sorted by expected final points.</p>
+        <div class="scroll"><table id="tbl"></table></div><div class="key" id="key"></div></section>
+      <section class="two">
+        <div><h2>Likeliest scorers this week</h2><p class="sub">Chance to score at least once in this week's ${esc(L.name)} matches. <a href="#/scorers">All five leagues</a></p><div class="scroll"><table id="wk"></table></div></div>
+        <div><h2>Season top scorer race</h2><p class="sub">Goals so far, expected by the end of the season, and the chance of finishing top.</p><div class="scroll"><table id="race"></table></div></div>
+      </section>
+      <section><h2>Results against the forecast</h2><p class="sub">The chance the model gave to what happened. Close: the result had 30% or more. Miss: 20-30%. Upset: under 20%.</p>
+        <div class="matches">${res.length ? res.map(resultRow).join("") : `<div class="empty">Nothing graded yet. The record started on 1 December 2026; the first ${esc(L.name)} results appear here after their final whistles.</div>`}</div></section>`;
+    titleRace(L);
+    table(L);
+    weekTable(L);
+    raceTable(L);
+  }
+
+  function titleRace(L) {
+    const h = L.history || {};
+    const dates = (h.dates || []).slice();
+    if (!dates.length) { $("#tr").innerHTML = `<div class="empty">The weekly history starts with the next Monday's forecast.</div>`; return; }
+    const now = new Date(D.made_at || Date.now()).toISOString().slice(0, 10);
+    const xs = dates.concat(now > dates[dates.length - 1] ? [now] : []);
+    const cur = Object.fromEntries(L.teams.map((t) => [t.name, t.title]));
+    const names = Object.keys(h.teams).filter((n) => Math.max(...h.teams[n].title.map((v) => v || 0), cur[n] || 0) >= 0.04)
+      .sort((a, b) => (cur[b] || 0) - (cur[a] || 0)).slice(0, 5);
+    const lastRecon = (h.reconstructed || []).lastIndexOf(true);
+    const series = names.map((n, i) => ({ name: club(n).short, color: SER[i],
+      values: h.teams[n].title.concat(xs.length > dates.length ? [cur[n] ?? null] : []), dashedUntil: lastRecon >= 0 ? lastRecon : null }));
+    // keep end labels apart
+    const ends = series.map((s, i) => ({ i, v: s.values[s.values.length - 1] || 0 })).sort((a, b) => b.v - a.v);
+    let prev = null;
+    ends.forEach((e) => { const yv = e.v; if (prev != null && prev - yv < 0.06) series[e.i].dy = 12; prev = yv; });
+    $("#tr-sub").textContent = `Chance of winning the title, week by week.${lastRecon >= 0 ? " Dashed weeks are reconstructed from the results known on each date; solid weeks were saved at the time." : ""}`;
+    lineChart($("#tr"), { xs, series, min: 0, max: 1, ticks: [0, 0.5, 1], yfmt: (v) => pct(v), tfmt: (v) => Math.round(v * 100) + "%", labels: true, aria: "Title chances by week",
+      xfmt: (d, long) => long ? fmtDay.format(new Date(d)) : fmtDate.format(new Date(d)) });
+  }
+
+  function table(L) {
+    const k = L.teams.length, n = L.teams.reduce((s, t) => s + t.pos.reduce((a, b) => a + b, 0), 0) / k;
+    const zone = (i) => i < L.ucl_places ? "z-ucl" : i >= k - L.down_places ? "z-down" : (i >= k - L.down_places - L.playoff_places ? "z-po" : "");
+    const head = Array.from({ length: k }, (_, i) => `<i class="${zone(i)}">${i + 1}</i>`).join("");
+    let h = `<thead><tr><th></th><th class="l club-h">Club</th><th>Title</th><th>Top ${L.ucl_places}</th><th>Relegated</th><th>Exp. pts</th><th>Now</th><th class="l heat" aria-label="Chance of each finishing position"><span class="strip head">${head}</span></th></tr></thead><tbody>`;
+    L.teams.forEach((t, r) => {
+      const c = club(t.name);
+      const cells = t.pos.map((cnt, i) => {
+        const p = cnt / n, a = p < 0.005 ? 0 : Math.round(12 + 88 * Math.sqrt(p));
+        return `<i title="${esc(c.short)}, ${i + 1}: ${pct(p)}" style="background:${a ? `color-mix(in oklab, var(--heat) ${a}%, var(--surface))` : "var(--soft)"}"></i>`;
+      }).join("");
+      h += `<tr><td class="rank">${r + 1}</td><td class="club-c">${cname(t.name, 18)}</td>
+        <td class="${cls(t.title, "pct-title")}">${pct(t.title) || "0%"}</td><td class="${cls(t.ucl, "pct-ucl")}">${pct(t.ucl) || "0%"}</td>
+        <td class="${cls(t.down, "pct-down")}">${pct(t.down) || "0%"}</td><td>${t.exp.toFixed(0)}</td><td class="zero">${t.points} pts in ${t.played}</td>
+        <td class="heat"><span class="strip">${cells}</span></td></tr>`;
+    });
+    $("#tbl").innerHTML = h + "</tbody>";
+    const po = L.playoff_places ? `<span><b style="background:var(--amber)"></b>Relegation play-off</span>` : "";
+    $("#key").innerHTML = `<span><b style="background:var(--cobalt)"></b>Champions League places</span>${po}<span><b style="background:var(--red)"></b>Relegation</span><span>Numbered squares: chance of each finishing position, darker is likelier.</span>`;
+  }
+
+  function currentWeek() { return (D.weeks || []).find((w) => w.current) || (D.weeks || [])[0]; }
+
+  function weekTable(L) {
+    const w = currentWeek();
+    const ps = w ? w.players.filter((p) => p.league === L.code).slice(0, 10) : [];
+    $("#wk").innerHTML = `<thead><tr><th class="l">Player</th><th class="l">Club</th><th>Games</th><th>xG</th><th>To score</th></tr></thead><tbody>` +
+      (ps.length ? ps.map((p) => `<tr><td class="l">${esc(p.player)}</td><td class="l">${cname(p.club, 16)}</td><td>${p.matches}</td><td>${p.xg.toFixed(2)}</td><td class="pct-ucl">${pct(p.p)}</td></tr>`).join("")
+        : `<tr><td class="l zero" colspan="5">No matches this week.</td></tr>`) + "</tbody>";
+  }
+
+  function raceTable(L) {
+    $("#race").innerHTML = `<thead><tr><th class="l">Player</th><th class="l">Club</th><th>Goals</th><th>By May</th><th>Top scorer</th></tr></thead><tbody>` +
+      (L.scorers.length ? L.scorers.map((s) => `<tr><td class="l">${esc(s.player)}</td><td class="l">${cname(s.club, 16)}</td><td>${s.goals}</td><td>${s.exp.toFixed(1)}</td><td class="${cls(s.win, "pct-title")}">${pct(s.win) || "0%"}</td></tr>`).join("")
+        : `<tr><td class="l zero" colspan="5">No scorer data yet.</td></tr>`) + "</tbody>";
+  }
+
+  /* ---------------------------------------------------------------- match view */
+  function matchView(id) {
+    setNav("l");
+    const f = D.fixtures.find((x) => x.id === id), r = D.results.find((x) => x.id === id);
+    const m = f || r;
+    if (!m) { view.innerHTML = `<a class="back" href="#/l/${store.get("league") || "en"}">Back</a><div class="empty" style="margin-top:14px">This match is not in the current forecasts.</div>`; return; }
+    const L = league(m.league), hc = club(m.home), ac = club(m.away);
+    const ko = new Date(m.ko);
+    const p = m.p;
+    let html = `<a class="back" href="#/l/${KEY[m.league]}">${esc(L ? L.name : "")}</a>
+      <div class="mhead"><a class="side" href="#/c/${hc.slug}">${shield(hc, 54)}${esc(hc.short)}</a>
+        <div class="mid"><b>${fmtDay.format(ko)}</b>${fmtTime.format(ko)}<br>${r ? `<span class="cond" style="font-size:40px;color:var(--ink)">${esc(r.result)}</span>` : statusChip(f)}</div>
+        <a class="side" href="#/c/${ac.slug}">${shield(ac, 54)}${esc(ac.short)}</a></div>`;
+    if (r) {
+      html += `<div class="card" style="margin-top:16px"><span class="chip v-${esc(r.verdict || "hit")}">${esc(r.verdict || "hit")}</span>
+        <span style="margin-left:8px">The model gave this result ${pct(r.p_result)}${r.market != null ? `; the bookmakers ${pct(r.market)}` : ""}.</span>
+        ${r.scorers && r.scorers.length ? `<p class="meta">Scorers among those forecast: ${r.scorers.map((s) => `${esc(s.player)} ${s.goals > 1 ? `(${s.goals})` : ""} had ${pct(s.p)}`).join(", ")}.</p>` : (r.scorer_graded ? `<p class="meta">None of the forecast scorers scored.</p>` : "")}</div>`;
+    }
+    if (p && p[0] != null) {
+      html += `<div class="card" style="margin-top:16px"><div class="bigp"><div><div class="big" style="color:var(--cobalt)">${pct(p[0])}</div><span>${esc(hc.short)} win</span></div>
+        <div><div class="big">${pct(p[1])}</div><span>Draw</span></div><div><div class="big" style="color:var(--away)">${pct(p[2])}</div><span>${esc(ac.short)} win</span></div></div>${bar(p)}
+        ${f && f.market ? `<p class="meta">Bookmakers: ${pct(f.market[0])}, ${pct(f.market[1])}, ${pct(f.market[2])}.</p>` : ""}
+        ${f ? `<p class="meta">${f.status === "provisional" ? "Provisional: today's model. The forecast that gets graded is saved about a day before kick-off." : `Saved ${fmtDay.format(new Date(f.saved_at))} ${fmtTime.format(new Date(f.saved_at))} and never changed.`}</p>` : ""}</div>`;
+    }
+    if (f) {
+      html += `<div class="kpis"><div class="card kpi"><div class="big cond">${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}</div><p>Expected goals</p></div>
+        <div class="card kpi"><div class="big cond">${esc(f.score)}</div><p>Likeliest score</p></div>
+        <div class="card kpi"><div class="big cond">${pct(f.over)}</div><p>Over 2.5 goals</p></div>
+        <div class="card kpi"><div class="big cond">${pct(f.btts)}</div><p>Both teams score</p></div></div>
+        <section class="two"><div><h3>Score grid</h3><p class="sub">Chance of each final score; ${esc(hc.short)} goals down the side.</p><div class="scroll" style="padding:8px">${grid(f.grid)}</div></div>
+        <div><h3>Why</h3><p class="sub">Ratings are multiples of an average ${esc(L ? L.name : "")} club.</p>${why(hc, ac, f)}</div></section>
+        <section><h3>Likeliest scorers</h3><p class="sub">Chance to score at least once: his share of his club's goals, times his club's expected goals here, times how often he plays. No line-ups on the free data, so a player who is out still shows.</p>
+        <div class="two">${scorerCol(f, "h", hc)}${scorerCol(f, "a", ac)}</div></section>
+        <p><button class="btn" id="share" type="button">Share this forecast</button> <span class="muted small" id="share-msg"></span></p>`;
+    }
+    view.innerHTML = html;
+    window.scrollTo(0, 0);
+    const b = $("#share");
+    if (b) b.addEventListener("click", async () => {
+      b.disabled = true;
+      const out = await shareCard(f, D.clubs, L ? L.name : "", location.href).catch(() => "failed");
+      $("#share-msg").textContent = out === "downloaded" ? "Image saved: send it from your downloads." : out === "failed" ? "Could not make the image on this device." : "";
+      b.disabled = false;
+    });
+  }
+
+  function grid(g) {
+    let top = [0, 0], best = -1;
+    g.forEach((row, i) => row.forEach((v, j) => { if (v > best) { best = v; top = [i, j]; } }));
+    let h = `<table class="grid"><thead><tr><th></th>${g[0].map((_, j) => `<th>${j}</th>`).join("")}</tr></thead><tbody>`;
+    g.forEach((row, i) => {
+      h += `<tr><th>${i}</th>` + row.map((v, j) => {
+        const a = Math.round(Math.min(1, v / best) * 85);
+        const fg = a > 55 ? "#fff" : "var(--ink)";
+        return `<td class="${i === top[0] && j === top[1] ? "top" : ""}" title="${i}-${j}: ${(v * 100).toFixed(1)}%" style="background:color-mix(in oklab, var(--heat) ${a}%, var(--surface));color:${fg}">${v >= 0.005 ? Math.round(v * 100) : ""}</td>`;
+      }).join("") + "</tr>";
+    });
+    return h + "</tbody></table>";
+  }
+
+  function why(hc, ac, f) {
+    const rowBar = (v, max) => `<span class="mini" style="width:${Math.max(4, Math.min(1, v / max) * 70)}px"></span>${v.toFixed(2)}x`;
+    const mx = Math.max(hc.attack, ac.attack, hc.concede, ac.concede, 1.5);
+    const form = (c) => `<span class="form">${(c.form || []).map((x) => `<i class="${x.res}" title="${x.home ? "v" : "at"} ${esc(club(x.opp).short)} ${x.gf}-${x.ga}">${x.res}</i>`).join("")}</span>`;
+    return `<div class="scroll"><table class="why"><thead><tr><th class="l"></th><th class="l">${esc(hc.short)}</th><th class="l">${esc(ac.short)}</th></tr></thead><tbody>
+      <tr><td class="l">Attack, goals scored</td><td class="l">${rowBar(hc.attack, mx)}</td><td class="l">${rowBar(ac.attack, mx)}</td></tr>
+      <tr><td class="l">Defence, goals let in</td><td class="l">${rowBar(hc.concede, mx)}</td><td class="l">${rowBar(ac.concede, mx)}</td></tr>
+      <tr><td class="l">Strength, goal difference a game</td><td class="l">${hc.strength > 0 ? "+" : ""}${hc.strength.toFixed(2)}</td><td class="l">${ac.strength > 0 ? "+" : ""}${ac.strength.toFixed(2)}</td></tr>
+      <tr><td class="l">Last five league games</td><td class="l">${form(hc)}</td><td class="l">${form(ac)}</td></tr>
+      ${f.home_adv ? `<tr><td class="l">Home advantage</td><td class="l" colspan="2">Home sides in this league score ${f.home_adv.toFixed(2)}x their away rate</td></tr>` : ""}
+      </tbody></table></div>`;
+  }
+
+  function scorerCol(f, side, c) {
+    const list = (f.scorers || []).filter((s) => s.side === side).slice(0, 6);
+    const max = Math.max(0.5, ...list.map((s) => s.p));
+    return `<div class="card"><h3>${shield(c, 18)} ${esc(c.short)}</h3><div class="sc-list">` +
+      (list.length ? list.map((s) => `<div class="sc"><div>${esc(s.player)}<div class="b"><i style="width:${s.p / max * 100}%"></i></div></div><div style="text-align:right"><b>${pct(s.p)}</b><div class="muted small">xG ${s.xg.toFixed(2)}</div></div></div>`).join("")
+        : `<p class="muted">No scorer data for this club yet.</p>`) + `</div></div>`;
+  }
+
+  /* ---------------------------------------------------------------- scorers view */
+  function scorersView() {
+    setNav("scorers");
+    const weeks = D.weeks || [];
+    let wi = Math.max(0, weeks.findIndex((w) => w.current));
+    const render = () => {
+      const w = weeks[wi];
+      const label = (x) => `${fmtDate.format(new Date(x.start))} to ${fmtDate.format(new Date(x.end))}`;
+      const graded = w && w.players.some((p) => p.graded);
+      const rows = w ? w.players.slice(0, 20) : [];
+      const SR = D.scorer_record || {};
+      view.innerHTML = `<section><h2>Europe's top scorers this week</h2>
+        <p class="sub">Across the five leagues, the players likeliest to score in their matches from Tuesday to Monday. Expected goals add up over a player's games that week.</p>
+        <div class="weeks">${weeks.map((x, i) => `<button type="button" data-i="${i}" aria-pressed="${i === wi}">${x.current ? "This week" : label(x)}</button>`).join("")}</div>
+        <div class="scroll"><table><thead><tr><th></th><th class="l">Player</th><th class="l">Club</th><th class="l">League</th><th>Games</th><th>xG</th><th>To score</th>${graded ? "<th>Goals</th>" : ""}</tr></thead><tbody>
+        ${rows.length ? rows.map((p, i) => `<tr><td class="zero">${i + 1}</td><td class="l">${esc(p.player)}</td><td class="l">${cname(p.club, 16)}</td><td class="l zero">${esc(D.names[p.league])}</td><td>${p.matches}</td><td>${p.xg.toFixed(2)}</td><td class="pct-ucl">${pct(p.p)}</td>${graded ? `<td>${p.graded ? p.goals : "-"}</td>` : ""}</tr>`).join("")
+          : `<tr><td colspan="7" class="l zero">No matches this week.</td></tr>`}</tbody></table></div></section>
+        <section><h2>By league</h2><div class="lgs">${D.leagues.map((L) => {
+          const ps = w ? w.players.filter((p) => p.league === L.code).slice(0, 5) : [];
+          return `<div class="card"><h3><a href="#/l/${KEY[L.code]}" style="color:inherit">${esc(L.name)}</a></h3><ul class="plain">${ps.length ? ps.map((p) => `<li style="display:flex;justify-content:space-between;gap:8px"><span class="club">${shield(club(p.club), 14)}<span class="nm">${esc(p.player)}</span></span><b>${pct(p.p)}</b></li>`).join("") : `<li class="muted">No matches this week.</li>`}</ul></div>`;
+        }).join("")}</div></section>
+        <section><h2>How the scorer forecasts are doing</h2>${SR.n ? `<p class="sub">${SR.n} player forecasts graded in ${SR.matches} matches: ${SR.scored} scored, against ${SR.expected} expected. Brier score ${SR.brier} (lower is better) against ${SR.brier_base} for each player's season scoring rate alone.</p>
+          <div class="scroll"><table><thead><tr><th class="l">Forecast</th><th>Players</th><th>Average forecast</th><th>Scored</th></tr></thead><tbody>${SR.calibration.map((b) => `<tr><td class="l">${esc(b.band)}</td><td>${b.n}</td><td>${pct(b.predicted)}</td><td>${pct(b.observed)}</td></tr>`).join("")}</tbody></table></div>`
+          : `<div class="empty">The first scorer forecasts were saved on 1 December 2026 and are graded once the scorer lists show the matches. They cannot be backtested: the free data has no past seasons' scorer lists.</div>`}</section>`;
+      $$(".weeks button").forEach((b) => b.addEventListener("click", () => { wi = +b.dataset.i; render(); }));
+    };
+    render();
+  }
+
+  /* ---------------------------------------------------------------- record view */
+  function recordView() {
+    setNav("record");
+    const R = D.record || {}, B = D.backtest || {};
+    const model = (R.sources || []).find((s) => s.source === "model"), market = (R.sources || []).find((s) => s.source === "market");
+    const results = D.results || [];
+    let html = `<section><h2>Track record</h2><p class="sub">Every forecast is saved before kick-off and never changed, so this record cannot be edited after the fact. Lower is better for RPS (ranked probability score), the standard score for home/draw/away forecasts.</p>`;
+    if (model) {
+      html += `<div class="facts"><div class="card fact"><div class="big cond">${model.n}</div><p>Matches graded since 1 December 2026.</p></div>
+        <div class="card fact"><div class="big cond">${pct(model.hit)}</div><p>Model's favourite won${market ? `; the bookmakers' favourite ${pct(market.hit)}` : ""}.</p></div>
+        <div class="card fact"><div class="big cond">${model.rps.toFixed(3)}</div><p>Model RPS${market ? `; bookmakers ${market.rps.toFixed(3)}` : ""}.</p></div></div>
+        <h3 style="margin-top:18px">Model against the bookmakers, running average</h3><div id="tl"></div>`;
+    } else {
+      html += `<div class="empty">No match graded yet: the record started on 1 December 2026. Until it fills up, the numbers below come from the backtest.</div>`;
+    }
+    html += `</section><section class="two"><div><h3>Calibration</h3><p class="sub" id="cal-sub"></p><div id="cal"></div></div><div id="roundup"></div></section>`;
+    const vs = results.filter((r) => r.market != null && r.p_result != null).map((r) => ({ r, d: r.p_result - r.market }));
+    if (vs.length) {
+      const best = vs.slice().sort((a, b) => b.d - a.d).slice(0, 5), worst = vs.slice().sort((a, b) => a.d - b.d).slice(0, 5);
+      const li = (x) => `<li><a href="#/m/${enc(x.r.id)}">${esc(club(x.r.home).short)} ${esc(x.r.result)} ${esc(club(x.r.away).short)}</a>: model ${pct(x.r.p_result)}, bookmakers ${pct(x.r.market)}</li>`;
+      html += `<section class="two"><div><h3>Where the model beat the bookmakers</h3><ul class="plain">${best.map(li).join("")}</ul></div><div><h3>Where the bookmakers knew better</h3><ul class="plain">${worst.map(li).join("")}</ul></div></section>`;
+    }
+    html += `<section><h3>Backtest</h3><p class="sub">Past matches forecast with only what was known before each one.</p><div class="facts">`;
+    if (B.rps != null) html += `<div class="card fact"><div class="big cond">${B.rps.toFixed(4)}</div><p>Result RPS over ${B.n.toLocaleString()} matches (${(B.seasons || []).join(" and ")}); bookmakers' closing odds ${B.rps_market.toFixed(4)}.</p></div>`;
+    if (B.over != null) html += `<div class="card fact"><div class="big cond">${B.over.toFixed(4)}</div><p>Over 2.5 goals, Brier score; closing over/under odds ${B.over_market.toFixed(4)}, league base rate ${B.over_base.toFixed(4)}.</p></div>`;
+    if (B.score != null) html += `<div class="card fact"><div class="big cond">${pct(B.score_hit)}</div><p>Likeliest score was the actual score; exact-score log loss ${B.score.toFixed(3)} against ${B.score_base.toFixed(3)} for base rates.</p></div>`;
+    if (B.tables) html += `<div class="card fact"><div class="big cond">${B.tables.model.points_mae.toFixed(1)}</div><p>Points off per club in final-table forecasts from 1 Nov, 1 Jan and 1 Mar (rating every club the same: ${B.tables.base.points_mae.toFixed(1)}).</p></div>`;
+    html += `</div></section>`;
+    view.innerHTML = html;
+    if (model && R.timeline && R.timeline.length) {
+      lineChart($("#tl"), { xs: R.timeline.map((t) => t.date), tfmt: (v) => v.toFixed(3), series: [{ name: "Model", color: "var(--s1)", values: R.timeline.map((t) => t.model) }, { name: "Bookmakers", color: "var(--s2)", values: R.timeline.map((t) => t.market) }],
+        yfmt: (v) => v.toFixed(3), labels: true, aria: "Running RPS", empty: "The running average appears after the second matchday graded.",
+        xfmt: (d, long) => long ? fmtDay.format(new Date(d)) : fmtDate.format(new Date(d)) });
+    }
+    calibration(results);
+    roundup(results);
+  }
+
+  function calibration(results) {
+    const live = [];
+    results.forEach((r) => { if (!r.p || r.p[0] == null) return; ["H", "D", "A"].forEach((o, i) => live.push([r.p[i], r.outcome === o ? 1 : 0])); });
+    let bands, src;
+    if (live.length >= 450) {
+      bands = []; for (let b = 0; b < 10; b++) { const d = live.filter(([p]) => p >= b / 10 && p < (b + 1) / 10); if (d.length >= 10) bands.push({ predicted: d.reduce((s, x) => s + x[0], 0) / d.length, observed: d.reduce((s, x) => s + x[1], 0) / d.length, n: d.length }); }
+      src = `Live forecasts since 1 December (${live.length / 3} matches).`;
+    } else {
+      bands = ((D.backtest || {}).calibration || []).filter((b) => b.n >= 30); src = "Backtest forecasts; the live version takes over after 150 graded matches.";
+    }
+    $("#cal-sub").textContent = `When the model says 60%, it should happen about 60% of the time: dots on the diagonal are well calibrated. ${src}`;
+    const W = 300, H = 300, P = 34, s = (v) => P + (W - 2 * P) * v, t = (v) => H - P - (H - 2 * P) * v;
+    let g = `<line x1="${s(0)}" y1="${t(0)}" x2="${s(1)}" y2="${t(1)}" stroke="var(--line)" stroke-dasharray="4 4"/>`;
+    [0, .5, 1].forEach((v) => { const lab = Math.round(v * 100) + "%"; g += `<text x="${s(v)}" y="${H - 14}" text-anchor="middle" font-size="11" fill="var(--muted)">${lab}</text><text x="${P - 6}" y="${t(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${lab}</text>`; });
+    bands.forEach((b) => { g += `<circle cx="${s(b.predicted)}" cy="${t(b.observed)}" r="${Math.max(4, Math.min(9, Math.sqrt(b.n) / 4))}" fill="var(--cobalt)" stroke="var(--surface)" stroke-width="2"><title>Forecast ${pct(b.predicted)}, happened ${pct(b.observed)} (${b.n} forecasts)</title></circle>`; });
+    $("#cal").innerHTML = `<div class="chart" style="max-width:340px"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Calibration">${g}<text x="${W / 2}" y="${H}" text-anchor="middle" font-size="11" fill="var(--muted)">forecast</text></svg></div>`;
+  }
+
+  function roundup(results) {
+    const el = $("#roundup");
+    if (!results.length) { el.innerHTML = `<h3>This week</h3><div class="empty">The weekly roundup starts once the first round is graded.</div>`; return; }
+    const wk = (iso) => { const d = new Date(iso); const back = (d.getUTCDay() + 5) % 7; d.setUTCDate(d.getUTCDate() - back); return d.toISOString().slice(0, 10); };
+    const latest = wk(results[0].ko), rs = results.filter((r) => wk(r.ko) === latest);
+    const hits = rs.filter((r) => r.verdict === "hit").length;
+    const upset = rs.slice().sort((a, b) => a.p_result - b.p_result)[0];
+    const mk = rs.filter((r) => r.market != null);
+    const beat = mk.filter((r) => r.p_result > r.market).length;
+    const scorers = rs.flatMap((r) => r.scorers || []);
+    el.innerHTML = `<h3>Week of ${fmtDate.format(new Date(latest))}</h3><ul class="plain">
+      <li>${rs.length} matches graded; the model's favourite won ${hits}.</li>
+      ${mk.length ? `<li>The model gave the actual result more than the bookmakers did in ${beat} of ${mk.length}.</li>` : ""}
+      ${upset ? `<li>Biggest surprise: <a href="#/m/${enc(upset.id)}">${esc(club(upset.home).short)} ${esc(upset.result)} ${esc(club(upset.away).short)}</a>, a result rated ${pct(upset.p_result)}.</li>` : ""}
+      ${scorers.length ? `<li>Forecast scorers who scored: ${scorers.slice(0, 6).map((s) => `${esc(s.player)} (${pct(s.p)})`).join(", ")}.</li>` : ""}</ul>`;
+  }
+
+  /* ---------------------------------------------------------------- club view */
+  function clubView(sl) {
+    setNav("l");
+    const c = Object.values(D.clubs).find((x) => x.slug === sl);
+    if (!c) { view.innerHTML = `<div class="empty" style="margin-top:16px">Club not found.</div>`; return; }
+    const L = league(c.league), t = L ? L.teams.find((x) => x.name === c.name) : null;
+    const k = L ? L.teams.length : 0;
+    let html = `<a class="back" href="#/l/${KEY[c.league]}">${esc(L ? L.name : "")}</a>
+      <div style="display:flex;align-items:center;gap:14px;margin-top:12px">${shield(c, 56)}<div><h1>${esc(c.short)}</h1><p class="muted" style="margin:4px 0 0">${t ? `${t.points} points from ${t.played} games, goal difference ${t.gd > 0 ? "+" : ""}${t.gd}` : ""}</p></div></div>`;
+    if (t) {
+      html += `<div class="kpis"><div class="card kpi"><div class="big cond pct-title">${pct(t.title) || "0%"}</div><p>Title</p></div>
+        <div class="card kpi"><div class="big cond pct-ucl">${pct(t.ucl) || "0%"}</div><p>Top ${L.ucl_places}</p></div>
+        <div class="card kpi"><div class="big cond pct-down">${pct(t.down) || "0%"}</div><p>Relegated</p></div>
+        <div class="card kpi"><div class="big cond">${t.exp.toFixed(0)}</div><p>Expected points</p></div></div>
+        <section class="two"><div><h3>Where they finish</h3><p class="sub">Chance of each final position.</p><div id="posd"></div></div>
+        <div><h3>Strength over the season</h3><p class="sub">Expected goal difference a game against an average ${esc(L.name)} club. Dashed weeks reconstructed.</p><div id="str"></div></div></section>`;
+    }
+    const rem = L ? L.remaining.filter((x) => x[1] === c.name || x[2] === c.name).slice(0, 10) : [];
+    html += `<section class="two"><div><h3>Next fixtures</h3><div class="scroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th>Win</th><th>Draw</th><th>Lose</th></tr></thead><tbody>
+      ${rem.length ? rem.map((x) => { const home = x[1] === c.name; const opp = home ? x[2] : x[1]; const w = home ? x[3] : x[5], l = home ? x[5] : x[3];
+        return `<tr><td class="l">${fmtDate.format(new Date(x[0]))}</td><td class="l">${home ? "" : "at "}${cname(opp, 16)}</td><td class="pct-ucl">${pct(w)}</td><td class="zero">${pct(x[4])}</td><td class="pct-down">${pct(l)}</td></tr>`; }).join("")
+        : `<tr><td class="l zero" colspan="5">No fixtures left.</td></tr>`}</tbody></table></div></div>
+      <div><h3>Recent results</h3><ul class="plain">${(c.form || []).slice().reverse().map((x) => `<li style="display:flex;gap:10px;align-items:center"><span class="form"><i class="${x.res}">${x.res}</i></span>${x.home ? "" : "at "}${cname(x.opp, 16)}<b style="margin-left:auto">${x.gf}-${x.ga}</b></li>`).join("") || `<li class="muted">No results yet.</li>`}</ul></div></section>`;
+    view.innerHTML = html;
+    window.scrollTo(0, 0);
+    if (t) {
+      const n = t.pos.reduce((a, b) => a + b, 0), W = 440, H = 170, bw = (W - 20) / k;
+      const zone = (i) => i < L.ucl_places ? "var(--cobalt)" : i >= k - L.down_places ? "var(--red)" : (i >= k - L.down_places - L.playoff_places ? "var(--amber)" : "var(--draw)");
+      const mx = Math.max(...t.pos) / n;
+      const bars = t.pos.map((cnt, i) => { const p = cnt / n, h = mx ? p / mx * (H - 40) : 0; return `<rect x="${10 + i * bw + 1}" y="${H - 22 - h}" width="${bw - 2}" height="${h}" rx="2" fill="${zone(i)}"><title>${i + 1}: ${pct(p)}</title></rect><text x="${10 + i * bw + bw / 2}" y="${H - 8}" text-anchor="middle" font-size="10" fill="var(--muted)">${i + 1}</text>`; }).join("");
+      $("#posd").innerHTML = `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Finishing positions">${bars}</svg></div>`;
+      const h = L.history || {}, ht = (h.teams || {})[c.name];
+      if (ht) {
+        const xs = h.dates.concat([new Date(D.made_at || Date.now()).toISOString().slice(0, 10)]);
+        const vals = ht.strength.concat([c.strength]);
+        const lastRecon = (h.reconstructed || []).lastIndexOf(true);
+        const ok = vals.filter((v) => v != null); const lo = Math.min(0, ...ok) - 0.15, hi = Math.max(0, ...ok) + 0.15;
+        lineChart($("#str"), { xs, series: [{ name: c.short, color: "var(--s1)", values: vals, dashedUntil: lastRecon >= 0 ? lastRecon : null }], min: lo, max: hi,
+          ticks: [lo, 0, hi].filter((v, i, a) => i === 1 || Math.abs(v) > 0.2), yfmt: (v) => (v > 0 ? "+" : "") + v.toFixed(2), aria: "Strength by week", xfmt: (d, long) => long ? fmtDay.format(new Date(d)) : fmtDate.format(new Date(d)) });
+      } else $("#str").innerHTML = `<div class="empty">No history yet.</div>`;
+    }
+  }
+
+  /* ---------------------------------------------------------------- routing */
+  function route() {
+    const h = location.hash.replace(/^#\/?/, "");
+    const [k, ...rest] = h.split("/");
+    if (k === "m") return matchView(decodeURIComponent(rest.join("/")));
+    if (k === "scorers") return scorersView();
+    if (k === "record") return recordView();
+    if (k === "c") return clubView(rest[0]);
+    if (k === "l") return leagueView(rest[0]);
+    return leagueView(store.get("league") || "en");
+  }
+
+  loadData("data.json").then((data) => {
+    D = data;
+    if (D.made_at) { const t = new Date(D.made_at); $("#stamp").textContent = `Updated ${fmtDay.format(t)}, ${fmtTime.format(t)} (your time). Model v${D.version}.`; }
+    window.addEventListener("hashchange", route);
+    route();
+  }).catch(() => { view.innerHTML = `<div class="empty" style="margin-top:20px">Could not load the forecasts. Check the connection and reload.</div>`; });
+  registerSW("../sw.js", "../");
+})();
+</script>
+</body>
+</html>

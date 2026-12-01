@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Euro League Predictor</title>
-<meta name="description" content="Forecasts for every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match and season race, saved before kick-off and graded after.">
+<title>Zero xG: top-5 leagues</title>
+<meta name="description" content="Forecasts for every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, scorer and season race, saved before kick-off and graded after.">
+<meta name="theme-color" content="#142033">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
@@ -12,14 +16,16 @@
 :root {
   --paper: #f2f4f7; --surface: #ffffff; --ink: #142033; --muted: #5a6880; --line: #d9dfe8; --soft: #e9edf3;
   --cobalt: #2f5bd3; --heat: #2f5bd3; --gold: #a8740a; --red: #c23440; --amber: #c27a12; --green: #2f8a57;
-  --draw: #aab4c3; --away: #7a4fc4;
+  --draw: #aab4c3; --away: #7a4fc4; --s1: #2f5bd3; --s2: #d0582a; --s3: #17917f; --s4: #8a4fc4; --s5: #c23f73;
+  --shadow: 0 1px 2px rgba(20, 32, 51, .06);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: #0d1420; --surface: #131c2b; --ink: #e6ecf5; --muted: #93a0b5; --line: #253247; --soft: #1a2536;
     --cobalt: #7c9cff; --heat: #6d8ff5; --gold: #e0b341; --red: #f06a74; --amber: #e8a043; --green: #57c38a;
-    --draw: #556378; --away: #b391f0;
+    --draw: #556378; --away: #b391f0; --s1: #7c9cff; --s2: #f08a5d; --s3: #3cc4ae; --s4: #b391f0; --s5: #ef7aa6;
+    --shadow: none;
     color-scheme: dark;
   }
 }
@@ -27,290 +33,702 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--paper); color: var(--ink);
-  font: 15px/1.5 Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
-  font-variant-numeric: tabular-nums;
+  font: 15px/1.5 Inter, "Segoe UI", system-ui, -apple-system, sans-serif; font-variant-numeric: tabular-nums;
 }
 a { color: var(--cobalt); }
+button { font: inherit; color: inherit; }
 .wrap {
   max-width: 1120px; margin: 0 auto;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
-header.top { padding-block: 28px 8px; }
-.brand { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; }
-h1, h2, .tab, .club, .big {
+.cond, h1, h2, h3, .tab, .big {
   font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; letter-spacing: .01em;
 }
 h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1; margin: 0; }
-.brand a { font-weight: 500; text-decoration: none; }
-.brand a:hover { text-decoration: underline; }
-.lede { max-width: 62ch; color: var(--muted); margin: 10px 0 0; }
-.stamp { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
-nav.tabs {
-  position: sticky; top: 0; z-index: 5; background: var(--paper);
-  border-bottom: 1px solid var(--line); margin-top: 18px;
-}
-nav.tabs .row { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
-nav.tabs .row::-webkit-scrollbar { display: none; }
-.tab {
-  appearance: none; border: 0; background: none; color: var(--muted); cursor: pointer;
-  font-size: 21px; padding: 10px 12px 8px; border-bottom: 3px solid transparent; white-space: nowrap;
-}
-.tab[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--cobalt); }
-.tab:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
-section { padding-block: 26px 4px; }
 h2 { font-size: 28px; line-height: 1.1; margin: 0 0 4px; text-wrap: balance; }
+h3 { font-size: 21px; line-height: 1.15; margin: 0 0 6px; }
 .sub { color: var(--muted); margin: 0 0 14px; max-width: 70ch; }
-.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+section { padding-block: 26px 4px; }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+
+/* top bar */
+.topbar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--paper); z-index: 30; }
+.topbar { top: env(safe-area-inset-top, 0px); }
+.topbar .wrap { display: flex; align-items: center; gap: 4px 18px; flex-wrap: wrap; padding-block: 8px; }
+.brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink);
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: 26px; line-height: 1; }
+.brand .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--cobalt); display: inline-block; transform: translateY(5px); }
+.nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
+.nav a { text-decoration: none; color: var(--muted); font-weight: 500; padding: 6px 10px; border-radius: 8px; white-space: nowrap; }
+.nav a[aria-current="page"] { color: var(--ink); background: var(--soft); }
+.nav a:hover { color: var(--ink); }
+
+/* cards, chips, tables */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
+.chip { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 2px 9px; border: 1.5px solid currentColor; white-space: nowrap; line-height: 1.5; }
+.c-saved { color: var(--green); } .c-prov { color: var(--muted); } .c-live { color: var(--red); }
+.v-hit { color: var(--green); } .v-close { color: var(--muted); } .v-miss { color: var(--amber); } .v-upset { color: var(--red); }
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
 table { border-collapse: collapse; width: 100%; font-size: 14px; }
 th, td { padding: 8px 10px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--soft); }
 th { font-weight: 600; color: var(--muted); font-size: 12.5px; background: var(--surface); }
 tbody tr:last-child td { border-bottom: 0; }
 td.l, th.l { text-align: left; }
-td.club { font-size: 18px; font-weight: 600; text-align: left; position: sticky; left: 0; background: var(--surface); }
-th.club-h { position: sticky; left: 0; z-index: 1; }
-td.rank { color: var(--muted); width: 2.5em; }
-.pct-title { color: var(--gold); font-weight: 600; }
-.pct-ucl { color: var(--cobalt); font-weight: 600; }
-.pct-down { color: var(--red); font-weight: 600; }
-.zero { color: var(--muted); font-weight: 400; }
-td.heat { padding: 6px 10px 6px 14px; }
-.strip { display: grid; grid-auto-flow: column; grid-auto-columns: 15px; gap: 2px; }
-.strip i { display: block; height: 18px; border-radius: 2px; }
-.strip.head i { height: auto; font-style: normal; font-size: 10.5px; color: var(--muted); text-align: center; border-top: 3px solid transparent; padding-top: 2px; }
-.strip.head i.z-ucl { border-top-color: var(--cobalt); }
-.strip.head i.z-down { border-top-color: var(--red); }
-.strip.head i.z-po { border-top-color: var(--amber); }
-.key { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 13px; margin: 10px 2px 0; }
-.key b { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; }
-.matches { display: grid; gap: 10px; }
-.match {
-  display: grid; grid-template-columns: 112px minmax(0, 1fr) minmax(0, 1.3fr); gap: 6px 18px; align-items: center;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
-}
-.when { color: var(--muted); font-size: 13px; line-height: 1.3; }
-.when b { display: block; color: var(--ink); font-weight: 600; font-size: 14px; }
-.teams { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: 21px; line-height: 1.15; }
-.teams .v { color: var(--muted); font-weight: 600; font-size: 16px; padding: 0 4px; }
-.lg { display: block; font-family: Inter, sans-serif; font-weight: 500; font-size: 12px; color: var(--muted); }
+.pct-title { color: var(--gold); font-weight: 600; } .pct-ucl { color: var(--cobalt); font-weight: 600; }
+.pct-down { color: var(--red); font-weight: 600; } .zero { color: var(--muted); font-weight: 400; }
+.empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 12px; padding: 16px; color: var(--muted); }
+
+/* club badge */
+.club { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.club .nm { overflow: hidden; text-overflow: ellipsis; }
+.shield { flex: none; display: block; }
+a.club { color: inherit; text-decoration: none; }
+a.club:hover .nm { text-decoration: underline; }
+
+/* probability bar */
 .bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: var(--soft); }
 .bar span { display: block; height: 100%; }
 .bar .h { background: var(--cobalt); } .bar .d { background: var(--draw); } .bar .a { background: var(--away); }
 .probs { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin-top: 5px; }
 .probs .pa { text-align: right; }
 .probs strong { font-weight: 600; }
+
+/* chart tooltip */
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart .tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+  padding: 6px 9px; font-size: 12.5px; box-shadow: 0 4px 14px rgba(0, 0, 0, .12); white-space: nowrap; z-index: 2; }
+.chart .tip b { font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--muted); margin-top: 6px; }
+.legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+
+footer.foot { color: var(--muted); font-size: 13px; padding-block: 36px 44px; }
+footer.foot p { margin: 4px 0; max-width: 90ch; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid var(--line); margin-top: 18px; }
+.tab { appearance: none; border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 21px; padding: 10px 12px 8px;
+  border-bottom: 3px solid transparent; white-space: nowrap; text-decoration: none; }
+.tab[aria-current="true"] { color: var(--ink); border-bottom-color: var(--cobalt); }
+.lead { font-size: 17px; margin: 14px 0 0; max-width: 70ch; }
+.matches { display: grid; gap: 10px; }
+a.match { display: grid; grid-template-columns: 92px minmax(0, 1fr) minmax(0, 1.25fr) auto; gap: 6px 18px; align-items: center;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; color: inherit; text-decoration: none; box-shadow: var(--shadow); }
+a.match:hover { border-color: var(--cobalt); }
+.when { color: var(--muted); font-size: 13px; line-height: 1.3; }
+.when b { display: block; color: var(--ink); font-weight: 600; font-size: 14px; }
+.teams { display: grid; gap: 4px; font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: 20px; line-height: 1.1; min-width: 0; }
 .meta { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
-.wait { color: var(--muted); font-size: 13.5px; }
-.res { display: grid; grid-template-columns: 112px minmax(0, 1fr) auto; gap: 4px 18px; align-items: center;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
-.score { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: 21px; }
-.score .s { padding: 0 6px; }
-.verdict { font-size: 12.5px; font-weight: 600; border-radius: 999px; padding: 3px 10px; border: 1.5px solid currentColor; white-space: nowrap; }
-.v-hit { color: var(--green); } .v-close { color: var(--muted); } .v-miss { color: var(--amber); } .v-upset { color: var(--red); }
-.empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 10px; padding: 16px; color: var(--muted); }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
-.big { font-size: 40px; line-height: 1; }
-.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 14px; }
-.fact { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
-.fact p { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }
-footer { color: var(--muted); font-size: 13px; padding-block: 36px 44px; }
-footer p { margin: 4px 0; max-width: 90ch; }
 .two > div { min-width: 0; }
+td.club-c { text-align: left; position: sticky; left: 0; background: var(--surface); font-weight: 600; }
+th.club-h { position: sticky; left: 0; z-index: 1; }
+td.rank { color: var(--muted); width: 2.5em; }
+td.heat { padding: 6px 10px 6px 14px; }
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: 15px; gap: 2px; }
+.strip i { display: block; height: 18px; border-radius: 2px; }
+.strip.head i { height: auto; font-style: normal; font-size: 10.5px; color: var(--muted); text-align: center; border-top: 3px solid transparent; padding-top: 2px; }
+.strip.head i.z-ucl { border-top-color: var(--cobalt); } .strip.head i.z-down { border-top-color: var(--red); } .strip.head i.z-po { border-top-color: var(--amber); }
+.key { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 13px; margin: 10px 2px 0; }
+.key b { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; }
+.res { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 4px 18px; align-items: center; color: inherit; text-decoration: none;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.score { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: 21px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.back { display: inline-block; margin-top: 16px; text-decoration: none; font-weight: 500; }
+.mhead { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin-top: 12px; }
+.mhead .side { display: grid; justify-items: center; gap: 8px; text-align: center; font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-size: clamp(22px, 4vw, 34px); line-height: 1.05; color: inherit; text-decoration: none; }
+.mhead .mid { text-align: center; color: var(--muted); font-size: 13.5px; }
+.mhead .mid b { display: block; color: var(--ink); font-size: 16px; }
+.bigp { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; margin: 4px 0 10px; }
+.bigp .big { font-size: clamp(34px, 7vw, 54px); line-height: 1; }
+.bigp span { display: block; color: var(--muted); font-size: 13px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 12px; }
+.kpi .big { font-size: 34px; line-height: 1; }
+.kpi p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.grid { border-collapse: separate; border-spacing: 3px; width: auto; margin: 0 auto; }
+.grid td, .grid th { width: 46px; height: 38px; padding: 0; text-align: center; border: 0; font-size: 12.5px; border-radius: 6px; }
+.grid th { color: var(--muted); font-weight: 600; }
+.grid td.top { outline: 2px solid var(--ink); outline-offset: -2px; font-weight: 700; }
+.why td, .why th { white-space: normal; }
+.mini { display: inline-block; height: 8px; border-radius: 4px; background: var(--cobalt); vertical-align: middle; margin-right: 8px; }
+.form { display: inline-flex; gap: 3px; }
+.form i { font-style: normal; width: 20px; height: 20px; border-radius: 4px; display: inline-grid; place-items: center; font-size: 11.5px; font-weight: 700; color: #fff; }
+.form .W { background: var(--green); } .form .D { background: var(--draw); color: var(--ink); } .form .L { background: var(--red); }
+.sc-list { display: grid; gap: 6px; }
+.sc { display: grid; grid-template-columns: minmax(0, 1fr) 54px; align-items: center; gap: 10px; font-size: 14px; }
+.sc .b { height: 6px; border-radius: 3px; background: var(--soft); margin-top: 4px; overflow: hidden; }
+.sc .b i { display: block; height: 100%; background: var(--cobalt); }
+.btn { appearance: none; border: 1.5px solid var(--cobalt); background: var(--cobalt); color: #fff; border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
+.btn.ghost { background: none; color: var(--cobalt); }
+.weeks { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.weeks button { appearance: none; border: 1.5px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; cursor: pointer; font-weight: 500; }
+.weeks button[aria-pressed="true"] { border-color: var(--cobalt); color: var(--cobalt); }
+.lgs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+.fact .big { font-size: 38px; line-height: 1; }
+.fact p { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }
+ul.plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.loading { padding: 60px 0; color: var(--muted); }
 @media (max-width: 760px) {
   .two { grid-template-columns: 1fr; }
-  .match { grid-template-columns: minmax(0, 1fr); }
+  a.match { grid-template-columns: minmax(0, 1fr) auto; }
+  a.match .when { grid-column: 1 / 2; display: flex; gap: 8px; }
+  a.match .when b { display: inline; }
+  a.match .st { grid-column: 2; grid-row: 1; justify-self: end; }
+  a.match .pick { grid-column: 1 / -1; }
   .res { grid-template-columns: minmax(0, 1fr) auto; }
-  .match .when, .res .when { grid-column: 1 / -1; display: flex; gap: 8px; }
-  .match .when b, .res .when b { display: inline; }
-  .match .pick, .match .wait { grid-column: 1 / -1; }
-  .res .verdict { justify-self: end; }
-  nav.tabs .row { flex-wrap: wrap; column-gap: 2px; }
+  .res .when { grid-column: 1 / -1; display: flex; gap: 8px; }
+  .res .when b { display: inline; }
   .tab { font-size: 19px; padding: 8px 8px 6px; }
   .strip { grid-auto-columns: 12px; }
+  .grid td, .grid th { width: 40px; height: 34px; font-size: 11.5px; }
 }
 </style>
 </head>
 <body>
-<header class="top wrap">
-  <div class="brand">
-    <h1>Euro League Predictor</h1>
-    <a href="../">UCL Fantasy Engine</a>
-  </div>
-  <p class="lede">Forecasts for every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, saved before kick-off and graded after the final whistle, plus the title, Champions League and relegation races and the scorer races.</p>
-  <p class="stamp" id="stamp"></p>
-</header>
-<nav class="tabs" aria-label="League"><div class="wrap row" id="tabs"></div></nav>
-<main class="wrap">
-  <section id="table-sec">
-    <h2 id="table-h"></h2>
-    <p class="sub" id="table-sub"></p>
-    <div class="scroll"><table id="table"></table></div>
-    <div class="key" id="key"></div>
-  </section>
-  <section>
-    <h2>Next matches</h2>
-    <p class="sub">Each forecast is saved about a day before kick-off and never changed afterwards. Times are in your time zone.</p>
-    <div class="matches" id="next"></div>
-  </section>
-  <section>
-    <h2>Results against the forecast</h2>
-    <p class="sub">The chance the model gave to what actually happened. Close: the result had 30% or more. Miss: 20-30%. Upset: under 20%.</p>
-    <div class="matches" id="results"></div>
-  </section>
-  <section class="two">
-    <div>
-      <h2 id="scorers-h">Top scorer race</h2>
-      <p class="sub">Goals so far, the expected total by the end of the season, and the chance of finishing top.</p>
-      <div class="scroll"><table id="scorers"></table></div>
-    </div>
-    <div>
-      <h2>Golden Shoe</h2>
-      <p class="sub">Across the five leagues, where every goal counts the same.</p>
-      <div class="scroll"><table id="shoe"></table></div>
-    </div>
-  </section>
-  <section>
-    <h2>How accurate is it</h2>
-    <p class="sub" id="acc-sub"></p>
-    <div id="record"></div>
-    <div class="facts" id="facts"></div>
-  </section>
-</main>
-<footer class="wrap">
-  <p>Probabilities, not promises, and not betting advice. The model is a Dixon-Coles team model per league that learns from goals and shots on target; each season is simulated <span id="sims"></span> times.</p>
-  <p>Data: fixtures and results from <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a> and <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a>, which also supplies shots and bookmakers' odds. Top scorers: football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API.</p>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="../">Zero xG<span class="dot"></span></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/l/en" data-n="l">Leagues</a><a href="#/scorers" data-n="scorers">Scorers</a><a href="#/record" data-n="record">Record</a><a href="../ucl/">UCL Fantasy</a>
+  </nav>
+</div></header>
+<main class="wrap" id="view"><p class="loading">Loading forecasts…</p></main>
+<footer class="wrap foot">
+  <p>Probabilities, not promises, and not betting advice. Match forecasts come from a Dixon-Coles team model per league that learns from goals and shots on target; scorer forecasts from each player's share of his club's goals. Every forecast is saved before kick-off and graded after. <span id="stamp"></span></p>
+  <p>Data: fixtures and results from <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a> and <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a> (also shots and bookmakers' odds). Top scorers: football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API. Club badges are plain shields in club colours, not the clubs' crests.</p>
 </footer>
-<script id="data" type="application/json">{"version":"0.6.0","made_at":"2026-12-01T20:36:59+00:00","built_at":"2026-12-01T20:37:00Z","sims":10000,"leagues":[{"code":"en.1","name":"Premier League","played":120,"left":260,"ucl_places":4,"down_places":3,"playoff_places":0,"teams":[{"name":"Arsenal FC","short":"Arsenal","played":12,"points":29,"gd":10,"exp":82.7,"title":0.804,"ucl":0.9972,"down":0.0,"playoff":0.0,"pos":[8040,1456,374,102,17,7,1,2,1,0,0,0,0,0,0,0,0,0,0,0]},{"name":"Manchester City FC","short":"Man City","played":12,"points":23,"gd":8,"exp":73.2,"title":0.1354,"ucl":0.9202,"down":0.0,"playoff":0.0,"pos":[1354,4625,2241,982,471,187,84,37,14,3,2,0,0,0,0,0,0,0,0,0]},{"name":"Liverpool FC","short":"Liverpool","played":12,"points":22,"gd":8,"exp":68.3,"title":0.0389,"ucl":0.7609,"down":0.0,"playoff":0.0,"pos":[389,2042,3130,2048,1103,591,334,174,92,50,19,18,5,3,0,1,1,0,0,0]},{"name":"Brighton & Hove Albion FC","short":"Brighton","played":12,"points":22,"gd":16,"exp":65.1,"title":0.0152,"ucl":0.5929,"down":0.0,"playoff":0.0,"pos":[152,1170,2125,2482,1629,941,626,371,239,132,64,38,21,6,4,0,0,0,0,0]},{"name":"AFC Bournemouth","short":"Bournemouth","played":12,"points":21,"gd":5,"exp":61.0,"title":0.0035,"ucl":0.291,"down":0.0003,"playoff":0.0,"pos":[35,363,917,1595,1992,1595,1135,806,567,367,259,174,97,61,21,11,2,3,0,0]},{"name":"Brentford FC","short":"Brentford","played":12,"points":20,"gd":13,"exp":57.9,"title":0.0013,"ucl":0.1636,"down":0.0002,"playoff":0.0,"pos":[13,160,497,966,1423,1555,1404,1145,888,655,487,343,198,139,67,42,16,2,0,0]},{"name":"Leeds United FC","short":"Leeds","played":12,"points":20,"gd":8,"exp":56.6,"title":0.0009,"ucl":0.1153,"down":0.0013,"playoff":0.0,"pos":[9,101,315,728,1110,1435,1438,1191,996,773,616,480,342,205,144,69,35,9,2,2]},{"name":"Chelsea FC","short":"Chelsea","played":12,"points":16,"gd":-1,"exp":54.4,"title":0.0005,"ucl":0.0611,"down":0.0041,"playoff":0.0,"pos":[5,45,159,402,721,1090,1180,1283,1170,982,874,713,499,395,229,133,79,35,5,1]},{"name":"Newcastle United FC","short":"Newcastle","played":12,"points":16,"gd":-2,"exp":51.8,"title":0.0001,"ucl":0.0263,"down":0.0079,"playoff":0.0,"pos":[1,9,69,184,406,640,884,1044,1075,1083,1048,957,819,692,488,338,184,58,15,6]},{"name":"Aston Villa FC","short":"Aston Villa","played":12,"points":15,"gd":-3,"exp":51.3,"title":0.0002,"ucl":0.0269,"down":0.013,"playoff":0.0,"pos":[2,14,62,191,380,611,806,929,1048,1083,1092,990,860,661,548,385,208,90,35,5]},{"name":"Tottenham Hotspur FC","short":"Tottenham","played":12,"points":18,"gd":3,"exp":50.6,"title":0.0,"ucl":0.0208,"down":0.014,"playoff":0.0,"pos":[0,7,67,134,289,494,667,935,988,1134,1081,1031,967,825,611,407,223,100,35,5]},{"name":"Everton FC","short":"Everton","played":12,"points":17,"gd":-2,"exp":49.3,"title":0.0,"ucl":0.0123,"down":0.0261,"playoff":0.0,"pos":[0,4,21,98,212,353,545,720,894,1004,1054,1135,1078,895,834,558,334,173,66,22]},{"name":"Nottingham Forest FC","short":"Nottm Forest","played":12,"points":12,"gd":-5,"exp":46.6,"title":0.0,"ucl":0.005,"down":0.0597,"playoff":0.0,"pos":[0,1,9,40,89,190,310,424,643,771,931,1006,1147,1187,1038,985,632,368,172,57]},{"name":"Hull City AFC","short":"Hull City","played":12,"points":17,"gd":3,"exp":45.8,"title":0.0,"ucl":0.0036,"down":0.0682,"playoff":0.0,"pos":[0,1,5,30,72,121,225,368,512,678,849,1006,1136,1267,1262,1036,750,414,196,72]},{"name":"Manchester United FC","short":"Man United","played":12,"points":8,"gd":-13,"exp":44.8,"title":0.0,"ucl":0.0018,"down":0.1099,"playoff":0.0,"pos":[0,2,6,10,54,91,170,301,464,602,716,879,1053,1206,1272,1191,884,618,328,153]},{"name":"Fulham FC","short":"Fulham","played":12,"points":11,"gd":-3,"exp":43.7,"title":0.0,"ucl":0.0011,"down":0.1168,"playoff":0.0,"pos":[0,0,3,8,32,92,161,229,319,501,647,800,1017,1201,1371,1372,1079,653,358,157]},{"name":"Sunderland AFC","short":"Sunderland","played":12,"points":9,"gd":-11,"exp":37.2,"title":0.0,"ucl":0.0,"down":0.4676,"playoff":0.0,"pos":[0,0,0,0,0,4,16,29,51,98,121,214,331,519,830,1251,1860,1817,1674,1185]},{"name":"Crystal Palace FC","short":"Crystal Palace","played":12,"points":7,"gd":-16,"exp":35.2,"title":0.0,"ucl":0.0,"down":0.6193,"playoff":0.0,"pos":[0,0,0,0,0,1,7,7,21,40,76,111,195,340,555,965,1489,1925,2187,2081]},{"name":"Coventry City FC","short":"Coventry City","played":12,"points":12,"gd":-11,"exp":34.6,"title":0.0,"ucl":0.0,"down":0.6953,"playoff":0.0,"pos":[0,0,0,0,0,1,6,1,14,28,42,67,154,263,458,781,1232,2064,2437,2452]},{"name":"Ipswich Town FC","short":"Ipswich Town","played":12,"points":12,"gd":-7,"exp":32.4,"title":0.0,"ucl":0.0,"down":0.7963,"playoff":0.0,"pos":[0,0,0,0,0,1,1,4,4,16,22,38,81,135,268,475,992,1671,2490,3802]}],"scorers":[{"player":"Erling Haaland","club":"Man City","goals":10,"exp":25.7,"win":0.8803},{"player":"Alexander Isak","club":"Liverpool","goals":7,"exp":18.5,"win":0.0736},{"player":"Marcus Tavernier","club":"Bournemouth","goals":6,"exp":15.3,"win":0.0107},{"player":"Evanilson","club":"Bournemouth","goals":6,"exp":15.3,"win":0.0091},{"player":"Thierno Barry","club":"Everton","goals":6,"exp":15.3,"win":0.0105},{"player":"Nicolas Jackson","club":"Aston Villa","goals":6,"exp":15.1,"win":0.0081},{"player":"Rayan Cherki","club":"Man City","goals":5,"exp":12.9,"win":0.0011},{"player":"Morgan Rogers","club":"Chelsea","goals":5,"exp":12.8,"win":0.0009},{"player":"Dominic Calvert-Lewin","club":"Leeds","goals":5,"exp":12.7,"win":0.001},{"player":"Kai Havertz","club":"Arsenal","goals":4,"exp":12.3,"win":0.0013},{"player":"Bryan Mbeumo","club":"Man United","goals":4,"exp":12.1,"win":0.0008},{"player":"Bruno Fernandes","club":"Man United","goals":4,"exp":12.1,"win":0.0011}]},{"code":"es.1","name":"La Liga","played":139,"left":241,"ucl_places":4,"down_places":3,"playoff_places":0,"teams":[{"name":"FC Barcelona","short":"Barcelona","played":14,"points":39,"gd":40,"exp":94.9,"title":0.8916,"ucl":1.0,"down":0.0,"playoff":0.0,"pos":[8916,965,119,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"Real Madrid CF","short":"Real Madrid","played":14,"points":33,"gd":21,"exp":85.1,"title":0.0909,"ucl":0.9997,"down":0.0,"playoff":0.0,"pos":[909,6600,2427,61,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"Club Atlético de Madrid","short":"Atlético Madrid","played":14,"points":34,"gd":17,"exp":79.9,"title":0.0175,"ucl":0.9956,"down":0.0,"playoff":0.0,"pos":[175,2416,6952,413,32,8,3,0,1,0,0,0,0,0,0,0,0,0,0,0]},{"name":"Real Betis Balompié","short":"Real Betis","played":14,"points":27,"gd":4,"exp":64.5,"title":0.0,"ucl":0.5731,"down":0.0,"playoff":0.0,"pos":[0,17,396,5318,2195,975,521,289,144,78,35,16,6,7,2,1,0,0,0,0]},{"name":"Villarreal CF","short":"Villarreal","played":14,"points":18,"gd":2,"exp":58.9,"title":0.0,"ucl":0.2045,"down":0.0004,"playoff":0.0,"pos":[0,1,64,1980,2711,1868,1194,799,534,336,222,130,64,52,17,17,7,3,1,0]},{"name":"Athletic Club","short":"Athletic Club","played":13,"points":19,"gd":4,"exp":55.2,"title":0.0,"ucl":0.0834,"down":0.0012,"playoff":0.0,"pos":[0,0,21,813,1546,1723,1558,1286,946,739,482,352,231,120,74,69,28,7,5,0]},{"name":"Sevilla FC","short":"Sevilla","played":14,"points":22,"gd":0,"exp":54.1,"title":0.0,"ucl":0.05,"down":0.0032,"playoff":0.0,"pos":[0,0,7,493,1123,1515,1549,1427,1163,880,600,452,286,202,139,84,48,26,6,0]},{"name":"Real Sociedad de Fútbol","short":"Real Sociedad","played":14,"points":22,"gd":-2,"exp":53.7,"title":0.0,"ucl":0.0445,"down":0.0033,"playoff":0.0,"pos":[0,0,8,437,1038,1424,1544,1359,1200,934,675,494,323,206,183,88,54,24,9,0]},{"name":"Deportivo Alavés","short":"Alavés","played":14,"points":19,"gd":1,"exp":51.5,"title":0.0,"ucl":0.0278,"down":0.0112,"playoff":0.0,"pos":[0,0,3,275,665,1001,1224,1323,1303,1047,890,667,530,350,282,201,127,74,38,0]},{"name":"Rayo Vallecano de Madrid","short":"Rayo Vallecano","played":13,"points":15,"gd":-6,"exp":49.5,"title":0.0,"ucl":0.0143,"down":0.0216,"playoff":0.0,"pos":[0,1,3,139,376,684,881,1076,1212,1141,1047,876,682,603,438,379,246,148,65,3]},{"name":"RC Celta de Vigo","short":"Celta de Vigo","played":14,"points":13,"gd":-2,"exp":45.1,"title":0.0,"ucl":0.0021,"down":0.0876,"playoff":0.0,"pos":[0,0,0,21,105,232,365,547,731,958,1038,1029,989,888,851,741,629,508,356,12]},{"name":"Real Racing Club de Santander","short":"Racing Santander","played":14,"points":20,"gd":-10,"exp":44.9,"title":0.0,"ucl":0.0023,"down":0.1059,"playoff":0.0,"pos":[0,0,0,23,61,159,302,440,604,744,928,976,1055,1084,964,855,746,604,445,10]},{"name":"CA Osasuna","short":"Osasuna","played":14,"points":16,"gd":-10,"exp":43.3,"title":0.0,"ucl":0.0007,"down":0.158,"playoff":0.0,"pos":[0,0,0,7,44,87,211,329,436,611,785,859,940,1055,1033,999,1024,851,700,29]},{"name":"RCD Espanyol de Barcelona","short":"Espanyol","played":14,"points":16,"gd":0,"exp":43.1,"title":0.0,"ucl":0.0011,"down":0.15,"playoff":0.0,"pos":[0,0,0,11,36,112,191,311,499,672,774,942,1016,1018,986,1005,927,841,631,28]},{"name":"Elche CF","short":"Elche","played":14,"points":11,"gd":-7,"exp":42.2,"title":0.0,"ucl":0.0005,"down":0.1862,"playoff":0.0,"pos":[0,0,0,5,29,97,161,287,381,535,715,869,965,975,1062,1049,1008,977,831,54]},{"name":"Valencia CF","short":"Valencia","played":14,"points":13,"gd":-11,"exp":41.4,"title":0.0,"ucl":0.0001,"down":0.2438,"playoff":0.0,"pos":[0,0,0,1,13,50,110,184,288,453,598,712,828,970,1060,1132,1163,1233,1138,67]},{"name":"RC Deportivo La Coruña","short":"Deportivo La Coruña","played":14,"points":15,"gd":-5,"exp":40.7,"title":0.0,"ucl":0.0002,"down":0.2715,"playoff":0.0,"pos":[0,0,0,2,12,38,75,157,248,382,475,691,795,922,995,1160,1333,1324,1296,95]},{"name":"Levante UD","short":"Levante","played":14,"points":12,"gd":-7,"exp":39.4,"title":0.0,"ucl":0.0001,"down":0.3471,"playoff":0.0,"pos":[0,0,0,1,6,19,62,97,169,275,433,536,701,823,1045,1108,1254,1553,1784,134]},{"name":"Getafe CF","short":"Getafe","played":14,"points":13,"gd":-13,"exp":38.7,"title":0.0,"ucl":0.0,"down":0.415,"playoff":0.0,"pos":[0,0,0,0,6,8,48,89,141,215,302,399,588,723,863,1099,1369,1715,2255,180]},{"name":"Málaga CF","short":"Málaga","played":14,"points":5,"gd":-16,"exp":22.3,"title":0.0,"ucl":0.0,"down":0.994,"playoff":0.0,"pos":[0,0,0,0,0,0,0,0,0,0,1,0,1,2,6,13,37,112,440,9388]}],"scorers":[{"player":"Raphinha","club":"Barcelona","goals":18,"exp":34.2,"win":0.6865},{"player":"Kylian Mbappé","club":"Real Madrid","goals":14,"exp":31.3,"win":0.2966},{"player":"Yassir Zabiri","club":"Racing Santander","goals":12,"exp":24.4,"win":0.0133},{"player":"Lamine Yamal","club":"Barcelona","goals":11,"exp":22.1,"win":0.003},{"player":"Ante Budimir","club":"Osasuna","goals":9,"exp":20.1,"win":0.0005},{"player":"Sergio Camello","club":"Rayo Vallecano","goals":7,"exp":16.8,"win":0.0},{"player":"Fermín López","club":"Barcelona","goals":8,"exp":15.8,"win":0.0},{"player":"Roberto Fernández","club":"Espanyol","goals":7,"exp":15.6,"win":0.0},{"player":"Fer Niño","club":"Elche","goals":6,"exp":13.9,"win":0.0},{"player":"Alejandro Grimaldo","club":"Atlético Madrid","goals":6,"exp":13.9,"win":0.0},{"player":"Álex Baena","club":"Atlético Madrid","goals":6,"exp":13.8,"win":0.0},{"player":"Georges Mikautadze","club":"Villarreal","goals":5,"exp":12.7,"win":0.0}]},{"code":"de.1","name":"Bundesliga","played":99,"left":207,"ucl_places":4,"down_places":2,"playoff_places":1,"teams":[{"name":"FC Bayern München","short":"Bayern","played":11,"points":23,"gd":20,"exp":78.3,"title":0.8874,"ucl":0.9996,"down":0.0,"playoff":0.0,"pos":[8874,907,176,39,4,0,0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"Borussia Dortmund","short":"Dortmund","played":11,"points":24,"gd":9,"exp":67.2,"title":0.0607,"ucl":0.9125,"down":0.0,"playoff":0.0,"pos":[607,4157,2765,1596,588,178,77,23,7,1,1,0,0,0,0,0,0,0]},{"name":"Bayer 04 Leverkusen","short":"Leverkusen","played":11,"points":22,"gd":8,"exp":64.6,"title":0.0317,"ucl":0.8412,"down":0.0,"playoff":0.0,"pos":[317,2536,3112,2447,977,386,148,51,19,4,3,0,0,0,0,0,0,0]},{"name":"RB Leipzig","short":"RB Leipzig","played":11,"points":22,"gd":18,"exp":62.8,"title":0.0188,"ucl":0.7605,"down":0.0,"playoff":0.0,"pos":[188,2013,2650,2754,1438,549,232,101,46,19,4,3,2,1,0,0,0,0]},{"name":"SC Freiburg","short":"Freiburg","played":11,"points":23,"gd":11,"exp":55.5,"title":0.001,"ucl":0.2337,"down":0.0,"playoff":0.0002,"pos":[10,238,669,1420,2612,2054,1314,736,452,231,130,70,45,11,6,2,0,0]},{"name":"VfB Stuttgart","short":"Stuttgart","played":11,"points":14,"gd":0,"exp":53.3,"title":0.0004,"ucl":0.152,"down":0.0002,"playoff":0.0005,"pos":[4,116,409,991,2060,2222,1564,1032,638,404,266,144,74,44,25,5,2,0]},{"name":"Eintracht Frankfurt","short":"Eintracht Frankfurt","played":11,"points":16,"gd":-4,"exp":48.7,"title":0.0,"ucl":0.0356,"down":0.0008,"playoff":0.0038,"pos":[0,13,81,262,763,1378,1609,1589,1302,1077,743,476,354,182,125,38,8,0]},{"name":"SV Werder Bremen","short":"Werder Bremen","played":11,"points":19,"gd":6,"exp":48.7,"title":0.0,"ucl":0.0384,"down":0.001,"playoff":0.0028,"pos":[0,13,98,273,765,1371,1801,1623,1310,899,721,453,315,206,114,28,8,2]},{"name":"FC Augsburg","short":"Augsburg","played":11,"points":15,"gd":6,"exp":45.5,"title":0.0,"ucl":0.0154,"down":0.0034,"playoff":0.0129,"pos":[0,3,29,122,361,748,1129,1362,1425,1279,1087,878,645,459,310,129,31,3]},{"name":"1. FSV Mainz 05","short":"Mainz","played":11,"points":13,"gd":-2,"exp":42.3,"title":0.0,"ucl":0.0043,"down":0.0128,"playoff":0.039,"pos":[0,3,3,37,139,331,586,835,1024,1194,1304,1216,1130,964,716,390,115,13]},{"name":"TSG 1899 Hoffenheim","short":"Hoffenheim","played":11,"points":12,"gd":-6,"exp":41.9,"title":0.0,"ucl":0.0033,"down":0.0157,"playoff":0.0455,"pos":[0,1,5,27,108,245,450,812,1009,1244,1246,1246,1201,988,806,455,135,22]},{"name":"1. FC Köln","short":"Köln","played":11,"points":13,"gd":1,"exp":41.0,"title":0.0,"ucl":0.0018,"down":0.02,"playoff":0.0536,"pos":[0,0,2,16,87,243,422,645,922,1057,1215,1301,1261,1111,982,536,171,29]},{"name":"SV 07 Elversberg","short":"Elversberg","played":11,"points":13,"gd":-7,"exp":39.4,"title":0.0,"ucl":0.0008,"down":0.0414,"playoff":0.0858,"pos":[0,0,1,7,30,103,231,414,628,825,1051,1294,1378,1403,1363,858,356,58]},{"name":"Hamburger SV","short":"Hamburg","played":11,"points":13,"gd":-14,"exp":39.1,"title":0.0,"ucl":0.0006,"down":0.0535,"playoff":0.0995,"pos":[0,0,0,6,37,100,205,373,559,792,945,1197,1299,1542,1415,995,455,80]},{"name":"SC Paderborn 07","short":"Paderborn","played":11,"points":13,"gd":0,"exp":38.6,"title":0.0,"ucl":0.0003,"down":0.0505,"playoff":0.0973,"pos":[0,0,0,3,28,87,220,366,562,778,993,1200,1357,1484,1444,973,447,58]},{"name":"Borussia Mönchengladbach","short":"Gladbach","played":11,"points":5,"gd":-14,"exp":30.5,"title":0.0,"ucl":0.0,"down":0.4201,"playoff":0.2633,"pos":[0,0,0,0,3,4,8,23,49,89,144,296,474,822,1254,2633,3070,1131]},{"name":"1. FC Union Berlin","short":"Union Berlin","played":11,"points":7,"gd":-19,"exp":30.4,"title":0.0,"ucl":0.0,"down":0.4624,"playoff":0.2408,"pos":[0,0,0,0,0,1,4,15,47,106,144,221,446,716,1268,2408,3389,1235]},{"name":"FC Schalke 04","short":"Schalke","played":11,"points":7,"gd":-13,"exp":22.5,"title":0.0,"ucl":0.0,"down":0.9182,"playoff":0.055,"pos":[0,0,0,0,0,0,0,0,1,1,3,5,19,67,172,550,1813,7369]}],"scorers":[{"player":"Patrik Schick","club":"Leverkusen","goals":10,"exp":24.6,"win":0.5525},{"player":"Niclas Füllkrug","club":"Werder Bremen","goals":11,"exp":23.1,"win":0.3453},{"player":"Younes Ebnoutalib","club":"Eintracht Frankfurt","goals":7,"exp":18.0,"win":0.038},{"player":"Felix Kalu Nmecha","club":"Dortmund","goals":6,"exp":17.0,"win":0.0211},{"player":"Michael Olise","club":"Bayern","goals":6,"exp":16.6,"win":0.0183},{"player":"Phillip Tietz","club":"Mainz","goals":7,"exp":15.8,"win":0.0081},{"player":"Jonathan Burkardt","club":"Eintracht Frankfurt","goals":6,"exp":15.7,"win":0.0075},{"player":"Ermedin Demirovic","club":"Stuttgart","goals":5,"exp":14.8,"win":0.0046},{"player":"Michael Gregoritsch","club":"Augsburg","goals":7,"exp":14.8,"win":0.0025},{"player":"Igor Matanovic","club":"Freiburg","goals":6,"exp":13.5,"win":0.0006},{"player":"Christopher Nkunku","club":"RB Leipzig","goals":6,"exp":12.8,"win":0.0005},{"player":"Romulo Cruz","club":"RB Leipzig","goals":6,"exp":12.2,"win":0.0001}]},{"code":"it.1","name":"Serie A","played":130,"left":250,"ucl_places":4,"down_places":3,"playoff_places":0,"teams":[{"name":"FC Internazionale Milano","short":"Inter","played":13,"points":32,"gd":19,"exp":84.7,"title":0.6032,"ucl":0.9799,"down":0.0,"playoff":0.0,"pos":[6032,2445,963,359,138,40,18,4,1,0,0,0,0,0,0,0,0,0,0,0]},{"name":"AS Roma","short":"Roma","played":13,"points":33,"gd":29,"exp":79.7,"title":0.2363,"ucl":0.901,"down":0.0,"playoff":0.0,"pos":[2363,3368,2141,1138,628,245,81,27,7,2,0,0,0,0,0,0,0,0,0,0]},{"name":"Como 1907","short":"Como","played":13,"points":29,"gd":13,"exp":76.1,"title":0.0858,"ucl":0.7655,"down":0.0,"playoff":0.0,"pos":[858,2009,2687,2101,1297,671,259,84,24,10,0,0,0,0,0,0,0,0,0,0]},{"name":"SS Lazio","short":"Lazio","played":13,"points":35,"gd":20,"exp":73.2,"title":0.0436,"ucl":0.5727,"down":0.0,"playoff":0.0,"pos":[436,1095,1868,2328,2026,1246,622,268,89,17,4,1,0,0,0,0,0,0,0,0]},{"name":"AC Milan","short":"Milan","played":13,"points":30,"gd":15,"exp":71.9,"title":0.0277,"ucl":0.498,"down":0.0,"playoff":0.0,"pos":[277,860,1591,2252,2275,1458,833,343,83,24,4,0,0,0,0,0,0,0,0,0]},{"name":"Juventus FC","short":"Juventus","played":13,"points":21,"gd":4,"exp":65.7,"title":0.0022,"ucl":0.1505,"down":0.0,"playoff":0.0,"pos":[22,139,412,932,1638,2475,2163,1234,629,285,55,14,1,1,0,0,0,0,0,0]},{"name":"SSC Napoli","short":"Napoli","played":13,"points":19,"gd":5,"exp":64.2,"title":0.0011,"ucl":0.1069,"down":0.0,"playoff":0.0,"pos":[11,73,299,686,1380,2173,2435,1562,874,373,93,28,9,4,0,0,0,0,0,0]},{"name":"Frosinone Calcio","short":"Frosinone","played":13,"points":23,"gd":8,"exp":57.1,"title":0.0,"ucl":0.0103,"down":0.0002,"playoff":0.0,"pos":[0,6,13,84,256,619,1329,2214,2321,1841,801,303,123,55,25,6,2,2,0,0]},{"name":"Atalanta BC","short":"Atalanta","played":13,"points":18,"gd":-2,"exp":56.9,"title":0.0001,"ucl":0.0106,"down":0.0002,"playoff":0.0,"pos":[1,5,18,82,220,637,1257,2056,2346,1937,840,347,148,65,28,8,3,2,0,0]},{"name":"Bologna FC 1909","short":"Bologna","played":13,"points":19,"gd":2,"exp":55.2,"title":0.0,"ucl":0.0046,"down":0.0003,"playoff":0.0,"pos":[0,0,8,38,133,417,897,1729,2364,2398,1114,490,253,99,36,16,5,3,0,0]},{"name":"Genoa CFC","short":"Genoa","played":13,"points":16,"gd":-7,"exp":46.0,"title":0.0,"ucl":0.0,"down":0.0137,"playoff":0.0,"pos":[0,0,0,0,4,11,60,209,546,1131,2137,1982,1505,1014,657,392,215,96,31,10]},{"name":"Cagliari Calcio","short":"Cagliari","played":13,"points":16,"gd":-8,"exp":44.1,"title":0.0,"ucl":0.0,"down":0.0328,"playoff":0.0,"pos":[0,0,0,0,4,5,26,116,304,769,1647,1890,1632,1339,956,624,360,206,93,29]},{"name":"Torino FC","short":"Torino","played":13,"points":14,"gd":-4,"exp":42.2,"title":0.0,"ucl":0.0,"down":0.0487,"playoff":0.0,"pos":[0,0,0,0,1,0,12,73,174,485,1310,1668,1705,1526,1197,820,542,277,151,59]},{"name":"ACF Fiorentina","short":"Fiorentina","played":13,"points":9,"gd":-12,"exp":41.5,"title":0.0,"ucl":0.0,"down":0.0756,"playoff":0.0,"pos":[0,0,0,0,0,3,4,67,159,454,1078,1506,1660,1566,1192,921,634,460,207,89]},{"name":"Udinese Calcio","short":"Udinese","played":13,"points":9,"gd":-12,"exp":37.2,"title":0.0,"ucl":0.0,"down":0.2143,"playoff":0.0,"pos":[0,0,0,0,0,0,4,8,45,130,365,681,1013,1311,1514,1476,1310,1055,706,382]},{"name":"US Sassuolo Calcio","short":"Sassuolo","played":13,"points":9,"gd":-15,"exp":36.4,"title":0.0,"ucl":0.0,"down":0.2714,"playoff":0.0,"pos":[0,0,0,0,0,0,0,4,23,77,309,496,873,1225,1412,1473,1394,1234,905,575]},{"name":"Parma Calcio 1913","short":"Parma","played":13,"points":8,"gd":-15,"exp":32.5,"title":0.0,"ucl":0.0,"down":0.5184,"playoff":0.0,"pos":[0,0,0,0,0,0,0,2,3,20,80,199,330,530,884,1204,1564,1692,1930,1562]},{"name":"US Lecce","short":"Lecce","played":13,"points":10,"gd":-14,"exp":32.5,"title":0.0,"ucl":0.0,"down":0.5313,"playoff":0.0,"pos":[0,0,0,0,0,0,0,0,4,25,72,167,329,512,845,1200,1533,1791,1940,1582]},{"name":"AC Monza","short":"Monza","played":13,"points":10,"gd":-9,"exp":32.3,"title":0.0,"ucl":0.0,"down":0.526,"playoff":0.0,"pos":[0,0,0,0,0,0,0,0,4,15,77,177,319,526,876,1240,1506,1737,1864,1659]},{"name":"Venezia FC","short":"Venezia","played":13,"points":7,"gd":-17,"exp":28.6,"title":0.0,"ucl":0.0,"down":0.7671,"playoff":0.0,"pos":[0,0,0,0,0,0,0,0,0,7,14,51,100,227,378,620,932,1445,2173,4053]}],"scorers":[{"player":"Donyell Malen","club":"Roma","goals":13,"exp":24.4,"win":0.6889},{"player":"Gustavo Varela","club":"Monza","goals":11,"exp":20.4,"win":0.1526},{"player":"Nikola Krstović","club":"Atalanta","goals":8,"exp":18.2,"win":0.0578},{"player":"Marcus Thuram-Ulien","club":"Inter","goals":8,"exp":18.2,"win":0.0556},{"player":"Anastasios Douvikas","club":"Como","goals":7,"exp":17.1,"win":0.029},{"player":"Antonio Raimondo","club":"Frosinone","goals":8,"exp":15.8,"win":0.0084},{"player":"Francesco Esposito","club":"Inter","goals":6,"exp":14.1,"win":0.0026},{"player":"Milutin Osmajić","club":"Genoa","goals":6,"exp":13.6,"win":0.002},{"player":"Alphadjo Cisse","club":"Milan","goals":6,"exp":13.1,"win":0.0012},{"player":"Daniel Maldini","club":"Cagliari","goals":5,"exp":12.8,"win":0.0006},{"player":"Tijjani Noslin","club":"Lazio","goals":6,"exp":12.3,"win":0.0003},{"player":"Adrien Rabiot","club":"Milan","goals":6,"exp":12.0,"win":0.0004}]},{"code":"fr.1","name":"Ligue 1","played":108,"left":198,"ucl_places":3,"down_places":2,"playoff_places":1,"teams":[{"name":"Paris Saint-Germain FC","short":"PSG","played":12,"points":29,"gd":15,"exp":77.4,"title":0.9744,"ucl":0.9992,"down":0.0,"playoff":0.0,"pos":[9744,215,33,7,0,1,0,0,0,0,0,0,0,0,0,0,0,0]},{"name":"Olympique de Marseille","short":"Marseille","played":12,"points":21,"gd":9,"exp":57.2,"title":0.0062,"ucl":0.3645,"down":0.0,"playoff":0.0,"pos":[62,1927,1656,1452,1186,1044,822,652,431,342,236,114,56,18,2,0,0,0]},{"name":"Paris FC","short":"Paris FC","played":12,"points":23,"gd":10,"exp":57.2,"title":0.0054,"ucl":0.3581,"down":0.0,"playoff":0.0002,"pos":[54,1857,1670,1439,1239,1017,851,617,470,349,226,128,59,17,5,2,0,0]},{"name":"Lille OSC","short":"Lille","played":12,"points":21,"gd":5,"exp":57.0,"title":0.0041,"ucl":0.3431,"down":0.0,"playoff":0.0,"pos":[41,1768,1622,1388,1248,1052,851,699,474,395,224,145,75,14,4,0,0,0]},{"name":"AS Monaco FC","short":"Monaco","played":12,"points":20,"gd":4,"exp":56.5,"title":0.0041,"ucl":0.3098,"down":0.0,"playoff":0.0,"pos":[41,1553,1504,1301,1270,1067,953,746,602,403,275,176,85,21,3,0,0,0]},{"name":"Olympique Lyonnais","short":"Lyon","played":12,"points":20,"gd":5,"exp":55.0,"title":0.0029,"ucl":0.2251,"down":0.0,"playoff":0.0001,"pos":[29,1109,1113,1272,1170,1167,1042,950,737,547,371,265,150,65,12,1,0,0]},{"name":"Racing Club de Lens","short":"Lens","played":12,"points":17,"gd":5,"exp":53.7,"title":0.0021,"ucl":0.1783,"down":0.0,"playoff":0.0,"pos":[21,782,980,1165,1190,1140,1058,946,859,667,545,360,203,73,11,0,0,0]},{"name":"Stade Brestois 29","short":"Brest","played":12,"points":21,"gd":8,"exp":50.6,"title":0.0003,"ucl":0.0748,"down":0.0001,"playoff":0.001,"pos":[3,285,460,611,699,901,1041,1088,1190,1140,1008,820,473,211,59,10,1,0]},{"name":"Stade Rennais FC 1901","short":"Rennes","played":12,"points":17,"gd":-1,"exp":49.9,"title":0.0003,"ucl":0.0584,"down":0.0003,"playoff":0.0013,"pos":[3,210,371,482,660,807,982,1096,1222,1100,1086,945,645,279,96,13,3,0]},{"name":"Toulouse FC","short":"Toulouse","played":12,"points":17,"gd":2,"exp":48.4,"title":0.0,"ucl":0.0343,"down":0.0002,"playoff":0.0026,"pos":[0,107,236,310,511,658,847,1050,1180,1282,1229,1067,861,473,161,26,2,0]},{"name":"OGC Nice","short":"Nice","played":12,"points":20,"gd":5,"exp":48.0,"title":0.0002,"ucl":0.0346,"down":0.0002,"playoff":0.003,"pos":[2,131,213,342,448,595,734,919,1073,1271,1313,1261,953,538,175,30,2,0]},{"name":"RC Strasbourg Alsace","short":"Strasbourg","played":12,"points":13,"gd":-3,"exp":45.6,"title":0.0,"ucl":0.015,"down":0.0009,"playoff":0.0092,"pos":[0,40,110,163,248,376,483,725,897,1168,1406,1534,1422,915,412,92,7,2]},{"name":"FC Lorient","short":"Lorient","played":12,"points":16,"gd":-1,"exp":42.6,"title":0.0,"ucl":0.0044,"down":0.003,"playoff":0.0245,"pos":[0,16,28,56,100,120,219,348,548,774,1140,1581,2066,1799,930,245,27,3]},{"name":"Le Mans FC","short":"Le Mans","played":12,"points":14,"gd":-5,"exp":39.5,"title":0.0,"ucl":0.0004,"down":0.0166,"playoff":0.0641,"pos":[0,0,4,7,27,49,95,139,258,439,708,1103,1785,2751,1828,641,141,25]},{"name":"AJ Auxerre","short":"Auxerre","played":12,"points":11,"gd":-13,"exp":34.7,"title":0.0,"ucl":0.0,"down":0.0828,"playoff":0.2122,"pos":[0,0,0,5,4,6,20,24,53,104,199,404,847,1891,3493,2122,680,148]},{"name":"ES Troyes AC","short":"Troyes","played":12,"points":11,"gd":-11,"exp":30.2,"title":0.0,"ucl":0.0,"down":0.2519,"playoff":0.4187,"pos":[0,0,0,0,0,0,2,1,5,18,32,89,277,769,2101,4187,1901,618]},{"name":"Angers SCO","short":"Angers","played":12,"points":8,"gd":-17,"exp":23.9,"title":0.0,"ucl":0.0,"down":0.7989,"playoff":0.1486,"pos":[0,0,0,0,0,0,0,0,0,0,1,4,23,90,407,1486,4126,3863]},{"name":"Le Havre AC","short":"Le Havre","played":12,"points":2,"gd":-17,"exp":22.0,"title":0.0,"ucl":0.0,"down":0.8451,"playoff":0.1145,"pos":[0,0,0,0,0,0,0,0,1,1,1,4,20,76,301,1145,3110,5341]}],"scorers":[{"player":"Amine Gouiri","club":"Marseille","goals":9,"exp":19.6,"win":0.3585},{"player":"Lassine Sinayoko","club":"Paris FC","goals":9,"exp":19.4,"win":0.3413},{"player":"Sepe Elye Wahi","club":"Nice","goals":9,"exp":17.8,"win":0.1674},{"player":"Esteban Lepaul","club":"Rennes","goals":9,"exp":16.9,"win":0.0984},{"player":"Louis Mafouta","club":"Le Mans","goals":6,"exp":13.3,"win":0.0091},{"player":"Ferrán Torres","club":"PSG","goals":5,"exp":13.1,"win":0.0121},{"player":"Casper Tengstedt","club":"Toulouse","goals":6,"exp":12.2,"win":0.0029},{"player":"Boulaye Dia","club":"Rennes","goals":6,"exp":12.2,"win":0.0021},{"player":"Cameron Archer","club":"Auxerre","goals":6,"exp":11.9,"win":0.0016},{"player":"Florian Thauvin","club":"Lens","goals":5,"exp":11.8,"win":0.0019},{"player":"Josh Maja","club":"Le Havre","goals":5,"exp":11.4,"win":0.0017},{"player":"Ludovic Ajorque","club":"Brest","goals":5,"exp":11.1,"win":0.0011}]}],"names":{"en.1":"Premier League","es.1":"La Liga","de.1":"Bundesliga","it.1":"Serie A","fr.1":"Ligue 1"},"fixtures":[{"id":"en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Tottenham Hotspur FC","away":"Fulham FC","model":{"p":[0.4339,0.272,0.294],"xg":[1.5,1.2],"over":0.506,"btts":0.551,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.5461,0.2464,0.2075],"started":false,"home_s":"Tottenham","away_s":"Fulham"},{"id":"en.1|2026-12-02|Liverpool FC|Sunderland AFC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Liverpool FC","away":"Sunderland AFC","model":{"p":[0.6483,0.218,0.1337],"xg":[2.0,0.8],"over":0.532,"btts":0.4838,"score":"2-0","made":"2026-12-01T15:54:45+00:00"},"market":[0.7265,0.1714,0.1021],"started":false,"home_s":"Liverpool","away_s":"Sunderland"},{"id":"en.1|2026-12-02|Hull City AFC|Nottingham Forest FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Hull City AFC","away":"Nottingham Forest FC","model":{"p":[0.3583,0.2844,0.3573],"xg":[1.28,1.28],"over":0.4711,"btts":0.5299,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.2463,0.2689,0.4849],"started":false,"home_s":"Hull City","away_s":"Nottm Forest"},{"id":"en.1|2026-12-02|Chelsea FC|Crystal Palace FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Chelsea FC","away":"Crystal Palace FC","model":{"p":[0.5693,0.2262,0.2045],"xg":[2.03,1.15],"over":0.6169,"btts":0.6017,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.6011,0.2152,0.1838],"started":false,"home_s":"Chelsea","away_s":"Crystal Palace"},{"id":"en.1|2026-12-02|Aston Villa FC|Everton FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Aston Villa FC","away":"Everton FC","model":{"p":[0.468,0.2653,0.2667],"xg":[1.59,1.15],"over":0.5176,"btts":0.5534,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.481,0.2577,0.2613],"started":false,"home_s":"Aston Villa","away_s":"Everton"},{"id":"en.1|2026-12-02|Brentford FC|Arsenal FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Brentford FC","away":"Arsenal FC","model":{"p":[0.2217,0.2598,0.5185],"xg":[1.01,1.67],"over":0.5019,"btts":0.5252,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.249,0.2608,0.4902],"started":false,"home_s":"Brentford","away_s":"Arsenal"},{"id":"en.1|2026-12-02|Coventry City FC|Ipswich Town FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Coventry City FC","away":"Ipswich Town FC","model":{"p":[0.4688,0.2496,0.2815],"xg":[1.75,1.31],"over":0.5902,"btts":0.6114,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.3943,0.2716,0.3342],"started":false,"home_s":"Coventry City","away_s":"Ipswich Town"},{"id":"en.1|2026-12-02|Manchester City FC|Leeds United FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Manchester City FC","away":"Leeds United FC","model":{"p":[0.6021,0.2297,0.1681],"xg":[1.94,0.94],"over":0.5495,"btts":0.528,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.5757,0.2267,0.1976],"started":false,"home_s":"Man City","away_s":"Leeds"},{"id":"en.1|2026-12-02|Newcastle United FC|Manchester United FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"Newcastle United FC","away":"Manchester United FC","model":{"p":[0.4299,0.2473,0.3227],"xg":[1.72,1.47],"over":0.6192,"btts":0.6405,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.4148,0.2467,0.3385],"started":false,"home_s":"Newcastle","away_s":"Man United"},{"id":"en.1|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC","league":"en.1","ko":"2026-12-02T20:00:00Z","home":"AFC Bournemouth","away":"Brighton & Hove Albion FC","model":{"p":[0.4006,0.2634,0.336],"xg":[1.52,1.38],"over":0.5542,"btts":0.593,"score":"1-1","made":"2026-12-01T15:54:45+00:00"},"market":[0.4383,0.2644,0.2973],"started":false,"home_s":"Bournemouth","away_s":"Brighton"},{"id":"de.1|2026-12-05|1. FC Union Berlin|Hamburger SV","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"1. FC Union Berlin","away":"Hamburger SV","model":null,"market":null,"started":false,"home_s":"Union Berlin","away_s":"Hamburg"},{"id":"de.1|2026-12-05|FC Schalke 04|Borussia Dortmund","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"FC Schalke 04","away":"Borussia Dortmund","model":null,"market":null,"started":false,"home_s":"Schalke","away_s":"Dortmund"},{"id":"de.1|2026-12-05|Bayer 04 Leverkusen|Borussia Mönchengladbach","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"Bayer 04 Leverkusen","away":"Borussia Mönchengladbach","model":null,"market":null,"started":false,"home_s":"Leverkusen","away_s":"Gladbach"},{"id":"de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"Eintracht Frankfurt","away":"SV Werder Bremen","model":null,"market":null,"started":false,"home_s":"Eintracht Frankfurt","away_s":"Werder Bremen"},{"id":"de.1|2026-12-05|RB Leipzig|1. FSV Mainz 05","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"RB Leipzig","away":"1. FSV Mainz 05","model":null,"market":null,"started":false,"home_s":"RB Leipzig","away_s":"Mainz"},{"id":"de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"SV 07 Elversberg","away":"VfB Stuttgart","model":null,"market":null,"started":false,"home_s":"Elversberg","away_s":"Stuttgart"},{"id":"de.1|2026-12-05|SC Freiburg|TSG 1899 Hoffenheim","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"SC Freiburg","away":"TSG 1899 Hoffenheim","model":null,"market":null,"started":false,"home_s":"Freiburg","away_s":"Hoffenheim"},{"id":"de.1|2026-12-05|FC Bayern München|SC Paderborn 07","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"FC Bayern München","away":"SC Paderborn 07","model":null,"market":null,"started":false,"home_s":"Bayern","away_s":"Paderborn"},{"id":"de.1|2026-12-05|FC Augsburg|1. FC Köln","league":"de.1","ko":"2026-12-05T11:00:00Z","home":"FC Augsburg","away":"1. FC Köln","model":null,"market":null,"started":false,"home_s":"Augsburg","away_s":"Köln"},{"id":"fr.1|2026-12-05|ES Troyes AC|Olympique Lyonnais","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"ES Troyes AC","away":"Olympique Lyonnais","model":null,"market":null,"started":false,"home_s":"Troyes","away_s":"Lyon"},{"id":"fr.1|2026-12-05|AS Monaco FC|Angers SCO","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"AS Monaco FC","away":"Angers SCO","model":null,"market":null,"started":false,"home_s":"Monaco","away_s":"Angers"},{"id":"fr.1|2026-12-05|Racing Club de Lens|Le Havre AC","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"Racing Club de Lens","away":"Le Havre AC","model":null,"market":null,"started":false,"home_s":"Lens","away_s":"Le Havre"},{"id":"fr.1|2026-12-05|Lille OSC|AJ Auxerre","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"Lille OSC","away":"AJ Auxerre","model":null,"market":null,"started":false,"home_s":"Lille","away_s":"Auxerre"},{"id":"fr.1|2026-12-05|Olympique de Marseille|OGC Nice","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"Olympique de Marseille","away":"OGC Nice","model":null,"market":null,"started":false,"home_s":"Marseille","away_s":"Nice"},{"id":"fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"Stade Rennais FC 1901","away":"Stade Brestois 29","model":null,"market":null,"started":false,"home_s":"Rennes","away_s":"Brest"},{"id":"fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"Toulouse FC","away":"Paris Saint-Germain FC","model":null,"market":null,"started":false,"home_s":"Toulouse","away_s":"PSG"},{"id":"fr.1|2026-12-05|RC Strasbourg Alsace|FC Lorient","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"RC Strasbourg Alsace","away":"FC Lorient","model":null,"market":null,"started":false,"home_s":"Strasbourg","away_s":"Lorient"},{"id":"fr.1|2026-12-05|Paris FC|Le Mans FC","league":"fr.1","ko":"2026-12-05T11:00:00Z","home":"Paris FC","away":"Le Mans FC","model":null,"market":null,"started":false,"home_s":"Paris FC","away_s":"Le Mans"},{"id":"en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Tottenham Hotspur FC","away":"Arsenal FC","model":null,"market":null,"started":false,"home_s":"Tottenham","away_s":"Arsenal"},{"id":"en.1|2026-12-05|Manchester United FC|Coventry City FC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Manchester United FC","away":"Coventry City FC","model":null,"market":null,"started":false,"home_s":"Man United","away_s":"Coventry City"},{"id":"en.1|2026-12-05|Leeds United FC|Ipswich Town FC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Leeds United FC","away":"Ipswich Town FC","model":null,"market":null,"started":false,"home_s":"Leeds","away_s":"Ipswich Town"},{"id":"en.1|2026-12-05|Newcastle United FC|Sunderland AFC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Newcastle United FC","away":"Sunderland AFC","model":null,"market":null,"started":false,"home_s":"Newcastle","away_s":"Sunderland"},{"id":"en.1|2026-12-05|Chelsea FC|Liverpool FC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Chelsea FC","away":"Liverpool FC","model":null,"market":null,"started":false,"home_s":"Chelsea","away_s":"Liverpool"},{"id":"en.1|2026-12-05|Brentford FC|Manchester City FC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Brentford FC","away":"Manchester City FC","model":null,"market":null,"started":false,"home_s":"Brentford","away_s":"Man City"},{"id":"en.1|2026-12-05|AFC Bournemouth|Hull City AFC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"AFC Bournemouth","away":"Hull City AFC","model":null,"market":null,"started":false,"home_s":"Bournemouth","away_s":"Hull City"},{"id":"en.1|2026-12-05|Aston Villa FC|Crystal Palace FC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Aston Villa FC","away":"Crystal Palace FC","model":null,"market":null,"started":false,"home_s":"Aston Villa","away_s":"Crystal Palace"},{"id":"en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Nottingham Forest FC","away":"Brighton & Hove Albion FC","model":null,"market":null,"started":false,"home_s":"Nottm Forest","away_s":"Brighton"},{"id":"en.1|2026-12-05|Everton FC|Fulham FC","league":"en.1","ko":"2026-12-05T15:00:00Z","home":"Everton FC","away":"Fulham FC","model":null,"market":null,"started":false,"home_s":"Everton","away_s":"Fulham"},{"id":"es.1|2026-12-06|CA Osasuna|Elche CF","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"CA Osasuna","away":"Elche CF","model":null,"market":null,"started":false,"home_s":"Osasuna","away_s":"Elche"},{"id":"es.1|2026-12-06|Sevilla FC|Málaga CF","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"Sevilla FC","away":"Málaga CF","model":null,"market":null,"started":false,"home_s":"Sevilla","away_s":"Málaga"},{"id":"es.1|2026-12-06|Deportivo Alavés|RCD Espanyol de Barcelona","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"Deportivo Alavés","away":"RCD Espanyol de Barcelona","model":null,"market":null,"started":false,"home_s":"Alavés","away_s":"Espanyol"},{"id":"es.1|2026-12-06|Club Atlético de Madrid|Real Betis Balompié","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"Club Atlético de Madrid","away":"Real Betis Balompié","model":null,"market":null,"started":false,"home_s":"Atlético Madrid","away_s":"Real Betis"},{"id":"es.1|2026-12-06|Real Racing Club de Santander|RC Deportivo La Coruña","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"Real Racing Club de Santander","away":"RC Deportivo La Coruña","model":null,"market":null,"started":false,"home_s":"Racing Santander","away_s":"Deportivo La Coruña"},{"id":"es.1|2026-12-06|FC Barcelona|RC Celta de Vigo","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"FC Barcelona","away":"RC Celta de Vigo","model":null,"market":null,"started":false,"home_s":"Barcelona","away_s":"Celta de Vigo"},{"id":"es.1|2026-12-06|Getafe CF|Valencia CF","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"Getafe CF","away":"Valencia CF","model":null,"market":null,"started":false,"home_s":"Getafe","away_s":"Valencia"},{"id":"es.1|2026-12-06|Athletic Club|Real Madrid CF","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"Athletic Club","away":"Real Madrid CF","model":null,"market":null,"started":false,"home_s":"Athletic Club","away_s":"Real Madrid"},{"id":"es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"Villarreal CF","away":"Real Sociedad de Fútbol","model":null,"market":null,"started":false,"home_s":"Villarreal","away_s":"Real Sociedad"},{"id":"es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD","league":"es.1","ko":"2026-12-06T11:00:00Z","home":"Rayo Vallecano de Madrid","away":"Levante UD","model":null,"market":null,"started":false,"home_s":"Rayo Vallecano","away_s":"Levante"},{"id":"it.1|2026-12-06|Genoa CFC|Torino FC","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"Genoa CFC","away":"Torino FC","model":null,"market":null,"started":false,"home_s":"Genoa","away_s":"Torino"},{"id":"it.1|2026-12-06|Juventus FC|Udinese Calcio","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"Juventus FC","away":"Udinese Calcio","model":null,"market":null,"started":false,"home_s":"Juventus","away_s":"Udinese"},{"id":"it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"Frosinone Calcio","away":"FC Internazionale Milano","model":null,"market":null,"started":false,"home_s":"Frosinone","away_s":"Inter"},{"id":"it.1|2026-12-06|Bologna FC 1909|AS Roma","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"Bologna FC 1909","away":"AS Roma","model":null,"market":null,"started":false,"home_s":"Bologna","away_s":"Roma"},{"id":"it.1|2026-12-06|ACF Fiorentina|Cagliari Calcio","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"ACF Fiorentina","away":"Cagliari Calcio","model":null,"market":null,"started":false,"home_s":"Fiorentina","away_s":"Cagliari"},{"id":"it.1|2026-12-06|SS Lazio|Atalanta BC","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"SS Lazio","away":"Atalanta BC","model":null,"market":null,"started":false,"home_s":"Lazio","away_s":"Atalanta"},{"id":"it.1|2026-12-06|AC Milan|Parma Calcio 1913","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"AC Milan","away":"Parma Calcio 1913","model":null,"market":null,"started":false,"home_s":"Milan","away_s":"Parma"},{"id":"it.1|2026-12-06|Venezia FC|US Sassuolo Calcio","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"Venezia FC","away":"US Sassuolo Calcio","model":null,"market":null,"started":false,"home_s":"Venezia","away_s":"Sassuolo"},{"id":"it.1|2026-12-06|AC Monza|Como 1907","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"AC Monza","away":"Como 1907","model":null,"market":null,"started":false,"home_s":"Monza","away_s":"Como"},{"id":"it.1|2026-12-06|SSC Napoli|US Lecce","league":"it.1","ko":"2026-12-06T11:00:00Z","home":"SSC Napoli","away":"US Lecce","model":null,"market":null,"started":false,"home_s":"Napoli","away_s":"Lecce"}],"results":[],"record":[],"backtest":{"n":2314,"rps":0.2017,"rps_market":0.1974,"seasons":["2025-26","2026-27"],"over":0.2424,"over_market":0.2375,"over_base":0.247,"btts":0.2453,"btts_base":0.2478,"score":2.9307,"score_base":3.1052,"score_hit":0.1248,"tables":{"model":{"variant":"model sigma 0.0","title":0.3113,"ucl":0.9773,"down":0.8246,"points_mae":4.8593},"base":{"variant":"no-skill","title":0.3868,"ucl":1.1559,"down":1.1581,"points_mae":7.449},"seasons":["2024-25","2025-26"]}},"golden_shoe":[{"player":"Raphinha","club":"Barcelona","league":"La Liga","exp":34.2,"win":0.6455},{"player":"Kylian Mbappé","club":"Real Madrid","league":"La Liga","exp":31.3,"win":0.2745},{"player":"Erling Haaland","club":"Man City","league":"Premier League","exp":25.7,"win":0.0304},{"player":"Patrik Schick","club":"Leverkusen","league":"Bundesliga","exp":24.6,"win":0.0184},{"player":"Donyell Malen","club":"Roma","league":"Serie A","exp":24.4,"win":0.0105},{"player":"Yassir Zabiri","club":"Racing Santander","league":"La Liga","exp":24.4,"win":0.0108},{"player":"Niclas Füllkrug","club":"Werder Bremen","league":"Bundesliga","exp":23.1,"win":0.0046},{"player":"Lamine Yamal","club":"Barcelona","league":"La Liga","exp":22.1,"win":0.0026},{"player":"Gustavo Varela","club":"Monza","league":"Serie A","exp":20.4,"win":0.0005},{"player":"Ante Budimir","club":"Osasuna","league":"La Liga","exp":20.1,"win":0.0004},{"player":"Amine Gouiri","club":"Marseille","league":"Ligue 1","exp":19.6,"win":0.0004},{"player":"Lassine Sinayoko","club":"Paris FC","league":"Ligue 1","exp":19.4,"win":0.0006}]}</script>
 <script>
-(function () {
-  const D = JSON.parse(document.getElementById("data").textContent);
-  const $ = (s) => document.querySelector(s);
-  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const pct = (p) => p == null ? "" : (p >= 0.995 ? ">99%" : p > 0 && p < 0.005 ? "<1%" : Math.round(p * 100) + "%");
-  const cls = (p, c) => (p == null || p < 0.005) ? "zero" : c;
-  const day = new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric", month: "short" });
-  const hm = new Intl.DateTimeFormat(undefined, { hour: "2-digit", minute: "2-digit" });
-  const store = {
-    get(k) { try { return localStorage.getItem("elp:" + k); } catch (e) { return null; } },
-    set(k, v) { try { localStorage.setItem("elp:" + k, v); } catch (e) { /* storage unavailable */ } }
+/* Shared helpers for the Zero xG pages. */
+const $ = (s, el) => (el || document).querySelector(s);
+const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pct = (p) => p == null ? "" : (p >= 0.995 ? ">99%" : p > 0 && p < 0.005 ? "<1%" : Math.round(p * 100) + "%");
+const fmtDay = new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric", month: "short" });
+const fmtTime = new Intl.DateTimeFormat(undefined, { hour: "2-digit", minute: "2-digit" });
+const fmtDate = new Intl.DateTimeFormat(undefined, { day: "numeric", month: "short" });
+const store = {
+  get(k) { try { return localStorage.getItem("zxg:" + k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem("zxg:" + k, v); } catch (e) { /* storage unavailable */ } }
+};
+
+async function loadData(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error("data " + r.status);
+  return r.json();
+}
+
+/* A plain shield in the club's colours with its three-letter code (not the club's crest). */
+function shield(club, size) {
+  size = size || 20;
+  const c = (club && club.c) || ["#8b97a8", "#ffffff"];
+  const light = (hex) => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) > 186; };
+  const txt = light(c[0]) ? (light(c[1]) ? "#142033" : c[1]) : (c[1] === c[0] ? "#ffffff" : (light(c[1]) ? c[1] : "#ffffff"));
+  const stroke = light(c[0]) ? "#8f9bb0" : "none";
+  const code = size >= 30 && club && club.tla ? `<text x="12" y="16.2" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="7.2" fill="${txt}">${esc(club.tla)}</text>` : "";
+  return `<svg class="shield" width="${size}" height="${Math.round(size * 1.15)}" viewBox="0 0 24 27.6" aria-hidden="true">
+    <path d="M12 1.2 22.4 4.6v8.3c0 6.6-4.5 11.1-10.4 13.5C6.1 24 1.6 19.5 1.6 12.9V4.6Z" fill="${c[0]}" stroke="${stroke}" stroke-width="1.4"/>
+    <path d="M1.6 9.4h20.8v3.6H1.6Z" fill="${c[1]}" opacity="${code ? 0 : 1}"/>${code}</svg>`;
+}
+
+/* Line chart with a crosshair tooltip. series: [{name, color, values (null = gap), dashedUntil}] */
+function lineChart(el, opt) {
+  const W = Math.max(300, Math.round(el.getBoundingClientRect().width) || 640), H = opt.height || (W < 500 ? 210 : 240), P = { l: 38, r: opt.labels ? 110 : 14, t: 12, b: 26 };
+  const xs = opt.xs, n = xs.length;
+  if (n < 2) { el.innerHTML = `<div class="empty">${esc(opt.empty || "Not enough data yet.")}</div>`; return; }
+  const all = opt.series.flatMap((s) => s.values.filter((v) => v != null));
+  let lo = opt.min != null ? opt.min : Math.min(...all), hi = opt.max != null ? opt.max : Math.max(...all);
+  if (hi - lo < 1e-9) { hi = lo + 1; }
+  const x = (i) => P.l + (W - P.l - P.r) * i / (n - 1);
+  const y = (v) => P.t + (H - P.t - P.b) * (1 - (v - lo) / (hi - lo));
+  const ticks = opt.ticks || [lo, (lo + hi) / 2, hi];
+  let g = ticks.map((t) => `<line x1="${P.l}" x2="${W - P.r}" y1="${y(t)}" y2="${y(t)}" stroke="var(--soft)"/><text x="${P.l - 6}" y="${y(t) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${esc((opt.tfmt || opt.yfmt) ? (opt.tfmt || opt.yfmt)(t) : t)}</text>`).join("");
+  const step = Math.max(1, Math.ceil(n / (W < 500 ? 4 : 6)));
+  for (let i = 0; i < n; i += step) g += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle" font-size="11" fill="var(--muted)">${esc(opt.xfmt ? opt.xfmt(xs[i]) : xs[i])}</text>`;
+  const lines = opt.series.map((s) => {
+    const pts = s.values.map((v, i) => v == null ? null : [x(i), y(v)]);
+    const path = (from, to) => {
+      let d = "", pen = false;
+      for (let i = from; i <= to; i++) {
+        const q = pts[i];
+        if (!q) { pen = false; continue; }
+        d += (pen ? " L" : " M") + q[0].toFixed(1) + "," + q[1].toFixed(1); pen = true;
+      }
+      return d;
+    };
+    const du = s.dashedUntil == null ? -1 : s.dashedUntil;
+    const dash = du > 0 ? path(0, du) : "";
+    const solid = path(Math.max(0, du), n - 1);
+    let lab = "";
+    if (opt.labels) {
+      const i = s.values.map((v, k) => v == null ? -1 : k).filter((k) => k >= 0).pop();
+      if (i != null) lab = `<text x="${x(i) + 6}" y="${y(s.values[i]) + 4 + (s.dy || 0)}" font-size="12" font-weight="600" fill="${s.color}">${esc(s.name)} ${esc(opt.yfmt ? opt.yfmt(s.values[i]) : s.values[i])}</text>`;
+    }
+    return `<path d="${dash}" fill="none" stroke="${s.color}" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round" opacity=".9"/>
+      <path d="${solid}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>${lab}`;
+  }).join("");
+  el.innerHTML = `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opt.aria || "chart")}">${g}${lines}
+    <line class="xh" x1="0" x2="0" y1="${P.t}" y2="${H - P.b}" stroke="var(--muted)" stroke-width="1" opacity="0"/>
+    <rect x="${P.l}" y="${P.t}" width="${W - P.l - P.r}" height="${H - P.t - P.b}" fill="transparent"/></svg><div class="tip" hidden></div></div>`;
+  const svg = $("svg", el), tip = $(".tip", el), xh = $(".xh", el);
+  const move = (ev) => {
+    const r = svg.getBoundingClientRect();
+    const px = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+    const sx = px * W / r.width;
+    const i = Math.max(0, Math.min(n - 1, Math.round((sx - P.l) / (W - P.l - P.r) * (n - 1))));
+    xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("opacity", ".4");
+    tip.hidden = false;
+    tip.innerHTML = `<b>${esc(opt.xfmt ? opt.xfmt(xs[i], true) : xs[i])}</b><br>` + opt.series.filter((s) => s.values[i] != null)
+      .map((s) => `<span style="color:${s.color}">&#9632;</span> ${esc(s.name)}: ${esc(opt.yfmt ? opt.yfmt(s.values[i]) : s.values[i])}`).join("<br>");
+    const left = x(i) * r.width / W;
+    tip.style.left = Math.min(r.width - tip.offsetWidth - 4, Math.max(0, left + 10)) + "px";
+    tip.style.top = "4px";
   };
-  const codes = D.leagues.map((l) => l.code);
-  const short = { "en.1": "en", "es.1": "es", "de.1": "de", "it.1": "it", "fr.1": "fr" };
-  const fromHash = () => codes.find((c) => short[c] === location.hash.slice(1));
-  let cur = fromHash() || (codes.includes(store.get("league")) ? store.get("league") : codes[0]);
+  svg.addEventListener("mousemove", move);
+  svg.addEventListener("touchstart", move, { passive: true });
+  svg.addEventListener("touchmove", move, { passive: true });
+  svg.addEventListener("mouseleave", () => { tip.hidden = true; xh.setAttribute("opacity", "0"); });
+}
 
-  if (D.made_at) {
-    const t = new Date(D.made_at);
-    $("#stamp").textContent = "Updated " + day.format(t) + ", " + hm.format(t) + " (your time). Model v" + D.version + ".";
+/* A shareable image of a match forecast (1080 x 1080). */
+async function shareCard(f, clubs, leagueName, url) {
+  try { await document.fonts.ready; } catch (e) { /* fonts optional */ }
+  const cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1080;
+  const g = cv.getContext("2d");
+  const C = { bg: "#142033", ink: "#ffffff", muted: "#9fb0c8", h: "#7c9cff", d: "#6b7a90", a: "#b391f0" };
+  g.fillStyle = C.bg; g.fillRect(0, 0, 1080, 1080);
+  const cond = (w, s) => `${w} ${s}px "Barlow Condensed", "Arial Narrow", sans-serif`;
+  const sans = (w, s) => `${w} ${s}px Inter, "Segoe UI", sans-serif`;
+  g.fillStyle = C.ink; g.font = cond(700, 64); g.fillText("Zero xG", 72, 120);
+  g.fillStyle = C.h; g.beginPath(); g.arc(72 + g.measureText("Zero xG").width + 18, 108, 9, 0, 7); g.fill();
+  const ko = new Date(f.ko);
+  g.fillStyle = C.muted; g.font = sans(500, 30); g.fillText(`${leagueName}, ${fmtDay.format(ko)} ${fmtTime.format(ko)}`, 72, 178);
+  const hc = clubs[f.home] || {}, ac = clubs[f.away] || {};
+  const drawShield = (club, cx, cy, s) => {
+    const c = club.c || ["#8b97a8", "#ffffff"];
+    g.save(); g.translate(cx - 12 * s, cy - 14 * s); g.scale(s, s);
+    const p = new Path2D("M12 1.2 22.4 4.6v8.3c0 6.6-4.5 11.1-10.4 13.5C6.1 24 1.6 19.5 1.6 12.9V4.6Z");
+    g.fillStyle = c[0]; g.fill(p); g.strokeStyle = "rgba(255,255,255,.35)"; g.lineWidth = 0.6; g.stroke(p);
+    g.fillStyle = c[1] === c[0] ? "#ffffff" : c[1]; g.font = cond(700, 7); g.textAlign = "center"; g.fillText(club.tla || "", 12, 16.5);
+    g.restore(); g.textAlign = "left";
+  };
+  drawShield(hc, 200, 330, 7); drawShield(ac, 880, 330, 7);
+  g.textAlign = "center"; g.fillStyle = C.ink; g.font = cond(700, 58);
+  g.fillText(hc.short || f.home, 200, 500); g.fillText(ac.short || f.away, 880, 500);
+  g.fillStyle = C.muted; g.font = cond(600, 44); g.fillText("v", 540, 340);
+  const p = f.p, labels = [hc.short || "Home", "Draw", ac.short || "Away"], cols = [C.h, C.d, C.a], xs = [200, 540, 880];
+  for (let i = 0; i < 3; i++) {
+    g.fillStyle = cols[i] === C.d ? C.ink : cols[i]; g.font = cond(700, 120); g.fillText(pct(p[i]), xs[i], 660);
+    g.fillStyle = C.muted; g.font = sans(500, 28); g.fillText(labels[i], xs[i], 705);
   }
-  $("#sims").textContent = (D.sims || 10000).toLocaleString();
+  g.textAlign = "left";
+  let bx = 72; const bw = 936;
+  for (let i = 0; i < 3; i++) { g.fillStyle = cols[i]; const w = bw * p[i]; g.fillRect(bx, 750, w, 22); bx += w; }
+  g.fillStyle = C.ink; g.font = sans(500, 32);
+  g.fillText(`Expected goals ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}   Likeliest score ${f.score}`, 72, 838);
+  const top = (f.scorers || [])[0];
+  if (top) { g.fillStyle = C.muted; g.fillText(`Likeliest scorer: ${top.player} ${pct(top.p)}`, 72, 888); }
+  g.fillStyle = C.muted; g.font = sans(500, 26);
+  g.fillText(f.status === "provisional" ? "Provisional forecast" : "Forecast saved before kick-off", 72, 990);
+  g.textAlign = "right"; g.fillText("justasudonoob.github.io/ucl_fantasy_model", 1008, 990); g.textAlign = "left";
+  const blob = await new Promise((res) => cv.toBlob(res, "image/png"));
+  const name = `zero-xg-${(hc.slug || "home")}-${(ac.slug || "away")}.png`;
+  const file = new File([blob], name, { type: "image/png" });
+  const text = `${hc.short || f.home} ${pct(p[0])}, draw ${pct(p[1])}, ${ac.short || f.away} ${pct(p[2])} (Zero xG)`;
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file], title: "Zero xG", text, url }); return "shared"; } catch (e) { if (e.name === "AbortError") return "cancelled"; }
+  }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  return "downloaded";
+}
 
-  function tabs() {
-    $("#tabs").innerHTML = D.leagues.map((l) =>
-      `<button class="tab" type="button" data-c="${l.code}" aria-pressed="${l.code === cur}">${esc(l.name)}</button>`).join("");
-    document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => {
-      cur = b.dataset.c; store.set("league", cur);
-      history.replaceState(null, "", "#" + short[cur]);
-      render();
-    }));
+/* Install as an app, and keep a copy for offline use. */
+let installEvent = null;
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvent = e; document.dispatchEvent(new Event("zxg-installable")); });
+function registerSW(path, scope) {
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(path, { scope }).catch(() => {});
+}
+
+(function () {
+  let D = null;
+  const CODES = { en: "en.1", es: "es.1", de: "de.1", it: "it.1", fr: "fr.1" };
+  const KEY = Object.fromEntries(Object.entries(CODES).map(([k, v]) => [v, k]));
+  const SER = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s4)", "var(--s5)"];
+  const THE = { "en.1": "the Premier League", "es.1": "La Liga", "de.1": "the Bundesliga", "it.1": "Serie A", "fr.1": "Ligue 1" };
+  const view = $("#view");
+  const club = (name) => (D.clubs[name] || { name, short: name, c: ["#8b97a8", "#ffffff"], tla: "" });
+  const cname = (name, size, link) => {
+    const c = club(name);
+    const inner = `${shield(c, size || 18)}<span class="nm">${esc(c.short)}</span>`;
+    return link === false ? `<span class="club">${inner}</span>` : `<a class="club" href="#/c/${c.slug}">${inner}</a>`;
+  };
+  const when = (iso) => { const t = new Date(iso); return `<div class="when"><b>${fmtDay.format(t)}</b>${fmtTime.format(t)}</div>`; };
+  const statusChip = (f) => f.status === "saved" ? `<span class="chip c-saved">Saved</span>` : f.status === "started" ? `<span class="chip c-live">Kicked off</span>` : `<span class="chip c-prov">Provisional</span>`;
+  const cls = (p, c) => (p == null || p < 0.005) ? "zero" : c;
+  const league = (code) => D.leagues.find((l) => l.code === code);
+  const enc = (id) => encodeURIComponent(id);
+
+  function setNav(n) { $$(".nav a").forEach((a) => a.dataset.n === n ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")); }
+
+  function bar(p) {
+    return `<div class="bar" role="img" aria-label="Home ${pct(p[0])}, draw ${pct(p[1])}, away ${pct(p[2])}"><span class="h" style="width:${p[0] * 100}%"></span><span class="d" style="width:${p[1] * 100}%"></span><span class="a" style="width:${p[2] * 100}%"></span></div>`;
+  }
+
+  function matchCard(f) {
+    const hc = club(f.home), ac = club(f.away);
+    return `<a class="match" href="#/m/${enc(f.id)}">${when(f.ko)}
+      <div class="teams">${cname(f.home, 18, false)}${cname(f.away, 18, false)}</div>
+      <div class="pick">${bar(f.p)}
+        <div class="probs"><span><strong>${pct(f.p[0])}</strong> ${esc(hc.short)}</span><span><strong>${pct(f.p[1])}</strong> draw</span><span class="pa"><strong>${pct(f.p[2])}</strong> ${esc(ac.short)}</span></div>
+        <div class="meta">xG ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}, likeliest ${esc(f.score)}${f.scorers && f.scorers[0] ? `, scorer pick ${esc(f.scorers[0].player)} ${pct(f.scorers[0].p)}` : ""}</div></div>
+      <div class="st">${statusChip(f)}</div></a>`;
+  }
+
+  function resultRow(r) {
+    const [hg, ag] = r.result.split("-");
+    const mk = r.market != null ? ` Bookmakers ${pct(r.market)}.` : "";
+    const sc = r.scorers && r.scorers.length ? ` Scored: ${r.scorers.map((s) => `${esc(s.player)} (${pct(s.p)})`).join(", ")}.` : "";
+    return `<a class="res" href="#/m/${enc(r.id)}">${when(r.ko)}<div><div class="score">${cname(r.home, 18, false)}<span>${hg}-${ag}</span>${cname(r.away, 18, false)}</div>
+      <div class="meta">Model gave this result ${pct(r.p_result)}.${mk}${sc}</div></div><span class="chip v-${esc(r.verdict || "hit")}">${esc(r.verdict || "hit")}</span></a>`;
+  }
+
+  /* ---------------------------------------------------------------- league view */
+  function leagueView(key) {
+    const code = CODES[key] || "en.1";
+    const L = league(code);
+    store.set("league", key);
+    setNav("l");
+    if (!L) { view.innerHTML = `<div class="empty">No data for this league yet.</div>`; return; }
+    const tabs = D.leagues.map((l) => `<a class="tab" href="#/l/${KEY[l.code]}" aria-current="${l.code === code}">${esc(l.name)}</a>`).join("");
+    const fav = L.teams.slice().sort((a, b) => b.title - a.title)[0];
+    const fx = D.fixtures.filter((f) => f.league === code).slice(0, 12);
+    const res = D.results.filter((r) => r.league === code).slice(0, 10);
+    view.innerHTML = `<nav class="tabs" aria-label="League">${tabs}</nav>
+      <p class="lead">${fav ? `${esc(club(fav.name).short)} are ${pct(fav.title)} to win ${esc(THE[code] || L.name)}. ` : ""}${L.left} of ${L.played + L.left} matches left.</p>
+      <section><h2>Next matches</h2><p class="sub">Saved: the forecast was frozen about a day before kick-off and is graded after. Provisional: today's numbers, frozen the day before. Times in your time zone; tap a match for the score grid, scorers and reasons.</p>
+        <div class="matches">${fx.length ? fx.map(matchCard).join("") : `<div class="empty">No ${esc(L.name)} fixtures in the next eight days.</div>`}</div></section>
+      <section><h2>Title race</h2><p class="sub" id="tr-sub"></p><div id="tr"></div></section>
+      <section><h2>Who finishes where</h2><p class="sub">Each club's chances from ${(D.sims || 10000).toLocaleString()} simulated seasons, sorted by expected final points.</p>
+        <div class="scroll"><table id="tbl"></table></div><div class="key" id="key"></div></section>
+      <section class="two">
+        <div><h2>Likeliest scorers this week</h2><p class="sub">Chance to score at least once in this week's ${esc(L.name)} matches. <a href="#/scorers">All five leagues</a></p><div class="scroll"><table id="wk"></table></div></div>
+        <div><h2>Season top scorer race</h2><p class="sub">Goals so far, expected by the end of the season, and the chance of finishing top.</p><div class="scroll"><table id="race"></table></div></div>
+      </section>
+      <section><h2>Results against the forecast</h2><p class="sub">The chance the model gave to what happened. Close: the result had 30% or more. Miss: 20-30%. Upset: under 20%.</p>
+        <div class="matches">${res.length ? res.map(resultRow).join("") : `<div class="empty">Nothing graded yet. The record started on 1 December 2026; the first ${esc(L.name)} results appear here after their final whistles.</div>`}</div></section>`;
+    titleRace(L);
+    table(L);
+    weekTable(L);
+    raceTable(L);
+  }
+
+  function titleRace(L) {
+    const h = L.history || {};
+    const dates = (h.dates || []).slice();
+    if (!dates.length) { $("#tr").innerHTML = `<div class="empty">The weekly history starts with the next Monday's forecast.</div>`; return; }
+    const now = new Date(D.made_at || Date.now()).toISOString().slice(0, 10);
+    const xs = dates.concat(now > dates[dates.length - 1] ? [now] : []);
+    const cur = Object.fromEntries(L.teams.map((t) => [t.name, t.title]));
+    const names = Object.keys(h.teams).filter((n) => Math.max(...h.teams[n].title.map((v) => v || 0), cur[n] || 0) >= 0.04)
+      .sort((a, b) => (cur[b] || 0) - (cur[a] || 0)).slice(0, 5);
+    const lastRecon = (h.reconstructed || []).lastIndexOf(true);
+    const series = names.map((n, i) => ({ name: club(n).short, color: SER[i],
+      values: h.teams[n].title.concat(xs.length > dates.length ? [cur[n] ?? null] : []), dashedUntil: lastRecon >= 0 ? lastRecon : null }));
+    // keep end labels apart
+    const ends = series.map((s, i) => ({ i, v: s.values[s.values.length - 1] || 0 })).sort((a, b) => b.v - a.v);
+    let prev = null;
+    ends.forEach((e) => { const yv = e.v; if (prev != null && prev - yv < 0.06) series[e.i].dy = 12; prev = yv; });
+    $("#tr-sub").textContent = `Chance of winning the title, week by week.${lastRecon >= 0 ? " Dashed weeks are reconstructed from the results known on each date; solid weeks were saved at the time." : ""}`;
+    lineChart($("#tr"), { xs, series, min: 0, max: 1, ticks: [0, 0.5, 1], yfmt: (v) => pct(v), tfmt: (v) => Math.round(v * 100) + "%", labels: true, aria: "Title chances by week",
+      xfmt: (d, long) => long ? fmtDay.format(new Date(d)) : fmtDate.format(new Date(d)) });
   }
 
   function table(L) {
     const k = L.teams.length, n = L.teams.reduce((s, t) => s + t.pos.reduce((a, b) => a + b, 0), 0) / k;
-    const fav = L.teams.slice().sort((a, b) => b.title - a.title)[0];
-    $("#table-h").textContent = L.name + ": who finishes where";
-    $("#table-sub").textContent = fav ? `${fav.short} are ${pct(fav.title)} to win the title. ${L.left} of ${L.played + L.left} matches left; clubs sorted by expected final points.` : "";
     const zone = (i) => i < L.ucl_places ? "z-ucl" : i >= k - L.down_places ? "z-down" : (i >= k - L.down_places - L.playoff_places ? "z-po" : "");
     const head = Array.from({ length: k }, (_, i) => `<i class="${zone(i)}">${i + 1}</i>`).join("");
-    let h = `<thead><tr><th></th><th class="l club-h">Club</th><th>Title</th><th>Top ${L.ucl_places}</th><th>Relegated</th><th>Exp. points</th><th>Now</th><th class="l heat" aria-label="Chance of each finishing position"><span class="strip head">${head}</span></th></tr></thead><tbody>`;
+    let h = `<thead><tr><th></th><th class="l club-h">Club</th><th>Title</th><th>Top ${L.ucl_places}</th><th>Relegated</th><th>Exp. pts</th><th>Now</th><th class="l heat" aria-label="Chance of each finishing position"><span class="strip head">${head}</span></th></tr></thead><tbody>`;
     L.teams.forEach((t, r) => {
-      const cells = t.pos.map((c, i) => {
-        const p = c / n;
-        const a = p < 0.005 ? 0 : Math.round(12 + 88 * Math.sqrt(p));
-        return `<i title="${esc(t.short)}, ${i + 1}: ${pct(p)}" style="background:${a ? `color-mix(in oklab, var(--heat) ${a}%, var(--surface))` : "var(--soft)"}"></i>`;
+      const c = club(t.name);
+      const cells = t.pos.map((cnt, i) => {
+        const p = cnt / n, a = p < 0.005 ? 0 : Math.round(12 + 88 * Math.sqrt(p));
+        return `<i title="${esc(c.short)}, ${i + 1}: ${pct(p)}" style="background:${a ? `color-mix(in oklab, var(--heat) ${a}%, var(--surface))` : "var(--soft)"}"></i>`;
       }).join("");
-      h += `<tr><td class="rank">${r + 1}</td><td class="club" title="${esc(t.name)}">${esc(t.short)}</td>
+      h += `<tr><td class="rank">${r + 1}</td><td class="club-c">${cname(t.name, 18)}</td>
         <td class="${cls(t.title, "pct-title")}">${pct(t.title) || "0%"}</td><td class="${cls(t.ucl, "pct-ucl")}">${pct(t.ucl) || "0%"}</td>
-        <td class="${cls(t.down, "pct-down")}">${pct(t.down) || "0%"}</td><td>${t.exp.toFixed(0)}</td>
-        <td class="zero">${t.points} pts in ${t.played}</td><td class="heat"><span class="strip">${cells}</span></td></tr>`;
+        <td class="${cls(t.down, "pct-down")}">${pct(t.down) || "0%"}</td><td>${t.exp.toFixed(0)}</td><td class="zero">${t.points} pts in ${t.played}</td>
+        <td class="heat"><span class="strip">${cells}</span></td></tr>`;
     });
-    $("#table").innerHTML = h + "</tbody>";
+    $("#tbl").innerHTML = h + "</tbody>";
     const po = L.playoff_places ? `<span><b style="background:var(--amber)"></b>Relegation play-off</span>` : "";
-    $("#key").innerHTML = `<span><b style="background:var(--cobalt)"></b>Champions League places</span>${po}<span><b style="background:var(--red)"></b>Relegation</span><span>Numbered squares: the chance of each finishing position; darker is likelier.</span>`;
+    $("#key").innerHTML = `<span><b style="background:var(--cobalt)"></b>Champions League places</span>${po}<span><b style="background:var(--red)"></b>Relegation</span><span>Numbered squares: chance of each finishing position, darker is likelier.</span>`;
   }
 
-  const when = (iso) => { const t = new Date(iso); return `<div class="when"><b>${day.format(t)}</b>${hm.format(t)}</div>`; };
-  const teams = (f, lg) => `<div class="teams">${esc(f.home_s)}<span class="v">v</span>${esc(f.away_s)}${lg ? `<span class="lg">${esc(D.names[f.league])}</span>` : ""}</div>`;
+  function currentWeek() { return (D.weeks || []).find((w) => w.current) || (D.weeks || [])[0]; }
 
-  function nextMatches(L) {
-    const list = D.fixtures.filter((f) => f.league === L.code).slice(0, 14);
-    if (!list.length) { $("#next").innerHTML = `<div class="empty">No ${esc(L.name)} fixtures in the next eight days.</div>`; return; }
-    $("#next").innerHTML = list.map((f) => {
-      if (!f.model) return `<div class="match">${when(f.ko)}${teams(f)}<div class="wait">Forecast saved about a day before kick-off.</div></div>`;
-      const [h, d, a] = f.model.p, m = f.market;
-      const mk = m ? `Bookmakers: ${pct(m[0])}, ${pct(m[1])}, ${pct(m[2])}.` : "";
-      const live = f.started ? " Kicked off; graded once the result is in." : "";
-      return `<div class="match">${when(f.ko)}${teams(f)}<div class="pick">
-        <div class="bar" role="img" aria-label="Home ${pct(h)}, draw ${pct(d)}, away ${pct(a)}"><span class="h" style="width:${h * 100}%"></span><span class="d" style="width:${d * 100}%"></span><span class="a" style="width:${a * 100}%"></span></div>
-        <div class="probs"><span><strong>${pct(h)}</strong> ${esc(f.home_s)}</span><span><strong>${pct(d)}</strong> draw</span><span class="pa"><strong>${pct(a)}</strong> ${esc(f.away_s)}</span></div>
-        <div class="meta">Expected goals ${f.model.xg[0].toFixed(1)}-${f.model.xg[1].toFixed(1)}. Likeliest score ${esc(f.model.score)}. Over 2.5 goals ${pct(f.model.over)}. ${mk}${live}</div>
-      </div></div>`;
-    }).join("");
+  function weekTable(L) {
+    const w = currentWeek();
+    const ps = w ? w.players.filter((p) => p.league === L.code).slice(0, 10) : [];
+    $("#wk").innerHTML = `<thead><tr><th class="l">Player</th><th class="l">Club</th><th>Games</th><th>xG</th><th>To score</th></tr></thead><tbody>` +
+      (ps.length ? ps.map((p) => `<tr><td class="l">${esc(p.player)}</td><td class="l">${cname(p.club, 16)}</td><td>${p.matches}</td><td>${p.xg.toFixed(2)}</td><td class="pct-ucl">${pct(p.p)}</td></tr>`).join("")
+        : `<tr><td class="l zero" colspan="5">No matches this week.</td></tr>`) + "</tbody>";
   }
 
-  function results(L) {
-    const list = D.results.filter((r) => r.league === L.code).slice(0, 12);
-    if (!list.length) { $("#results").innerHTML = `<div class="empty">Nothing graded yet. The record starts with the first ${esc(L.name)} match forecast after 1 December 2026.</div>`; return; }
-    $("#results").innerHTML = list.map((r) => {
-      const [hg, ag] = r.result.split("-");
-      const vd = r.verdict || "hit";
-      const zp = r.zero ? ({ H: r.home_s, D: "a draw", A: r.away_s }[r.zero.pick] || r.zero.pick) : "";
-      const z = r.zero ? ` Zero picked ${esc(zp)}: ${r.zero.hit ? "right" : "wrong"}.` : "";
-      const mk = r.market != null ? ` Bookmakers: ${pct(r.market)}.` : "";
-      return `<div class="res">${when(r.ko)}<div><div class="score">${esc(r.home_s)}<span class="s">${hg}-${ag}</span>${esc(r.away_s)}</div>
-        <div class="meta">Model gave this result ${pct(r.p_result)}.${mk}${z}</div></div><span class="verdict v-${vd}">${vd}</span></div>`;
-    }).join("");
-  }
-
-  function scorers(L) {
-    $("#scorers-h").textContent = L.name + " top scorer race";
-    $("#scorers").innerHTML = `<thead><tr><th class="l">Player</th><th class="l">Club</th><th>Goals</th><th>By May</th><th>Top scorer</th></tr></thead><tbody>` +
-      (L.scorers.length ? L.scorers.map((s) => `<tr><td class="l">${esc(s.player)}</td><td class="l zero">${esc(s.club)}</td><td>${s.goals}</td><td>${s.exp.toFixed(1)}</td><td class="${cls(s.win, "pct-title")}">${pct(s.win) || "0%"}</td></tr>`).join("")
+  function raceTable(L) {
+    $("#race").innerHTML = `<thead><tr><th class="l">Player</th><th class="l">Club</th><th>Goals</th><th>By May</th><th>Top scorer</th></tr></thead><tbody>` +
+      (L.scorers.length ? L.scorers.map((s) => `<tr><td class="l">${esc(s.player)}</td><td class="l">${cname(s.club, 16)}</td><td>${s.goals}</td><td>${s.exp.toFixed(1)}</td><td class="${cls(s.win, "pct-title")}">${pct(s.win) || "0%"}</td></tr>`).join("")
         : `<tr><td class="l zero" colspan="5">No scorer data yet.</td></tr>`) + "</tbody>";
   }
 
-  function shoe() {
-    $("#shoe").innerHTML = `<thead><tr><th class="l">Player</th><th class="l">Club</th><th>By May</th><th>Chance</th></tr></thead><tbody>` +
-      D.golden_shoe.map((s) => `<tr><td class="l">${esc(s.player)}</td><td class="l zero">${esc(s.club)}, ${esc(s.league)}</td><td>${s.exp.toFixed(1)}</td><td class="${cls(s.win, "pct-title")}">${pct(s.win) || "0%"}</td></tr>`).join("") + "</tbody>";
-  }
-
-  function accuracy() {
-    const B = D.backtest || {};
-    const rec = D.record || [];
-    const label = { model: "Model", market: "Bookmakers", zero: "Zero's picks" };
-    if (rec.length) {
-      $("#acc-sub").textContent = "Every graded forecast this season, then the backtest on past seasons. Lower is better for RPS (ranked probability score).";
-      $("#record").innerHTML = `<div class="scroll" style="margin-bottom:14px"><table><thead><tr><th class="l">Forecaster</th><th>Matches</th><th>Favourite or pick right</th><th>RPS</th><th>Exact score right</th></tr></thead><tbody>` +
-        rec.map((r) => `<tr><td class="l">${label[r.source] || esc(r.source)}</td><td>${r.n}</td><td>${pct(r.hit)}</td><td>${r.rps == null ? "" : r.rps.toFixed(4)}</td><td>${r.score_hit == null ? "" : pct(r.score_hit)}</td></tr>`).join("") + "</tbody></table></div>";
-    } else {
-      $("#acc-sub").textContent = "No match graded yet this season, so these are backtest results: past matches forecast with only what was known before each one. Lower is better.";
+  /* ---------------------------------------------------------------- match view */
+  function matchView(id) {
+    setNav("l");
+    const f = D.fixtures.find((x) => x.id === id), r = D.results.find((x) => x.id === id);
+    const m = f || r;
+    if (!m) { view.innerHTML = `<a class="back" href="#/l/${store.get("league") || "en"}">Back</a><div class="empty" style="margin-top:14px">This match is not in the current forecasts.</div>`; return; }
+    const L = league(m.league), hc = club(m.home), ac = club(m.away);
+    const ko = new Date(m.ko);
+    const p = m.p;
+    let html = `<a class="back" href="#/l/${KEY[m.league]}">${esc(L ? L.name : "")}</a>
+      <div class="mhead"><a class="side" href="#/c/${hc.slug}">${shield(hc, 54)}${esc(hc.short)}</a>
+        <div class="mid"><b>${fmtDay.format(ko)}</b>${fmtTime.format(ko)}<br>${r ? `<span class="cond" style="font-size:40px;color:var(--ink)">${esc(r.result)}</span>` : statusChip(f)}</div>
+        <a class="side" href="#/c/${ac.slug}">${shield(ac, 54)}${esc(ac.short)}</a></div>`;
+    if (r) {
+      html += `<div class="card" style="margin-top:16px"><span class="chip v-${esc(r.verdict || "hit")}">${esc(r.verdict || "hit")}</span>
+        <span style="margin-left:8px">The model gave this result ${pct(r.p_result)}${r.market != null ? `; the bookmakers ${pct(r.market)}` : ""}.</span>
+        ${r.scorers && r.scorers.length ? `<p class="meta">Scorers among those forecast: ${r.scorers.map((s) => `${esc(s.player)} ${s.goals > 1 ? `(${s.goals})` : ""} had ${pct(s.p)}`).join(", ")}.</p>` : (r.scorer_graded ? `<p class="meta">None of the forecast scorers scored.</p>` : "")}</div>`;
     }
-    const f = [];
-    if (B.rps != null) f.push(`<div class="fact"><div class="big">${B.rps.toFixed(4)}</div><p>Match result RPS over ${B.n.toLocaleString()} matches (${(B.seasons || []).join(" and ")}). The bookmakers' closing odds scored ${B.rps_market.toFixed(4)}.</p></div>`);
-    if (B.over != null) f.push(`<div class="fact"><div class="big">${B.over.toFixed(4)}</div><p>Over 2.5 goals, Brier score. Closing over/under odds ${B.over_market.toFixed(4)}; league base rate ${B.over_base.toFixed(4)}.</p></div>`);
-    if (B.score != null) f.push(`<div class="fact"><div class="big">${pct(B.score_hit)}</div><p>Likeliest score was the actual score. Exact-score log loss ${B.score.toFixed(3)} against ${B.score_base.toFixed(3)} for base rates.</p></div>`);
-    if (B.tables) f.push(`<div class="fact"><div class="big">${B.tables.model.title.toFixed(3)}</div><p>Title forecasts made on 1 Nov, 1 Jan and 1 Mar of ${(B.tables.seasons || []).join(" and ")}, Brier score. Rating every club the same scored ${B.tables.base.title.toFixed(3)}; final points were off by ${B.tables.model.points_mae.toFixed(1)} per club against ${B.tables.base.points_mae.toFixed(1)}.</p></div>`);
-    $("#facts").innerHTML = f.join("");
+    if (p && p[0] != null) {
+      html += `<div class="card" style="margin-top:16px"><div class="bigp"><div><div class="big" style="color:var(--cobalt)">${pct(p[0])}</div><span>${esc(hc.short)} win</span></div>
+        <div><div class="big">${pct(p[1])}</div><span>Draw</span></div><div><div class="big" style="color:var(--away)">${pct(p[2])}</div><span>${esc(ac.short)} win</span></div></div>${bar(p)}
+        ${f && f.market ? `<p class="meta">Bookmakers: ${pct(f.market[0])}, ${pct(f.market[1])}, ${pct(f.market[2])}.</p>` : ""}
+        ${f ? `<p class="meta">${f.status === "provisional" ? "Provisional: today's model. The forecast that gets graded is saved about a day before kick-off." : `Saved ${fmtDay.format(new Date(f.saved_at))} ${fmtTime.format(new Date(f.saved_at))} and never changed.`}</p>` : ""}</div>`;
+    }
+    if (f) {
+      html += `<div class="kpis"><div class="card kpi"><div class="big cond">${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}</div><p>Expected goals</p></div>
+        <div class="card kpi"><div class="big cond">${esc(f.score)}</div><p>Likeliest score</p></div>
+        <div class="card kpi"><div class="big cond">${pct(f.over)}</div><p>Over 2.5 goals</p></div>
+        <div class="card kpi"><div class="big cond">${pct(f.btts)}</div><p>Both teams score</p></div></div>
+        <section class="two"><div><h3>Score grid</h3><p class="sub">Chance of each final score; ${esc(hc.short)} goals down the side.</p><div class="scroll" style="padding:8px">${grid(f.grid)}</div></div>
+        <div><h3>Why</h3><p class="sub">Ratings are multiples of an average ${esc(L ? L.name : "")} club.</p>${why(hc, ac, f)}</div></section>
+        <section><h3>Likeliest scorers</h3><p class="sub">Chance to score at least once: his share of his club's goals, times his club's expected goals here, times how often he plays. No line-ups on the free data, so a player who is out still shows.</p>
+        <div class="two">${scorerCol(f, "h", hc)}${scorerCol(f, "a", ac)}</div></section>
+        <p><button class="btn" id="share" type="button">Share this forecast</button> <span class="muted small" id="share-msg"></span></p>`;
+    }
+    view.innerHTML = html;
+    window.scrollTo(0, 0);
+    const b = $("#share");
+    if (b) b.addEventListener("click", async () => {
+      b.disabled = true;
+      const out = await shareCard(f, D.clubs, L ? L.name : "", location.href).catch(() => "failed");
+      $("#share-msg").textContent = out === "downloaded" ? "Image saved: send it from your downloads." : out === "failed" ? "Could not make the image on this device." : "";
+      b.disabled = false;
+    });
   }
 
-  function render() {
-    const L = D.leagues.find((l) => l.code === cur) || D.leagues[0];
-    if (!L) return;
-    document.querySelectorAll(".tab").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.c === L.code)));
-    table(L); nextMatches(L); results(L); scorers(L);
+  function grid(g) {
+    let top = [0, 0], best = -1;
+    g.forEach((row, i) => row.forEach((v, j) => { if (v > best) { best = v; top = [i, j]; } }));
+    let h = `<table class="grid"><thead><tr><th></th>${g[0].map((_, j) => `<th>${j}</th>`).join("")}</tr></thead><tbody>`;
+    g.forEach((row, i) => {
+      h += `<tr><th>${i}</th>` + row.map((v, j) => {
+        const a = Math.round(Math.min(1, v / best) * 85);
+        const fg = a > 55 ? "#fff" : "var(--ink)";
+        return `<td class="${i === top[0] && j === top[1] ? "top" : ""}" title="${i}-${j}: ${(v * 100).toFixed(1)}%" style="background:color-mix(in oklab, var(--heat) ${a}%, var(--surface));color:${fg}">${v >= 0.005 ? Math.round(v * 100) : ""}</td>`;
+      }).join("") + "</tr>";
+    });
+    return h + "</tbody></table>";
   }
 
-  window.addEventListener("hashchange", () => { const c = fromHash(); if (c) { cur = c; render(); } });
-  tabs(); shoe(); accuracy(); render();
+  function why(hc, ac, f) {
+    const rowBar = (v, max) => `<span class="mini" style="width:${Math.max(4, Math.min(1, v / max) * 70)}px"></span>${v.toFixed(2)}x`;
+    const mx = Math.max(hc.attack, ac.attack, hc.concede, ac.concede, 1.5);
+    const form = (c) => `<span class="form">${(c.form || []).map((x) => `<i class="${x.res}" title="${x.home ? "v" : "at"} ${esc(club(x.opp).short)} ${x.gf}-${x.ga}">${x.res}</i>`).join("")}</span>`;
+    return `<div class="scroll"><table class="why"><thead><tr><th class="l"></th><th class="l">${esc(hc.short)}</th><th class="l">${esc(ac.short)}</th></tr></thead><tbody>
+      <tr><td class="l">Attack, goals scored</td><td class="l">${rowBar(hc.attack, mx)}</td><td class="l">${rowBar(ac.attack, mx)}</td></tr>
+      <tr><td class="l">Defence, goals let in</td><td class="l">${rowBar(hc.concede, mx)}</td><td class="l">${rowBar(ac.concede, mx)}</td></tr>
+      <tr><td class="l">Strength, goal difference a game</td><td class="l">${hc.strength > 0 ? "+" : ""}${hc.strength.toFixed(2)}</td><td class="l">${ac.strength > 0 ? "+" : ""}${ac.strength.toFixed(2)}</td></tr>
+      <tr><td class="l">Last five league games</td><td class="l">${form(hc)}</td><td class="l">${form(ac)}</td></tr>
+      ${f.home_adv ? `<tr><td class="l">Home advantage</td><td class="l" colspan="2">Home sides in this league score ${f.home_adv.toFixed(2)}x their away rate</td></tr>` : ""}
+      </tbody></table></div>`;
+  }
+
+  function scorerCol(f, side, c) {
+    const list = (f.scorers || []).filter((s) => s.side === side).slice(0, 6);
+    const max = Math.max(0.5, ...list.map((s) => s.p));
+    return `<div class="card"><h3>${shield(c, 18)} ${esc(c.short)}</h3><div class="sc-list">` +
+      (list.length ? list.map((s) => `<div class="sc"><div>${esc(s.player)}<div class="b"><i style="width:${s.p / max * 100}%"></i></div></div><div style="text-align:right"><b>${pct(s.p)}</b><div class="muted small">xG ${s.xg.toFixed(2)}</div></div></div>`).join("")
+        : `<p class="muted">No scorer data for this club yet.</p>`) + `</div></div>`;
+  }
+
+  /* ---------------------------------------------------------------- scorers view */
+  function scorersView() {
+    setNav("scorers");
+    const weeks = D.weeks || [];
+    let wi = Math.max(0, weeks.findIndex((w) => w.current));
+    const render = () => {
+      const w = weeks[wi];
+      const label = (x) => `${fmtDate.format(new Date(x.start))} to ${fmtDate.format(new Date(x.end))}`;
+      const graded = w && w.players.some((p) => p.graded);
+      const rows = w ? w.players.slice(0, 20) : [];
+      const SR = D.scorer_record || {};
+      view.innerHTML = `<section><h2>Europe's top scorers this week</h2>
+        <p class="sub">Across the five leagues, the players likeliest to score in their matches from Tuesday to Monday. Expected goals add up over a player's games that week.</p>
+        <div class="weeks">${weeks.map((x, i) => `<button type="button" data-i="${i}" aria-pressed="${i === wi}">${x.current ? "This week" : label(x)}</button>`).join("")}</div>
+        <div class="scroll"><table><thead><tr><th></th><th class="l">Player</th><th class="l">Club</th><th class="l">League</th><th>Games</th><th>xG</th><th>To score</th>${graded ? "<th>Goals</th>" : ""}</tr></thead><tbody>
+        ${rows.length ? rows.map((p, i) => `<tr><td class="zero">${i + 1}</td><td class="l">${esc(p.player)}</td><td class="l">${cname(p.club, 16)}</td><td class="l zero">${esc(D.names[p.league])}</td><td>${p.matches}</td><td>${p.xg.toFixed(2)}</td><td class="pct-ucl">${pct(p.p)}</td>${graded ? `<td>${p.graded ? p.goals : "-"}</td>` : ""}</tr>`).join("")
+          : `<tr><td colspan="7" class="l zero">No matches this week.</td></tr>`}</tbody></table></div></section>
+        <section><h2>By league</h2><div class="lgs">${D.leagues.map((L) => {
+          const ps = w ? w.players.filter((p) => p.league === L.code).slice(0, 5) : [];
+          return `<div class="card"><h3><a href="#/l/${KEY[L.code]}" style="color:inherit">${esc(L.name)}</a></h3><ul class="plain">${ps.length ? ps.map((p) => `<li style="display:flex;justify-content:space-between;gap:8px"><span class="club">${shield(club(p.club), 14)}<span class="nm">${esc(p.player)}</span></span><b>${pct(p.p)}</b></li>`).join("") : `<li class="muted">No matches this week.</li>`}</ul></div>`;
+        }).join("")}</div></section>
+        <section><h2>How the scorer forecasts are doing</h2>${SR.n ? `<p class="sub">${SR.n} player forecasts graded in ${SR.matches} matches: ${SR.scored} scored, against ${SR.expected} expected. Brier score ${SR.brier} (lower is better) against ${SR.brier_base} for each player's season scoring rate alone.</p>
+          <div class="scroll"><table><thead><tr><th class="l">Forecast</th><th>Players</th><th>Average forecast</th><th>Scored</th></tr></thead><tbody>${SR.calibration.map((b) => `<tr><td class="l">${esc(b.band)}</td><td>${b.n}</td><td>${pct(b.predicted)}</td><td>${pct(b.observed)}</td></tr>`).join("")}</tbody></table></div>`
+          : `<div class="empty">The first scorer forecasts were saved on 1 December 2026 and are graded once the scorer lists show the matches. They cannot be backtested: the free data has no past seasons' scorer lists.</div>`}</section>`;
+      $$(".weeks button").forEach((b) => b.addEventListener("click", () => { wi = +b.dataset.i; render(); }));
+    };
+    render();
+  }
+
+  /* ---------------------------------------------------------------- record view */
+  function recordView() {
+    setNav("record");
+    const R = D.record || {}, B = D.backtest || {};
+    const model = (R.sources || []).find((s) => s.source === "model"), market = (R.sources || []).find((s) => s.source === "market");
+    const results = D.results || [];
+    let html = `<section><h2>Track record</h2><p class="sub">Every forecast is saved before kick-off and never changed, so this record cannot be edited after the fact. Lower is better for RPS (ranked probability score), the standard score for home/draw/away forecasts.</p>`;
+    if (model) {
+      html += `<div class="facts"><div class="card fact"><div class="big cond">${model.n}</div><p>Matches graded since 1 December 2026.</p></div>
+        <div class="card fact"><div class="big cond">${pct(model.hit)}</div><p>Model's favourite won${market ? `; the bookmakers' favourite ${pct(market.hit)}` : ""}.</p></div>
+        <div class="card fact"><div class="big cond">${model.rps.toFixed(3)}</div><p>Model RPS${market ? `; bookmakers ${market.rps.toFixed(3)}` : ""}.</p></div></div>
+        <h3 style="margin-top:18px">Model against the bookmakers, running average</h3><div id="tl"></div>`;
+    } else {
+      html += `<div class="empty">No match graded yet: the record started on 1 December 2026. Until it fills up, the numbers below come from the backtest.</div>`;
+    }
+    html += `</section><section class="two"><div><h3>Calibration</h3><p class="sub" id="cal-sub"></p><div id="cal"></div></div><div id="roundup"></div></section>`;
+    const vs = results.filter((r) => r.market != null && r.p_result != null).map((r) => ({ r, d: r.p_result - r.market }));
+    if (vs.length) {
+      const best = vs.slice().sort((a, b) => b.d - a.d).slice(0, 5), worst = vs.slice().sort((a, b) => a.d - b.d).slice(0, 5);
+      const li = (x) => `<li><a href="#/m/${enc(x.r.id)}">${esc(club(x.r.home).short)} ${esc(x.r.result)} ${esc(club(x.r.away).short)}</a>: model ${pct(x.r.p_result)}, bookmakers ${pct(x.r.market)}</li>`;
+      html += `<section class="two"><div><h3>Where the model beat the bookmakers</h3><ul class="plain">${best.map(li).join("")}</ul></div><div><h3>Where the bookmakers knew better</h3><ul class="plain">${worst.map(li).join("")}</ul></div></section>`;
+    }
+    html += `<section><h3>Backtest</h3><p class="sub">Past matches forecast with only what was known before each one.</p><div class="facts">`;
+    if (B.rps != null) html += `<div class="card fact"><div class="big cond">${B.rps.toFixed(4)}</div><p>Result RPS over ${B.n.toLocaleString()} matches (${(B.seasons || []).join(" and ")}); bookmakers' closing odds ${B.rps_market.toFixed(4)}.</p></div>`;
+    if (B.over != null) html += `<div class="card fact"><div class="big cond">${B.over.toFixed(4)}</div><p>Over 2.5 goals, Brier score; closing over/under odds ${B.over_market.toFixed(4)}, league base rate ${B.over_base.toFixed(4)}.</p></div>`;
+    if (B.score != null) html += `<div class="card fact"><div class="big cond">${pct(B.score_hit)}</div><p>Likeliest score was the actual score; exact-score log loss ${B.score.toFixed(3)} against ${B.score_base.toFixed(3)} for base rates.</p></div>`;
+    if (B.tables) html += `<div class="card fact"><div class="big cond">${B.tables.model.points_mae.toFixed(1)}</div><p>Points off per club in final-table forecasts from 1 Nov, 1 Jan and 1 Mar (rating every club the same: ${B.tables.base.points_mae.toFixed(1)}).</p></div>`;
+    html += `</div></section>`;
+    view.innerHTML = html;
+    if (model && R.timeline && R.timeline.length) {
+      lineChart($("#tl"), { xs: R.timeline.map((t) => t.date), tfmt: (v) => v.toFixed(3), series: [{ name: "Model", color: "var(--s1)", values: R.timeline.map((t) => t.model) }, { name: "Bookmakers", color: "var(--s2)", values: R.timeline.map((t) => t.market) }],
+        yfmt: (v) => v.toFixed(3), labels: true, aria: "Running RPS", empty: "The running average appears after the second matchday graded.",
+        xfmt: (d, long) => long ? fmtDay.format(new Date(d)) : fmtDate.format(new Date(d)) });
+    }
+    calibration(results);
+    roundup(results);
+  }
+
+  function calibration(results) {
+    const live = [];
+    results.forEach((r) => { if (!r.p || r.p[0] == null) return; ["H", "D", "A"].forEach((o, i) => live.push([r.p[i], r.outcome === o ? 1 : 0])); });
+    let bands, src;
+    if (live.length >= 450) {
+      bands = []; for (let b = 0; b < 10; b++) { const d = live.filter(([p]) => p >= b / 10 && p < (b + 1) / 10); if (d.length >= 10) bands.push({ predicted: d.reduce((s, x) => s + x[0], 0) / d.length, observed: d.reduce((s, x) => s + x[1], 0) / d.length, n: d.length }); }
+      src = `Live forecasts since 1 December (${live.length / 3} matches).`;
+    } else {
+      bands = ((D.backtest || {}).calibration || []).filter((b) => b.n >= 30); src = "Backtest forecasts; the live version takes over after 150 graded matches.";
+    }
+    $("#cal-sub").textContent = `When the model says 60%, it should happen about 60% of the time: dots on the diagonal are well calibrated. ${src}`;
+    const W = 300, H = 300, P = 34, s = (v) => P + (W - 2 * P) * v, t = (v) => H - P - (H - 2 * P) * v;
+    let g = `<line x1="${s(0)}" y1="${t(0)}" x2="${s(1)}" y2="${t(1)}" stroke="var(--line)" stroke-dasharray="4 4"/>`;
+    [0, .5, 1].forEach((v) => { const lab = Math.round(v * 100) + "%"; g += `<text x="${s(v)}" y="${H - 14}" text-anchor="middle" font-size="11" fill="var(--muted)">${lab}</text><text x="${P - 6}" y="${t(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${lab}</text>`; });
+    bands.forEach((b) => { g += `<circle cx="${s(b.predicted)}" cy="${t(b.observed)}" r="${Math.max(4, Math.min(9, Math.sqrt(b.n) / 4))}" fill="var(--cobalt)" stroke="var(--surface)" stroke-width="2"><title>Forecast ${pct(b.predicted)}, happened ${pct(b.observed)} (${b.n} forecasts)</title></circle>`; });
+    $("#cal").innerHTML = `<div class="chart" style="max-width:340px"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Calibration">${g}<text x="${W / 2}" y="${H}" text-anchor="middle" font-size="11" fill="var(--muted)">forecast</text></svg></div>`;
+  }
+
+  function roundup(results) {
+    const el = $("#roundup");
+    if (!results.length) { el.innerHTML = `<h3>This week</h3><div class="empty">The weekly roundup starts once the first round is graded.</div>`; return; }
+    const wk = (iso) => { const d = new Date(iso); const back = (d.getUTCDay() + 5) % 7; d.setUTCDate(d.getUTCDate() - back); return d.toISOString().slice(0, 10); };
+    const latest = wk(results[0].ko), rs = results.filter((r) => wk(r.ko) === latest);
+    const hits = rs.filter((r) => r.verdict === "hit").length;
+    const upset = rs.slice().sort((a, b) => a.p_result - b.p_result)[0];
+    const mk = rs.filter((r) => r.market != null);
+    const beat = mk.filter((r) => r.p_result > r.market).length;
+    const scorers = rs.flatMap((r) => r.scorers || []);
+    el.innerHTML = `<h3>Week of ${fmtDate.format(new Date(latest))}</h3><ul class="plain">
+      <li>${rs.length} matches graded; the model's favourite won ${hits}.</li>
+      ${mk.length ? `<li>The model gave the actual result more than the bookmakers did in ${beat} of ${mk.length}.</li>` : ""}
+      ${upset ? `<li>Biggest surprise: <a href="#/m/${enc(upset.id)}">${esc(club(upset.home).short)} ${esc(upset.result)} ${esc(club(upset.away).short)}</a>, a result rated ${pct(upset.p_result)}.</li>` : ""}
+      ${scorers.length ? `<li>Forecast scorers who scored: ${scorers.slice(0, 6).map((s) => `${esc(s.player)} (${pct(s.p)})`).join(", ")}.</li>` : ""}</ul>`;
+  }
+
+  /* ---------------------------------------------------------------- club view */
+  function clubView(sl) {
+    setNav("l");
+    const c = Object.values(D.clubs).find((x) => x.slug === sl);
+    if (!c) { view.innerHTML = `<div class="empty" style="margin-top:16px">Club not found.</div>`; return; }
+    const L = league(c.league), t = L ? L.teams.find((x) => x.name === c.name) : null;
+    const k = L ? L.teams.length : 0;
+    let html = `<a class="back" href="#/l/${KEY[c.league]}">${esc(L ? L.name : "")}</a>
+      <div style="display:flex;align-items:center;gap:14px;margin-top:12px">${shield(c, 56)}<div><h1>${esc(c.short)}</h1><p class="muted" style="margin:4px 0 0">${t ? `${t.points} points from ${t.played} games, goal difference ${t.gd > 0 ? "+" : ""}${t.gd}` : ""}</p></div></div>`;
+    if (t) {
+      html += `<div class="kpis"><div class="card kpi"><div class="big cond pct-title">${pct(t.title) || "0%"}</div><p>Title</p></div>
+        <div class="card kpi"><div class="big cond pct-ucl">${pct(t.ucl) || "0%"}</div><p>Top ${L.ucl_places}</p></div>
+        <div class="card kpi"><div class="big cond pct-down">${pct(t.down) || "0%"}</div><p>Relegated</p></div>
+        <div class="card kpi"><div class="big cond">${t.exp.toFixed(0)}</div><p>Expected points</p></div></div>
+        <section class="two"><div><h3>Where they finish</h3><p class="sub">Chance of each final position.</p><div id="posd"></div></div>
+        <div><h3>Strength over the season</h3><p class="sub">Expected goal difference a game against an average ${esc(L.name)} club. Dashed weeks reconstructed.</p><div id="str"></div></div></section>`;
+    }
+    const rem = L ? L.remaining.filter((x) => x[1] === c.name || x[2] === c.name).slice(0, 10) : [];
+    html += `<section class="two"><div><h3>Next fixtures</h3><div class="scroll"><table><thead><tr><th class="l">Date</th><th class="l">Opponent</th><th>Win</th><th>Draw</th><th>Lose</th></tr></thead><tbody>
+      ${rem.length ? rem.map((x) => { const home = x[1] === c.name; const opp = home ? x[2] : x[1]; const w = home ? x[3] : x[5], l = home ? x[5] : x[3];
+        return `<tr><td class="l">${fmtDate.format(new Date(x[0]))}</td><td class="l">${home ? "" : "at "}${cname(opp, 16)}</td><td class="pct-ucl">${pct(w)}</td><td class="zero">${pct(x[4])}</td><td class="pct-down">${pct(l)}</td></tr>`; }).join("")
+        : `<tr><td class="l zero" colspan="5">No fixtures left.</td></tr>`}</tbody></table></div></div>
+      <div><h3>Recent results</h3><ul class="plain">${(c.form || []).slice().reverse().map((x) => `<li style="display:flex;gap:10px;align-items:center"><span class="form"><i class="${x.res}">${x.res}</i></span>${x.home ? "" : "at "}${cname(x.opp, 16)}<b style="margin-left:auto">${x.gf}-${x.ga}</b></li>`).join("") || `<li class="muted">No results yet.</li>`}</ul></div></section>`;
+    view.innerHTML = html;
+    window.scrollTo(0, 0);
+    if (t) {
+      const n = t.pos.reduce((a, b) => a + b, 0), W = 440, H = 170, bw = (W - 20) / k;
+      const zone = (i) => i < L.ucl_places ? "var(--cobalt)" : i >= k - L.down_places ? "var(--red)" : (i >= k - L.down_places - L.playoff_places ? "var(--amber)" : "var(--draw)");
+      const mx = Math.max(...t.pos) / n;
+      const bars = t.pos.map((cnt, i) => { const p = cnt / n, h = mx ? p / mx * (H - 40) : 0; return `<rect x="${10 + i * bw + 1}" y="${H - 22 - h}" width="${bw - 2}" height="${h}" rx="2" fill="${zone(i)}"><title>${i + 1}: ${pct(p)}</title></rect><text x="${10 + i * bw + bw / 2}" y="${H - 8}" text-anchor="middle" font-size="10" fill="var(--muted)">${i + 1}</text>`; }).join("");
+      $("#posd").innerHTML = `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Finishing positions">${bars}</svg></div>`;
+      const h = L.history || {}, ht = (h.teams || {})[c.name];
+      if (ht) {
+        const xs = h.dates.concat([new Date(D.made_at || Date.now()).toISOString().slice(0, 10)]);
+        const vals = ht.strength.concat([c.strength]);
+        const lastRecon = (h.reconstructed || []).lastIndexOf(true);
+        const ok = vals.filter((v) => v != null); const lo = Math.min(0, ...ok) - 0.15, hi = Math.max(0, ...ok) + 0.15;
+        lineChart($("#str"), { xs, series: [{ name: c.short, color: "var(--s1)", values: vals, dashedUntil: lastRecon >= 0 ? lastRecon : null }], min: lo, max: hi,
+          ticks: [lo, 0, hi].filter((v, i, a) => i === 1 || Math.abs(v) > 0.2), yfmt: (v) => (v > 0 ? "+" : "") + v.toFixed(2), aria: "Strength by week", xfmt: (d, long) => long ? fmtDay.format(new Date(d)) : fmtDate.format(new Date(d)) });
+      } else $("#str").innerHTML = `<div class="empty">No history yet.</div>`;
+    }
+  }
+
+  /* ---------------------------------------------------------------- routing */
+  function route() {
+    const h = location.hash.replace(/^#\/?/, "");
+    const [k, ...rest] = h.split("/");
+    if (k === "m") return matchView(decodeURIComponent(rest.join("/")));
+    if (k === "scorers") return scorersView();
+    if (k === "record") return recordView();
+    if (k === "c") return clubView(rest[0]);
+    if (k === "l") return leagueView(rest[0]);
+    return leagueView(store.get("league") || "en");
+  }
+
+  loadData("data.json").then((data) => {
+    D = data;
+    if (D.made_at) { const t = new Date(D.made_at); $("#stamp").textContent = `Updated ${fmtDay.format(t)}, ${fmtTime.format(t)} (your time). Model v${D.version}.`; }
+    window.addEventListener("hashchange", route);
+    route();
+  }).catch(() => { view.innerHTML = `<div class="empty" style="margin-top:20px">Could not load the forecasts. Check the connection and reload.</div>`; });
+  registerSW("../sw.js", "../");
 })();
 </script>
 </body>

@@ -1,6 +1,7 @@
-# The public website, free on GitHub Pages:
-#   /         the UCL Fantasy Engine's public page (docs/index.html, rebuilt by the matchday workflow)
-#   /league/  the Euro League Predictor (league/site/index.html, rebuilt by the league workflow)
+# Zero xG, the public website, free on GitHub Pages:
+#   /         home page (league/site/home.html), plus the app manifest, service worker and icons
+#   /league/  the top-5 leagues app (league/site/index.html + data.json, rebuilt by the league workflow)
+#   /ucl/     the UCL Fantasy Engine's public page (docs/index.html, rebuilt by the matchday workflow)
 # Neither page holds a saved team or anything private. Redeployed after every run of either workflow.
 # One-time setup by the repository owner: Settings > Pages > Build and deployment > Source: GitHub Actions.
 name: pages
@@ -10,7 +11,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["docs/index.html", "league/site/index.html", ".github/workflows/pages.yml"]
+    paths: ["docs/index.html", "league/site/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -41,9 +42,16 @@ jobs:
       - name: Assemble the site
         if: steps.on.outputs.enabled == 'true'
         run: |
-          mkdir -p _site/league
-          cp docs/index.html _site/index.html
-          if [ -f league/site/index.html ]; then cp league/site/index.html _site/league/index.html; fi
+          mkdir -p _site/league _site/ucl _site/icons
+          cp docs/index.html _site/ucl/index.html
+          if [ -f league/site/home.html ]; then
+            cp league/site/home.html _site/index.html
+            cp league/site/index.html league/site/data.json _site/league/
+            cp league/site/sw.js league/site/manifest.webmanifest _site/
+            cp league/site/icons/* _site/icons/
+          else
+            cp docs/index.html _site/index.html
+          fi
       - uses: actions/upload-pages-artifact@v4
         if: steps.on.outputs.enabled == 'true'
         with: { path: _site }

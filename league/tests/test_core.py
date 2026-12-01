@@ -86,7 +86,11 @@ def test_short_club_names_and_page_template():
     assert site.short("US Sassuolo Calcio") == "Sassuolo"
     assert site.short("1. FSV Mainz 05") == "Mainz"
     assert site.short("Aston Villa FC") == "Aston Villa"
-    assert site.TEMPLATE.count("__DATA__") == 1
+    for f in ("app.html", "home.html"):
+        page = (site.WEB / f).read_text(encoding="utf-8")
+        assert page.count("/*BASE_CSS*/") == 1 and page.count("/*COMMON_JS*/") == 1
+    assert site.slug("FC Internazionale Milano") == "inter"
+    assert set(site.colors("Arsenal FC")) == {"#ef0107", "#ffffff"}
 
 
 def test_scorer_forecast_respects_club_total():
