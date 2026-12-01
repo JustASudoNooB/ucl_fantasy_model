@@ -2,7 +2,9 @@
 
 One self-contained file (the data is embedded as JSON, no build step, no server): the final-table
 forecasts, the next matches with the forecasts saved before kick-off, graded results, the scorer races,
-the Golden Shoe and the track record. Kick-off times are shown in each viewer's own time zone.
+the Golden Shoe and the track record of the model against the bookmakers. Kick-off times are shown in
+each viewer's own time zone. The page is public, so Zero's own picks stay off it (they are graded in
+reports/summary.md).
 
     python -m elp site
 """
@@ -93,13 +95,13 @@ def collect() -> dict:
         fixtures.append(dict(id=mid, league=m["league"], ko=_iso(ko), home=m["home"], away=m["away"],
                              model=model_part(m), market=None if "market" not in rec else
                              [_num(rec["market"][k]) for k in ("p_home", "p_draw", "p_away")],
-                             zero=(rec.get("zero") or {}).get("pick"), started=ko <= now))
+                             started=ko <= now))
         seen.add(mid)
     up = predict.upcoming(df, 8 * 24)
     for r in up.itertuples():
         if r.id not in seen:
             fixtures.append(dict(id=r.id, league=r.league, ko=_iso(r.ko), home=r.home, away=r.away,
-                                 model=None, market=None, zero=None, started=False))
+                                 model=None, market=None, started=False))
     fixtures.sort(key=lambda f: f["ko"])
 
     results = []
@@ -108,17 +110,16 @@ def collect() -> dict:
         gm["ko"] = [kickoff_utc(r.league, r.date, by[r.id]["model"]["time"]) for r in gm.itertuples()]
         for r in gm.sort_values("ko", ascending=False).head(80).itertuples():
             rec = by.get(r.id, {})
-            m, k, z = rec.get("model", {}), rec.get("market"), g[(g.id == r.id) & (g.source == "zero")]
+            m, k = rec.get("model", {}), rec.get("market")
             key = {"H": "p_home", "D": "p_draw", "A": "p_away"}[r.outcome]
             results.append(dict(id=r.id, league=r.league, ko=_iso(r.ko), home=r.home, away=r.away, result=r.result,
                                 outcome=r.outcome, p=[_num(m.get("p_home")), _num(m.get("p_draw")), _num(m.get("p_away"))],
                                 p_result=_num(r.p_result), verdict=r.verdict,
-                                market=None if k is None else _num(k[key]),
-                                zero=None if z.empty else dict(pick=z.iloc[0].pick, hit=bool(z.iloc[0].hit))))
+                                market=None if k is None else _num(k[key])))
 
     record = []
     if not g.empty:
-        for src in ("model", "market", "zero"):
+        for src in ("model", "market"):            # Zero's picks are not published
             d = g[g.source == src]
             if d.empty:
                 continue
