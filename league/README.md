@@ -39,6 +39,20 @@ free data sources, no API keys, the free GitHub Actions allowance.
 
 Football data provided by the Football-Data.org API.
 
+The daily trivia also reads openfootball's seasons 2010-11 to 2022-23, kept in `data/history/` (only the trivia
+uses them; the model's training data stays in `data/matches/`).
+
+## Daily trivia
+
+Three questions a day at `/trivia/`, the same for every player: easy (1 point, 15 seconds), medium (2, 20) and
+hard (3, 25). `python -m elp trivia` builds them from the match data (`elp/trivia.py`): champions, runners-up,
+points, goals, draws, away wins, biggest wins and scorelines of past seasons, and this season's results, leaders
+and scorers, each dated so it stays true when asked. A past season is used only if every fixture has a result
+and its computed champion and runner-up match a hand-checked list. Difficulty comes from the kind of question,
+the league and how long ago it was; it will be recalibrated from how often players get each kind right.
+The questions and scores live in the Supabase project described in `../supabase/README.md`; the workflow
+`trivia.yml` keeps a week of sets ready. `python -m elp trivia --dry-run --show` prints a week locally.
+
 ## The ledger
 
 `ledger/predictions.csv` is append-only. Each match gets one row per source, written before

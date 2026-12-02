@@ -2,6 +2,7 @@
 
     site/index.html    the app (leagues, matches, scorers, track record, clubs); reads data.json
     site/home.html     the landing page (copied to the site root)
+    site/trivia.html   the daily trivia page (copied to /trivia/; the game itself runs on Supabase)
     site/data.json     everything the pages show, rebuilt from the ledger and reports
     site/sw.js, manifest.webmanifest, icons/   so it installs as an app and works offline
 
@@ -316,7 +317,7 @@ def build(path: Path = OUT) -> str:
     base = (WEB / "base.css").read_text(encoding="utf-8")
     common = (WEB / "common.js").read_text(encoding="utf-8")
     stamp = data["built_at"]
-    for src, dst in (("app.html", path), ("home.html", SITE / "home.html")):
+    for src, dst in (("app.html", path), ("home.html", SITE / "home.html"), ("trivia.html", SITE / "trivia.html")):
         html = (WEB / src).read_text(encoding="utf-8")
         html = html.replace("/*BASE_CSS*/", base).replace("/*COMMON_JS*/", common).replace("__BUILD__", stamp)
         dst.write_text(html, encoding="utf-8")

@@ -1,0 +1,49 @@
+# Zero xG daily trivia: builds the next week's questions from the match data (league/elp/trivia.py) and
+# uploads them to the game database on Supabase. Today's questions never change once uploaded; later days are
+# rebuilt each run so this season's questions use the latest results.
+# Runs after every league run and once more at 22:41 IST in case one failed, so tomorrow's set is always ready
+# before midnight India time. It prints counts only: the logs of a public repository are public.
+# Needs the repository variable SUPABASE_URL and the secret SUPABASE_SECRET_KEY (supabase/README.md);
+# until both exist it does nothing and says so.
+name: trivia
+on:
+  workflow_run:
+    workflows: [league]
+    types: [completed]
+  schedule:
+    - cron: "11 17 * * *"      # 22:41 IST
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: trivia, cancel-in-progress: false }
+jobs:
+  questions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - name: Is the game database set up?
+        id: on
+        run: |
+          if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_SECRET_KEY" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Trivia is off: add the SUPABASE_URL variable and the SUPABASE_SECRET_KEY secret (supabase/README.md)."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v5
+        if: steps.on.outputs.ready == 'true'
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        if: steps.on.outputs.ready == 'true'
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: league/requirements.txt }
+      - name: Install
+        if: steps.on.outputs.ready == 'true'
+        working-directory: league
+        run: pip install -r requirements.txt
+      - name: Build and upload the next week's questions
+        if: steps.on.outputs.ready == 'true'
+        working-directory: league
+        run: python -m elp trivia

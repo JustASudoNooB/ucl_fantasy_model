@@ -1,9 +1,10 @@
-"""python -m elp sync [--history] | predict [--hours 30] | grade | backtest | season-backtest [--sims] | season [--freeze] | history | site | daily"""
+"""python -m elp sync [--history] | predict [--hours 30] | grade | backtest | season-backtest [--sims] | season [--freeze] | history | site | daily
+                | trivia [--days 7] [--dry-run] [--show]"""
 from __future__ import annotations
 
 import argparse
 
-from . import backtest, evaluate, grade, history, predict, season, site, sync
+from . import backtest, evaluate, grade, history, predict, season, site, sync, trivia
 
 
 def main() -> None:
@@ -18,6 +19,10 @@ def main() -> None:
     sub.add_parser("site")
     sub.add_parser("history")
     d = sub.add_parser("daily"); d.add_argument("--no-sync", action="store_true")
+    t = sub.add_parser("trivia", help="build the next days' trivia questions and upload them to the game database")
+    t.add_argument("--days", type=int, default=trivia.DAYS_AHEAD)
+    t.add_argument("--dry-run", action="store_true", help="build without uploading")
+    t.add_argument("--show", action="store_true", help="print the questions (local runs only)")
     a = ap.parse_args()
     if a.cmd == "sync":
         print(sync.run(history=a.history))
@@ -39,6 +44,8 @@ def main() -> None:
         print(site.build())
     elif a.cmd == "history":
         print(history.run())
+    elif a.cmd == "trivia":
+        trivia.run(days=a.days, dry=a.dry_run, show=a.show)
     elif a.cmd == "daily":
         if not a.no_sync:
             print(sync.run())

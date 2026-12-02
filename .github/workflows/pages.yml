@@ -2,6 +2,8 @@
 #   /         home page (league/site/home.html), plus the app manifest, service worker and icons
 #   /league/  the top-5 leagues app (league/site/index.html + data.json, rebuilt by the league workflow)
 #   /ucl/     the UCL Fantasy Engine's public page (docs/index.html, rebuilt by the matchday workflow)
+#   /trivia/  the daily trivia page (league/site/trivia.html); config.js is written here from the repository
+#             variables SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY (public by design; the game is off without them)
 # No page holds a saved team or anything private. Redeployed after every run of either workflow.
 # One-time setup by the repository owner: Settings > Pages > Build and deployment > Source: GitHub Actions.
 #
@@ -11,7 +13,7 @@
 name: pages
 on:
   workflow_run:
-    workflows: [matchday, league]
+    workflows: [matchday, league, trivia]
     types: [completed]
   push:
     branches: [main]
@@ -44,14 +46,21 @@ jobs:
         with: { ref: main }
       - name: Assemble the site
         if: steps.on.outputs.enabled == 'true'
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
         run: |
-          mkdir -p _site/league _site/ucl _site/icons
+          mkdir -p _site/league _site/ucl _site/icons _site/trivia
           cp docs/index.html _site/ucl/index.html
           if [ -f league/site/home.html ]; then
             cp league/site/home.html _site/index.html
             cp league/site/index.html league/site/data.json _site/league/
             cp league/site/sw.js league/site/manifest.webmanifest _site/
             cp league/site/icons/* _site/icons/
+            if [ -f league/site/trivia.html ]; then
+              cp league/site/trivia.html _site/trivia/index.html
+              echo "window.ZXG_CONFIG = $(jq -cn --arg url "${SUPABASE_URL%/}" --arg key "$SUPABASE_PUBLISHABLE_KEY" '{url: $url, key: $key}');" > _site/trivia/config.js
+            fi
           else
             cp docs/index.html _site/index.html
           fi

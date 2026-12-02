@@ -105,3 +105,26 @@ like the match forecasts, and named the project Zero xG.
   only saved ones are graded. Zero's own picks stay off the public site.
 - Title-race history: Mondays from the start of 2026-27 to 30 November reconstructed with the current model
   and the results known on each date (marked dashed on the charts); frozen weekly copies from December on.
+
+**2026-12-02 · v0.7.0: daily trivia.**
+Zero asked for three daily questions (easy, medium, hard), scores stored permanently with no reset, and a way to
+compare with friends, with the same questions for everyone so the comparison is fair.
+- Same set for every player, new at midnight India time. Against sharing answers: the text is sent only when a
+  player starts the clock (15/20/25 seconds, the database's clock, 3 seconds' grace), one try, options in a
+  different order per player, answers checked by the database and revealed only after answering. Friends can
+  still pass on an answer they saw earlier; the timer limits looking it up.
+- Questions are computed from match data, not written from memory: a wrong answer would need wrong data. Past
+  seasons (openfootball 2010-11 to 2022-23 plus data/matches) enter only when complete and when the computed
+  champion and runner-up match a hand-checked list (all 70 complete seasons pass; Ligue 1 2019-20, stopped
+  early, is out). Spot checks: 22 well-known results and champions' points totals match.
+- Table positions other than first and second are not asked: points deductions (Juventus 2022-23, Everton
+  and Nottingham Forest 2023-24) make computed tables wrong lower down. Goal and draw leaders need a clear margin
+  (4 goals, 3 conceded, 2 draws or away wins) so an awarded result can't flip them.
+- Accounts: Google sign-in through Supabase (free), so a score survives a cleared browser or a new phone;
+  anonymous accounts would vanish with the browser's storage. Other players see only a chosen name.
+- Database: supabase/schema.sql, tested on Postgres 16 with Supabase-style roles (51 scripted checks: timer,
+  grace, one try, late answers, leaderboards, groups, archive, access), then every function again through
+  PostgREST 12 with supabase-js 2.117.3, and a real upload from `python -m elp trivia`.
+  Players can't read tables or call the question functions; a no-answer counts the full time.
+- The generator's seed derives from the secret key, so the public code can't predict the picks; CI prints counts
+  only. Difficulty: base by kind, plus age and league. Starting values; recalibrate from answer rates.

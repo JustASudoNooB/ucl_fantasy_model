@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Daily trivia | Zero xG</title>
+<meta name="description" content="Three football questions a day, the same for everyone: easy, medium and hard, against the clock. Scores are saved and ranked, with leaderboards for groups of friends.">
+<meta name="theme-color" content="#eef1f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a1320" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,700..800&display=swap">
+<style>
+/*BASE_CSS*/
+.intro { padding-block: 34px 0; }
+.intro h1 { font-size: clamp(44px, 9vw, 84px); line-height: .9; }
+.intro .lead { font-size: clamp(16px, 2.2vw, 19px); max-width: 60ch; margin: 14px 0 6px; }
+.intro details { max-width: 70ch; margin-top: 8px; }
+.intro summary { cursor: pointer; color: var(--cobalt); font-weight: 600; width: max-content; max-width: 100%; }
+.intro details ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+.intro details li { margin: 4px 0; }
+.btn { appearance: none; border: 1.5px solid var(--ink); background: var(--ink); color: var(--paper); border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
+.btn:hover:not(:disabled) { box-shadow: inset 0 -3px 0 var(--mark); }
+.btn:disabled { opacity: .55; cursor: default; }
+.btn.ghost { background: none; color: var(--ink); border-color: var(--line); }
+.btn.lg { padding: 13px 22px; font-size: 16px; }
+.link { appearance: none; background: none; border: 0; padding: 0; color: var(--cobalt); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; font: inherit; }
+.status { min-height: 1.5em; margin: 8px 0 0; font-size: 14px; }
+.status.bad { color: var(--red); }
+input[type=text] { font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; min-width: 0; }
+input[type=text]:focus { outline: none; border-color: var(--ink); }
+form.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+form.row input { flex: 1 1 180px; }
+.panel { max-width: 560px; display: grid; gap: 12px; }
+.panel h2 { margin: 0; }
+.panel p { margin: 0; }
+.dayhead { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; margin-bottom: 12px; }
+.dayhead h2 { margin: 0; }
+.tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.tier { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.tier .th { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.tier h3 { margin: 0; font-size: 28px; }
+.tier .meta { color: var(--muted); font-size: 13px; }
+.tier .hint { color: var(--muted); font-size: 13.5px; margin: 0; }
+.tier.open { grid-column: 1 / -1; order: -1; border-color: var(--ink); box-shadow: inset 6px 0 0 var(--mark); padding: 18px 20px 20px 26px; }
+.verdict { font-weight: 700; font-size: 14px; }
+.verdict.r { color: var(--green); } .verdict.w { color: var(--red); } .verdict.t { color: var(--amber); }
+.prompt { font-family: var(--display); font-stretch: 87.5%; font-weight: 700; font-size: clamp(21px, 3vw, 30px); line-height: 1.15; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+.tier:not(.open) .prompt { font-size: 18px; }
+.opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.tier:not(.open) .opts { grid-template-columns: 1fr; gap: 6px; }
+.opt { appearance: none; text-align: left; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 12px; padding: 12px 14px; font-size: 17px; font-weight: 600; display: flex; gap: 12px; align-items: center; min-height: 56px; min-width: 0; }
+.opt span.t { min-width: 0; overflow-wrap: anywhere; }
+button.opt { cursor: pointer; }
+button.opt:hover:not(:disabled) { border-color: var(--ink); }
+button.opt:disabled { cursor: default; }
+.opt .k { flex: none; width: 26px; height: 26px; border-radius: 7px; background: var(--soft); color: var(--muted); display: grid; place-items: center; font-size: 13px; font-weight: 700; }
+.tier:not(.open) .opt { min-height: 0; padding: 7px 10px; font-size: 14.5px; font-weight: 500; border-radius: 9px; }
+.tier:not(.open) .opt .k { display: none; }
+.opt.right { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
+.opt.wrong { border-color: var(--red); }
+.opt .tag { margin-left: auto; flex: none; font-size: 12.5px; font-weight: 700; }
+.opt.right .tag { color: var(--green); } .opt.wrong .tag { color: var(--red); }
+.opt.picked { border-color: var(--ink); }
+.clock { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 14px; }
+.clock .secs { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 40px; line-height: 1; min-width: 2.2ch; }
+.clockbar { height: 10px; border-radius: 5px; background: var(--soft); overflow: hidden; }
+.clockbar i { display: block; height: 100%; width: 100%; background: var(--mark); transform-origin: left center; }
+.clock.low .secs { color: var(--red); }
+.clock.low .clockbar i { background: var(--red); }
+.note { margin: 0; font-size: 14px; color: var(--muted); }
+.note .src { display: block; font-size: 12px; margin-top: 2px; }
+.sum { display: flex; align-items: center; gap: 10px 24px; flex-wrap: wrap; margin-top: 14px; }
+.sum .big { font-size: 46px; line-height: 1; }
+.sum .big small { font-size: 22px; color: var(--muted); }
+.mine { display: flex; gap: 10px 28px; flex-wrap: wrap; }
+.mine div { display: grid; }
+.mine b { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 32px; line-height: 1.05; }
+.mine span { color: var(--muted); font-size: 13px; }
+.sechead { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; margin-bottom: 10px; }
+.sechead h2 { margin: 0 auto 0 0; }
+.seg { display: inline-flex; border: 1.5px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { appearance: none; border: 0; background: none; padding: 7px 12px; font-weight: 600; color: var(--muted); cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+select { font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; padding: 7px 10px; max-width: 100%; }
+.lb th:first-child, .lb td:first-child { width: 44px; text-align: left; }
+.lb .l { width: 50%; }
+tr.me td { background: color-mix(in oklab, var(--mark) 26%, var(--surface)); font-weight: 600; }
+td .you { font-weight: 500; color: var(--muted); font-size: 12.5px; margin-left: 6px; }
+.glist { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.glist li { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
+.glist .gname { font-weight: 700; font-size: 17px; }
+.glist .code { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 20px; letter-spacing: .06em; }
+.glist .acts { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+.gforms { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.gforms label { display: block; font-weight: 600; margin-bottom: 6px; }
+.frow { display: flex; gap: 8px; flex-wrap: wrap; }
+.frow input { flex: 1 1 140px; }
+.banner { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--ink); box-shadow: inset 6px 0 0 var(--mark); border-radius: 12px; padding: 12px 16px 12px 22px; margin-bottom: 14px; }
+.past details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; }
+.past summary { cursor: pointer; padding: 12px 16px; display: flex; justify-content: space-between; gap: 12px; font-weight: 600; }
+.past summary::-webkit-details-marker { display: none; }
+.past summary::before { content: "+"; color: var(--muted); width: 1ch; }
+.past details[open] summary::before { content: "\2212"; }
+.past summary .l { margin-right: auto; }
+.past .qs { padding: 0 16px 14px; display: grid; gap: 14px; }
+.past .q p { margin: 2px 0; }
+.past .q .lvl { font-size: 13px; color: var(--muted); font-weight: 600; }
+.past .q .ans { font-weight: 600; }
+.loading { color: var(--muted); }
+@media (max-width: 760px) {
+  .tiers, .gforms { grid-template-columns: 1fr; }
+  .opts { grid-template-columns: 1fr; }
+  .tier.open { padding: 16px 16px 18px 22px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="../" aria-label="Zero xG home"><span class="w">Zero</span><span class="xg">xG</span></a>
+  <nav class="nav" aria-label="Sections"><a href="../league/">Leagues</a><a href="../league/#/scorers">Scorers</a><a href="../league/#/record">Record</a><a href="./" aria-current="page">Trivia</a><a href="../ucl/">UCL Fantasy</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <h1>Daily trivia</h1>
+    <p class="lead">Three football questions a day, the same for everyone. Easy is worth 1 point, medium 2 and hard 3. The clock starts when you open a question, and you get one try.</p>
+    <p class="muted small" id="clock"></p>
+    <details>
+      <summary>How it works</summary>
+      <ul>
+        <li>You get 15 seconds for the easy question, 20 for the medium and 25 for the hard one. The clock is the server's and keeps running if you leave the page.</li>
+        <li>Points decide the leaderboard; ties go to whoever took less time in total. Scores are saved to your account and can't be reset.</li>
+        <li>Everyone gets the same questions, with the options in a different order for each player. A question's text is sent only when you start it, and the answer only after you've answered.</li>
+        <li>Questions come from match results and the current scoring charts, so every answer is computed from the data, not written from memory. New questions arrive at midnight India time.</li>
+      </ul>
+    </details>
+  </section>
+  <section id="play"><p class="loading">Loading…</p></section>
+  <section id="mine-sec" hidden><h2>Your record</h2><div class="mine" id="mine"></div></section>
+  <section id="board-sec" hidden>
+    <div class="sechead">
+      <h2>Leaderboard</h2>
+      <div class="seg" id="period" role="group" aria-label="Period"><button type="button" data-p="today" aria-pressed="true">Today</button><button type="button" data-p="week" aria-pressed="false">This week</button><button type="button" data-p="all" aria-pressed="false">All time</button></div>
+      <select id="scope" aria-label="Who to show" hidden><option value="">Everyone</option></select>
+    </div>
+    <div id="board"></div>
+  </section>
+  <section id="groups-sec" hidden></section>
+  <section id="past-sec" hidden><h2>Past days</h2><p class="sub">Every question with its answer, and how many players got it right.</p><div class="past" id="past"></div></section>
+</main>
+<footer class="wrap foot">
+  <p>Questions are generated from match results (<a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a> and <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a>) and the current scoring charts: football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API.</p>
+  <p>Sign-in is with Google through Supabase. Other players see only the name you choose. Free, with no ads and no tracking.</p>
+</footer>
+<script src="config.js"></script>
+<script>
+/*COMMON_JS*/
+(function () {
+  "use strict";
+  const CFG = window.ZXG_CONFIG || {};
+  const LIB = "@supabase/supabase-js@2.117.3/dist/umd/supabase.js";
+  const SRI = "sha384-BWcjm9OdFth9TbhCxZPdm+gAOUMAzQy9nmTs12ioXdCcbVnJaPMn+fMUoQCLt60R";
+  const TIER = { 1: "Easy", 2: "Medium", 3: "Hard" };
+  const HERE = location.origin + location.pathname;
+  const fmtLong = new Intl.DateTimeFormat(undefined, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
+  const sget = (k) => { try { return sessionStorage.getItem("zxg:" + k); } catch (e) { return null; } };
+  const sset = (k, v) => { try { v == null ? sessionStorage.removeItem("zxg:" + k) : sessionStorage.setItem("zxg:" + k, v); } catch (e) { /* unavailable */ } };
+  const cleanCode = (c) => (c || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6) || null;
+  const params = new URLSearchParams(location.search);
+  let joinCode = cleanCode(params.get("join")) || cleanCode(sget("join"));
+  if (joinCode) sset("join", joinCode);
+
+  let api = null, user = null, me = null, today = null, offset = 0, tick = null, busy = false, authErr = "";
+  let period = "today", scope = "";
+
+  const dayName = (iso) => fmtLong.format(new Date(iso + "T00:00:00Z"));
+  const secs = (ms) => ms < 100000 ? (ms / 1000).toFixed(1) + " s" : Math.floor(ms / 60000) + " min " + Math.round((ms % 60000) / 1000) + " s";
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  const serverNow = () => Date.now() + offset;
+
+  function say(el, msg, bad) { if (!el) return; el.textContent = msg || ""; el.classList.toggle("bad", !!bad); }
+
+  function loadScript(src) {
+    return new Promise((ok, fail) => {
+      const s = document.createElement("script");
+      s.src = src; s.integrity = SRI; s.crossOrigin = "anonymous";
+      s.onload = ok; s.onerror = fail;
+      document.head.appendChild(s);
+    });
+  }
+
+  async function backend() {
+    if (window.ZXG_BACKEND) return window.ZXG_BACKEND;          // local test harness
+    if (!CFG.url || !CFG.key) return null;
+    if (!window.supabase) {
+      await loadScript("https://cdn.jsdelivr.net/npm/" + LIB).catch(() => loadScript("https://unpkg.com/" + LIB));
+    }
+    const client = window.supabase.createClient(CFG.url, CFG.key, {
+      auth: { flowType: "pkce", detectSessionInUrl: true, persistSession: true, autoRefreshToken: true }
+    });
+    return {
+      async rpc(fn, args) {
+        const { data, error } = await client.rpc(fn, args || {});
+        if (error) throw new Error(error.message || "Something went wrong.");
+        return data;
+      },
+      async user() { const { data } = await client.auth.getSession(); return data && data.session ? data.session.user : null; },
+      signIn(redirectTo) { return client.auth.signInWithOAuth({ provider: "google", options: { redirectTo } }); },
+      signOut() { return client.auth.signOut(); }
+    };
+  }
+
+  // ---------------------------------------------------------------------------------------- the clock line
+  function nextMidnight() {
+    if (today && today.next) return new Date(today.next).getTime();
+    const ist = 5.5 * 3600e3, day = 864e5, t = serverNow();
+    return Math.floor((t + ist) / day) * day + day - ist;
+  }
+  function clockLine() {
+    const left = Math.max(0, nextMidnight() - serverNow());
+    const h = Math.floor(left / 3600e3), m = Math.floor((left % 3600e3) / 60e3);
+    const at = fmtTime.format(new Date(nextMidnight()));
+    $("#clock").textContent = `New questions in ${h ? h + " h " : ""}${m} min, at ${at} your time (midnight in India).`;
+  }
+
+  // ------------------------------------------------------------------------------------------------- play
+  function renderOff() {
+    $("#play").innerHTML = `<div class="card panel"><h2>Trivia opens soon</h2><p>The game server isn't connected yet. The questions, scores and leaderboards appear here once it is.</p></div>`;
+  }
+
+  function renderSignIn() {
+    const invite = joinCode ? `<p><b>You've been invited to a group.</b> Sign in and choose a name, then you can join it.</p>` : "";
+    $("#play").innerHTML = `<div class="card panel">
+      <h2>Sign in to play</h2>${invite}
+      <p>Your scores are saved to your account, so they follow you to any device and can't be reset. Other players see only the name you choose.</p>
+      <div><button class="btn lg" id="signin" type="button">Sign in with Google</button></div>
+      <p class="status${authErr ? " bad" : ""}" id="st" role="status">${esc(authErr)}</p></div>`;
+    $("#signin").addEventListener("click", async () => {
+      $("#signin").disabled = true;
+      try {
+        await api.signIn(HERE + (joinCode ? "?join=" + joinCode : ""));
+      } catch (e) {
+        $("#signin").disabled = false;
+        say($("#st"), e.message || "Sign-in didn't start. Try again.", true);
+      }
+    });
+  }
+
+  function renderName() {
+    const meta = (user && user.user_metadata) || {};
+    const guess = String(meta.full_name || meta.name || "").split(/\s+/)[0].replace(/[^\p{L}\p{N}_.-]/gu, "").slice(0, 20);
+    $("#play").innerHTML = `<div class="card panel">
+      <h2>Choose your name</h2>
+      <p>This is what other players see on the leaderboards: 3 to 20 letters or numbers. You can change it later.</p>
+      <form class="row" id="nameform"><input type="text" id="name" maxlength="20" autocomplete="nickname" value="${esc(guess)}" aria-label="Your name" required><button class="btn" type="submit">Save name</button></form>
+      <p class="status" id="st" role="status"></p>
+      <p class="small muted">Signed in with Google. <button class="link" type="button" id="out">Sign out</button></p></div>`;
+    $("#nameform").addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const btn = $("#nameform button"); btn.disabled = true;
+      try {
+        me = await api.rpc("set_name", { p_name: $("#name").value });
+        await afterName();
+      } catch (e) {
+        say($("#st"), e.message, true); btn.disabled = false;
+      }
+    });
+    $("#out").addEventListener("click", signOut);
+  }
+
+  async function signOut() {
+    try { await api.signOut(); } catch (e) { /* signed out locally anyway */ }
+    user = me = today = null;
+    location.replace(HERE);
+  }
+
+  function optionList(q, open) {
+    const done = q.state === "done";
+    return `<div class="opts" role="group" aria-label="Options">${q.options.map((o, i) => {
+      let cls = "opt", tag = "";
+      if (done) {
+        if (o.id === q.answer) { cls += " right"; tag = q.choice === o.id ? "Your answer, right" : "Right answer"; }
+        else if (o.id === q.choice) { cls += " wrong"; tag = "Your answer"; }
+      }
+      const inner = `<span class="k" aria-hidden="true">${i + 1}</span><span class="t">${esc(o.text)}</span>${tag ? `<span class="tag">${tag}</span>` : ""}`;
+      return open ? `<button class="${cls}" type="button" data-id="${o.id}">${inner}</button>` : `<div class="${cls}">${inner}</div>`;
+    }).join("")}</div>`;
+  }
+
+  function tierCard(q) {
+    const head = `<div class="th"><h3>${TIER[q.tier]}</h3><span class="meta">${plural(q.points, "point")}, ${q.seconds} seconds</span></div>`;
+    if (q.state === "new") {
+      const other = today.questions.some((x) => x.state === "open");
+      return `<div class="card tier" data-tier="${q.tier}">${head}
+        <p class="hint">The clock starts when you press Start.</p>
+        <div><button class="btn" type="button" data-start="${q.tier}" ${other ? "disabled" : ""}>Start</button></div></div>`;
+    }
+    if (q.state === "open") {
+      return `<div class="card tier open" data-tier="${q.tier}">${head}
+        <div class="clock" role="timer" aria-label="Time left"><span class="secs" id="secs">${q.seconds}</span><div class="clockbar"><i id="bar"></i></div></div>
+        <p class="prompt">${esc(q.prompt)}</p>${optionList(q, true)}
+        <p class="status" id="st" role="status"></p></div>`;
+    }
+    const verdict = q.timeout ? `<span class="verdict t">Out of time</span>` : q.correct ? `<span class="verdict r">Right, +${plural(q.won, "point")}</span>` : `<span class="verdict w">Wrong</span>`;
+    return `<div class="card tier done" data-tier="${q.tier}">${head}
+      <div>${verdict} <span class="meta">${q.timeout ? "" : "in " + secs(q.ms)}</span></div>
+      <p class="prompt">${esc(q.prompt)}</p>${optionList(q, false)}
+      <p class="note">${esc(q.note || "")}${q.source ? `<span class="src">${esc(q.source)}</span>` : ""}</p></div>`;
+  }
+
+  function renderToday() {
+    stopTick();
+    const qsx = today.questions || [];
+    if (!qsx.length) {
+      $("#play").innerHTML = `<div class="card panel"><h2>${esc(dayName(today.day))}</h2><p>Today's questions aren't ready yet. A scheduled job adds them; check back in a little while.</p></div>`;
+      return;
+    }
+    const done = qsx.filter((q) => q.state === "done");
+    const pts = done.reduce((s, q) => s + (q.won || 0), 0), max = qsx.reduce((s, q) => s + q.points, 0);
+    const time = done.reduce((s, q) => s + (q.ms || 0), 0);
+    const all = done.length === qsx.length;
+    const invite = joinBanner();
+    $("#play").innerHTML = `${invite}<div class="dayhead"><h2>${esc(dayName(today.day))}</h2>
+        <span class="small muted">Playing as <b>${esc(today.name || "")}</b>. <button class="link" type="button" id="out">Sign out</button></span></div>
+      <div class="tiers">${qsx.map(tierCard).join("")}</div>
+      ${done.length ? `<div class="sum"><span class="big">${pts}<small>/${max}</small></span>
+        <span>${all ? "Today's score" : "So far today"}: ${plural(done.filter((q) => q.correct).length, "right answer")} of ${done.length}, ${secs(time)} in total.</span>
+        ${all ? `<button class="btn ghost" type="button" id="share">Share today's score</button>` : ""}</div><p class="status" id="sharest" role="status"></p>` : ""}`;
+    $("#out").addEventListener("click", signOut);
+    $$("[data-start]").forEach((b) => b.addEventListener("click", () => start(+b.dataset.start)));
+    const open = qsx.find((q) => q.state === "open");
+    if (open) {
+      $$(".tier.open button.opt").forEach((b) => b.addEventListener("click", () => answer(open, +b.dataset.id, b)));
+      runClock(open);
+      $(".tier.open").scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+    if ($("#share")) $("#share").addEventListener("click", () => share(qsx, pts, max, time));
+    wireBanner();
+  }
+
+  function stopTick() { if (tick) { cancelAnimationFrame(tick); tick = null; } }
+
+  function runClock(q) {
+    const end = new Date(q.deadline).getTime(), total = q.seconds * 1000;
+    let fired = false;
+    const step = () => {
+      const left = end - serverNow();
+      const s = $("#secs"), bar = $("#bar"), clock = $(".tier.open .clock");
+      if (!s) return;
+      s.textContent = Math.max(0, Math.ceil(left / 1000));
+      bar.style.transform = `scaleX(${Math.max(0, Math.min(1, left / total))})`;
+      clock.classList.toggle("low", left <= 5000);
+      if (left <= 0 && !fired) { fired = true; answer(q, null, null); return; }
+      tick = requestAnimationFrame(step);
+    };
+    tick = requestAnimationFrame(step);
+  }
+
+  async function refreshToday() {
+    today = await api.rpc("trivia_today");
+    offset = new Date(today.now).getTime() - Date.now();
+    renderToday();
+  }
+
+  async function start(tier) {
+    if (busy) return;
+    busy = true;
+    $$("[data-start]").forEach((b) => { b.disabled = true; });
+    try {
+      today = await api.rpc("trivia_start", { p_tier: tier });
+      offset = new Date(today.now).getTime() - Date.now();
+      renderToday();
+    } catch (e) {
+      alertPlay(e.message);
+      await refreshToday().catch(() => {});
+    } finally { busy = false; }
+  }
+
+  async function answer(q, id, btn) {
+    if (busy) return;
+    busy = true; stopTick();
+    $$(".tier.open button.opt").forEach((b) => { b.disabled = true; });
+    if (btn) btn.classList.add("picked");
+    say($("#st"), id == null ? "Out of time. Checking…" : "Checking…");
+    try {
+      await api.rpc("trivia_answer", { p_day: today.day, p_tier: q.tier, p_choice: id });
+      await refreshToday();
+      loadMine(); loadBoard();
+    } catch (e) {
+      say($("#st"), e.message, true);
+      setTimeout(() => refreshToday().catch(() => {}), 1500);
+    } finally { busy = false; }
+  }
+
+  function alertPlay(msg) {
+    const p = document.createElement("p");
+    p.className = "status bad"; p.setAttribute("role", "status"); p.textContent = msg;
+    $("#play").prepend(p);
+  }
+
+  async function share(qsx, pts, max, time) {
+    const marks = qsx.map((q) => `${TIER[q.tier]} ${q.correct ? "✅" : q.timeout ? "⏱️" : "❌"}`).join("  ");
+    const text = `Zero xG trivia, ${dayName(today.day)}\n${marks}\n${pts}/${max} points in ${secs(time)}\n${HERE}`;
+    try {
+      if (navigator.share) { await navigator.share({ text }); return; }
+      await navigator.clipboard.writeText(text);
+      say($("#sharest"), "Copied. Paste it into your group chat.");
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+      say($("#sharest"), text);
+    }
+  }
+
+  document.addEventListener("keydown", (ev) => {
+    if (ev.altKey || ev.ctrlKey || ev.metaKey || /input|select|textarea/i.test((ev.target && ev.target.tagName) || "")) return;
+    const n = +ev.key;
+    if (n >= 1 && n <= 4) { const b = $$(".tier.open button.opt")[n - 1]; if (b && !b.disabled) b.click(); }
+  });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && api && user && me && me.name) refreshToday().catch(() => {}); });
+
+  // ---------------------------------------------------------------------------------------------- groups
+  function joinBanner() {
+    if (!joinCode || !me || !me.name) return "";
+    return `<div class="banner" id="banner"><span id="bannertext">Checking your invite…</span></div>`;
+  }
+  async function wireBanner() {
+    const el = $("#banner");
+    if (!el) return;
+    if ((me.groups || []).some((g) => g.code === joinCode)) { dropInvite(); el.remove(); return; }
+    try {
+      const g = await api.rpc("group_peek", { p_code: joinCode });
+      if (!g) { el.innerHTML = `<span>That invite code doesn't match a group.</span><button class="btn ghost" type="button" id="nope">OK</button>`; }
+      else {
+        el.innerHTML = `<span>Join <b>${esc(g.name)}</b> (${plural(g.members, "player")})?</span>
+          <button class="btn" type="button" id="yes">Join group</button><button class="btn ghost" type="button" id="nope">Not now</button>`;
+        $("#yes").addEventListener("click", async () => {
+          try { await api.rpc("group_join", { p_code: joinCode }); dropInvite(); el.remove(); me = await api.rpc("me"); scope = (me.groups.find((x) => x.code === joinCode) || {}).id || ""; renderGroups(); loadBoard(); }
+          catch (e) { el.querySelector("span").textContent = e.message; }
+        });
+      }
+      $("#nope").addEventListener("click", () => { dropInvite(); el.remove(); });
+    } catch (e) { el.querySelector("span").textContent = e.message; }
+  }
+  function dropInvite() {
+    joinCode = null; sset("join", null);
+    if (params.has("join")) history.replaceState(null, "", location.pathname);
+  }
+
+  function renderGroups() {
+    const sec = $("#groups-sec");
+    if (!me || !me.name) { sec.hidden = true; return; }
+    sec.hidden = false;
+    const gs = me.groups || [];
+    sec.innerHTML = `<h2>Play with friends</h2>
+      <p class="sub">Make a group and send its link. Everyone who joins appears on the group's leaderboard; pick it from the menu above the table.</p>
+      <div class="gforms">
+        <form class="card" id="gnew"><label for="gname">New group</label><div class="frow"><input type="text" id="gname" maxlength="30" placeholder="Group name" required><button class="btn" type="submit">Create group</button></div></form>
+        <form class="card" id="gjoin"><label for="gcode">Join with a code</label><div class="frow"><input type="text" id="gcode" maxlength="6" placeholder="6 characters" autocapitalize="characters" required><button class="btn" type="submit">Join</button></div></form>
+      </div>
+      <p class="status" id="gst" role="status"></p>
+      ${gs.length ? `<ul class="glist">${gs.map((g) => `<li class="card" data-g="${g.id}">
+        <span class="gname">${esc(g.name)}</span><span class="muted">${plural(g.members, "player")}</span>
+        <span>Code <span class="code">${esc(g.code)}</span></span>
+        <span class="acts"><button class="btn ghost" type="button" data-copy="${esc(g.code)}">Copy invite link</button><button class="btn ghost" type="button" data-leave="${g.id}">Leave</button></span></li>`).join("")}</ul>` : ""}`;
+    $("#gnew").addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      try {
+        const g = await api.rpc("group_create", { p_name: $("#gname").value });
+        me = await api.rpc("me"); scope = g.id;
+        renderGroups(); renderScope(); loadBoard();
+        say($("#gst"), `Created ${g.name}. Send friends the invite link or the code ${g.code}.`);
+      } catch (e) { say($("#gst"), e.message, true); }
+    });
+    $("#gjoin").addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      try {
+        const g = await api.rpc("group_join", { p_code: $("#gcode").value });
+        me = await api.rpc("me"); scope = g.id;
+        renderGroups(); renderScope(); loadBoard();
+        say($("#gst"), `You're in ${g.name}.`);
+      } catch (e) { say($("#gst"), e.message, true); }
+    });
+    $$("[data-copy]", sec).forEach((b) => b.addEventListener("click", async () => {
+      const link = HERE + "?join=" + b.dataset.copy;
+      try { await navigator.clipboard.writeText(link); say($("#gst"), "Invite link copied."); }
+      catch (e) { say($("#gst"), "Invite link: " + link); }
+    }));
+    $$("[data-leave]", sec).forEach((b) => b.addEventListener("click", () => {
+      const li = b.closest("li"), name = $(".gname", li).textContent;
+      const acts = $(".acts", li);
+      acts.innerHTML = `<span>Leave ${esc(name)}?</span><button class="btn" type="button" data-yes>Leave</button><button class="btn ghost" type="button" data-no>Cancel</button>`;
+      $("[data-no]", acts).addEventListener("click", renderGroups);
+      $("[data-yes]", acts).addEventListener("click", async () => {
+        try { me = await api.rpc("group_leave", { p_group: b.dataset.leave }); if (scope === b.dataset.leave) scope = ""; renderGroups(); renderScope(); loadBoard(); }
+        catch (e) { say($("#gst"), e.message, true); }
+      });
+    }));
+  }
+
+  // ------------------------------------------------------------------------------------------ leaderboard
+  function renderScope() {
+    const sel = $("#scope"), gs = (me && me.groups) || [];
+    sel.hidden = !gs.length;
+    sel.innerHTML = `<option value="">Everyone</option>` + gs.map((g) => `<option value="${g.id}">${esc(g.name)}</option>`).join("");
+    if (!gs.some((g) => g.id === scope)) scope = "";
+    sel.value = scope;
+  }
+  async function loadBoard() {
+    $("#board-sec").hidden = false;
+    const el = $("#board");
+    try {
+      const rows = await api.rpc("trivia_board", { p_period: period, p_group: scope || null }) || [];
+      if (!rows.length) {
+        el.innerHTML = `<div class="empty">${period === "today" ? "Nobody has finished a question today yet." : "No scores yet."}${scope ? " Share the group's invite link to fill it." : ""}</div>`;
+        return;
+      }
+      const many = period !== "today";
+      el.innerHTML = `<div class="scroll"><table class="lb"><thead><tr><th>#</th><th class="l">Player</th><th>Points</th><th>Right</th>${many ? "<th>Days</th>" : ""}<th>Time</th></tr></thead><tbody>${rows.map((r) =>
+        `<tr class="${r.me ? "me" : ""}"><td>${r.rank}</td><td class="l">${esc(r.name)}${r.me ? `<span class="you">you</span>` : ""}</td><td><b>${r.points}</b></td><td>${r.correct}/${r.played}</td>${many ? `<td>${r.days}</td>` : ""}<td>${secs(Number(r.ms))}</td></tr>`).join("")}</tbody></table></div>`;
+    } catch (e) {
+      el.innerHTML = `<div class="empty">Couldn't load the leaderboard: ${esc(e.message)}</div>`;
+    }
+  }
+  $$("#period button").forEach((b) => b.addEventListener("click", () => {
+    period = b.dataset.p;
+    $$("#period button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    loadBoard();
+  }));
+  $("#scope").addEventListener("change", (ev) => { scope = ev.target.value; loadBoard(); });
+
+  // --------------------------------------------------------------------------------------- record and past
+  async function loadMine() {
+    if (!me || !me.name) return;
+    try {
+      const s = await api.rpc("trivia_stats");
+      if (!s || !s.played) { $("#mine-sec").hidden = true; return; }
+      const t = s.by_tier || {};
+      const lv = [1, 2, 3].map((k) => t[k] ? `${TIER[k].toLowerCase()} ${t[k].right}/${t[k].played}` : null).filter(Boolean).join(", ");
+      $("#mine-sec").hidden = false;
+      $("#mine").innerHTML = `<div><b>${s.points}</b><span>points</span></div>
+        <div><b>${s.right}/${s.played}</b><span>right (${esc(lv)})</span></div>
+        <div><b>${s.days}</b><span>${s.days === 1 ? "day" : "days"} played</span></div>
+        <div><b>${s.streak}</b><span>day streak, best ${s.best}</span></div>`;
+    } catch (e) { $("#mine-sec").hidden = true; }
+  }
+
+  async function loadPast() {
+    try {
+      const days = await api.rpc("trivia_archive", { p_days: 7 }) || [];
+      if (!days.length) { $("#past-sec").hidden = true; return; }
+      $("#past-sec").hidden = false;
+      $("#past").innerHTML = days.map((d, i) => {
+        const mine = d.questions.filter((q) => q.mine);
+        const score = mine.length ? `You: ${mine.reduce((s, q) => s + (q.mine.correct ? q.tier : 0), 0)}/${d.questions.reduce((s, q) => s + q.tier, 0)}` : "";
+        return `<details ${i === 0 ? "open" : ""}><summary><span class="l">${esc(dayName(d.day))}</span><span class="muted">${score}</span></summary><div class="qs">${d.questions.map((q) => {
+          const rate = q.players ? `${Math.round(100 * q.right / q.players)}% of ${plural(q.players, "player")} got it right.` : "Nobody played it.";
+          const you = q.mine ? (q.mine.correct ? " You got it right." : q.mine.choice == null ? " You ran out of time." : ` You said ${esc(q.options[q.mine.choice])}.`) : "";
+          return `<div class="q"><p class="lvl">${TIER[q.tier]}</p><p>${esc(q.prompt)}</p><p class="ans">${esc(q.options[q.answer])}</p><p class="note">${esc(q.note || "")} ${rate}${you}</p></div>`;
+        }).join("")}</div></details>`;
+      }).join("");
+    } catch (e) { $("#past-sec").hidden = true; }
+  }
+
+  // ------------------------------------------------------------------------------------------------ start
+  async function afterName() {
+    renderGroups(); renderScope();
+    await refreshToday();
+    loadMine(); loadBoard(); loadPast();
+  }
+
+  async function main() {
+    clockLine(); setInterval(clockLine, 30000);
+    try { api = await backend(); } catch (e) { api = null; }
+    if (!api) { renderOff(); return; }
+    try {
+      user = await api.user();      // waits for the sign-in code in the address to be exchanged
+      if (params.has("code") || params.has("error")) {
+        const err = params.get("error_description");
+        history.replaceState(null, "", location.pathname + (joinCode ? "?join=" + joinCode : ""));
+        if (err && !user) authErr = "Sign-in didn't finish: " + err;
+      }
+      loadBoard(); loadPast();
+      if (!user) { renderSignIn(); return; }
+      me = await api.rpc("me");
+      if (!me.name) { renderName(); return; }
+      await afterName();
+    } catch (e) {
+      $("#play").innerHTML = `<div class="card panel"><h2>Couldn't reach the game server</h2><p>${esc(e.message)}</p><div><button class="btn" type="button" id="retry">Try again</button></div></div>`;
+      $("#retry").addEventListener("click", () => location.reload());
+    }
+  }
+  main();
+  registerSW("../sw.js", "../");
+})();
+</script>
+</body>
+</html>

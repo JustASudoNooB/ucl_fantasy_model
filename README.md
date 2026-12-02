@@ -14,7 +14,9 @@ Open `data/runs/dashboard.html` in a browser for the Matchday Command Center.
 
 [Zero xG](https://justasudonoob.github.io/ucl_fantasy_model/), free on GitHub Pages: the home page, the
 [top-5 leagues app](https://justasudonoob.github.io/ucl_fantasy_model/league/) and
-[this engine's public page](https://justasudonoob.github.io/ucl_fantasy_model/ucl/). `.github/workflows/pages.yml`
+[this engine's public page](https://justasudonoob.github.io/ucl_fantasy_model/ucl/) and the
+[daily trivia](https://justasudonoob.github.io/ucl_fantasy_model/trivia/) (scores kept in a free Supabase project, set
+up as in `supabase/README.md`). `.github/workflows/pages.yml`
 redeploys after every matchday and league run. No page holds a saved team: a visitor's own squad is kept in that
 visitor's browser only. It installs as an app (Add to Home Screen) and keeps the last data for offline use.
 
