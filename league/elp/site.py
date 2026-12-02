@@ -321,6 +321,14 @@ def build(path: Path = OUT) -> str:
         html = (WEB / src).read_text(encoding="utf-8")
         html = html.replace("/*BASE_CSS*/", base).replace("/*COMMON_JS*/", common).replace("__BUILD__", stamp)
         dst.write_text(html, encoding="utf-8")
+    # home-page template previews: site/templates/<n>.html, served at /templates/<n>/
+    tdir = WEB / "templates"
+    if tdir.exists():
+        prep = (tdir / "_prep.js").read_text(encoding="utf-8")
+        (SITE / "templates").mkdir(exist_ok=True)
+        for t in sorted(tdir.glob("*.html")):
+            html = t.read_text(encoding="utf-8").replace("/*COMMON_JS*/", common).replace("/*PREP_JS*/", prep)
+            (SITE / "templates" / t.name).write_text(html, encoding="utf-8")
     (SITE / "sw.js").write_text((WEB / "sw.js").read_text(encoding="utf-8").replace("__BUILD__", stamp), encoding="utf-8")
     (SITE / "manifest.webmanifest").write_text((WEB / "manifest.webmanifest").read_text(encoding="utf-8"), encoding="utf-8")
     if not (SITE / "icons" / "icon-512.png").exists():

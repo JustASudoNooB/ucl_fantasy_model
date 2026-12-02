@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zero xG | Template 4: Club colours</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Tiles painted in the clubs' own colours; every tile is a door into the app. */
+:root { --paper: #f4f4f1; --tile: #ffffff; --ink: #151821; --muted: #5f6573; --line: #e1e1dc; --accent: #2f5bd3;
+  --home: #2f5bd3; --draw: #b3b8c2; --away: #7a4fc4; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --paper: #0f1115; --tile: #181b22; --ink: #eceef2; --muted: #9aa1ae; --line: #262a33; --accent: #7c9cff;
+  --home: #7c9cff; --draw: #4d5462; --away: #b391f0; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 Inter, "Segoe UI", sans-serif; }
+a { color: inherit; text-decoration: none; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+.d { font-family: "Bricolage Grotesque", "Segoe UI", sans-serif; font-weight: 800; letter-spacing: -.02em; }
+header .wrap { display: flex; align-items: center; gap: 20px; height: 64px; }
+.logo { font-size: 26px; } .logo span { background: var(--ink); color: var(--paper); border-radius: 8px; padding: 0 7px; margin-left: 4px; }
+nav { margin-left: auto; display: flex; gap: 6px; overflow-x: auto; }
+nav a { padding: 6px 12px; border-radius: 999px; font-weight: 600; color: var(--muted); }
+nav a:hover { background: var(--tile); color: var(--ink); }
+h1 { font-size: clamp(34px, 5.4vw, 64px); line-height: 1; margin: 18px 0 6px; max-width: 16ch; }
+.sub { color: var(--muted); margin: 0 0 22px; max-width: 60ch; font-size: 17px; }
+.bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(150px, auto); gap: 14px; }
+.t { background: var(--tile); border: 1px solid var(--line); border-radius: 22px; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; position: relative; overflow: hidden; transition: transform .15s ease; }
+.t:hover { transform: translateY(-2px); }
+.t .k { font-size: 13px; font-weight: 600; opacity: .8; }
+.t .n { font-size: clamp(38px, 5vw, 60px); line-height: .95; }
+.t .s { margin-top: auto; font-size: 14px; opacity: .85; }
+.big { grid-column: span 2; grid-row: span 2; border: 0; }
+.big .n { font-size: clamp(64px, 9vw, 120px); }
+.big .crest { position: absolute; right: -30px; bottom: -40px; opacity: .18; transform: rotate(-8deg); }
+.big .club { font-size: clamp(26px, 3.4vw, 40px); line-height: 1; }
+.big .others { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; margin-top: auto; position: relative; }
+.wide { grid-column: span 2; }
+.split { display: flex; gap: 3px; height: 10px; border-radius: 5px; overflow: hidden; margin-top: 4px; }
+.split i:nth-child(1) { background: var(--home); } .split i:nth-child(2) { background: var(--draw); } .split i:nth-child(3) { background: var(--away); }
+.ink { background: var(--ink); color: var(--paper); border: 0; }
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(210px, 1fr); gap: 12px; overflow-x: auto; padding: 4px 0 10px; margin-top: 22px; scroll-snap-type: x mandatory; }
+.m { scroll-snap-align: start; background: var(--tile); border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; display: grid; gap: 8px; }
+.m .when { font-size: 12.5px; color: var(--muted); }
+.m .who { display: grid; gap: 4px; font-weight: 600; }
+.m .who span { display: flex; align-items: center; gap: 8px; }
+.m .pp { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); }
+h2 { font-size: 30px; margin: 34px 0 0; }
+footer { color: var(--muted); font-size: 13px; padding: 24px 0 30px; }
+@media (max-width: 900px) { .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .bento { grid-template-columns: 1fr; } .big, .wide { grid-column: auto; } .big { grid-row: auto; min-height: 300px; } }
+@media (prefers-reduced-motion: reduce) { .t { transition: none; } .t:hover { transform: none; } }
+
+.logo { white-space: nowrap; flex: none; }
+@media (max-width: 560px) { header .wrap { flex-wrap: wrap; height: auto; padding-block: 12px 8px; gap: 6px; } header nav { margin-left: 0; width: 100%; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo d" href="../../">Zero<span>xG</span></a>
+  <nav><a href="../../league/">Leagues</a><a href="../../league/#/scorers">Scorers</a><a href="../../league/#/record">Record</a><a href="../../trivia/">Trivia</a><a href="../../ucl/">UCL Fantasy</a></nav></div></header>
+<main class="wrap">
+  <h1 class="d">Football forecasts that keep score.</h1>
+  <p class="sub">Every top-5 league match and scorer, the title races and Champions League Fantasy picks. Saved before kick-off, graded after.</p>
+  <div class="bento" id="bento"></div>
+  <h2 class="d">Coming up</h2>
+  <div class="strip" id="strip"></div>
+</main>
+<footer class="wrap">Probabilities, not promises. Football data provided by the Football-Data.org API; results from openfootball and football-data.co.uk.</footer>
+<script>
+/* Shared helpers for the Zero xG pages. */
+const $ = (s, el) => (el || document).querySelector(s);
+const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pct = (p) => p == null ? "" : (p >= 0.995 ? ">99%" : p > 0 && p < 0.005 ? "<1%" : Math.round(p * 100) + "%");
+const fmtDay = new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric", month: "short" });
+const fmtTime = new Intl.DateTimeFormat(undefined, { hour: "2-digit", minute: "2-digit" });
+const fmtDate = new Intl.DateTimeFormat(undefined, { day: "numeric", month: "short" });
+const store = {
+  get(k) { try { return localStorage.getItem("zxg:" + k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem("zxg:" + k, v); } catch (e) { /* storage unavailable */ } }
+};
+
+async function loadData(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error("data " + r.status);
+  return r.json();
+}
+
+/* A plain shield in the club's colours with its three-letter code (not the club's crest). */
+function shield(club, size) {
+  size = size || 20;
+  const c = (club && club.c) || ["#8b97a8", "#ffffff"];
+  const light = (hex) => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) > 186; };
+  const txt = light(c[0]) ? (light(c[1]) ? "#142033" : c[1]) : (c[1] === c[0] ? "#ffffff" : (light(c[1]) ? c[1] : "#ffffff"));
+  const stroke = light(c[0]) ? "#8f9bb0" : "none";
+  const code = size >= 30 && club && club.tla ? `<text x="12" y="16.2" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="7.2" fill="${txt}">${esc(club.tla)}</text>` : "";
+  return `<svg class="shield" width="${size}" height="${Math.round(size * 1.15)}" viewBox="0 0 24 27.6" aria-hidden="true">
+    <path d="M12 1.2 22.4 4.6v8.3c0 6.6-4.5 11.1-10.4 13.5C6.1 24 1.6 19.5 1.6 12.9V4.6Z" fill="${c[0]}" stroke="${stroke}" stroke-width="1.4"/>
+    <path d="M1.6 9.4h20.8v3.6H1.6Z" fill="${c[1]}" opacity="${code ? 0 : 1}"/>${code}</svg>`;
+}
+
+/* Line chart with a crosshair tooltip. series: [{name, color, values (null = gap), dashedUntil}] */
+function lineChart(el, opt) {
+  const W = Math.max(300, Math.round(el.getBoundingClientRect().width) || 640), H = opt.height || (W < 500 ? 210 : 240), P = { l: 38, r: opt.labels ? 110 : 14, t: 12, b: 26 };
+  const xs = opt.xs, n = xs.length;
+  if (n < 2) { el.innerHTML = `<div class="empty">${esc(opt.empty || "Not enough data yet.")}</div>`; return; }
+  const all = opt.series.flatMap((s) => s.values.filter((v) => v != null));
+  let lo = opt.min != null ? opt.min : Math.min(...all), hi = opt.max != null ? opt.max : Math.max(...all);
+  if (hi - lo < 1e-9) { hi = lo + 1; }
+  const x = (i) => P.l + (W - P.l - P.r) * i / (n - 1);
+  const y = (v) => P.t + (H - P.t - P.b) * (1 - (v - lo) / (hi - lo));
+  const ticks = opt.ticks || [lo, (lo + hi) / 2, hi];
+  let g = ticks.map((t) => `<line x1="${P.l}" x2="${W - P.r}" y1="${y(t)}" y2="${y(t)}" stroke="var(--soft)"/><text x="${P.l - 6}" y="${y(t) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${esc((opt.tfmt || opt.yfmt) ? (opt.tfmt || opt.yfmt)(t) : t)}</text>`).join("");
+  const step = Math.max(1, Math.ceil(n / (W < 500 ? 4 : 6)));
+  for (let i = 0; i < n; i += step) g += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle" font-size="11" fill="var(--muted)">${esc(opt.xfmt ? opt.xfmt(xs[i]) : xs[i])}</text>`;
+  const lines = opt.series.map((s) => {
+    const pts = s.values.map((v, i) => v == null ? null : [x(i), y(v)]);
+    const path = (from, to) => {
+      let d = "", pen = false;
+      for (let i = from; i <= to; i++) {
+        const q = pts[i];
+        if (!q) { pen = false; continue; }
+        d += (pen ? " L" : " M") + q[0].toFixed(1) + "," + q[1].toFixed(1); pen = true;
+      }
+      return d;
+    };
+    const du = s.dashedUntil == null ? -1 : s.dashedUntil;
+    const dash = du > 0 ? path(0, du) : "";
+    const solid = path(Math.max(0, du), n - 1);
+    let lab = "";
+    if (opt.labels) {
+      const i = s.values.map((v, k) => v == null ? -1 : k).filter((k) => k >= 0).pop();
+      if (i != null) lab = `<text x="${x(i) + 6}" y="${y(s.values[i]) + 4 + (s.dy || 0)}" font-size="12" font-weight="600" fill="${s.color}">${esc(s.name)} ${esc(opt.yfmt ? opt.yfmt(s.values[i]) : s.values[i])}</text>`;
+    }
+    return `<path d="${dash}" fill="none" stroke="${s.color}" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round" opacity=".9"/>
+      <path d="${solid}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>${lab}`;
+  }).join("");
+  el.innerHTML = `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opt.aria || "chart")}">${g}${lines}
+    <line class="xh" x1="0" x2="0" y1="${P.t}" y2="${H - P.b}" stroke="var(--muted)" stroke-width="1" opacity="0"/>
+    <rect x="${P.l}" y="${P.t}" width="${W - P.l - P.r}" height="${H - P.t - P.b}" fill="transparent"/></svg><div class="tip" hidden></div></div>`;
+  const svg = $("svg", el), tip = $(".tip", el), xh = $(".xh", el);
+  const move = (ev) => {
+    const r = svg.getBoundingClientRect();
+    const px = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+    const sx = px * W / r.width;
+    const i = Math.max(0, Math.min(n - 1, Math.round((sx - P.l) / (W - P.l - P.r) * (n - 1))));
+    xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("opacity", ".4");
+    tip.hidden = false;
+    tip.innerHTML = `<b>${esc(opt.xfmt ? opt.xfmt(xs[i], true) : xs[i])}</b><br>` + opt.series.filter((s) => s.values[i] != null)
+      .map((s) => `<span style="color:${s.color}">&#9632;</span> ${esc(s.name)}: ${esc(opt.yfmt ? opt.yfmt(s.values[i]) : s.values[i])}`).join("<br>");
+    const left = x(i) * r.width / W;
+    tip.style.left = Math.min(r.width - tip.offsetWidth - 4, Math.max(0, left + 10)) + "px";
+    tip.style.top = "4px";
+  };
+  svg.addEventListener("mousemove", move);
+  svg.addEventListener("touchstart", move, { passive: true });
+  svg.addEventListener("touchmove", move, { passive: true });
+  svg.addEventListener("mouseleave", () => { tip.hidden = true; xh.setAttribute("opacity", "0"); });
+}
+
+/* A shareable image of a match forecast (1080 x 1080). */
+async function shareCard(f, clubs, leagueName, url) {
+  try { await document.fonts.ready; } catch (e) { /* fonts optional */ }
+  const cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1080;
+  const g = cv.getContext("2d");
+  const C = { bg: "#142033", ink: "#ffffff", muted: "#9fb0c8", h: "#7c9cff", d: "#6b7a90", a: "#b391f0" };
+  g.fillStyle = C.bg; g.fillRect(0, 0, 1080, 1080);
+  const cond = (w, s) => `${Math.min(w, 700)} ${s}px "Barlow Condensed", "Arial Narrow", sans-serif`;
+  const sans = (w, s) => `${w} ${s}px Inter, "Segoe UI", sans-serif`;
+  g.fillStyle = C.ink; g.font = cond(700, 64); g.fillText("Zero", 72, 122);
+  const zw = g.measureText("Zero ").width;
+  g.fillStyle = C.h; g.fillText("xG", 72 + zw, 122);
+  const xw = g.measureText("xG").width;
+  g.beginPath(); g.arc(72 + zw + xw + 14, 114, 7, 0, 2 * Math.PI); g.fill();
+  const ko = new Date(f.ko);
+  g.fillStyle = C.muted; g.font = sans(500, 30); g.fillText(`${leagueName}, ${fmtDay.format(ko)} ${fmtTime.format(ko)}`, 72, 178);
+  const hc = clubs[f.home] || {}, ac = clubs[f.away] || {};
+  const drawShield = (club, cx, cy, s) => {
+    const c = club.c || ["#8b97a8", "#ffffff"];
+    g.save(); g.translate(cx - 12 * s, cy - 14 * s); g.scale(s, s);
+    const p = new Path2D("M12 1.2 22.4 4.6v8.3c0 6.6-4.5 11.1-10.4 13.5C6.1 24 1.6 19.5 1.6 12.9V4.6Z");
+    g.fillStyle = c[0]; g.fill(p); g.strokeStyle = "rgba(255,255,255,.35)"; g.lineWidth = 0.6; g.stroke(p);
+    g.fillStyle = c[1] === c[0] ? "#ffffff" : c[1]; g.font = cond(800, 7); g.textAlign = "center"; g.fillText(club.tla || "", 12, 16.5);
+    g.restore(); g.textAlign = "left";
+  };
+  drawShield(hc, 200, 330, 7); drawShield(ac, 880, 330, 7);
+  g.textAlign = "center"; g.fillStyle = C.ink; g.font = cond(800, 60);
+  g.fillText(hc.short || f.home, 200, 500); g.fillText(ac.short || f.away, 880, 500);
+  g.fillStyle = C.muted; g.font = cond(600, 44); g.fillText("v", 540, 340);
+  const p = f.p, labels = [hc.short || "Home", "Draw", ac.short || "Away"], cols = [C.h, C.d, C.a], xs = [200, 540, 880];
+  for (let i = 0; i < 3; i++) {
+    g.fillStyle = cols[i] === C.d ? C.ink : cols[i]; g.font = cond(800, 128); g.fillText(pct(p[i]), xs[i], 660);
+    g.fillStyle = C.muted; g.font = sans(500, 28); g.fillText(labels[i], xs[i], 705);
+  }
+  g.textAlign = "left";
+  let bx = 72; const bw = 936;
+  for (let i = 0; i < 3; i++) { g.fillStyle = cols[i]; const w = bw * p[i]; g.fillRect(bx, 750, w, 22); bx += w; }
+  g.fillStyle = C.ink; g.font = sans(500, 32);
+  g.fillText(`Expected goals ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}   Likeliest score ${f.score}`, 72, 838);
+  const top = (f.scorers || [])[0];
+  if (top) { g.fillStyle = C.muted; g.fillText(`Likeliest scorer: ${top.player} ${pct(top.p)}`, 72, 888); }
+  g.fillStyle = C.muted; g.font = sans(500, 26);
+  g.fillText(f.status === "provisional" ? "Provisional forecast" : "Forecast saved before kick-off", 72, 990);
+  g.textAlign = "right"; g.fillText("justasudonoob.github.io/ucl_fantasy_model", 1008, 990); g.textAlign = "left";
+  const blob = await new Promise((res) => cv.toBlob(res, "image/png"));
+  const name = `zero-xg-${(hc.slug || "home")}-${(ac.slug || "away")}.png`;
+  const file = new File([blob], name, { type: "image/png" });
+  const text = `${hc.short || f.home} ${pct(p[0])}, draw ${pct(p[1])}, ${ac.short || f.away} ${pct(p[2])} (Zero xG)`;
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file], title: "Zero xG", text, url }); return "shared"; } catch (e) { if (e.name === "AbortError") return "cancelled"; }
+  }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  return "downloaded";
+}
+
+/* Install as an app, and keep a copy for offline use. */
+let installEvent = null;
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvent = e; document.dispatchEvent(new Event("zxg-installable")); });
+function registerSW(path, scope) {
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(path, { scope }).catch(() => {});
+}
+
+/* Theme picker in the top bar. */
+(function () {
+  if (typeof ZXG_SKINS === "undefined") return;
+  const bar = document.querySelector(".topbar .wrap");
+  if (!bar) return;
+  const cur = () => document.documentElement.dataset.skin || "classic";
+  const box = document.createElement("div"); box.className = "skin";
+  box.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false"><i aria-hidden="true"></i>Theme</button>
+    <ul role="menu" hidden>${Object.entries(ZXG_SKINS).map(([k, v]) => `<li><button type="button" role="menuitemradio" data-k="${k}">
+      <span class="sw" style="background:${v.sw[0]};color:${v.sw[1]};font-family:'${v.face}',serif;font-weight:700">Aa</span><b>${v.name}</b><small>${v.note}</small></button></li>`).join("")}</ul>`;
+  bar.appendChild(box);
+  const btn = box.querySelector("button"), menu = box.querySelector("ul");
+  const mark = () => menu.querySelectorAll("[data-k]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.k === cur())));
+  const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (!menu.hidden) return close();
+    Object.keys(ZXG_SKINS).forEach(zxgFonts); mark(); menu.hidden = false; btn.setAttribute("aria-expanded", "true");
+  });
+  menu.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-k]"); if (!b) return;
+    const k = b.dataset.k;
+    if (k === "classic") delete document.documentElement.dataset.skin; else { document.documentElement.dataset.skin = k; zxgFonts(k); }
+    try { localStorage.setItem("zxg:skin", k); } catch (err) { /* not saved */ }
+    mark(); close();
+  });
+  document.addEventListener("click", (e) => { if (!box.contains(e.target)) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+})();
+
+/* Shared data prep for the home-page template previews. */
+async function zxgModel() {
+  const D = await loadData("../../league/data.json");
+  const club = (n) => D.clubs[n] || { short: n, tla: n.slice(0, 3).toUpperCase(), c: ["#8b97a8", "#ffffff"] };
+  const now = Date.now();
+  const future = D.fixtures.filter((f) => f.p && f.p[0] != null && new Date(f.ko) > now).sort((a, b) => new Date(a.ko) - new Date(b.ko));
+  const soon = future.filter((f) => new Date(f.ko) - now < 3 * 864e5);
+  const up = (soon.length >= 4 ? soon : future).slice(0, 10);
+  const top = (f) => Math.max(...f.p);
+  const close = up.slice().sort((a, b) => top(a) - top(b))[0];
+  const fav = up.slice().sort((a, b) => top(b) - top(a))[0];
+  const feature = up.find((f) => (club(f.home).strength || 0) + (club(f.away).strength || 0) > 0.6) || close || up[0];
+  const races = D.leagues.map((L) => ({ code: L.code, name: L.name, played: L.played, left: Math.round(L.left * 2 / L.teams.length),
+    teams: L.teams.slice().sort((a, b) => b.title - a.title).slice(0, 3) }));
+  const week = (D.weeks || []).find((w) => w.current);
+  const scorers = week ? week.players.slice(0, 6) : [];
+  const shoe = D.leagues.map((L) => (L.scorers || [])[0]).filter(Boolean).sort((a, b) => b.goals - a.goals);
+  const B = D.backtest || {};
+  const next = (() => { const ist = 5.5 * 3600e3, day = 864e5; return Math.floor((now + ist) / day) * day + day - ist; })();
+  const link = (f) => "../../league/#/m/" + encodeURIComponent(f.id);
+  const fav3 = (f) => { const i = f.p.indexOf(top(f)); return i === 1 ? "Draw" : club(i === 0 ? f.home : f.away).short; };
+  return { D, club, up, close, fav, feature, races, scorers, shoe, B, next, link, top, fav3, names: D.names };
+}
+
+const lum = (hex) => { const n = parseInt(hex.slice(1), 16), c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
+const onColor = (bg) => lum(bg) > .35 ? "#111318" : "#ffffff";
+zxgModel().then((M) => {
+  const R = M.races.find((r) => r.code === "en.1") || M.races[0], t = R.teams, c = M.club(t[0].name), bg = c.c[0];
+  const tiles = [];
+  tiles.push(`<a class="t big" href="../../league/" style="background:${bg};color:${onColor(bg)}"><span class="crest">${shield(c, 260)}</span>
+    <span class="k">${esc(R.name)} title, ${R.left} games left</span><span class="club d">${esc(c.short)}</span><span class="n d">${pct(t[0].title)}</span>
+    <span class="others">${t.slice(1).map((x) => `<span>${esc(M.club(x.name).short)} ${pct(x.title)}</span>`).join("")}</span></a>`);
+  const cl = M.close;
+  if (cl) tiles.push(`<a class="t" href="${M.link(cl)}"><span class="k">Closest call</span><span class="d" style="font-size:22px;line-height:1.1">${esc(M.club(cl.home).short)} v ${esc(M.club(cl.away).short)}</span>
+    <div class="split">${cl.p.map((x) => `<i style="width:${x * 100}%"></i>`).join("")}</div><span class="s">${cl.p.map(pct).join(" / ")}, ${fmtDay.format(new Date(cl.ko))}</span></a>`);
+  const s = M.scorers[0];
+  if (s) { const sc = M.club(s.club), b2 = sc.c[0];
+    tiles.push(`<a class="t" href="../../league/#/scorers" style="background:${b2};color:${onColor(b2)};border:0"><span class="k">Likeliest scorer this week</span><span class="d" style="font-size:22px;line-height:1.1">${esc(s.player)}</span><span class="n d">${pct(s.p)}</span><span class="s">${esc(sc.short)}, ${s.xg.toFixed(2)} xG</span></a>`); }
+  const left = Math.max(0, M.next - Date.now()), hh = Math.floor(left / 36e5), mm = Math.floor((left % 36e5) / 6e4);
+  tiles.push(`<a class="t ink" href="../../trivia/"><span class="k">Daily trivia</span><span class="d" style="font-size:24px;line-height:1.1">Three questions, against the clock</span><span class="s">New set in ${hh} h ${mm} min</span></a>`);
+  tiles.push(`<a class="t" href="../../ucl/"><span class="k">UCL Fantasy</span><span class="d" style="font-size:24px;line-height:1.1">Squad, captain and transfers</span><span class="s">Expected points for every player</span></a>`);
+  const B = M.B;
+  if (B.rps) tiles.push(`<a class="t wide" href="../../league/#/record"><span class="k">Track record</span><span class="n d">${B.rps.toFixed(3)}</span><span class="s">Ranked probability score over ${B.n.toLocaleString()} past matches; the bookmakers' closing odds scored ${B.rps_market.toFixed(3)}. Lower is better.</span></a>`);
+  tiles.push(`<a class="t wide" href="../../league/"><span class="k">Title favourites</span><span style="display:grid;gap:6px;margin-top:4px">${M.races.map((r) => { const x = r.teams[0], cc = M.club(x.name);
+    return `<span style="display:flex;align-items:center;gap:10px">${shield(cc, 20)}<span style="flex:1">${esc(cc.short)} <span style="opacity:.6">${esc(r.name)}</span></span><b class="d" style="font-size:20px">${pct(x.title)}</b></span>`; }).join("")}</span></a>`);
+  $("#bento").innerHTML = tiles.join("");
+  $("#strip").innerHTML = M.up.map((f) => { const d = new Date(f.ko);
+    return `<a class="m" href="${M.link(f)}"><span class="when">${esc(M.names[f.league])}, ${fmtDay.format(d)} ${fmtTime.format(d)}</span>
+      <span class="who"><span>${shield(M.club(f.home), 18)}${esc(M.club(f.home).short)}</span><span>${shield(M.club(f.away), 18)}${esc(M.club(f.away).short)}</span></span>
+      <div class="split">${f.p.map((x) => `<i style="width:${x * 100}%"></i>`).join("")}</div><span class="pp"><span>${pct(f.p[0])}</span><span>${pct(f.p[1])}</span><span>${pct(f.p[2])}</span></span></a>`; }).join("");
+});
+</script>
+</body>
+</html>

@@ -50,13 +50,18 @@ jobs:
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
         run: |
-          mkdir -p _site/league _site/ucl _site/icons _site/trivia
+          mkdir -p _site/league _site/ucl _site/icons _site/trivia _site/templates
           cp docs/index.html _site/ucl/index.html
           if [ -f league/site/home.html ]; then
             cp league/site/home.html _site/index.html
             cp league/site/index.html league/site/data.json _site/league/
             cp league/site/sw.js league/site/manifest.webmanifest _site/
             cp league/site/icons/* _site/icons/
+            for t in league/site/templates/*.html; do
+              [ -f "$t" ] || continue
+              n=$(basename "$t" .html)
+              if [ "$n" = index ]; then cp "$t" _site/templates/index.html; else mkdir -p "_site/templates/$n"; cp "$t" "_site/templates/$n/index.html"; fi
+            done
             if [ -f league/site/trivia.html ]; then
               cp league/site/trivia.html _site/trivia/index.html
               echo "window.ZXG_CONFIG = $(jq -cn --arg url "${SUPABASE_URL%/}" --arg key "$SUPABASE_PUBLISHABLE_KEY" '{url: $url, key: $key}');" > _site/trivia/config.js
