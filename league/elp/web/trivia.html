@@ -13,13 +13,30 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<script>
+/* theme saved on this device: set before the page paints and load its fonts */
+var ZXG_SKINS = {
+  classic: { name: "Classic", note: "Navy and cobalt, condensed headings", fonts: "", sw: ["#142033", "#2f5bd3"], face: "Barlow Condensed" },
+  pitch: { name: "Pitch", note: "Grass green, sporty condensed type", fonts: "Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;500;600", sw: ["#10261b", "#13784b"], face: "Saira Condensed" },
+  editorial: { name: "Editorial", note: "Serif headlines, crimson accent", fonts: "Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600", sw: ["#161616", "#a3233a"], face: "Fraunces" },
+  terrace: { name: "Terrace", note: "Bold poster type, orange accent", fonts: "Oswald:wght@500;600&family=Work+Sans:wght@400;500;600", sw: ["#1b1b1b", "#d9480f"], face: "Oswald" },
+  midnight: { name: "Midnight", note: "Always dark, gold and serif", fonts: "DM+Serif+Display&family=DM+Sans:wght@400;500;600", sw: ["#0b1220", "#d4af5a"], face: "DM Serif Display" }
+};
+function zxgFonts(k) {
+  var f = ZXG_SKINS[k] && ZXG_SKINS[k].fonts;
+  if (!f || document.getElementById("font-" + k)) return;
+  var l = document.createElement("link"); l.id = "font-" + k; l.rel = "stylesheet";
+  l.href = "https://fonts.googleapis.com/css2?family=" + f + "&display=swap"; document.head.appendChild(l);
+}
+(function () { var k = null; try { k = localStorage.getItem("zxg:skin"); } catch (e) {} if (k && ZXG_SKINS[k] && k !== "classic") { document.documentElement.dataset.skin = k; zxgFonts(k); } })();
+</script>
 <style>
 /*BASE_CSS*/
 .intro { padding-block: 34px 0; }
 .intro h1 { font-size: clamp(44px, 9vw, 84px); line-height: .9; }
 .intro .lead { font-size: clamp(16px, 2.2vw, 19px); max-width: 60ch; margin: 14px 0 6px; }
 .intro details { max-width: 70ch; margin-top: 8px; }
-.intro summary { cursor: pointer; color: var(--cobalt); font-weight: 600; width: max-content; max-width: 100%; }
+.intro summary { cursor: pointer; color: var(--accent); font-weight: 600; width: max-content; max-width: 100%; }
 .intro details ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
 .intro details li { margin: 4px 0; }
 .btn { appearance: none; border: 1.5px solid var(--ink); background: var(--ink); color: var(--paper); border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
@@ -27,7 +44,7 @@
 .btn:disabled { opacity: .55; cursor: default; }
 .btn.ghost { background: none; color: var(--ink); border-color: var(--line); }
 .btn.lg { padding: 13px 22px; font-size: 16px; }
-.link { appearance: none; background: none; border: 0; padding: 0; color: var(--cobalt); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; font: inherit; }
+.link { appearance: none; background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; font: inherit; }
 .status { min-height: 1.5em; margin: 8px 0 0; font-size: 14px; }
 .status.bad { color: var(--red); }
 input[type=text] { font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; min-width: 0; }
@@ -48,7 +65,7 @@ form.row input { flex: 1 1 180px; }
 .tier.open { grid-column: 1 / -1; order: -1; border-color: var(--ink); box-shadow: inset 6px 0 0 var(--mark); padding: 18px 20px 20px 26px; }
 .verdict { font-weight: 700; font-size: 14px; }
 .verdict.r { color: var(--green); } .verdict.w { color: var(--red); } .verdict.t { color: var(--amber); }
-.prompt { font-family: var(--display); font-weight: 700; font-size: clamp(21px, 3vw, 30px); line-height: 1.15; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+.prompt { font-family: var(--display); font-weight: var(--dw); font-size: clamp(21px, 3vw, 30px); line-height: 1.15; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
 .tier:not(.open) .prompt { font-size: 18px; }
 .opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .tier:not(.open) .opts { grid-template-columns: 1fr; gap: 6px; }
@@ -66,7 +83,7 @@ button.opt:disabled { cursor: default; }
 .opt.right .tag { color: var(--green); } .opt.wrong .tag { color: var(--red); }
 .opt.picked { border-color: var(--ink); }
 .clock { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 14px; }
-.clock .secs { font-family: var(--display); font-weight: 700; font-size: 40px; line-height: 1; min-width: 2.2ch; }
+.clock .secs { font-family: var(--display); font-weight: var(--dw); font-size: 40px; line-height: 1; min-width: 2.2ch; }
 .clockbar { height: 10px; border-radius: 5px; background: var(--soft); overflow: hidden; }
 .clockbar i { display: block; height: 100%; width: 100%; background: var(--mark); transform-origin: left center; }
 .clock.low .secs { color: var(--red); }
@@ -78,7 +95,7 @@ button.opt:disabled { cursor: default; }
 .sum .big small { font-size: 22px; color: var(--muted); }
 .mine { display: flex; gap: 10px 28px; flex-wrap: wrap; }
 .mine div { display: grid; }
-.mine b { font-family: var(--display); font-weight: 700; font-size: 32px; line-height: 1.05; }
+.mine b { font-family: var(--display); font-weight: var(--dw); font-size: 32px; line-height: 1.05; }
 .mine span { color: var(--muted); font-size: 13px; }
 .sechead { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; margin-bottom: 10px; }
 .sechead h2 { margin: 0 auto 0 0; }
@@ -93,7 +110,7 @@ td .you { font-weight: 500; color: var(--muted); font-size: 12.5px; margin-left:
 .glist { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
 .glist li { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
 .glist .gname { font-weight: 700; font-size: 17px; }
-.glist .code { font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: .06em; }
+.glist .code { font-family: var(--display); font-weight: var(--dw); font-size: 20px; letter-spacing: .06em; }
 .glist .acts { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
 .gforms { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .gforms label { display: block; font-weight: 600; margin-bottom: 6px; }

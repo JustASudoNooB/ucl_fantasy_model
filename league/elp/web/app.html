@@ -13,6 +13,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<script>
+/* theme saved on this device: set before the page paints and load its fonts */
+var ZXG_SKINS = {
+  classic: { name: "Classic", note: "Navy and cobalt, condensed headings", fonts: "", sw: ["#142033", "#2f5bd3"], face: "Barlow Condensed" },
+  pitch: { name: "Pitch", note: "Grass green, sporty condensed type", fonts: "Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;500;600", sw: ["#10261b", "#13784b"], face: "Saira Condensed" },
+  editorial: { name: "Editorial", note: "Serif headlines, crimson accent", fonts: "Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600", sw: ["#161616", "#a3233a"], face: "Fraunces" },
+  terrace: { name: "Terrace", note: "Bold poster type, orange accent", fonts: "Oswald:wght@500;600&family=Work+Sans:wght@400;500;600", sw: ["#1b1b1b", "#d9480f"], face: "Oswald" },
+  midnight: { name: "Midnight", note: "Always dark, gold and serif", fonts: "DM+Serif+Display&family=DM+Sans:wght@400;500;600", sw: ["#0b1220", "#d4af5a"], face: "DM Serif Display" }
+};
+function zxgFonts(k) {
+  var f = ZXG_SKINS[k] && ZXG_SKINS[k].fonts;
+  if (!f || document.getElementById("font-" + k)) return;
+  var l = document.createElement("link"); l.id = "font-" + k; l.rel = "stylesheet";
+  l.href = "https://fonts.googleapis.com/css2?family=" + f + "&display=swap"; document.head.appendChild(l);
+}
+(function () { var k = null; try { k = localStorage.getItem("zxg:skin"); } catch (e) {} if (k && ZXG_SKINS[k] && k !== "classic") { document.documentElement.dataset.skin = k; zxgFonts(k); } })();
+</script>
 <style>
 /*BASE_CSS*/
 .tabs { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid var(--line); margin-top: 18px; }
@@ -23,10 +40,10 @@
 .matches { display: grid; gap: 10px; }
 a.match { display: grid; grid-template-columns: 92px minmax(0, 1fr) minmax(0, 1.25fr) auto; gap: 6px 18px; align-items: center;
   background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; color: inherit; text-decoration: none; box-shadow: var(--shadow); }
-a.match:hover { border-color: var(--cobalt); }
+a.match:hover { border-color: var(--accent); }
 .when { color: var(--muted); font-size: 13px; line-height: 1.3; }
 .when b { display: block; color: var(--ink); font-weight: 600; font-size: 14px; }
-.teams { display: grid; gap: 4px; font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.1; min-width: 0; }
+.teams { display: grid; gap: 4px; font-family: var(--display); font-weight: var(--dw); font-size: 20px; line-height: 1.1; min-width: 0; }
 .meta { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .two > div { min-width: 0; }
@@ -42,10 +59,10 @@ td.heat { padding: 6px 10px 6px 14px; }
 .key b { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; }
 .res { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 4px 18px; align-items: center; color: inherit; text-decoration: none;
   background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
-.score { font-family: var(--display); font-weight: 700; font-size: 21px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score { font-family: var(--display); font-weight: var(--dw); font-size: 21px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .back { display: inline-block; margin-top: 16px; text-decoration: none; font-weight: 500; }
 .mhead { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin-top: 12px; }
-.mhead .side { display: grid; justify-items: center; gap: 8px; text-align: center; font-family: var(--display); font-weight: 700; font-size: clamp(22px, 4vw, 34px); line-height: 1.05; color: inherit; text-decoration: none; }
+.mhead .side { display: grid; justify-items: center; gap: 8px; text-align: center; font-family: var(--display); font-weight: var(--dw); font-size: clamp(22px, 4vw, 34px); line-height: 1.05; color: inherit; text-decoration: none; }
 .mhead .mid { text-align: center; color: var(--muted); font-size: 13.5px; }
 .mhead .mid b { display: block; color: var(--ink); font-size: 16px; }
 .bigp { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; margin: 4px 0 10px; }
@@ -70,10 +87,10 @@ td.heat { padding: 6px 10px 6px 14px; }
 .btn { appearance: none; border: 1.5px solid var(--ink); background: var(--ink); color: var(--paper); border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
 .btn:hover { box-shadow: inset 0 -3px 0 var(--mark); }
 .bigp .fav .big { display: inline-block; box-shadow: inset 0 -.18em 0 var(--mark); padding: 0 .1em; }
-.btn.ghost { background: none; color: var(--cobalt); }
+.btn.ghost { background: none; color: var(--accent); }
 .weeks { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
 .weeks button { appearance: none; border: 1.5px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; cursor: pointer; font-weight: 500; }
-.weeks button[aria-pressed="true"] { border-color: var(--cobalt); color: var(--cobalt); }
+.weeks button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
 .lgs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
 .fact .big { font-size: 38px; line-height: 1; }

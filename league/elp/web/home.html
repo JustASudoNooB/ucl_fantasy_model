@@ -17,6 +17,23 @@
   // old links to the UCL page (it used to live at the site root) keep working
   if (/^#(matchday|players|matches|clubs|my-team|lab|league|guide)\b/.test(location.hash)) location.replace("ucl/" + location.hash);
 </script>
+<script>
+/* theme saved on this device: set before the page paints and load its fonts */
+var ZXG_SKINS = {
+  classic: { name: "Classic", note: "Navy and cobalt, condensed headings", fonts: "", sw: ["#142033", "#2f5bd3"], face: "Barlow Condensed" },
+  pitch: { name: "Pitch", note: "Grass green, sporty condensed type", fonts: "Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;500;600", sw: ["#10261b", "#13784b"], face: "Saira Condensed" },
+  editorial: { name: "Editorial", note: "Serif headlines, crimson accent", fonts: "Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600", sw: ["#161616", "#a3233a"], face: "Fraunces" },
+  terrace: { name: "Terrace", note: "Bold poster type, orange accent", fonts: "Oswald:wght@500;600&family=Work+Sans:wght@400;500;600", sw: ["#1b1b1b", "#d9480f"], face: "Oswald" },
+  midnight: { name: "Midnight", note: "Always dark, gold and serif", fonts: "DM+Serif+Display&family=DM+Sans:wght@400;500;600", sw: ["#0b1220", "#d4af5a"], face: "DM Serif Display" }
+};
+function zxgFonts(k) {
+  var f = ZXG_SKINS[k] && ZXG_SKINS[k].fonts;
+  if (!f || document.getElementById("font-" + k)) return;
+  var l = document.createElement("link"); l.id = "font-" + k; l.rel = "stylesheet";
+  l.href = "https://fonts.googleapis.com/css2?family=" + f + "&display=swap"; document.head.appendChild(l);
+}
+(function () { var k = null; try { k = localStorage.getItem("zxg:skin"); } catch (e) {} if (k && ZXG_SKINS[k] && k !== "classic") { document.documentElement.dataset.skin = k; zxgFonts(k); } })();
+</script>
 <style>
 /*BASE_CSS*/
 .hero { padding-block: 44px 8px; }
@@ -24,17 +41,17 @@
 .lead { font-size: clamp(17px, 2.4vw, 20px); max-width: 52ch; margin: 16px 0 0; }
 .doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
 .door { display: grid; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; color: inherit; text-decoration: none; box-shadow: var(--shadow); }
-.door:hover { border-color: var(--cobalt); }
-.door b { font-family: var(--display); font-weight: 700; font-size: 34px; line-height: 1; }
+.door:hover { border-color: var(--accent); }
+.door b { font-family: var(--display); font-weight: var(--dw); font-size: 34px; line-height: 1; }
 .door span { color: var(--muted); }
 .door.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); box-shadow: inset 6px 0 0 var(--mark); }
 .door.primary span { color: color-mix(in oklab, var(--paper) 75%, var(--ink)); }
 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .pick { display: grid; gap: 8px; color: inherit; text-decoration: none; }
-.pick:hover { border-color: var(--cobalt); }
+.pick:hover { border-color: var(--accent); }
 .pick .k { color: var(--muted); font-size: 13px; }
-.pick .t { font-family: var(--display); font-weight: 700; font-size: 22px; line-height: 1.1; display: grid; gap: 4px; }
-.pick .n { font-family: var(--display); font-weight: 700; font-size: 42px; line-height: 1; color: var(--cobalt); }
+.pick .t { font-family: var(--display); font-weight: var(--dw); font-size: 22px; line-height: 1.1; display: grid; gap: 4px; }
+.pick .n { font-family: var(--display); font-weight: var(--dw); font-size: 42px; line-height: 1; color: var(--accent); }
 .btn { appearance: none; border: 1.5px solid var(--ink); background: var(--ink); color: var(--paper); border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
 .btn:hover { box-shadow: inset 0 -3px 0 var(--mark); }
 @media (max-width: 760px) { .doors, .three { grid-template-columns: 1fr; } }
