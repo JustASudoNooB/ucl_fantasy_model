@@ -18,6 +18,12 @@
   if (/^#(matchday|players|matches|clubs|my-team|lab|league|guide)\b/.test(location.hash)) location.replace("ucl/" + location.hash);
 </script>
 <script>
+/* layout saved on this device: open it instead of the classic home page (?layout=classic shows this one) */
+(function () { var k = null; try { k = localStorage.getItem("zxg:layout"); } catch (e) {}
+  if (/[?&]layout=classic/.test(location.search)) { try { localStorage.setItem("zxg:layout", "classic"); } catch (e) {} if (history.replaceState) history.replaceState(null, "", location.pathname + location.hash); return; }
+  if (k && /^[1-4]$/.test(k)) location.replace("templates/" + k + "/" + location.hash); })();
+</script>
+<script>
 /* theme saved on this device: set before the page paints and load its fonts */
 var ZXG_SKINS = {
   classic: { name: "Classic", note: "Navy and cobalt, condensed headings", fonts: "", sw: ["#142033", "#2f5bd3"], face: "Barlow Condensed" },
@@ -81,7 +87,9 @@ function zxgFonts(k) {
   <p>Data: <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a>, <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a>, the UEFA Champions League Fantasy feed, and football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API.</p>
 </footer>
 <script>
+window.ZXG_ROOT = "./"; window.ZXG_LAYOUT = "classic";
 /*COMMON_JS*/
+/*LAYOUT_JS*/
 (function () {
   loadData("league/data.json").then((D) => {
     const club = (n) => D.clubs[n] || { short: n, c: ["#8b97a8", "#fff"] };

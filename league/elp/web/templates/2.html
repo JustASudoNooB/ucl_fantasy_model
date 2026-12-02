@@ -80,6 +80,8 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
 <script>
 /*COMMON_JS*/
 /*PREP_JS*/
+window.ZXG_ROOT = "../../"; window.ZXG_LAYOUT = "2";
+/*LAYOUT_JS*/
 zxgModel().then((M) => {
   $("#sub").textContent = `${M.up.length} matches, win / draw / win`;
   $("#rows").innerHTML = M.up.map((f) => {

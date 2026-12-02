@@ -75,6 +75,8 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--hair)
 <script>
 /*COMMON_JS*/
 /*PREP_JS*/
+window.ZXG_ROOT = "../../"; window.ZXG_LAYOUT = "3";
+/*LAYOUT_JS*/
 $("#date").textContent = new Intl.DateTimeFormat(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date());
 zxgModel().then((M) => {
   const races = M.races.slice().sort((a, b) => b.teams[0].title - a.teams[0].title);

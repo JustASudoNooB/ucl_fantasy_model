@@ -56,7 +56,7 @@ jobs:
             cp league/site/home.html _site/index.html
             cp league/site/index.html league/site/data.json _site/league/
             cp league/site/sw.js league/site/manifest.webmanifest _site/
-            cp league/site/icons/* _site/icons/
+            cp -r league/site/icons/. _site/icons/
             for t in league/site/templates/*.html; do
               [ -f "$t" ] || continue
               n=$(basename "$t" .html)

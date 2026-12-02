@@ -419,7 +419,7 @@ function registerSW(path, scope) {
 
 /* Theme picker in the top bar. */
 (function () {
-  if (typeof ZXG_SKINS === "undefined") return;
+  if (typeof ZXG_SKINS === "undefined" || window.ZXG_LAYOUT) return;   // home pages have the layout picker instead
   const bar = document.querySelector(".topbar .wrap");
   if (!bar) return;
   const cur = () => document.documentElement.dataset.skin || "classic";

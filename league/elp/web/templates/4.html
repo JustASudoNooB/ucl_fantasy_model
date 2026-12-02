@@ -68,6 +68,8 @@ footer { color: var(--muted); font-size: 13px; padding: 24px 0 30px; }
 <script>
 /*COMMON_JS*/
 /*PREP_JS*/
+window.ZXG_ROOT = "../../"; window.ZXG_LAYOUT = "4";
+/*LAYOUT_JS*/
 const lum = (hex) => { const n = parseInt(hex.slice(1), 16), c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
 const onColor = (bg) => lum(bg) > .35 ? "#111318" : "#ffffff";
 zxgModel().then((M) => {

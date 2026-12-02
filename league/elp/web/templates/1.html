@@ -83,6 +83,8 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
 <script>
 /*COMMON_JS*/
 /*PREP_JS*/
+window.ZXG_ROOT = "../../"; window.ZXG_LAYOUT = "1";
+/*LAYOUT_JS*/
 zxgModel().then((M) => {
   const f = M.feature, h = M.club(f.home), a = M.club(f.away), ko = new Date(f.ko);
   const bar = (p) => `<div class="bar">${p.map((x) => `<i style="width:${x * 100}%"></i>`).join("")}</div>`;
