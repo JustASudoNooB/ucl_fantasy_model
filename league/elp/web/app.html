@@ -103,6 +103,24 @@ td.heat { padding: 6px 10px 6px 14px; }
 .fact p { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }
 ul.plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .loading { padding: 60px 0; color: var(--muted); }
+.fxl { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 4px; font-size: 12.5px; color: var(--muted); font-weight: 400; white-space: normal; }
+.fxl a { color: inherit; text-decoration: none; } .fxl a:hover b { box-shadow: inset 0 -2px 0 var(--mark); }
+.fxl b { color: var(--ink); font-weight: 600; }
+td.pl { white-space: normal; min-width: 0; width: 100%; }
+.season .club { display: inline-flex; gap: 5px; align-items: center; vertical-align: -2px; }
+.cmp td { white-space: normal; padding: 8px 6px; }
+.cmp td.v { width: 24%; text-align: center; font-variant-numeric: tabular-nums; font-size: 15px; }
+.cmp td.v.better { font-weight: 700; box-shadow: inset 0 -3px 0 var(--mark); }
+.cmp td.k { text-align: center; color: var(--muted); font-size: 13px; line-height: 1.3; }
+.cmp td.k small { display: block; font-size: 11.5px; opacity: .85; }
+.cmp tr.grp td { text-align: left; color: var(--ink); font-weight: 600; font-size: 13px; padding-top: 16px; border-bottom-color: var(--line); }
+.cmp th.v { text-align: center; }
+.h2h { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px; }
+.h2h li { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 10px; align-items: baseline; font-size: 14px; }
+.h2h li .d { color: var(--muted); font-size: 12.5px; }
+.h2h li b { font-weight: 700; }
+.h2h li .x { color: var(--muted); font-size: 12px; margin-left: 6px; }
+.season { color: var(--muted); font-size: 12.5px; margin-top: 3px; }
 @media (max-width: 760px) {
   .two { grid-template-columns: 1fr; }
   a.match { grid-template-columns: minmax(0, 1fr) auto; }
@@ -148,7 +166,7 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     const inner = `${shield(c, size || 18)}<span class="nm">${esc(c.short)}</span>`;
     return link === false ? `<span class="club">${inner}</span>` : `<a class="club" href="#/c/${c.slug}">${inner}</a>`;
   };
-  const when = (iso) => { const t = new Date(iso); return `<div class="when"><b>${fmtDay.format(t)}</b>${fmtTime.format(t)}</div>`; };
+  const when = (iso, tbc) => { const t = new Date(iso); return `<div class="when"><b>${fmtDay.format(t)}</b>${tbc ? "time TBC" : fmtTime.format(t)}</div>`; };
   const statusChip = (f) => f.status === "saved" ? `<span class="chip c-saved">Saved</span>` : f.status === "started" ? `<span class="chip c-live">Kicked off</span>` : `<span class="chip c-prov">Provisional</span>`;
   const cls = (p, c) => (p == null || p < 0.005) ? "zero" : c;
   const league = (code) => D.leagues.find((l) => l.code === code);
@@ -162,11 +180,11 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
 
   function matchCard(f) {
     const hc = club(f.home), ac = club(f.away);
-    return `<a class="match" href="#/m/${enc(f.id)}">${when(f.ko)}
+    return `<a class="match" href="#/m/${enc(f.id)}">${when(f.ko, f.tbc)}
       <div class="teams">${cname(f.home, 18, false)}${cname(f.away, 18, false)}</div>
       <div class="pick">${bar(f.p)}
         <div class="probs"><span><strong>${pct(f.p[0])}</strong> ${esc(hc.short)}</span><span><strong>${pct(f.p[1])}</strong> draw</span><span class="pa"><strong>${pct(f.p[2])}</strong> ${esc(ac.short)}</span></div>
-        <div class="meta">xG ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}, likeliest ${esc(f.score)}${f.scorers && f.scorers[0] ? `, scorer pick ${esc(f.scorers[0].player)} ${pct(f.scorers[0].p)}` : ""}</div></div>
+        <div class="meta">xG ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}, predicted ${esc(f.pick ? f.pick[0] : f.score)}${f.scorers && f.scorers[0] ? `, scorer pick ${esc(f.scorers[0].player)} ${pct(f.scorers[0].p)}` : ""}</div></div>
       <div class="st">${statusChip(f)}</div></a>`;
   }
 
@@ -191,13 +209,13 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     const res = D.results.filter((r) => r.league === code).slice(0, 10);
     view.innerHTML = `<nav class="tabs" aria-label="League">${tabs}</nav>
       <p class="lead">${fav ? `${esc(club(fav.name).short)} are ${pct(fav.title)} to win ${esc(THE[code] || L.name)}. ` : ""}${L.left} of ${L.played + L.left} matches left.</p>
-      <section><h2>Next matches</h2><p class="sub">Saved: the forecast was frozen about a day before kick-off and is graded after. Provisional: today's numbers, frozen the day before. Times in your time zone; tap a match for the score grid, scorers and reasons.</p>
+      <section><h2>Next matches</h2><p class="sub">Saved: the forecast was frozen about a day before kick-off and is graded after. Provisional: today's numbers, frozen the day before. Times in your time zone; "time TBC" until the league fixes the kick-off. Tap a match for the score grid, head to head, season numbers and scorers.</p>
         <div class="matches">${fx.length ? fx.map(matchCard).join("") : `<div class="empty">No ${esc(L.name)} fixtures in the next eight days.</div>`}</div></section>
       <section><h2>Title race</h2><p class="sub" id="tr-sub"></p><div id="tr"></div></section>
       <section><h2>Who finishes where</h2><p class="sub">Each club's chances from ${(D.sims || 10000).toLocaleString()} simulated seasons, sorted by expected final points.</p>
         <div class="scroll"><table id="tbl"></table></div><div class="key" id="key"></div></section>
       <section class="two">
-        <div><h2>Likeliest scorers this week</h2><p class="sub">Chance to score at least once in this week's ${esc(L.name)} matches. <a href="#/scorers">All five leagues</a></p><div class="scroll"><table id="wk"></table></div></div>
+        <div><h2>Likeliest scorers this week</h2><p class="sub">Chance to score at least once in this week's ${esc(L.name)} matches, with each match, the predicted score from his club's side and his chance in that game. <a href="#/scorers">All five leagues</a></p><div class="scroll"><table id="wk"></table></div></div>
         <div><h2>Season top scorer race</h2><p class="sub">Goals so far, expected by the end of the season, and the chance of finishing top.</p><div class="scroll"><table id="race"></table></div></div>
       </section>
       <section><h2>Results against the forecast</h2><p class="sub">The chance the model gave to what happened. Close: the result had 30% or more. Miss: 20-30%. Upset: under 20%.</p>
@@ -255,9 +273,9 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
   function weekTable(L) {
     const w = currentWeek();
     const ps = w ? w.players.filter((p) => p.league === L.code).slice(0, 10) : [];
-    $("#wk").innerHTML = `<thead><tr><th class="l">Player</th><th class="l">Club</th><th>Games</th><th>xG</th><th>To score</th></tr></thead><tbody>` +
-      (ps.length ? ps.map((p) => `<tr><td class="l">${esc(p.player)}</td><td class="l">${cname(p.club, 16)}</td><td>${p.matches}</td><td>${p.xg.toFixed(2)}</td><td class="pct-ucl">${pct(p.p)}</td></tr>`).join("")
-        : `<tr><td class="l zero" colspan="5">No matches this week.</td></tr>`) + "</tbody>";
+    $("#wk").innerHTML = `<thead><tr><th class="l">Player and matches</th><th>xG</th><th>To score</th></tr></thead><tbody>` +
+      (ps.length ? ps.map((p) => `<tr><td class="l pl"><span class="club">${shield(club(p.club), 16)}<span class="nm">${esc(p.player)}</span></span>${fxLine(p)}</td><td style="vertical-align:top">${p.xg.toFixed(2)}</td><td class="pct-ucl" style="vertical-align:top">${pct(p.p)}</td></tr>`).join("")
+        : `<tr><td class="l zero" colspan="3">No matches this week.</td></tr>`) + "</tbody>";
   }
 
   function raceTable(L) {
@@ -277,7 +295,7 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     const p = m.p;
     let html = `<a class="back" href="#/l/${KEY[m.league]}">${esc(L ? L.name : "")}</a>
       <div class="mhead"><a class="side" href="#/c/${hc.slug}">${shield(hc, 54)}${esc(hc.short)}</a>
-        <div class="mid"><b>${fmtDay.format(ko)}</b>${fmtTime.format(ko)}<br>${r ? `<span class="cond" style="font-size:40px;color:var(--ink)">${esc(r.result)}</span>` : statusChip(f)}</div>
+        <div class="mid"><b>${fmtDay.format(ko)}</b>${f && f.tbc ? "Time TBC" : fmtTime.format(ko)}<br>${r ? `<span class="cond" style="font-size:40px;color:var(--ink)">${esc(r.result)}</span>` : statusChip(f)}</div>
         <a class="side" href="#/c/${ac.slug}">${shield(ac, 54)}${esc(ac.short)}</a></div>`;
     if (r) {
       html += `<div class="card" style="margin-top:16px"><span class="chip v-${esc(r.verdict || "hit")}">${esc(r.verdict || "hit")}</span>
@@ -293,12 +311,13 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     }
     if (f) {
       html += `<div class="kpis"><div class="card kpi"><div class="big cond">${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}</div><p>Expected goals</p></div>
-        <div class="card kpi"><div class="big cond">${esc(f.score)}</div><p>Likeliest score</p></div>
+        <div class="card kpi"><div class="big cond">${esc(f.pick ? f.pick[0] : f.score)}</div><p>Predicted score${f.pick ? `, ${pct(f.pick[1])} exactly` : ""}${f.pick && f.pick[0] !== f.score ? `. Single likeliest ${esc(f.score)}` : ""}</p></div>
         <div class="card kpi"><div class="big cond">${pct(f.over)}</div><p>Over 2.5 goals</p></div>
         <div class="card kpi"><div class="big cond">${pct(f.btts)}</div><p>Both teams score</p></div></div>
         <section class="two"><div><h3>Score grid</h3><p class="sub">Chance of each final score; ${esc(hc.short)} goals down the side.</p><div class="scroll" style="padding:8px">${grid(f.grid)}</div></div>
         <div><h3>Why</h3><p class="sub">Ratings are multiples of an average ${esc(L ? L.name : "")} club.</p>${why(hc, ac, f)}</div></section>
-        <section><h3>Likeliest scorers</h3><p class="sub">Chance to score at least once: his share of his club's goals, times his club's expected goals here, times how often he plays. No line-ups on the free data, so a player who is out still shows.</p>
+        ${f.pre ? `<section class="two">${h2hBlock(f, hc, ac)}${seasonBlock(f, hc, ac, L)}</section>` : ""}
+        <section><h3>Likeliest scorers</h3><p class="sub">Chance to score at least once: his share of his club's goals, times his club's expected goals here, times how often he plays. Season goals are league goals. The free data has no line-ups, injuries, suspensions or player records against a given club, so a player who is out still shows.</p>
         <div class="two">${scorerCol(f, "h", hc)}${scorerCol(f, "a", ac)}</div></section>
         <p><button class="btn" id="share" type="button">Share this forecast</button> <span class="muted small" id="share-msg"></span></p>`;
     }
@@ -344,8 +363,89 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     const list = (f.scorers || []).filter((s) => s.side === side).slice(0, 6);
     const max = Math.max(0.5, ...list.map((s) => s.p));
     return `<div class="card"><h3>${shield(c, 18)} ${esc(c.short)}</h3><div class="sc-list">` +
-      (list.length ? list.map((s) => `<div class="sc"><div>${esc(s.player)}<div class="b"><i style="width:${s.p / max * 100}%"></i></div></div><div style="text-align:right"><b>${pct(s.p)}</b><div class="muted small">xG ${s.xg.toFixed(2)}</div></div></div>`).join("")
+      (list.length ? list.map((s) => `<div class="sc"><div>${esc(s.player)}${seasonLine(s.season)}<div class="b"><i style="width:${s.p / max * 100}%"></i></div></div><div style="text-align:right"><b>${pct(s.p)}</b><div class="muted small">xG ${s.xg.toFixed(2)}</div></div></div>`).join("")
         : `<p class="muted">No scorer data for this club yet.</p>`) + `</div></div>`;
+  }
+
+  const seasonLine = (x) => !x ? "" : `<div class="season">${x.g} goal${x.g === 1 ? "" : "s"}${x.gp ? ` in ${x.gp} games` : ""}${x.pen ? `, ${x.pen} from penalties` : ""}${x.a ? `, ${x.a} assist${x.a === 1 ? "" : "s"}` : ""} this season</div>`;
+  const DIV2 = { "en.2": "Championship", "es.2": "Segunda", "de.2": "2. Bundesliga", "it.2": "Serie B", "fr.2": "Ligue 2" };
+  const SINCE = (code) => (D.h2h_since || {})[code] || "2010-11";
+
+  function h2hBlock(f, hc, ac) {
+    const h = f.pre.h2h, n = h.n;
+    const head = `<div><h3>Head to head</h3><p class="sub">League meetings in the data: ${esc((D.names || {})[f.league] || "top flight")} since ${esc(SINCE(f.league))}, and both top two divisions since 2023-24. Cups are not included.</p>`;
+    if (!n) return head + `<div class="empty">No league meetings in that time.</div></div>`;
+    const [vw, vd, vl] = h.venue, vn = vw + vd + vl;
+    const rows = h.last.map(([d, lg, same, hg, ag]) => {
+      const home = same ? hc : ac, away = same ? ac : hc;
+      const hb = hg > ag ? "b" : "span", ab = ag > hg ? "b" : "span";
+      return `<li><span class="d">${fmtDate.format(new Date(d))} ${new Date(d).getFullYear()}</span><span><${hb}>${esc(home.short)}</${hb}> ${hg}-${ag} <${ab}>${esc(away.short)}</${ab}>${DIV2[lg] ? `<span class="x">${esc(DIV2[lg])}</span>` : ""}</span></li>`;
+    }).join("");
+    return head + `<div class="card">${bar([h.w / n, h.d / n, h.l / n])}
+      <div class="probs"><span><strong>${h.w}</strong> ${esc(hc.short)} win${h.w === 1 ? "" : "s"}</span><span><strong>${h.d}</strong> draw${h.d === 1 ? "" : "s"}</span><span class="pa"><strong>${h.l}</strong> ${esc(ac.short)} win${h.l === 1 ? "" : "s"}</span></div>
+      <p class="meta">${n} meeting${n === 1 ? "" : "s"}, goals ${h.gf}-${h.ga}.${vn ? ` At ${esc(hc.short)}: ${vw} home win${vw === 1 ? "" : "s"}, ${vd} draw${vd === 1 ? "" : "s"}, ${vl} away win${vl === 1 ? "" : "s"}.` : ""}</p>
+      <ul class="h2h">${rows}</ul></div></div>`;
+  }
+
+  function seasonBlock(f, hc, ac, L) {
+    const H = f.pre.home || {}, A = f.pre.away || {}, ha = H.all || {}, aa = A.all || {}, hv = H.venue || {}, av = A.venue || {};
+    const avg = (D.avg || {})[f.league] || {};
+    if (!ha.n || !aa.n) return "";
+    const nClubs = (D.clubs_n || {})[f.league] || 20;
+    const num = (v, d) => v == null ? "-" : (+v).toFixed(d);
+    // one comparison row; dir 1 = higher is better, -1 = lower is better, 0 = no judgement
+    const row = (label, a, b, dir, d, lg, note) => {
+      const better = (x, y) => dir && x != null && y != null && x !== y && (dir > 0 ? x > y : x < y);
+      return `<tr><td class="v${better(a, b) ? " better" : ""}">${typeof a === "string" ? a : num(a, d)}</td><td class="k">${label}${lg != null ? `<small>league ${typeof lg === "string" ? lg : num(lg, d)}</small>` : ""}${note ? `<small>${note}</small>` : ""}</td><td class="v${better(b, a) ? " better" : ""}">${typeof b === "string" ? b : num(b, d)}</td></tr>`;
+    };
+    const of = (k, x) => `${x[k]} of ${x.n}`;
+    const ord = (n) => n + (["th", "st", "nd", "rd"][((n % 100) - 20) % 10] || ["th", "st", "nd", "rd"][n % 100] || "th");
+    const grp = (t) => `<tr class="grp"><td colspan="3">${t}</td></tr>`;
+    let h = `<div><h3>This season</h3><p class="sub">League games only, per game unless stated. The better figure of the two is underlined. Expected goals, shots, corners, fouls and cards from football-data.co.uk.</p>
+      <div class="card"><div class="scroll"><table class="cmp"><thead><tr><th class="v">${shield(hc, 16)} ${esc(hc.short)}</th><th></th><th class="v">${shield(ac, 16)} ${esc(ac.short)}</th></tr></thead><tbody>`;
+    h += grp("Attack and defence");
+    h += row("Games", ha.n, aa.n, 0, 0);
+    h += row("Goals scored", ha.gf, aa.gf, 1, 2, avg.gf);
+    h += row("Goals conceded", ha.ga, aa.ga, -1, 2, avg.ga);
+    h += row("Expected goals for", ha.xgf, aa.xgf, 1, 2, avg.xgf);
+    h += row("Expected goals against", ha.xga, aa.xga, -1, 2, avg.xga);
+    h += row("Shots", ha.sh, aa.sh, 1, 1, avg.sh);
+    h += row("Shots on target", ha.sot, aa.sot, 1, 1, avg.sot);
+    h += row("Shots on target faced", ha.sota, aa.sota, -1, 1, avg.sota);
+    h += row("Corners", ha.cor, aa.cor, 0, 1, avg.cor);
+    h += row("Clean sheets", of("cs", ha), of("cs", aa), 0, 0);
+    h += row("Failed to score", of("fts", ha), of("fts", aa), 0, 0);
+    h += row("Over 2.5 goals", of("o25", ha), of("o25", aa), 0, 0, null, "games with 3 or more goals");
+    h += row("Both teams scored", of("btts", ha), of("btts", aa), 0, 0);
+    h += grp(`${esc(hc.short)} at home, ${esc(ac.short)} away`);
+    h += row("Games", hv.n, av.n, 0, 0);
+    h += row("Goals scored", hv.gf, av.gf, 1, 2);
+    h += row("Goals conceded", hv.ga, av.ga, -1, 2);
+    h += row("Expected goals for", hv.xgf, av.xgf, 1, 2);
+    h += row("Expected goals against", hv.xga, av.xga, -1, 2);
+    h += grp("Discipline");
+    h += row("Yellow cards", ha.yc, aa.yc, -1, 2, avg.yc);
+    h += row("Red cards, season", ha.reds, aa.reds, -1, 0);
+    h += row("Fouls committed", ha.fo, aa.fo, -1, 1, avg.fo);
+    h += row("Most booked", H.cards_rank ? `${ord(H.cards_rank)} of ${nClubs}` : "-", A.cards_rank ? `${ord(A.cards_rank)} of ${nClubs}` : "-", 0, 0, null, "1st = most cards a game");
+    h += `</tbody></table></div><p class="meta">Suspensions and injuries are not in the free data, so check the clubs' team news before a deadline.</p></div></div>`;
+    return h;
+  }
+
+  // this week's matches for one player: day, opponent, predicted score from his club's side, chance to score
+  function fxLine(p) {
+    if (!p.fx || !p.fx.length) return "";
+    const c = club(p.club);
+    return `<div class="fxl">${p.fx.map((x) => {
+      const o = club(x.opp), d = new Date(x.ko);
+      let pr = "";
+      if (x.score) {
+        const [a, b] = x.score.split("-").map(Number), gf = x.h ? a : b, ga = x.h ? b : a;
+        pr = `, ${gf}-${ga} ${gf > ga ? "win" : gf === ga ? "draw" : "loss"}`;
+      }
+      const res = x.g == null ? `${pct(x.p)}` : (x.g > 0 ? `scored${x.g > 1 ? ` ${x.g}` : ""}` : "no goal");
+      return `<a href="#/m/${enc(x.id)}">${fmtDayShort.format(d)} ${x.h ? "v" : "at"} <b>${esc(o.short)}</b>${pr}, ${res}</a>`;
+    }).join("")}</div>`;
   }
 
   /* ---------------------------------------------------------------- scorers view */
@@ -360,11 +460,13 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
       const rows = w ? w.players.slice(0, 20) : [];
       const SR = D.scorer_record || {};
       view.innerHTML = `<section><h2>Europe's top scorers this week</h2>
-        <p class="sub">Across the five leagues, the players likeliest to score in their matches from Tuesday to Monday. Expected goals add up over a player's games that week.</p>
+        <p class="sub">Across the five leagues, the players likeliest to score in their matches from Tuesday to Monday. Under each name: his matches, the predicted score from his club's side and his chance in that game (or what happened, once graded). Expected goals add up over his games that week.</p>
         <div class="weeks">${weeks.map((x, i) => `<button type="button" data-i="${i}" aria-pressed="${i === wi}">${x.current ? "This week" : label(x)}</button>`).join("")}</div>
-        <div class="scroll"><table><thead><tr><th></th><th class="l">Player</th><th class="l">Club</th><th class="l">League</th><th>Games</th><th>xG</th><th>To score</th>${graded ? "<th>Goals</th>" : ""}</tr></thead><tbody>
-        ${rows.length ? rows.map((p, i) => `<tr><td class="zero">${i + 1}</td><td class="l">${esc(p.player)}</td><td class="l">${cname(p.club, 16)}</td><td class="l zero">${esc(D.names[p.league])}</td><td>${p.matches}</td><td>${p.xg.toFixed(2)}</td><td class="pct-ucl">${pct(p.p)}</td>${graded ? `<td>${p.graded ? p.goals : "-"}</td>` : ""}</tr>`).join("")
-          : `<tr><td colspan="7" class="l zero">No matches this week.</td></tr>`}</tbody></table></div></section>
+        <div class="scroll"><table><thead><tr><th></th><th class="l">Player and matches</th><th>To score</th>${graded ? "<th>Goals</th>" : ""}</tr></thead><tbody>
+        ${rows.length ? rows.map((p, i) => `<tr><td class="zero" style="vertical-align:top">${i + 1}</td><td class="l pl"><b>${esc(p.player)}</b>
+          <div class="season"><span class="club">${shield(club(p.club), 14)}<span class="nm">${esc(club(p.club).short)}</span></span>, ${esc(D.names[p.league])}${p.season ? `, ${p.season.g} goal${p.season.g === 1 ? "" : "s"}${p.season.gp ? ` in ${p.season.gp}` : ""} this season` : ""}</div>${fxLine(p)}</td>
+          <td style="vertical-align:top"><b class="pct-ucl" style="font-size:17px">${pct(p.p)}</b><div class="season">xG ${p.xg.toFixed(2)}</div></td>${graded ? `<td style="vertical-align:top">${p.graded ? p.goals : "-"}</td>` : ""}</tr>`).join("")
+          : `<tr><td colspan="4" class="l zero">No matches this week.</td></tr>`}</tbody></table></div></section>
         <section><h2>By league</h2><div class="lgs">${D.leagues.map((L) => {
           const ps = w ? w.players.filter((p) => p.league === L.code).slice(0, 5) : [];
           return `<div class="card"><h3><a href="#/l/${KEY[L.code]}" style="color:inherit">${esc(L.name)}</a></h3><ul class="plain">${ps.length ? ps.map((p) => `<li style="display:flex;justify-content:space-between;gap:8px"><span class="club">${shield(club(p.club), 14)}<span class="nm">${esc(p.player)}</span></span><b>${pct(p.p)}</b></li>`).join("") : `<li class="muted">No matches this week.</li>`}</ul></div>`;
@@ -403,6 +505,7 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     if (B.rps != null) html += `<div class="card fact"><div class="big cond">${B.rps.toFixed(4)}</div><p>Result RPS over ${B.n.toLocaleString()} matches (${(B.seasons || []).join(" and ")}); bookmakers' closing odds ${B.rps_market.toFixed(4)}.</p></div>`;
     if (B.over != null) html += `<div class="card fact"><div class="big cond">${B.over.toFixed(4)}</div><p>Over 2.5 goals, Brier score; closing over/under odds ${B.over_market.toFixed(4)}, league base rate ${B.over_base.toFixed(4)}.</p></div>`;
     if (B.score != null) html += `<div class="card fact"><div class="big cond">${pct(B.score_hit)}</div><p>Likeliest score was the actual score; exact-score log loss ${B.score.toFixed(3)} against ${B.score_base.toFixed(3)} for base rates.</p></div>`;
+    if (B.pick_points != null) html += `<div class="card fact"><div class="big cond">${B.pick_points.toFixed(2)}</div><p>Points a game for the predicted score in a predictor game (3 for the exact score, 1 for the result); the single likeliest score earned ${B.top_points.toFixed(2)}. Exact ${pct(B.pick_hit)}.</p></div>`;
     if (B.tables) html += `<div class="card fact"><div class="big cond">${B.tables.model.points_mae.toFixed(1)}</div><p>Points off per club in final-table forecasts from 1 Nov, 1 Jan and 1 Mar (rating every club the same: ${B.tables.base.points_mae.toFixed(1)}).</p></div>`;
     html += `</div></section>`;
     view.innerHTML = html;

@@ -161,3 +161,21 @@ def summarise(m: np.ndarray) -> dict:
                 xg_home=float((m.sum(1) * g).sum()), xg_away=float((m.sum(0) * g).sum()),
                 p_over25=float(m[tot >= 3].sum()), p_btts=float(m[1:, 1:].sum()), top_score=f"{i}-{j}",
                 p_top_score=float(m[i, j]))
+
+
+def pick_score(grid) -> list:
+    """The score to predict: most expected points under the usual predictor-game scoring (3 for the exact
+    score, 1 for the right result), so it agrees with the likeliest result. The single likeliest cell is
+    often 1-1 even when one side is a clear favourite. Returns [score, chance of that exact score]."""
+    tot = sum(map(sum, grid)) or 1.0
+    out = {"H": 0.0, "D": 0.0, "A": 0.0}
+    for i, row in enumerate(grid):
+        for j, v in enumerate(row):
+            out["H" if i > j else "D" if i == j else "A"] += v / tot
+    best, at = -1.0, (0, 0)
+    for i, row in enumerate(grid):
+        for j, v in enumerate(row):
+            e = out["H" if i > j else "D" if i == j else "A"] + 2 * v / tot
+            if e > best:
+                best, at = e, (i, j)
+    return [f"{at[0]}-{at[1]}", round(grid[at[0]][at[1]] / tot, 4)]

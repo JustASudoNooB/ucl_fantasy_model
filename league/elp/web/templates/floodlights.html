@@ -228,14 +228,14 @@ window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "floodlights";
     $("#stand").style.setProperty("--fan", h.c[0] === "#ffffff" ? h.c[1] : h.c[0]);
     const slab = (c, side) => `background:linear-gradient(${side === "h" ? 90 : 270}deg, ${c.c[0]}, ${c.c[0]} 70%, rgba(0,0,0,.25)); color:${M.onColor(c.c[0])}`;
     $("#bug").href = M.link(f);
-    $("#bug").innerHTML = `<span class="k"><span><b>${esc(M.names[f.league])}</b></span><span>${fmtDay.format(ko)}, ${fmtTime.format(ko)} your time</span></span>
+    $("#bug").innerHTML = `<span class="k"><span><b>${esc(M.names[f.league])}</b></span><span>${fmtDay.format(ko)}, ${f.tbc ? "time TBC" : fmtTime.format(ko) + " your time"}</span></span>
       <div class="score">
         <div class="team h d" style="${slab(h, "h")}"><span class="nm"><span class="full">${esc(h.short)}</span><span class="tla">${esc(h.tla)}</span></span>${shield(h, 36)}</div>
         <div class="nums d">${["Home", "Draw", "Away"].map((l, i) => `<div class="${i === pk.i ? "fav" : ""}"><b>${pct(f.p[i])}</b><small>${l}</small></div>`).join("")}</div>
         <div class="team a d" style="${slab(a, "a")}">${shield(a, 36)}<span class="nm"><span class="full">${esc(a.short)}</span><span class="tla">${esc(a.tla)}</span></span></div>
       </div>
       <div class="tri">${f.p.map((x) => `<i style="width:${x * 100}%"></i>`).join("")}</div>
-      <div class="facts"><span>Expected goals <b>${f.xg[0].toFixed(1)} v ${f.xg[1].toFixed(1)}</b></span><span>Likeliest score <b>${esc(f.score)}</b></span>${f.market ? `<span>Bookmakers <b>${f.market.map(pct).join(" / ")}</b></span>` : ""}<span>Pick: <b>${esc(pk.who)}</b></span></div>`;
+      <div class="facts"><span>Expected goals <b>${f.xg[0].toFixed(1)} v ${f.xg[1].toFixed(1)}</b></span><span>Predicted score <b>${esc(f.pick ? f.pick[0] : f.score)}</b></span>${f.market ? `<span>Bookmakers <b>${f.market.map(pct).join(" / ")}</b></span>` : ""}<span>Pick: <b>${esc(pk.who)}</b></span></div>`;
 
     const ad = (x) => { const H = M.club(x.home), A = M.club(x.away), q = M.pick(x);
       return `<a class="ad d" href="${M.link(x)}"><span class="sq" style="background:${H.c[0]}"></span>${esc(H.tla)}
@@ -247,7 +247,7 @@ window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "floodlights";
     $("#span").textContent = fmtDay.format(first) === fmtDay.format(last) ? fmtDay.format(first) : `${fmtDay.format(first)} to ${fmtDay.format(last)}`;
     $("#lower").innerHTML = M.up.map((x) => { const H = M.club(x.home), A = M.club(x.away), d = new Date(x.ko), q = M.pick(x);
       return `<a class="lt" href="${M.link(x)}" style="--hc:${H.c[0] === "#ffffff" ? H.c[1] : H.c[0]};--ac:${A.c[0] === "#ffffff" ? A.c[1] : A.c[0]}">
-        <span class="tm"><b>${fmtTime.format(d)}</b>${fmtDate.format(d)}</span>
+        <span class="tm"><b>${x.tbc ? "TBC" : fmtTime.format(d)}</b>${fmtDate.format(d)}</span>
         <span class="s h d"><span class="nm"><span class="full">${esc(H.short)}</span><span class="tla">${esc(H.tla)}</span></span>${shield(H, 22)}</span>
         <span class="pp d">${x.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}</span>`).join("")}</span>
         <span class="s a d">${shield(A, 22)}<span class="nm"><span class="full">${esc(A.short)}</span><span class="tla">${esc(A.tla)}</span></span></span></a>`; }).join("");

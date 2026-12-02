@@ -222,7 +222,7 @@ window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "terrace";
           <span class="mid px">${f.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}</span>`).join("")}</span>
           <span class="half" style="background:${bar(A)}"><span class="nm px" style="${label(A)}">${esc(nmOf(A))}</span></span>
           <span class="fringe r" style="--fc:${A.c[0]}"></span></div>
-        <div class="when"><span>${esc(M.names[f.league])}</span><span>${fmtDay.format(d)}, ${fmtTime.format(d)}</span></div></a>`; }).join("");
+        <div class="when"><span>${esc(M.names[f.league])}</span><span>${fmtDay.format(d)}, ${kickTime(f)}</span></div></a>`; }).join("");
 
     $("#bunting").innerHTML = M.races.map((r) => { const [t, u] = r.teams, c = M.club(t.name), fg = M.textOn(c.c[0], c.c[1]);
       return `<a class="pennant" href="${ROOT}league/" style="background:linear-gradient(180deg, ${c.c[0]} 0 76%, ${c.c[1]} 76% 81%, ${c.c[0]} 81%);color:${fg}">

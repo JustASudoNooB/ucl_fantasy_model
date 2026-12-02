@@ -175,7 +175,7 @@ window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "tactics";
   zxgModel().then((M) => {
     const f = M.feature, H = M.club(f.home), A = M.club(f.away), ko = new Date(f.ko), pk = M.pick(f);
     $("#title").innerHTML = `<u>${esc(H.short)} v ${esc(A.short)}</u>`;
-    $("#when").textContent = `${M.names[f.league]}, ${fmtDay.format(ko)}, kick-off ${fmtTime.format(ko)}`;
+    $("#when").textContent = `${M.names[f.league]}, ${fmtDay.format(ko)}, kick-off ${kickTime(f)}`;
     const rgb = (h) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
     const near = (a, b) => { const p = rgb(a), q = rgb(b); return Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]) < 120; };
     // away shirt: the second colour when both clubs' first colours are alike (Brentford v Arsenal)
@@ -193,7 +193,7 @@ window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "tactics";
       <ellipse class="ring" pathLength="1" cx="${cx}" cy="96" rx="118" ry="74" transform="rotate(-4 ${cx} 96)"/>`;
     $("#talk").innerHTML = `<h2 class="sk">Team talk</h2><ol>
       <li>Expected goals: <b>${f.xg[0].toFixed(1)}</b> for ${esc(H.short)}, <b>${f.xg[1].toFixed(1)}</b> for ${esc(A.short)}.</li>
-      <li>Likeliest score: <b>${esc(f.score)}</b>.</li>
+      <li>Predicted score: <b>${esc(f.pick ? f.pick[0] : f.score)}</b>.</li>
       ${f.market ? `<li>The bookmakers say <b>${f.market.map(pct).join(" / ")}</b>.</li>` : ""}
       <li>Chance of a goal for both sides: <b>${pct(1 - Math.exp(-f.xg[0]))}</b> and <b>${pct(1 - Math.exp(-f.xg[1]))}</b>.</li></ol>
       <p class="call">Our call: <span>${esc(pk.who)}</span></p><a class="go" href="${M.link(f)}">Full match notes</a>`;

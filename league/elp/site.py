@@ -22,7 +22,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import __version__, grade, history, ledger, model, players, predict, scorers, season
+from . import __version__, grade, history, ledger, matchup, model, players, predict, scorers, season
 from .colors import colors
 from .config import LEAGUES, REPORTS, ROOT, SEASON
 from .data import kickoff_utc, load
@@ -66,6 +66,15 @@ def _num(x, d: int = 4):
     return None if math.isnan(v) else round(v, d)
 
 
+
+
+def _int(x):
+    v = _num(x, 0)
+    return None if v is None else int(v)
+
+
+def _time(t) -> bool:
+    return isinstance(t, str) and bool(re.fullmatch(r"\d{1,2}:\d{2}", t.strip()))
 
 
 def _iso(dt) -> str:
@@ -116,6 +125,12 @@ def collect() -> dict:
     fits = {lg: model.fit(lg, df, asof, model.promoted_clubs(df, lg, SEASON)) for lg in LEAGUES}
     lists = {lg: scorers.load(lg).dropna(subset=["team"]) for lg in LEAGUES}
     stats = {lg: players.club_stats(df, lg, now) for lg in LEAGUES}
+    nums = {lg: matchup.numbers(lg) for lg in LEAGUES}
+    season_sc: dict[tuple, dict] = {}
+    for lg, sc in lists.items():
+        for x in sc.itertuples():
+            season_sc[(x.team, x.player)] = dict(g=int(x.goals), a=_int(getattr(x, "assists", None)),
+                                                pen=_int(getattr(x, "penalties", None)), gp=_int(getattr(x, "played", None)))
 
     # clubs: name, colours, code, form, ratings now
     clubs: dict[str, dict] = {}
@@ -137,7 +152,8 @@ def collect() -> dict:
         out = []
         for x in rs:
             side = "h" if x["team"] == side_home else "a"
-            out.append(dict(side=side, player=x["player"], p=_r(x["p_score"]), xg=_r(x["xg"]), play=_r(x["p_play"], 2)))
+            out.append(dict(side=side, player=x["player"], p=_r(x["p_score"]), xg=_r(x["xg"]), play=_r(x["p_play"], 2),
+                            season=season_sc.get((x["team"], x["player"]))))
         return sorted(out, key=lambda x: -x["xg"])
 
     fixtures, seen = [], set()
@@ -155,7 +171,8 @@ def collect() -> dict:
                              score=m.get("top_score"),
                              market=[_num(rec["market"][k]) for k in ("p_home", "p_draw", "p_away")] if "market" in rec else None,
                              grid=det["grid"], home_adv=det.get("home_adv"),
-                             scorers=scorer_list(frozen_sc.get(mid, []), m["home"], m["away"])))
+                             scorers=scorer_list(frozen_sc.get(mid, []), m["home"], m["away"]),
+                             tbc=not _time(m.get("time")), pre=matchup.preview(m["league"], m["home"], m["away"], nums[m["league"]])))
         seen.add(mid)
     for r in predict.upcoming(df, 8 * 24).itertuples():
         if r.id in seen:
@@ -170,8 +187,11 @@ def collect() -> dict:
                              xg=[_r(s["xg_home"], 2), _r(s["xg_away"], 2)], over=_r(s["p_over25"], 4), btts=_r(s["p_btts"], 4),
                              score=s["top_score"], market=[_r(x, 4) for x in q] if q else None,
                              grid=det["grid"], home_adv=det["home_adv"],
-                             scorers=scorer_list(sc, r.home, r.away)))
+                             scorers=scorer_list(sc, r.home, r.away),
+                             tbc=not _time(r.time), pre=matchup.preview(r.league, r.home, r.away, nums[r.league])))
     fixtures.sort(key=lambda f: f["ko"])
+    for f in fixtures:
+        f["pick"] = model.pick_score(f["grid"])
 
     # graded results, with the scorers who scored among those forecast
     results = []
@@ -196,33 +216,40 @@ def collect() -> dict:
     weeks: dict[str, dict] = {}
     goals = {} if sg.empty else {(x.id, x.player): int(x.goals) for x in sg.itertuples()}
 
-    def add_week(mid, league, ko, home, away, rs):
+    def add_week(mid, league, ko, home, away, rs, score=None, tbc=False):
         w = players.week_of(ko)
         for x in rs:
             team = home if x["side"] == "h" else away
             key = (league, x["player"], team)
             e = weeks.setdefault(w, {}).setdefault(key, dict(player=x["player"], club=team, league=league, xg=0.0,
-                                                               matches=0, goals=0, graded=0))
+                                                               matches=0, goals=0, graded=0, fx=[],
+                                                               season=x.get("season")))
             e["xg"] += x["xg"]
             e["matches"] += 1
-            if (mid, x["player"]) in goals:
-                e["goals"] += goals[(mid, x["player"])]
+            g = goals.get((mid, x["player"]))
+            if g is not None:
+                e["goals"] += g
                 e["graded"] += 1
+            e["fx"].append(dict(id=mid, opp=away if x["side"] == "h" else home, h=x["side"] == "h", ko=_iso(ko), tbc=tbc,
+                                p=x["p"], xg=x["xg"], score=score, g=g))
 
     for f in fixtures:
-        add_week(f["id"], f["league"], datetime.fromisoformat(f["ko"].replace("Z", "+00:00")), f["home"], f["away"], f["scorers"])
+        add_week(f["id"], f["league"], datetime.fromisoformat(f["ko"].replace("Z", "+00:00")), f["home"], f["away"], f["scorers"],
+                 f["pick"][0], f["tbc"])
     for mid, rs in frozen_sc.items():
         if any(f["id"] == mid for f in fixtures):
             continue
         r0 = rs[0]
         ko = kickoff_utc(r0["league"], r0["date"], r0["time"])
-        add_week(mid, r0["league"], ko, r0["home"], r0["away"], scorer_list(rs, r0["home"], r0["away"]))
+        add_week(mid, r0["league"], ko, r0["home"], r0["away"], scorer_list(rs, r0["home"], r0["away"]),
+                 model.pick_score(details[mid]["grid"])[0] if mid in details else by.get(mid, {}).get("model", {}).get("top_score"))
     cur = players.week_of(now)
     week_out = []
     for w in sorted(weeks, reverse=True)[:6]:
         ps = sorted(weeks[w].values(), key=lambda e: -e["xg"])[:60]
         for e in ps:
             e["xg"] = round(e["xg"], 3)
+            e["fx"].sort(key=lambda x: x["ko"])
             e["p"] = round(1 - math.exp(-e["xg"]), 3)
         start = datetime.fromisoformat(w)
         week_out.append(dict(start=w, end=(start + timedelta(days=6)).date().isoformat(), current=w == cur, players=ps))
@@ -257,7 +284,9 @@ def collect() -> dict:
                         over_market=gl.get("over25", {}).get("vs_market", {}).get("market", {}).get("brier"),
                         over_base=gl.get("over25", {}).get("base_rate", {}).get("brier"),
                         score=gl.get("scoreline", {}).get("model_logloss"), score_base=gl.get("scoreline", {}).get("base_logloss"),
-                        score_hit=gl.get("scoreline", {}).get("top_score_hit"))
+                        score_hit=gl.get("scoreline", {}).get("top_score_hit"),
+                        pick_hit=gl.get("scoreline", {}).get("pick_hit"), pick_points=gl.get("scoreline", {}).get("pick_points"),
+                        top_points=gl.get("scoreline", {}).get("top_points"))
     want = f"model sigma {season.SIGMA}"
     summ = {r["variant"]: r for r in sb.get("summary", [])}
     if want in summ and "no-skill" in summ:
@@ -285,7 +314,9 @@ def collect() -> dict:
             for s in seas.get("golden_shoe", [])[:15]]
     return dict(version=__version__, made_at=seas.get("made_at"), built_at=_iso(now), sims=seas.get("sims"),
                 names={c: LONG[c] for c in LEAGUES}, clubs=clubs, leagues=leagues, fixtures=fixtures, results=results[:300],
-                weeks=week_out, record=record, scorer_record=players.summary(sg), backtest=backtest, golden_shoe=shoe)
+                weeks=week_out, record=record, scorer_record=players.summary(sg), backtest=backtest, golden_shoe=shoe,
+                avg={lg: nums[lg].get("avg", {}) for lg in LEAGUES}, clubs_n={lg: nums[lg].get("clubs") for lg in LEAGUES},
+                h2h_since=matchup.since())
 
 
 def _icons(out: Path) -> None:

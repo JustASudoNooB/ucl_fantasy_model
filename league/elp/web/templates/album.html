@@ -169,7 +169,7 @@ window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "album";
         <a class="sticker ${still ? "" : "slap"}" href="${M.link(f)}" style="--r:${tilt(n)}deg;--fc:${fc};--fo:${M.onColor(fc)};animation-delay:${.15 + n * .06}s">
           <div class="kits"><div class="kit" style="background:${M.kitCss(f.home, H.c, .7)}">${shield(H, 38)}<b class="ci">${esc(H.tla)}</b></div>
             <div class="kit" style="background:${M.kitCss(f.away, A.c, .7)}">${shield(A, 38)}<b class="ci">${esc(A.tla)}</b></div><span class="vs ci">v</span></div>
-          <div class="meta"><span>${esc(M.names[f.league])}</span><span>${fmtDate.format(d)} ${fmtTime.format(d).replace(/:00(?= |$)/, "")}</span></div>
+          <div class="meta"><span>${esc(M.names[f.league])}</span><span>${fmtDate.format(d)} ${f.tbc ? "TBC" : fmtTime.format(d).replace(/:00(?= |$)/, "")}</span></div>
           <div class="names ci">${esc(H.short)} v ${esc(A.short)}</div>
           <div class="ps ci">${f.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}<small>${["Home", "Draw", "Away"][i]}</small></span>`).join("")}</div>
         </a></div>`; }).join("");

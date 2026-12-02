@@ -234,7 +234,10 @@ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&":
 const pct = (p) => p == null ? "" : (p >= 0.995 ? ">99%" : p > 0 && p < 0.005 ? "<1%" : Math.round(p * 100) + "%");
 const fmtDay = new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric", month: "short" });
 const fmtTime = new Intl.DateTimeFormat(undefined, { hour: "2-digit", minute: "2-digit" });
+// kick-off time, or "time TBC" while the league has not fixed it (the date is right, the hour a placeholder)
+const kickTime = (f) => (f && f.tbc) ? "time TBC" : fmtTime.format(new Date(f.ko));
 const fmtDate = new Intl.DateTimeFormat(undefined, { day: "numeric", month: "short" });
+const fmtDayShort = new Intl.DateTimeFormat(undefined, { weekday: "short" });
 const store = {
   get(k) { try { return localStorage.getItem("zxg:" + k); } catch (e) { return null; } },
   set(k, v) { try { localStorage.setItem("zxg:" + k, v); } catch (e) { /* storage unavailable */ } }
@@ -333,7 +336,7 @@ async function shareCard(f, clubs, leagueName, url) {
   const xw = g.measureText("xG").width;
   g.beginPath(); g.arc(72 + zw + xw + 14, 114, 7, 0, 2 * Math.PI); g.fill();
   const ko = new Date(f.ko);
-  g.fillStyle = C.muted; g.font = sans(500, 30); g.fillText(`${leagueName}, ${fmtDay.format(ko)} ${fmtTime.format(ko)}`, 72, 178);
+  g.fillStyle = C.muted; g.font = sans(500, 30); g.fillText(`${leagueName}, ${fmtDay.format(ko)} ${kickTime(f)}`, 72, 178);
   const hc = clubs[f.home] || {}, ac = clubs[f.away] || {};
   const drawShield = (club, cx, cy, s) => {
     const c = club.c || ["#8b97a8", "#ffffff"];
@@ -356,7 +359,7 @@ async function shareCard(f, clubs, leagueName, url) {
   let bx = 72; const bw = 936;
   for (let i = 0; i < 3; i++) { g.fillStyle = cols[i]; const w = bw * p[i]; g.fillRect(bx, 750, w, 22); bx += w; }
   g.fillStyle = C.ink; g.font = sans(500, 32);
-  g.fillText(`Expected goals ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}   Likeliest score ${f.score}`, 72, 838);
+  g.fillText(`Expected goals ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}   Predicted score ${f.pick ? f.pick[0] : f.score}`, 72, 838);
   const top = (f.scorers || [])[0];
   if (top) { g.fillStyle = C.muted; g.fillText(`Likeliest scorer: ${top.player} ${pct(top.p)}`, 72, 888); }
   g.fillStyle = C.muted; g.font = sans(500, 26);
@@ -513,14 +516,14 @@ async function zxgModel() {
     $("#stand").style.setProperty("--fan", h.c[0] === "#ffffff" ? h.c[1] : h.c[0]);
     const slab = (c, side) => `background:linear-gradient(${side === "h" ? 90 : 270}deg, ${c.c[0]}, ${c.c[0]} 70%, rgba(0,0,0,.25)); color:${M.onColor(c.c[0])}`;
     $("#bug").href = M.link(f);
-    $("#bug").innerHTML = `<span class="k"><span><b>${esc(M.names[f.league])}</b></span><span>${fmtDay.format(ko)}, ${fmtTime.format(ko)} your time</span></span>
+    $("#bug").innerHTML = `<span class="k"><span><b>${esc(M.names[f.league])}</b></span><span>${fmtDay.format(ko)}, ${f.tbc ? "time TBC" : fmtTime.format(ko) + " your time"}</span></span>
       <div class="score">
         <div class="team h d" style="${slab(h, "h")}"><span class="nm"><span class="full">${esc(h.short)}</span><span class="tla">${esc(h.tla)}</span></span>${shield(h, 36)}</div>
         <div class="nums d">${["Home", "Draw", "Away"].map((l, i) => `<div class="${i === pk.i ? "fav" : ""}"><b>${pct(f.p[i])}</b><small>${l}</small></div>`).join("")}</div>
         <div class="team a d" style="${slab(a, "a")}">${shield(a, 36)}<span class="nm"><span class="full">${esc(a.short)}</span><span class="tla">${esc(a.tla)}</span></span></div>
       </div>
       <div class="tri">${f.p.map((x) => `<i style="width:${x * 100}%"></i>`).join("")}</div>
-      <div class="facts"><span>Expected goals <b>${f.xg[0].toFixed(1)} v ${f.xg[1].toFixed(1)}</b></span><span>Likeliest score <b>${esc(f.score)}</b></span>${f.market ? `<span>Bookmakers <b>${f.market.map(pct).join(" / ")}</b></span>` : ""}<span>Pick: <b>${esc(pk.who)}</b></span></div>`;
+      <div class="facts"><span>Expected goals <b>${f.xg[0].toFixed(1)} v ${f.xg[1].toFixed(1)}</b></span><span>Predicted score <b>${esc(f.pick ? f.pick[0] : f.score)}</b></span>${f.market ? `<span>Bookmakers <b>${f.market.map(pct).join(" / ")}</b></span>` : ""}<span>Pick: <b>${esc(pk.who)}</b></span></div>`;
 
     const ad = (x) => { const H = M.club(x.home), A = M.club(x.away), q = M.pick(x);
       return `<a class="ad d" href="${M.link(x)}"><span class="sq" style="background:${H.c[0]}"></span>${esc(H.tla)}
@@ -532,7 +535,7 @@ async function zxgModel() {
     $("#span").textContent = fmtDay.format(first) === fmtDay.format(last) ? fmtDay.format(first) : `${fmtDay.format(first)} to ${fmtDay.format(last)}`;
     $("#lower").innerHTML = M.up.map((x) => { const H = M.club(x.home), A = M.club(x.away), d = new Date(x.ko), q = M.pick(x);
       return `<a class="lt" href="${M.link(x)}" style="--hc:${H.c[0] === "#ffffff" ? H.c[1] : H.c[0]};--ac:${A.c[0] === "#ffffff" ? A.c[1] : A.c[0]}">
-        <span class="tm"><b>${fmtTime.format(d)}</b>${fmtDate.format(d)}</span>
+        <span class="tm"><b>${x.tbc ? "TBC" : fmtTime.format(d)}</b>${fmtDate.format(d)}</span>
         <span class="s h d"><span class="nm"><span class="full">${esc(H.short)}</span><span class="tla">${esc(H.tla)}</span></span>${shield(H, 22)}</span>
         <span class="pp d">${x.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}</span>`).join("")}</span>
         <span class="s a d">${shield(A, 22)}<span class="nm"><span class="full">${esc(A.short)}</span><span class="tla">${esc(A.tla)}</span></span></span></a>`; }).join("");

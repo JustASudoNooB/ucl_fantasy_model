@@ -214,13 +214,13 @@ window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "programme";
     const f = M.feature, h = M.club(f.home), a = M.club(f.away), ko = new Date(f.ko), pk = M.pick(f);
     $("#feature").href = M.link(f);
     $("#feature").innerHTML = `<span class="k">The big match, ${esc(M.names[f.league])}</span><b>${esc(h.short)} v ${esc(a.short)}</b>
-      <span>Kick-off ${fmtTime.format(ko)}, ${fmtDay.format(ko)}. Expected goals ${f.xg[0].toFixed(1)} v ${f.xg[1].toFixed(1)}.</span>
+      <span>Kick-off ${kickTime(f)}, ${fmtDay.format(ko)}. Predicted score ${esc(f.pick ? f.pick[0] : f.score)}. Expected goals ${f.xg[0].toFixed(1)} v ${f.xg[1].toFixed(1)}.</span>
       <span class="pickline">Our pick <em>${esc(pk.who)} ${pct(f.p[pk.i])}</em></span>`;
     $("#issue").innerHTML = `Issue No. ${M.issue}<br>${new Intl.DateTimeFormat(undefined, { weekday: "long", day: "numeric", month: "long" }).format(new Date())}`;
     $("#inside").innerHTML = [`The pools coupon: ${M.up.length} fixtures marked`, "Title races in five leagues", "The golden boot race", "Your free ticket to the daily trivia"].map((x) => `<li>${x}</li>`).join("");
 
     $("#coupon").innerHTML = M.up.map((x, n) => { const H = M.club(x.home), A = M.club(x.away), q = M.pick(x), d = new Date(x.ko);
-      return `<tr><td class="n">${n + 1}</td><td class="m"><a href="${M.link(x)}">${esc(H.short)} v ${esc(A.short)}</a><small>${esc(M.names[x.league])}, ${fmtDay.format(d)} ${fmtTime.format(d)}</small></td>
+      return `<tr><td class="n">${n + 1}</td><td class="m"><a href="${M.link(x)}">${esc(H.short)} v ${esc(A.short)}</a><small>${esc(M.names[x.league])}, ${fmtDay.format(d)} ${kickTime(x)}</small></td>
         ${x.p.map((v, i) => `<td class="c ${i === q.i ? "on" : ""}">${Math.round(v * 100)}${i === q.i ? `<span class="stamp" style="position:absolute;inset:0;animation-delay:${.35 + n * .07}s">${X}</span>` : ""}</td>`).join("")}</tr>`; }).join("");
 
     $("#races").innerHTML = M.races.map((r) => `<div class="mini"><h3>${esc(r.name)}<small>${r.left} left</small></h3>${r.teams.slice(0, 3).map((t) => `<div><span>${esc(M.club(t.name).short)}</span><b>${pct(t.title)}</b></div>`).join("")}</div>`).join("");

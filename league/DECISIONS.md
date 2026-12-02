@@ -145,3 +145,21 @@ plus the original as Classic:
   half-and-half scarf, the title races as bunting.
 Each layout lives at /templates/<name>/; the site root shows the default (site.py DEFAULT_LAYOUT) and sends a
 visitor to the layout they picked. Club-colour text checks contrast and falls back to black or white.
+
+**2026-12-02 · v0.8.0 · Match previews and a predicted score that agrees with the result.**
+Zero asked for each player's opponents this week, head to head, team numbers and discipline next to the
+percentages, and pointed at the score prediction.
+- Predicted score: the single likeliest scoreline was 1-1 in 40 of 58 coming fixtures, even for clear favourites
+  (Man City v Leeds, 60% home win). The site now shows the score worth the most in a predictor game (3 points for
+  the exact score, 1 for the result), which always sits inside the likeliest result. Backtest, 2,348 matches of
+  2025-26 and 2026-27: 0.75 points a game against 0.66 for the likeliest cell; exact hits 11.1% against 12.5%.
+  The ledger still records the likeliest cell, so the graded numbers don't change.
+- Scorers: each player's matches this week (day, opponent, predicted score from his club's side, his chance in
+  that game) and his league goals this season (football-data.org top-scorer list).
+- Match page: league head to head (openfootball top flights since 2010-11, 2012-13 for La Liga, 2013-14 for
+  Serie A, 2014-15 for Ligue 1; both top divisions since 2023-24) and this season's per-game numbers, overall and
+  at the venue, with league averages: goals, expected goals, shots, shots on target, corners, clean sheets,
+  yellow and red cards, fouls, and a most-booked rank (football-data.co.uk match statistics).
+- Not shown because no free source we use has them: a player's record against a given club, suspensions,
+  injuries and line-ups. The pages say so.
+- Fixtures whose kick-off time the league hasn't set show "time TBC" instead of the 12:00 placeholder.

@@ -389,7 +389,10 @@
   "scoreline": {
    "model_logloss": 2.9307,
    "base_logloss": 3.1052,
-   "top_score_hit": 0.1248
+   "top_score_hit": 0.1248,
+   "pick_hit": 0.1107,
+   "pick_points": 0.7474,
+   "top_points": 0.6627
   }
  },
  "vs_market": {

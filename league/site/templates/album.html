@@ -159,7 +159,10 @@ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&":
 const pct = (p) => p == null ? "" : (p >= 0.995 ? ">99%" : p > 0 && p < 0.005 ? "<1%" : Math.round(p * 100) + "%");
 const fmtDay = new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric", month: "short" });
 const fmtTime = new Intl.DateTimeFormat(undefined, { hour: "2-digit", minute: "2-digit" });
+// kick-off time, or "time TBC" while the league has not fixed it (the date is right, the hour a placeholder)
+const kickTime = (f) => (f && f.tbc) ? "time TBC" : fmtTime.format(new Date(f.ko));
 const fmtDate = new Intl.DateTimeFormat(undefined, { day: "numeric", month: "short" });
+const fmtDayShort = new Intl.DateTimeFormat(undefined, { weekday: "short" });
 const store = {
   get(k) { try { return localStorage.getItem("zxg:" + k); } catch (e) { return null; } },
   set(k, v) { try { localStorage.setItem("zxg:" + k, v); } catch (e) { /* storage unavailable */ } }
@@ -258,7 +261,7 @@ async function shareCard(f, clubs, leagueName, url) {
   const xw = g.measureText("xG").width;
   g.beginPath(); g.arc(72 + zw + xw + 14, 114, 7, 0, 2 * Math.PI); g.fill();
   const ko = new Date(f.ko);
-  g.fillStyle = C.muted; g.font = sans(500, 30); g.fillText(`${leagueName}, ${fmtDay.format(ko)} ${fmtTime.format(ko)}`, 72, 178);
+  g.fillStyle = C.muted; g.font = sans(500, 30); g.fillText(`${leagueName}, ${fmtDay.format(ko)} ${kickTime(f)}`, 72, 178);
   const hc = clubs[f.home] || {}, ac = clubs[f.away] || {};
   const drawShield = (club, cx, cy, s) => {
     const c = club.c || ["#8b97a8", "#ffffff"];
@@ -281,7 +284,7 @@ async function shareCard(f, clubs, leagueName, url) {
   let bx = 72; const bw = 936;
   for (let i = 0; i < 3; i++) { g.fillStyle = cols[i]; const w = bw * p[i]; g.fillRect(bx, 750, w, 22); bx += w; }
   g.fillStyle = C.ink; g.font = sans(500, 32);
-  g.fillText(`Expected goals ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}   Likeliest score ${f.score}`, 72, 838);
+  g.fillText(`Expected goals ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}   Predicted score ${f.pick ? f.pick[0] : f.score}`, 72, 838);
   const top = (f.scorers || [])[0];
   if (top) { g.fillStyle = C.muted; g.fillText(`Likeliest scorer: ${top.player} ${pct(top.p)}`, 72, 888); }
   g.fillStyle = C.muted; g.font = sans(500, 26);
@@ -442,7 +445,7 @@ async function zxgModel() {
         <a class="sticker ${still ? "" : "slap"}" href="${M.link(f)}" style="--r:${tilt(n)}deg;--fc:${fc};--fo:${M.onColor(fc)};animation-delay:${.15 + n * .06}s">
           <div class="kits"><div class="kit" style="background:${M.kitCss(f.home, H.c, .7)}">${shield(H, 38)}<b class="ci">${esc(H.tla)}</b></div>
             <div class="kit" style="background:${M.kitCss(f.away, A.c, .7)}">${shield(A, 38)}<b class="ci">${esc(A.tla)}</b></div><span class="vs ci">v</span></div>
-          <div class="meta"><span>${esc(M.names[f.league])}</span><span>${fmtDate.format(d)} ${fmtTime.format(d).replace(/:00(?= |$)/, "")}</span></div>
+          <div class="meta"><span>${esc(M.names[f.league])}</span><span>${fmtDate.format(d)} ${f.tbc ? "TBC" : fmtTime.format(d).replace(/:00(?= |$)/, "")}</span></div>
           <div class="names ci">${esc(H.short)} v ${esc(A.short)}</div>
           <div class="ps ci">${f.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}<small>${["Home", "Draw", "Away"][i]}</small></span>`).join("")}</div>
         </a></div>`; }).join("");

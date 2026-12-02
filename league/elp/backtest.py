@@ -99,6 +99,14 @@ def calibration(res: pd.DataFrame, col: str = "p") -> list[dict]:
     return g.round(4).to_dict("records")
 
 
+def _pts(pick: str, hg, ag) -> float:
+    """Predictor-game points: 3 for the exact score, 1 for the right result only."""
+    h, a = map(int, pick.split("-"))
+    if (h, a) == (int(hg), int(ag)):
+        return 3.0
+    return 1.0 if scoring.outcome(h, a) == scoring.outcome(int(hg), int(ag)) else 0.0
+
+
 def run(seasons=("2025-26", "2026-27"), xi: float = model.XI, shrink: float = model.SHRINK, quiet: bool = False,
         shot_w: float | None = None) -> dict:
     df = load()
@@ -125,6 +133,7 @@ def run(seasons=("2025-26", "2026-27"), xi: float = model.XI, shrink: float = mo
                 for g in games.itertuples():
                     mat = f.scores(g.home, g.away)
                     s = model.summarise(mat)
+                    pk = model.pick_score(mat.tolist())[0]
                     p = (s["p_home"], s["p_draw"], s["p_away"])
                     o = scoring.outcome(int(g.hg), int(g.ag))
                     r = dict(id=g.id, league=league, season=season, week=wk, o=o, p=p,
@@ -132,6 +141,7 @@ def run(seasons=("2025-26", "2026-27"), xi: float = model.XI, shrink: float = mo
                              rps_third=scoring.rps((1 / 3,) * 3, o), rps_base=scoring.rps(tuple(base), o),
                              over_hit=float((s["p_over25"] >= .5) == (g.hg + g.ag >= 3)),
                              score_hit=float(s["top_score"] == f"{g.hg}-{g.ag}"),
+                             pick_hit=float(pk == f"{g.hg}-{g.ag}"), pick_pts=_pts(pk, g.hg, g.ag), top_pts=_pts(s["top_score"], g.hg, g.ag),
                              p_over=s["p_over25"], over=float(g.hg + g.ag >= 3), base_over=base_over,
                              p_btts=s["p_btts"], btts=float(g.hg > 0 and g.ag > 0), base_btts=base_btts,
                              ll_score=-float(np.log(max(1e-9, mat[min(int(g.hg), model.MAX_GOALS), min(int(g.ag), model.MAX_GOALS)]))),
@@ -152,7 +162,9 @@ def run(seasons=("2025-26", "2026-27"), xi: float = model.XI, shrink: float = mo
         over25=dict(model=binary(res.p_over, res.over), base_rate=binary(res.base_over, res.over), calibration=bands(res.p_over, res.over)),
         btts=dict(model=binary(res.p_btts, res.btts), base_rate=binary(res.base_btts, res.btts), calibration=bands(res.p_btts, res.btts)),
         scoreline=dict(model_logloss=round(float(res.ll_score.mean()), 4), base_logloss=round(float(res.ll_score_base.mean()), 4),
-                       top_score_hit=round(float(res.score_hit.mean()), 4)))
+                       top_score_hit=round(float(res.score_hit.mean()), 4),
+                       pick_hit=round(float(res.pick_hit.mean()), 4), pick_points=round(float(res.pick_pts.mean()), 4),
+                       top_points=round(float(res.top_pts.mean()), 4)))
     mo = res.dropna(subset=["pm_over"])
     if len(mo):
         out["goals"]["over25"]["vs_market"] = dict(n=int(len(mo)), model=binary(mo.p_over, mo.over), market=binary(mo.pm_over, mo.over),
