@@ -68,7 +68,8 @@ h2 { margin: 0; font-size: clamp(30px, 4.6vw, 48px); line-height: 1; }
 .pennant .lg { font-size: 12px; font-weight: 700; opacity: .85; }
 .pennant b { font-size: 44px; line-height: .95; }
 .pennant .nm { font-size: 15px; font-weight: 800; }
-.pennant .ch { font-size: 11.5px; opacity: .8; max-width: 70%; }
+.pennant .lg, .pennant .nm { max-width: 74%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pennant .ch { font-size: 11.5px; opacity: .8; max-width: 52%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pennant svg { margin: 6px 0 0; }
 
 /* ---------- fanzine + turnstiles */
@@ -96,7 +97,7 @@ footer { color: #7c7e86; font-size: 12.5px; padding: 30px 0 30px; }
   .scarf { grid-template-columns: 12px minmax(0, 1fr) auto minmax(0, 1fr) 12px; height: 58px; }
   .mid { gap: 6px; padding: 0 8px; font-size: 15px; }
   .half .nm { font-size: 13px; padding: 3px 6px; }
-  .pennant { width: 150px; height: 190px; padding-top: 16px; } .pennant b { font-size: 34px; } .pennant svg { display: none; }
+  .pennant { width: 160px; height: 200px; padding-top: 16px; } .pennant b { font-size: 34px; } .pennant svg { display: none; } .pennant .ch { font-size: 10px; max-width: 64%; letter-spacing: -.01em; }
   .when { margin: 2px 12px 0; }
 }
 @media (prefers-reduced-motion: reduce) { .scarf { transition: none; } }
@@ -292,36 +293,6 @@ function registerSW(path, scope) {
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(path, { scope }).catch(() => {});
 }
 
-/* Theme picker in the top bar. */
-(function () {
-  if (typeof ZXG_SKINS === "undefined" || window.ZXG_LAYOUT) return;   // home pages have the layout picker instead
-  const bar = document.querySelector(".topbar .wrap");
-  if (!bar) return;
-  const cur = () => document.documentElement.dataset.skin || "classic";
-  const box = document.createElement("div"); box.className = "skin";
-  box.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false"><i aria-hidden="true"></i>Theme</button>
-    <ul role="menu" hidden>${Object.entries(ZXG_SKINS).map(([k, v]) => `<li><button type="button" role="menuitemradio" data-k="${k}">
-      <span class="sw" style="background:${v.sw[0]};color:${v.sw[1]};font-family:'${v.face}',serif;font-weight:700">Aa</span><b>${v.name}</b><small>${v.note}</small></button></li>`).join("")}</ul>`;
-  bar.appendChild(box);
-  const btn = box.querySelector("button"), menu = box.querySelector("ul");
-  const mark = () => menu.querySelectorAll("[data-k]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.k === cur())));
-  const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
-  btn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    if (!menu.hidden) return close();
-    Object.keys(ZXG_SKINS).forEach(zxgFonts); mark(); menu.hidden = false; btn.setAttribute("aria-expanded", "true");
-  });
-  menu.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-k]"); if (!b) return;
-    const k = b.dataset.k;
-    if (k === "classic") delete document.documentElement.dataset.skin; else { document.documentElement.dataset.skin = k; zxgFonts(k); }
-    try { localStorage.setItem("zxg:skin", k); } catch (err) { /* not saved */ }
-    mark(); close();
-  });
-  document.addEventListener("click", (e) => { if (!box.contains(e.target)) close(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
-})();
-
 /* Shared data prep for every home-page layout. ZXG_ROOT is "./" on the site root, "../../" under /templates/. */
 const ROOT = window.ZXG_ROOT || "./";
 const KITS = {   // shirt patterns for the sticker and scarf layouts; anything not listed is a plain shirt
@@ -422,7 +393,7 @@ async function zxgModel() {
   const btn = document.createElement("button"); btn.className = "zl-btn"; btn.type = "button"; btn.textContent = "Layout";
   const back = document.createElement("div"); back.className = "zl-back"; back.hidden = true;
   back.innerHTML = `<div class="zl-box" role="dialog" aria-modal="true" aria-label="Choose a home page layout">
-    <div class="zl-head"><h2>Choose your layout</h2><p>Saved on this device. Change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
+    <div class="zl-head"><h2>Choose your layout</h2><p>It dresses the home page and every other page on Zero xG. Saved on this device; change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
     <div class="zl-grid">${L.map((l) => `<button class="zl-card" type="button" data-k="${l.k}" aria-current="${l.k === cur}">
       <img src="${ROOT}icons/layouts/${l.k}.webp" alt="" loading="lazy"><span><b>${l.name}${l.k === cur ? "<em>In use</em>" : l.k === DEF ? "<em>Default</em>" : ""}</b><small>${l.note}</small></span></button>`).join("")}</div></div>`;
   document.body.append(btn, back);
@@ -434,6 +405,11 @@ async function zxgModel() {
   back.querySelectorAll(".zl-card").forEach((c) => c.addEventListener("click", () => {
     const l = L.find((x) => x.k === c.dataset.k);
     try { localStorage.setItem("zxg:layout", l.k); } catch (e) { /* not saved */ }
+    if (window.ZXG_INNER && window.zxgSkin) {      // leagues, matches, trivia: re-dress this page, stay here
+      zxgSkin(l.k); close();
+      back.querySelectorAll(".zl-card").forEach((x) => { x.setAttribute("aria-current", String(x.dataset.k === l.k)); });
+      return;
+    }
     if (l.k === cur) { close(); return; }
     location.href = l.href;
   }));

@@ -14,21 +14,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <script>
-/* theme saved on this device: set before the page paints and load its fonts */
+/* the home-page layout this visitor picked (or the site default) dresses every page: set before paint */
 var ZXG_SKINS = {
-  classic: { name: "Classic", note: "Navy and cobalt, condensed headings", fonts: "", sw: ["#142033", "#2f5bd3"], face: "Barlow Condensed" },
-  pitch: { name: "Pitch", note: "Grass green, sporty condensed type", fonts: "Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;500;600", sw: ["#10261b", "#13784b"], face: "Saira Condensed" },
-  editorial: { name: "Editorial", note: "Serif headlines, crimson accent", fonts: "Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600", sw: ["#161616", "#a3233a"], face: "Fraunces" },
-  terrace: { name: "Terrace", note: "Bold poster type, orange accent", fonts: "Oswald:wght@500;600&family=Work+Sans:wght@400;500;600", sw: ["#1b1b1b", "#d9480f"], face: "Oswald" },
-  midnight: { name: "Midnight", note: "Always dark, gold and serif", fonts: "DM+Serif+Display&family=DM+Sans:wght@400;500;600", sw: ["#0b1220", "#d4af5a"], face: "DM Serif Display" }
+  floodlights: "Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600",
+  programme: "Alfa+Slab+One&family=Archivo:wdth,wght@62..125,400..800",
+  album: "Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600",
+  tactics: "Cabin+Sketch:wght@400;700&family=Kalam:wght@400;700",
+  terrace: "Silkscreen:wght@400;700&family=Archivo:wdth,wght@62..125,400..900",
+  classic: ""
 };
 function zxgFonts(k) {
-  var f = ZXG_SKINS[k] && ZXG_SKINS[k].fonts;
+  var f = ZXG_SKINS[k];
   if (!f || document.getElementById("font-" + k)) return;
   var l = document.createElement("link"); l.id = "font-" + k; l.rel = "stylesheet";
   l.href = "https://fonts.googleapis.com/css2?family=" + f + "&display=swap"; document.head.appendChild(l);
 }
-(function () { var k = null; try { k = localStorage.getItem("zxg:skin"); } catch (e) {} if (k && ZXG_SKINS[k] && k !== "classic") { document.documentElement.dataset.skin = k; zxgFonts(k); } })();
+function zxgSkin(k) {
+  if (!(k in ZXG_SKINS)) k = "floodlights";
+  if (k === "classic") delete document.documentElement.dataset.skin; else { document.documentElement.dataset.skin = k; zxgFonts(k); }
+  window.ZXG_LAYOUT = k; return k;
+}
+zxgSkin("classic");
 </script>
 <style>
 /* Zero xG design tokens: Barlow Condensed for headings, team names and big numbers, Inter for text.
@@ -139,35 +145,41 @@ footer.foot { color: var(--muted); font-size: 13px; padding-block: 36px 44px; }
 footer.foot p { margin: 4px 0; max-width: 90ch; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
-/* ----- themes (chosen in the top bar, remembered per device). Data colours stay meaningful in every theme. */
-:root[data-skin="pitch"] { --display: "Saira Condensed", "Arial Narrow", sans-serif; --text: "Source Sans 3", "Segoe UI", sans-serif;
-  --paper: #eef3ef; --surface: #ffffff; --ink: #10261b; --muted: #55685c; --line: #d2ddd5; --soft: #e2eae4; --accent: #13784b; }
-:root[data-skin="editorial"] { --display: Fraunces, Georgia, serif; --text: Inter, "Segoe UI", sans-serif; --dw: 650;
-  --paper: #f6f6f4; --surface: #ffffff; --ink: #161616; --muted: #5d5d5d; --line: #dedede; --soft: #ececea; --accent: #a3233a; }
-:root[data-skin="terrace"] { --display: Oswald, "Arial Narrow", sans-serif; --text: "Work Sans", "Segoe UI", sans-serif; --dw: 600;
-  --paper: #f3f3f1; --surface: #ffffff; --ink: #1b1b1b; --muted: #5f5f5f; --line: #dcdcd8; --soft: #ebebe7; --accent: #d9480f; }
-@media (prefers-color-scheme: dark) {
-  :root[data-skin="pitch"] { --paper: #08130d; --surface: #0f1d15; --ink: #e4efe8; --muted: #8fa598; --line: #1f3428; --soft: #152519; --accent: #4cc38a; }
-  :root[data-skin="editorial"] { --paper: #121212; --surface: #1b1b1b; --ink: #eeeeec; --muted: #a0a0a0; --line: #2e2e2e; --soft: #232323; --accent: #ef6b7f; }
-  :root[data-skin="terrace"] { --paper: #141414; --surface: #1d1d1d; --ink: #f0f0ee; --muted: #a3a3a3; --line: #303030; --soft: #252525; --accent: #ff7a3d; }
-}
-:root[data-skin="midnight"] { --display: "DM Serif Display", Georgia, serif; --text: "DM Sans", "Segoe UI", sans-serif; --dw: 400;
-  --paper: #0b1220; --surface: #121b2e; --ink: #ede7d8; --muted: #9aa3b5; --line: #243049; --soft: #18233a; --accent: #d4af5a;
-  --cobalt: #7c9cff; --heat: #6d8ff5; --gold: #e0b341; --red: #f06a74; --amber: #e8a043; --green: #57c38a;
-  --draw: #556378; --away: #b391f0; --s1: #7c9cff; --s2: #f08a5d; --s3: #3cc4ae; --s4: #b391f0; --s5: #ef7aa6;
-  --shadow: none; color-scheme: dark; }
-.skin { position: relative; order: 3; }
-@media (max-width: 560px) { .skin { order: 1; margin-left: auto; } .nav { order: 2; } .skin > button { font-size: 12px; } }
-.skin > button { appearance: none; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px;
-  padding: 4px 10px 4px 6px; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; }
-.skin > button i { width: 16px; height: 16px; border-radius: 50%; background: conic-gradient(var(--accent) 0 50%, var(--ink) 0); display: inline-block; }
-.skin ul { position: absolute; right: 0; top: calc(100% + 6px); z-index: 40; list-style: none; margin: 0; padding: 6px; width: 250px;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .18); }
-.skin li button { appearance: none; width: 100%; border: 0; background: none; color: var(--ink); display: grid; grid-template-columns: 40px 1fr;
-  align-items: center; gap: 2px 10px; text-align: left; padding: 8px; border-radius: 8px; cursor: pointer; }
-.skin li button:hover, .skin li button[aria-checked="true"] { background: var(--soft); }
-.skin li .sw { grid-row: span 2; width: 40px; height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 20px; }
-.skin li b { font-size: 14px; } .skin li small { color: var(--muted); font-size: 12px; }
+/* ----- layout skins: every inner page (leagues, matches, trivia) dresses like the home-page layout the
+   visitor picked (localStorage zxg:layout, default set at build time). Classic is the base above. */
+.cond, h1, h2, h3, .tab, .big { font-stretch: var(--dstretch, normal); font-style: var(--dstyle, normal); }
+:root[data-skin="floodlights"] { --display: "Big Shoulders Display", "Arial Narrow", sans-serif; --text: Inter, "Segoe UI", sans-serif; --dw: 900;
+  --paper: #060b11; --surface: #0c131c; --ink: #eef3f8; --muted: #8d9aab; --line: #1c2836; --soft: #121c28; --accent: #f2c75c;
+  --cobalt: #7c9cff; --heat: #7c9cff; --gold: #f2c75c; --red: #f06a74; --amber: #e8a043; --green: #57c38a; --draw: #5b6779; --away: #b391f0;
+  --s1: #7c9cff; --s2: #f08a5d; --s3: #3cc4ae; --s4: #b391f0; --s5: #ef7aa6; --shadow: none; color-scheme: dark; }
+:root[data-skin="floodlights"] body { background: radial-gradient(120% 420px at 50% -120px, #12233a, transparent 70%), var(--paper); }
+:root[data-skin="floodlights"] .topbar { background: rgba(6, 11, 17, .92); }
+:root[data-skin="programme"] { --display: "Alfa Slab One", Rockwell, Georgia, serif; --text: Archivo, Arial, sans-serif; --dw: 400;
+  --paper: #f2f1ec; --surface: #ffffff; --ink: #171717; --muted: #575757; --line: #cfcdc4; --soft: #e9e8e2; --accent: #d0222b;
+  --cobalt: #1d3d96; --heat: #1d3d96; --gold: #a8740a; --red: #d0222b; --amber: #c27a12; --green: #2f8a57; --draw: #b9b7ae; --away: #7a4fc4;
+  --s1: #1d3d96; --s2: #d0222b; --s3: #17917f; --s4: #7a4fc4; --s5: #c23f73; --shadow: 3px 3px 0 rgba(23, 23, 23, .12); color-scheme: light; }
+:root[data-skin="programme"] body { background-color: var(--paper); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+:root[data-skin="programme"] .topbar { background: var(--paper); border-bottom: 3px solid var(--ink); }
+:root[data-skin="programme"] .card { border-color: var(--ink); border-radius: 4px; }
+:root[data-skin="album"] { --display: "Barlow Condensed", "Arial Narrow", sans-serif; --text: Inter, "Segoe UI", sans-serif; --dw: 800; --dstyle: italic;
+  --paper: #16409a; --surface: #1e4cb0; --ink: #ffffff; --muted: #c4d4ff; --line: rgba(176, 202, 255, .32); --soft: #2456c0; --accent: #ffcf3f;
+  --cobalt: #9fc1ff; --heat: #9fc1ff; --gold: #ffcf3f; --red: #ff8f98; --amber: #ffbf5c; --green: #7ee0a8; --draw: #6d86c6; --away: #ff9ec7;
+  --s1: #9fc1ff; --s2: #ffb36b; --s3: #6fe0c7; --s4: #e0b0ff; --s5: #ff9ec7; --shadow: 0 8px 16px rgba(0, 0, 0, .22); color-scheme: dark; }
+:root[data-skin="album"] body { background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, .035) 0 2px, transparent 2px 14px), repeating-linear-gradient(-45deg, rgba(255, 255, 255, .035) 0 2px, transparent 2px 14px); }
+:root[data-skin="album"] .topbar { background: rgba(22, 64, 154, .94); }
+:root[data-skin="album"] .card { border: 2px dashed var(--line); }
+:root[data-skin="tactics"] { --display: "Cabin Sketch", "Kalam", cursive; --text: Kalam, "Comic Sans MS", sans-serif; --dw: 700;
+  --paper: #1b2420; --surface: #24352d; --ink: #f3f1e8; --muted: #b3b9ae; --line: #3a4e43; --soft: #2c4036; --accent: #f6e07a;
+  --cobalt: #a6d5ff; --heat: #a6d5ff; --gold: #f6e07a; --red: #ff9a9a; --amber: #f7c76b; --green: #a8e6a1; --draw: #6f7d74; --away: #f6a8c3;
+  --s1: #a6d5ff; --s2: #f6a8c3; --s3: #a8e6a1; --s4: #f6e07a; --s5: #ffc29a; --shadow: 0 6px 14px rgba(0, 0, 0, .35); color-scheme: dark; }
+:root[data-skin="tactics"] body { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"); }
+:root[data-skin="tactics"] .topbar { background: rgba(27, 36, 32, .95); }
+:root[data-skin="terrace"] { --display: Archivo, "Arial Black", sans-serif; --text: Archivo, Arial, sans-serif; --dw: 900; --dstretch: 125%;
+  --paper: #18191c; --surface: #222327; --ink: #f3f2ef; --muted: #a2a3aa; --line: #34363c; --soft: #2a2b30; --accent: #ff5a3c;
+  --cobalt: #7c9cff; --heat: #7c9cff; --gold: #ffd23f; --red: #ff6b6b; --amber: #ffb347; --green: #5fd49a; --draw: #555a66; --away: #c39bff;
+  --s1: #7c9cff; --s2: #ff8a5c; --s3: #3cc4ae; --s4: #c39bff; --s5: #ff7aa6; --shadow: none; color-scheme: dark; }
+:root[data-skin="terrace"] body { background-image: repeating-linear-gradient(180deg, transparent 0 46px, rgba(255, 255, 255, .035) 46px 48px, rgba(0, 0, 0, .25) 48px 52px); }
+:root[data-skin="terrace"] .topbar { background: rgba(24, 25, 28, .95); }
 
 .hero { padding-block: 44px 8px; }
 .mega { font-size: clamp(64px, 15vw, 132px); line-height: .9; letter-spacing: -.01em; }
@@ -369,36 +381,6 @@ function registerSW(path, scope) {
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(path, { scope }).catch(() => {});
 }
 
-/* Theme picker in the top bar. */
-(function () {
-  if (typeof ZXG_SKINS === "undefined" || window.ZXG_LAYOUT) return;   // home pages have the layout picker instead
-  const bar = document.querySelector(".topbar .wrap");
-  if (!bar) return;
-  const cur = () => document.documentElement.dataset.skin || "classic";
-  const box = document.createElement("div"); box.className = "skin";
-  box.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false"><i aria-hidden="true"></i>Theme</button>
-    <ul role="menu" hidden>${Object.entries(ZXG_SKINS).map(([k, v]) => `<li><button type="button" role="menuitemradio" data-k="${k}">
-      <span class="sw" style="background:${v.sw[0]};color:${v.sw[1]};font-family:'${v.face}',serif;font-weight:700">Aa</span><b>${v.name}</b><small>${v.note}</small></button></li>`).join("")}</ul>`;
-  bar.appendChild(box);
-  const btn = box.querySelector("button"), menu = box.querySelector("ul");
-  const mark = () => menu.querySelectorAll("[data-k]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.k === cur())));
-  const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
-  btn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    if (!menu.hidden) return close();
-    Object.keys(ZXG_SKINS).forEach(zxgFonts); mark(); menu.hidden = false; btn.setAttribute("aria-expanded", "true");
-  });
-  menu.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-k]"); if (!b) return;
-    const k = b.dataset.k;
-    if (k === "classic") delete document.documentElement.dataset.skin; else { document.documentElement.dataset.skin = k; zxgFonts(k); }
-    try { localStorage.setItem("zxg:skin", k); } catch (err) { /* not saved */ }
-    mark(); close();
-  });
-  document.addEventListener("click", (e) => { if (!box.contains(e.target)) close(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
-})();
-
 /* Home-page layout picker: a "Layout" button on every version of the home page. Each layout shows a
    preview and a line about it; the choice is kept on this device and can be changed at any time. */
 (function () {
@@ -442,7 +424,7 @@ function registerSW(path, scope) {
   const btn = document.createElement("button"); btn.className = "zl-btn"; btn.type = "button"; btn.textContent = "Layout";
   const back = document.createElement("div"); back.className = "zl-back"; back.hidden = true;
   back.innerHTML = `<div class="zl-box" role="dialog" aria-modal="true" aria-label="Choose a home page layout">
-    <div class="zl-head"><h2>Choose your layout</h2><p>Saved on this device. Change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
+    <div class="zl-head"><h2>Choose your layout</h2><p>It dresses the home page and every other page on Zero xG. Saved on this device; change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
     <div class="zl-grid">${L.map((l) => `<button class="zl-card" type="button" data-k="${l.k}" aria-current="${l.k === cur}">
       <img src="${ROOT}icons/layouts/${l.k}.webp" alt="" loading="lazy"><span><b>${l.name}${l.k === cur ? "<em>In use</em>" : l.k === DEF ? "<em>Default</em>" : ""}</b><small>${l.note}</small></span></button>`).join("")}</div></div>`;
   document.body.append(btn, back);
@@ -454,6 +436,11 @@ function registerSW(path, scope) {
   back.querySelectorAll(".zl-card").forEach((c) => c.addEventListener("click", () => {
     const l = L.find((x) => x.k === c.dataset.k);
     try { localStorage.setItem("zxg:layout", l.k); } catch (e) { /* not saved */ }
+    if (window.ZXG_INNER && window.zxgSkin) {      // leagues, matches, trivia: re-dress this page, stay here
+      zxgSkin(l.k); close();
+      back.querySelectorAll(".zl-card").forEach((x) => { x.setAttribute("aria-current", String(x.dataset.k === l.k)); });
+      return;
+    }
     if (l.k === cur) { close(); return; }
     location.href = l.href;
   }));

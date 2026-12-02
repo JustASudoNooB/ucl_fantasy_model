@@ -68,7 +68,8 @@ h2 { margin: 0; font-size: clamp(30px, 4.6vw, 48px); line-height: 1; }
 .pennant .lg { font-size: 12px; font-weight: 700; opacity: .85; }
 .pennant b { font-size: 44px; line-height: .95; }
 .pennant .nm { font-size: 15px; font-weight: 800; }
-.pennant .ch { font-size: 11.5px; opacity: .8; max-width: 70%; }
+.pennant .lg, .pennant .nm { max-width: 74%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pennant .ch { font-size: 11.5px; opacity: .8; max-width: 52%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pennant svg { margin: 6px 0 0; }
 
 /* ---------- fanzine + turnstiles */
@@ -96,7 +97,7 @@ footer { color: #7c7e86; font-size: 12.5px; padding: 30px 0 30px; }
   .scarf { grid-template-columns: 12px minmax(0, 1fr) auto minmax(0, 1fr) 12px; height: 58px; }
   .mid { gap: 6px; padding: 0 8px; font-size: 15px; }
   .half .nm { font-size: 13px; padding: 3px 6px; }
-  .pennant { width: 150px; height: 190px; padding-top: 16px; } .pennant b { font-size: 34px; } .pennant svg { display: none; }
+  .pennant { width: 160px; height: 200px; padding-top: 16px; } .pennant b { font-size: 34px; } .pennant svg { display: none; } .pennant .ch { font-size: 10px; max-width: 64%; letter-spacing: -.01em; }
   .when { margin: 2px 12px 0; }
 }
 @media (prefers-reduced-motion: reduce) { .scarf { transition: none; } }

@@ -14,21 +14,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <script>
-/* theme saved on this device: set before the page paints and load its fonts */
+/* the home-page layout this visitor picked (or the site default) dresses every page: set before paint */
 var ZXG_SKINS = {
-  classic: { name: "Classic", note: "Navy and cobalt, condensed headings", fonts: "", sw: ["#142033", "#2f5bd3"], face: "Barlow Condensed" },
-  pitch: { name: "Pitch", note: "Grass green, sporty condensed type", fonts: "Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;500;600", sw: ["#10261b", "#13784b"], face: "Saira Condensed" },
-  editorial: { name: "Editorial", note: "Serif headlines, crimson accent", fonts: "Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600", sw: ["#161616", "#a3233a"], face: "Fraunces" },
-  terrace: { name: "Terrace", note: "Bold poster type, orange accent", fonts: "Oswald:wght@500;600&family=Work+Sans:wght@400;500;600", sw: ["#1b1b1b", "#d9480f"], face: "Oswald" },
-  midnight: { name: "Midnight", note: "Always dark, gold and serif", fonts: "DM+Serif+Display&family=DM+Sans:wght@400;500;600", sw: ["#0b1220", "#d4af5a"], face: "DM Serif Display" }
+  floodlights: "Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600",
+  programme: "Alfa+Slab+One&family=Archivo:wdth,wght@62..125,400..800",
+  album: "Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600",
+  tactics: "Cabin+Sketch:wght@400;700&family=Kalam:wght@400;700",
+  terrace: "Silkscreen:wght@400;700&family=Archivo:wdth,wght@62..125,400..900",
+  classic: ""
 };
 function zxgFonts(k) {
-  var f = ZXG_SKINS[k] && ZXG_SKINS[k].fonts;
+  var f = ZXG_SKINS[k];
   if (!f || document.getElementById("font-" + k)) return;
   var l = document.createElement("link"); l.id = "font-" + k; l.rel = "stylesheet";
   l.href = "https://fonts.googleapis.com/css2?family=" + f + "&display=swap"; document.head.appendChild(l);
 }
-(function () { var k = null; try { k = localStorage.getItem("zxg:skin"); } catch (e) {} if (k && ZXG_SKINS[k] && k !== "classic") { document.documentElement.dataset.skin = k; zxgFonts(k); } })();
+function zxgSkin(k) {
+  if (!(k in ZXG_SKINS)) k = "{{DEFAULT}}";
+  if (k === "classic") delete document.documentElement.dataset.skin; else { document.documentElement.dataset.skin = k; zxgFonts(k); }
+  window.ZXG_LAYOUT = k; return k;
+}
+zxgSkin("classic");
 </script>
 <style>
 /*BASE_CSS*/

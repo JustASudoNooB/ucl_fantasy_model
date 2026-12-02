@@ -41,7 +41,7 @@
   const btn = document.createElement("button"); btn.className = "zl-btn"; btn.type = "button"; btn.textContent = "Layout";
   const back = document.createElement("div"); back.className = "zl-back"; back.hidden = true;
   back.innerHTML = `<div class="zl-box" role="dialog" aria-modal="true" aria-label="Choose a home page layout">
-    <div class="zl-head"><h2>Choose your layout</h2><p>Saved on this device. Change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
+    <div class="zl-head"><h2>Choose your layout</h2><p>It dresses the home page and every other page on Zero xG. Saved on this device; change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
     <div class="zl-grid">${L.map((l) => `<button class="zl-card" type="button" data-k="${l.k}" aria-current="${l.k === cur}">
       <img src="${ROOT}icons/layouts/${l.k}.webp" alt="" loading="lazy"><span><b>${l.name}${l.k === cur ? "<em>In use</em>" : l.k === DEF ? "<em>Default</em>" : ""}</b><small>${l.note}</small></span></button>`).join("")}</div></div>`;
   document.body.append(btn, back);
@@ -53,6 +53,11 @@
   back.querySelectorAll(".zl-card").forEach((c) => c.addEventListener("click", () => {
     const l = L.find((x) => x.k === c.dataset.k);
     try { localStorage.setItem("zxg:layout", l.k); } catch (e) { /* not saved */ }
+    if (window.ZXG_INNER && window.zxgSkin) {      // leagues, matches, trivia: re-dress this page, stay here
+      zxgSkin(l.k); close();
+      back.querySelectorAll(".zl-card").forEach((x) => { x.setAttribute("aria-current", String(x.dataset.k === l.k)); });
+      return;
+    }
     if (l.k === cur) { close(); return; }
     location.href = l.href;
   }));

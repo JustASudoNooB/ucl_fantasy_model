@@ -151,33 +151,3 @@ window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); inst
 function registerSW(path, scope) {
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(path, { scope }).catch(() => {});
 }
-
-/* Theme picker in the top bar. */
-(function () {
-  if (typeof ZXG_SKINS === "undefined" || window.ZXG_LAYOUT) return;   // home pages have the layout picker instead
-  const bar = document.querySelector(".topbar .wrap");
-  if (!bar) return;
-  const cur = () => document.documentElement.dataset.skin || "classic";
-  const box = document.createElement("div"); box.className = "skin";
-  box.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false"><i aria-hidden="true"></i>Theme</button>
-    <ul role="menu" hidden>${Object.entries(ZXG_SKINS).map(([k, v]) => `<li><button type="button" role="menuitemradio" data-k="${k}">
-      <span class="sw" style="background:${v.sw[0]};color:${v.sw[1]};font-family:'${v.face}',serif;font-weight:700">Aa</span><b>${v.name}</b><small>${v.note}</small></button></li>`).join("")}</ul>`;
-  bar.appendChild(box);
-  const btn = box.querySelector("button"), menu = box.querySelector("ul");
-  const mark = () => menu.querySelectorAll("[data-k]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.k === cur())));
-  const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
-  btn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    if (!menu.hidden) return close();
-    Object.keys(ZXG_SKINS).forEach(zxgFonts); mark(); menu.hidden = false; btn.setAttribute("aria-expanded", "true");
-  });
-  menu.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-k]"); if (!b) return;
-    const k = b.dataset.k;
-    if (k === "classic") delete document.documentElement.dataset.skin; else { document.documentElement.dataset.skin = k; zxgFonts(k); }
-    try { localStorage.setItem("zxg:skin", k); } catch (err) { /* not saved */ }
-    mark(); close();
-  });
-  document.addEventListener("click", (e) => { if (!box.contains(e.target)) close(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
-})();
