@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zero xG</title>
+<meta name="description" content="Football forecasts that keep score: every top-5 league match and scorer, the title races and Champions League Fantasy picks, saved before kick-off and graded after.">
+<meta name="theme-color" content="#18191c">
+<link rel="manifest" href="{{ROOT}}manifest.webmanifest">
+<link rel="icon" href="{{ROOT}}icons/icon-192.png">
+<link rel="apple-touch-icon" href="{{ROOT}}icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+/* Terrace: the home end on matchday. The crowd holds up a card-display tifo of the title favourite, every
+   fixture is a half-and-half scarf knitted in both clubs' colours, and the title races hang as bunting. */
+:root { --conc: #18191c; --step: #202125; --ink: #f3f2ef; --muted: #a2a3aa; --rail: #8d939b; --paper: #f4f3ef; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 15.5px/1.5 Archivo, "Arial", sans-serif; background: var(--conc);
+  background-image: repeating-linear-gradient(180deg, transparent 0 46px, rgba(255, 255, 255, .035) 46px 48px, rgba(0, 0, 0, .25) 48px 52px); }
+a { color: inherit; text-decoration: none; }
+.px { font-family: Silkscreen, "Courier New", monospace; font-weight: 700; letter-spacing: .02em; }
+.wide { font-family: Archivo, sans-serif; font-weight: 900; font-stretch: 125%; letter-spacing: -.01em; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+header .wrap { display: flex; align-items: center; gap: 18px; padding-block: 16px 10px; flex-wrap: wrap; }
+.logo { font-size: 26px; line-height: 1; } .logo span { color: var(--lead, #ff5a3c); }
+nav { margin-left: auto; display: flex; gap: 20px; color: var(--muted); font-weight: 600; overflow-x: auto; }
+nav a { flex: none; white-space: nowrap; }
+nav a:hover { color: var(--ink); }
+
+/* ---------- tifo */
+.tifo { margin-top: 10px; }
+.tifo canvas { display: block; width: 100%; border-radius: 6px; background: #2a2b30; box-shadow: 0 20px 50px rgba(0, 0, 0, .5); touch-action: pan-y; }
+.cap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 14px; }
+.cap p { margin: 0; font-size: 18px; flex: 1 1 380px; }
+.cap p b { font-weight: 800; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chips button { appearance: none; border: 2px solid #3a3c42; background: transparent; color: var(--ink); border-radius: 999px; padding: 6px 12px; font: 600 13.5px Archivo, sans-serif; cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--ink); color: var(--conc); border-color: var(--ink); }
+
+h2 { margin: 0; font-size: clamp(30px, 4.6vw, 48px); line-height: 1; }
+.sec { margin-top: 54px; }
+.sec .sub { color: var(--muted); margin: 8px 0 18px; }
+
+/* ---------- scarves */
+.rail { height: 8px; border-radius: 4px; background: linear-gradient(#c3c8ce, var(--rail) 60%, #5a6068); box-shadow: 0 4px 6px rgba(0, 0, 0, .45); margin-bottom: 8px; }
+.scarves { display: grid; gap: 12px; }
+.scarf { position: relative; display: grid; grid-template-columns: 18px minmax(0, 1fr) auto minmax(0, 1fr) 18px; height: 70px; filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .45)); transition: transform .15s ease; }
+.scarf:nth-child(odd) { transform: rotate(-.35deg); } .scarf:nth-child(even) { transform: rotate(.3deg) translateX(6px); }
+.scarf:hover { transform: translateY(-3px) rotate(0); }
+.fringe { background: repeating-linear-gradient(180deg, var(--fc) 0 3px, transparent 3px 6px); -webkit-mask: linear-gradient(90deg, #000 70%, transparent); mask: linear-gradient(90deg, #000 70%, transparent); }
+.fringe.r { -webkit-mask: linear-gradient(270deg, #000 70%, transparent); mask: linear-gradient(270deg, #000 70%, transparent); }
+.half { position: relative; display: grid; place-items: center; overflow: hidden; }
+.half::after, .mid::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(60deg, rgba(255, 255, 255, .08) 0 2px, transparent 2px 5px), repeating-linear-gradient(-60deg, rgba(0, 0, 0, .1) 0 2px, transparent 2px 5px); }
+.half .nm { position: relative; z-index: 1; padding: 3px 12px 4px; font-size: clamp(14px, 2vw, 22px); line-height: 1; white-space: nowrap; max-width: 96%; overflow: hidden; text-overflow: clip; }
+.mid { position: relative; display: flex; align-items: center; gap: 10px; padding: 0 16px; background: #111; font-size: clamp(16px, 2.2vw, 24px); }
+.mid span { color: #6f7178; } .mid span.on { color: #fff; text-shadow: 0 0 10px rgba(255, 255, 255, .45); }
+.when { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); margin: 2px 22px 0; }
+
+/* ---------- bunting */
+.string { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; padding-top: 10px; }
+.string::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 3px; border-radius: 2px; background: #d9d4c8; box-shadow: 0 2px 3px rgba(0, 0, 0, .5); }
+.pennant { position: relative; width: 196px; height: 236px; clip-path: polygon(0 0, 100% 0, 50% 100%); display: grid; justify-items: center; align-content: start; padding-top: 22px; text-align: center; gap: 2px; transform-origin: 50% 0; }
+.pennant:nth-child(odd) { transform: rotate(-2.5deg); } .pennant:nth-child(even) { transform: rotate(2deg); }
+.pennant .lg { font-size: 12px; font-weight: 700; opacity: .85; }
+.pennant b { font-size: 44px; line-height: .95; }
+.pennant .nm { font-size: 15px; font-weight: 800; }
+.pennant .ch { font-size: 11.5px; opacity: .8; max-width: 70%; }
+.pennant svg { margin: 6px 0 0; }
+
+/* ---------- fanzine + turnstiles */
+.lowgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px; align-items: start; }
+.zine { background: var(--paper); color: #141414; padding: 22px 24px 18px; transform: rotate(-.6deg); box-shadow: 0 16px 30px rgba(0, 0, 0, .45); }
+.zine h2 { color: #141414; font-size: 40px; }
+.zine .sub { color: #555; }
+.zine ol { list-style: none; margin: 0; padding: 0; }
+.zine li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 7px 0; border-top: 2px solid #141414; }
+.zine li b { font-size: 21px; font-weight: 900; font-stretch: 112%; line-height: 1.05; }
+.zine li small { display: block; color: #555; font-size: 13px; }
+.zine li .p { font-size: 28px; }
+.turn { display: grid; gap: 14px; }
+.gate { display: grid; grid-template-columns: 72px minmax(0, 1fr); align-items: center; gap: 4px 16px; padding: 16px 18px; border-radius: 6px;
+  background: linear-gradient(180deg, #3b3e45, #2a2c31); border: 1px solid #4b4f57; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); }
+.gate:hover { border-color: #c9ced6; }
+.gate .no { grid-row: span 2; display: grid; place-items: center; height: 72px; border-radius: 6px; background: #0e0f11; color: #ffd23f; font-size: 22px; text-align: center; line-height: 1.05; }
+.gate b { font-size: 22px; font-weight: 900; font-stretch: 115%; } .gate span { color: var(--muted); font-size: 14px; }
+.record { color: var(--muted); margin-top: 26px; }
+.record b { color: var(--ink); font-size: 22px; }
+footer { color: #7c7e86; font-size: 12.5px; padding: 30px 0 30px; }
+@media (max-width: 860px) { .lowgrid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  header .wrap { gap: 6px; } nav { margin-left: 0; width: 100%; }
+  .scarf { grid-template-columns: 12px minmax(0, 1fr) auto minmax(0, 1fr) 12px; height: 58px; }
+  .mid { gap: 6px; padding: 0 8px; font-size: 15px; }
+  .half .nm { font-size: 13px; padding: 3px 6px; }
+  .pennant { width: 150px; height: 190px; padding-top: 16px; } .pennant b { font-size: 34px; } .pennant svg { display: none; }
+  .when { margin: 2px 12px 0; }
+}
+@media (prefers-reduced-motion: reduce) { .scarf { transition: none; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo px" href="{{ROOT}}">Zero <span>xG</span></a>
+  <nav aria-label="Sections"><a href="{{ROOT}}league/">Leagues</a><a href="{{ROOT}}league/#/scorers">Scorers</a><a href="{{ROOT}}league/#/record">Record</a><a href="{{ROOT}}trivia/">Trivia</a><a href="{{ROOT}}ucl/">UCL Fantasy</a></nav></div></header>
+<main class="wrap">
+  <section class="tifo" aria-label="Title favourite">
+    <canvas id="tifo" role="img" aria-label="A card display in the crowd"></canvas>
+    <div class="cap"><p id="cap">The home end is getting the cards ready…</p><div class="chips" id="chips" role="group" aria-label="Title race to show"></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="wide">Scarves out</h2>
+    <p class="sub">Every game this week, knitted half and half: the model's chance of a home win, a draw and an away win, with its pick lit up.</p>
+    <div class="rail"></div>
+    <div class="scarves" id="scarves"></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="wide">The title races</h2>
+    <p class="sub">Each league's favourite, with its chance of winning the title.</p>
+    <div class="string" id="bunting"></div>
+  </section>
+
+  <section class="sec lowgrid">
+    <div class="zine"><h2 class="wide">Who's scoring?</h2><p class="sub">This week's likeliest scorers across the five leagues.</p><ol id="zine"></ol></div>
+    <div class="turn">
+      <h2 class="wide">Turnstiles</h2>
+      <a class="gate" href="{{ROOT}}league/"><span class="no px">1-8</span><b>The leagues</b><span>Every match, table and scorer in the top five leagues.</span></a>
+      <a class="gate" href="{{ROOT}}trivia/"><span class="no px">9</span><b>Daily trivia</b><span id="tq">Three questions a day, against the clock.</span></a>
+      <a class="gate" href="{{ROOT}}ucl/"><span class="no px">10</span><b>UCL Fantasy</b><span>Squad, captain, transfers and chips.</span></a>
+      <p class="record" id="record"></p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">Probabilities, not promises. Football data provided by the Football-Data.org API; results from openfootball and football-data.co.uk.</footer>
+<script>
+window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "terrace";
+/*COMMON_JS*/
+/*PREP_JS*/
+/*LAYOUT_JS*/
+(function () {
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const rgb = (h) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+  const near = (a, b) => { const p = rgb(a), q = rgb(b); return Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]) < 110; };
+
+  // ---------- the card display: draw the picture small, then one card per pixel
+  const cv = $("#tifo"), g = cv.getContext("2d");
+  let cards = [], cols = 0, rows = 0, cs = 14, raf = 0;
+  function picture(race, M) {
+    const t = race.teams[0], c = M.club(t.name), [p1, p2] = c.c;
+    const bg = p1, fg = textOn(p1, p2), band = near(p1, "#111111") ? "#ffffff" : "#111111";
+    const w = cv.clientWidth, h = Math.round(w * (w < 600 ? .78 : .42));
+    cs = w < 600 ? 9 : 13; cols = Math.floor(w / cs); rows = Math.floor(h / cs);
+    cv.width = cols * cs * devicePixelRatio; cv.height = rows * cs * devicePixelRatio; cv.style.height = rows * cs + "px";
+    const o = document.createElement("canvas"); o.width = cols; o.height = rows; const x = o.getContext("2d");
+    x.fillStyle = bg; x.fillRect(0, 0, cols, rows);
+    x.fillStyle = band; x.fillRect(0, Math.round(rows * .86), cols, Math.max(2, Math.round(rows * .06)));
+    x.fillStyle = fg; x.textAlign = "center"; x.textBaseline = "alphabetic";
+    let s = Math.round(rows * .56); x.font = `900 ${s}px Archivo`; while (x.measureText(pct(t.title)).width > cols * .9 && s > 8) { s--; x.font = `900 ${s}px Archivo`; }
+    x.fillText(pct(t.title), cols / 2, Math.round(rows * .6));
+    let s2 = Math.round(rows * .2); x.font = `700 ${s2}px Silkscreen`; const nm = c.short.toUpperCase();
+    while (x.measureText(nm).width > cols * .92 && s2 > 5) { s2--; x.font = `700 ${s2}px Silkscreen`; }
+    x.fillText(nm, cols / 2, Math.round(rows * .82));
+    const px = x.getImageData(0, 0, cols, rows).data, pal = [bg, fg, band].map(rgb);
+    cards = [];
+    for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) {
+      const i = (r * cols + q) * 4, v = [px[i], px[i + 1], px[i + 2]];
+      let best = 0, bd = 1e9; pal.forEach((p, k) => { const d = (p[0] - v[0]) ** 2 + (p[1] - v[1]) ** 2 + (p[2] - v[2]) ** 2; if (d < bd) { bd = d; best = k; } });
+      const shade = 0.9 + Math.random() * 0.14, P = pal[best];
+      const crowd = Math.random() < .12 ? [214, 170, 140] : [40 + Math.random() * 30, 42 + Math.random() * 30, 48 + Math.random() * 30];
+      cards.push({ q, r, to: P.map((u) => Math.min(255, u * shade)), from: crowd, delay: q * 16 + r * 4 + Math.random() * 120 });
+    }
+  }
+  function paint(t) {
+    const d = devicePixelRatio, size = cs * d, gap = Math.max(1, Math.round(d));
+    g.fillStyle = "#0d0e10"; g.fillRect(0, 0, cv.width, cv.height);
+    let busy = false;
+    for (const k of cards) {
+      const p = Math.min(1, Math.max(0, (t - k.delay) / 260));
+      if (p < 1) busy = true;
+      const col = p < .5 ? k.from : k.to, hgt = Math.abs(Math.cos(Math.PI * p)) * (size - gap);
+      g.fillStyle = `rgb(${col[0] | 0},${col[1] | 0},${col[2] | 0})`;
+      g.fillRect(k.q * size, k.r * size + (size - gap - hgt) / 2, size - gap, Math.max(1, hgt));
+    }
+    return busy;
+  }
+  function flip() {
+    cancelAnimationFrame(raf);
+    if (still) { paint(1e9); return; }
+    const t0 = performance.now();
+    const step = (now) => { if (paint(now - t0)) raf = requestAnimationFrame(step); };
+    raf = requestAnimationFrame(step);
+  }
+
+  zxgModel().then(async (M) => {
+    try { await Promise.all([document.fonts.load("900 40px Archivo"), document.fonts.load("700 20px Silkscreen")]); } catch (e) { /* draw with fallbacks */ }
+    let cur = M.races.find((r) => r.code === "en.1") || M.races[0];
+    const show = (race) => {
+      cur = race;
+      const t = race.teams[0], c = M.club(t.name);
+      document.documentElement.style.setProperty("--lead", c.c[0] === "#ffffff" ? c.c[1] : c.c[0]);
+      picture(race, M); flip();
+      $("#cap").innerHTML = `The home end holds up the cards: <b>${esc(c.short)}</b> are <b>${pct(t.title)}</b> to win ${esc(race.name)}, with ${race.left} games left. ${esc(M.club(race.teams[1].name).short)} are next on ${pct(race.teams[1].title)}.`;
+      $$("#chips button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.c === race.code)));
+    };
+    $("#chips").innerHTML = M.races.map((r) => `<button type="button" data-c="${r.code}" aria-pressed="false">${esc(r.name)}</button>`).join("");
+    $$("#chips button").forEach((b) => b.addEventListener("click", () => show(M.races.find((r) => r.code === b.dataset.c))));
+    show(cur);
+    let rt = 0; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { picture(cur, M); paint(1e9); }, 200); });
+
+    const narrow = matchMedia("(max-width: 560px)").matches, nmOf = (c) => (narrow && c.short.length > 9 ? c.tla : c.short).toUpperCase();
+    $("#scarves").innerHTML = M.up.map((f) => { const H = M.club(f.home), A = M.club(f.away), q = M.pick(f), d = new Date(f.ko);
+      const bar = (c, dir) => `repeating-linear-gradient(90deg, ${c.c[0]} 0 34px, ${c.c[1]} 34px 46px)`;
+      const label = (c) => `background:${c.c[0]};color:${M.textOn(c.c[0], c.c[1])}`;
+      return `<a href="${M.link(f)}"><div class="scarf">
+          <span class="fringe" style="--fc:${H.c[0]}"></span>
+          <span class="half" style="background:${bar(H)}"><span class="nm px" style="${label(H)}">${esc(nmOf(H))}</span></span>
+          <span class="mid px">${f.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}</span>`).join("")}</span>
+          <span class="half" style="background:${bar(A)}"><span class="nm px" style="${label(A)}">${esc(nmOf(A))}</span></span>
+          <span class="fringe r" style="--fc:${A.c[0]}"></span></div>
+        <div class="when"><span>${esc(M.names[f.league])}</span><span>${fmtDay.format(d)}, ${fmtTime.format(d)}</span></div></a>`; }).join("");
+
+    $("#bunting").innerHTML = M.races.map((r) => { const [t, u] = r.teams, c = M.club(t.name), fg = M.textOn(c.c[0], c.c[1]);
+      return `<a class="pennant" href="${ROOT}league/" style="background:linear-gradient(180deg, ${c.c[0]} 0 76%, ${c.c[1]} 76% 81%, ${c.c[0]} 81%);color:${fg}">
+        <span class="lg">${esc(r.name)}</span><b class="wide">${pct(t.title)}</b><span class="nm">${esc(c.short)}</span><span class="ch">${esc(M.club(u.name).short)} ${pct(u.title)}</span></a>`; }).join("");
+
+    $("#zine").innerHTML = M.scorers.slice(0, 6).map((p) => `<li><span><b>${esc(p.player)}</b><small>${esc(M.club(p.club).short)}, ${p.matches} game${p.matches > 1 ? "s" : ""}, ${p.xg.toFixed(2)} xG</small></span><span class="p wide">${pct(p.p)}</span></li>`).join("");
+    const left = Math.max(0, M.next - Date.now());
+    $("#tq").textContent = `Three questions a day, against the clock. Next set in ${Math.floor(left / 36e5)} h ${Math.floor((left % 36e5) / 6e4)} min.`;
+    if (M.B.rps) $("#record").innerHTML = `Record over ${M.B.n.toLocaleString()} past matches: Zero xG <b class="wide">${M.B.rps.toFixed(3)}</b>, bookmakers <b class="wide">${M.B.rps_market.toFixed(3)}</b> (ranked probability score, lower is better). <a href="${ROOT}league/#/record" style="color:#fff;text-decoration:underline">Full record</a>`;
+  }).catch((e) => { $("#cap").textContent = "Couldn't load the forecasts. Refresh to try again."; console.error(e); });
+  registerSW(ROOT + "sw.js", ROOT);
+})();
+</script>
+</body>
+</html>

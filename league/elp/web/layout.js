@@ -2,14 +2,16 @@
    preview and a line about it; the choice is kept on this device and can be changed at any time. */
 (function () {
   const ROOT = window.ZXG_ROOT || "./";
+  const DEF = "{{DEFAULT}}";
   const L = [
-    { k: "classic", name: "Classic", note: "The original: big Zero xG title, three doors and three matches to watch.", href: ROOT + "?layout=classic" },
-    { k: "1", name: "Matchday", note: "The biggest match up top with a fixture list beside it, then title races and scorers.", href: ROOT + "templates/1/" },
-    { k: "2", name: "Scoreboard", note: "A dark stadium board: every upcoming match as a row of lit percentages.", href: ROOT + "templates/2/" },
-    { k: "3", name: "Front page", note: "A sports newspaper: masthead, a lead story from the numbers, tables and fixtures.", href: ROOT + "templates/3/" },
-    { k: "4", name: "Club colours", note: "Tiles in the clubs' own colours: title favourite, closest call, scorer, trivia.", href: ROOT + "templates/4/" }
-  ];
-  const cur = window.ZXG_LAYOUT || "classic";
+    { k: "floodlights", name: "Floodlights", note: "A night match: the lights come on over the pitch, fixtures run along the LED boards." },
+    { k: "programme", name: "Matchday programme", note: "A retro printed programme: halftone cover, a pools coupon of fixtures, ticket stubs." },
+    { k: "album", name: "Sticker album", note: "Every fixture is a sticker in its slot, title favourites are shiny foils." },
+    { k: "tactics", name: "Tactics board", note: "The dressing-room chalkboard: the big match drawn up in chalk and magnets." },
+    { k: "terrace", name: "Terrace", note: "The home end: a card-display tifo, a scarf for every fixture, bunting for the title races." },
+    { k: "classic", name: "Classic", note: "The original: big Zero xG title, three doors and three matches to watch." }
+  ].map((l) => Object.assign(l, { href: l.k === DEF ? ROOT + "?layout=" + l.k : ROOT + "templates/" + l.k + "/" }));
+  const cur = window.ZXG_LAYOUT || DEF;
   const css = `
   .zl-btn { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 60;
     appearance: none; border: 0; border-radius: 999px; padding: 11px 18px; font: 600 14px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -41,7 +43,7 @@
   back.innerHTML = `<div class="zl-box" role="dialog" aria-modal="true" aria-label="Choose a home page layout">
     <div class="zl-head"><h2>Choose your layout</h2><p>Saved on this device. Change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
     <div class="zl-grid">${L.map((l) => `<button class="zl-card" type="button" data-k="${l.k}" aria-current="${l.k === cur}">
-      <img src="${ROOT}icons/layouts/${l.k}.webp" alt="" loading="lazy"><span><b>${l.name}${l.k === cur ? "<em>In use</em>" : ""}</b><small>${l.note}</small></span></button>`).join("")}</div></div>`;
+      <img src="${ROOT}icons/layouts/${l.k}.webp" alt="" loading="lazy"><span><b>${l.name}${l.k === cur ? "<em>In use</em>" : l.k === DEF ? "<em>Default</em>" : ""}</b><small>${l.note}</small></span></button>`).join("")}</div></div>`;
   document.body.append(btn, back);
   const open = () => { back.hidden = false; back.querySelector(".zl-x").focus(); };
   const close = () => { back.hidden = true; btn.focus(); };

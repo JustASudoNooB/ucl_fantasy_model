@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zero xG</title>
+<meta name="description" content="Football forecasts that keep score: every top-5 league match and scorer, the title races and Champions League Fantasy picks, saved before kick-off and graded after.">
+<meta name="theme-color" content="#18191c">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+/* Terrace: the home end on matchday. The crowd holds up a card-display tifo of the title favourite, every
+   fixture is a half-and-half scarf knitted in both clubs' colours, and the title races hang as bunting. */
+:root { --conc: #18191c; --step: #202125; --ink: #f3f2ef; --muted: #a2a3aa; --rail: #8d939b; --paper: #f4f3ef; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 15.5px/1.5 Archivo, "Arial", sans-serif; background: var(--conc);
+  background-image: repeating-linear-gradient(180deg, transparent 0 46px, rgba(255, 255, 255, .035) 46px 48px, rgba(0, 0, 0, .25) 48px 52px); }
+a { color: inherit; text-decoration: none; }
+.px { font-family: Silkscreen, "Courier New", monospace; font-weight: 700; letter-spacing: .02em; }
+.wide { font-family: Archivo, sans-serif; font-weight: 900; font-stretch: 125%; letter-spacing: -.01em; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+header .wrap { display: flex; align-items: center; gap: 18px; padding-block: 16px 10px; flex-wrap: wrap; }
+.logo { font-size: 26px; line-height: 1; } .logo span { color: var(--lead, #ff5a3c); }
+nav { margin-left: auto; display: flex; gap: 20px; color: var(--muted); font-weight: 600; overflow-x: auto; }
+nav a { flex: none; white-space: nowrap; }
+nav a:hover { color: var(--ink); }
+
+/* ---------- tifo */
+.tifo { margin-top: 10px; }
+.tifo canvas { display: block; width: 100%; border-radius: 6px; background: #2a2b30; box-shadow: 0 20px 50px rgba(0, 0, 0, .5); touch-action: pan-y; }
+.cap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 14px; }
+.cap p { margin: 0; font-size: 18px; flex: 1 1 380px; }
+.cap p b { font-weight: 800; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chips button { appearance: none; border: 2px solid #3a3c42; background: transparent; color: var(--ink); border-radius: 999px; padding: 6px 12px; font: 600 13.5px Archivo, sans-serif; cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--ink); color: var(--conc); border-color: var(--ink); }
+
+h2 { margin: 0; font-size: clamp(30px, 4.6vw, 48px); line-height: 1; }
+.sec { margin-top: 54px; }
+.sec .sub { color: var(--muted); margin: 8px 0 18px; }
+
+/* ---------- scarves */
+.rail { height: 8px; border-radius: 4px; background: linear-gradient(#c3c8ce, var(--rail) 60%, #5a6068); box-shadow: 0 4px 6px rgba(0, 0, 0, .45); margin-bottom: 8px; }
+.scarves { display: grid; gap: 12px; }
+.scarf { position: relative; display: grid; grid-template-columns: 18px minmax(0, 1fr) auto minmax(0, 1fr) 18px; height: 70px; filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .45)); transition: transform .15s ease; }
+.scarf:nth-child(odd) { transform: rotate(-.35deg); } .scarf:nth-child(even) { transform: rotate(.3deg) translateX(6px); }
+.scarf:hover { transform: translateY(-3px) rotate(0); }
+.fringe { background: repeating-linear-gradient(180deg, var(--fc) 0 3px, transparent 3px 6px); -webkit-mask: linear-gradient(90deg, #000 70%, transparent); mask: linear-gradient(90deg, #000 70%, transparent); }
+.fringe.r { -webkit-mask: linear-gradient(270deg, #000 70%, transparent); mask: linear-gradient(270deg, #000 70%, transparent); }
+.half { position: relative; display: grid; place-items: center; overflow: hidden; }
+.half::after, .mid::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(60deg, rgba(255, 255, 255, .08) 0 2px, transparent 2px 5px), repeating-linear-gradient(-60deg, rgba(0, 0, 0, .1) 0 2px, transparent 2px 5px); }
+.half .nm { position: relative; z-index: 1; padding: 3px 12px 4px; font-size: clamp(14px, 2vw, 22px); line-height: 1; white-space: nowrap; max-width: 96%; overflow: hidden; text-overflow: clip; }
+.mid { position: relative; display: flex; align-items: center; gap: 10px; padding: 0 16px; background: #111; font-size: clamp(16px, 2.2vw, 24px); }
+.mid span { color: #6f7178; } .mid span.on { color: #fff; text-shadow: 0 0 10px rgba(255, 255, 255, .45); }
+.when { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); margin: 2px 22px 0; }
+
+/* ---------- bunting */
+.string { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; padding-top: 10px; }
+.string::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 3px; border-radius: 2px; background: #d9d4c8; box-shadow: 0 2px 3px rgba(0, 0, 0, .5); }
+.pennant { position: relative; width: 196px; height: 236px; clip-path: polygon(0 0, 100% 0, 50% 100%); display: grid; justify-items: center; align-content: start; padding-top: 22px; text-align: center; gap: 2px; transform-origin: 50% 0; }
+.pennant:nth-child(odd) { transform: rotate(-2.5deg); } .pennant:nth-child(even) { transform: rotate(2deg); }
+.pennant .lg { font-size: 12px; font-weight: 700; opacity: .85; }
+.pennant b { font-size: 44px; line-height: .95; }
+.pennant .nm { font-size: 15px; font-weight: 800; }
+.pennant .ch { font-size: 11.5px; opacity: .8; max-width: 70%; }
+.pennant svg { margin: 6px 0 0; }
+
+/* ---------- fanzine + turnstiles */
+.lowgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px; align-items: start; }
+.zine { background: var(--paper); color: #141414; padding: 22px 24px 18px; transform: rotate(-.6deg); box-shadow: 0 16px 30px rgba(0, 0, 0, .45); }
+.zine h2 { color: #141414; font-size: 40px; }
+.zine .sub { color: #555; }
+.zine ol { list-style: none; margin: 0; padding: 0; }
+.zine li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 7px 0; border-top: 2px solid #141414; }
+.zine li b { font-size: 21px; font-weight: 900; font-stretch: 112%; line-height: 1.05; }
+.zine li small { display: block; color: #555; font-size: 13px; }
+.zine li .p { font-size: 28px; }
+.turn { display: grid; gap: 14px; }
+.gate { display: grid; grid-template-columns: 72px minmax(0, 1fr); align-items: center; gap: 4px 16px; padding: 16px 18px; border-radius: 6px;
+  background: linear-gradient(180deg, #3b3e45, #2a2c31); border: 1px solid #4b4f57; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); }
+.gate:hover { border-color: #c9ced6; }
+.gate .no { grid-row: span 2; display: grid; place-items: center; height: 72px; border-radius: 6px; background: #0e0f11; color: #ffd23f; font-size: 22px; text-align: center; line-height: 1.05; }
+.gate b { font-size: 22px; font-weight: 900; font-stretch: 115%; } .gate span { color: var(--muted); font-size: 14px; }
+.record { color: var(--muted); margin-top: 26px; }
+.record b { color: var(--ink); font-size: 22px; }
+footer { color: #7c7e86; font-size: 12.5px; padding: 30px 0 30px; }
+@media (max-width: 860px) { .lowgrid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  header .wrap { gap: 6px; } nav { margin-left: 0; width: 100%; }
+  .scarf { grid-template-columns: 12px minmax(0, 1fr) auto minmax(0, 1fr) 12px; height: 58px; }
+  .mid { gap: 6px; padding: 0 8px; font-size: 15px; }
+  .half .nm { font-size: 13px; padding: 3px 6px; }
+  .pennant { width: 150px; height: 190px; padding-top: 16px; } .pennant b { font-size: 34px; } .pennant svg { display: none; }
+  .when { margin: 2px 12px 0; }
+}
+@media (prefers-reduced-motion: reduce) { .scarf { transition: none; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo px" href="../../">Zero <span>xG</span></a>
+  <nav aria-label="Sections"><a href="../../league/">Leagues</a><a href="../../league/#/scorers">Scorers</a><a href="../../league/#/record">Record</a><a href="../../trivia/">Trivia</a><a href="../../ucl/">UCL Fantasy</a></nav></div></header>
+<main class="wrap">
+  <section class="tifo" aria-label="Title favourite">
+    <canvas id="tifo" role="img" aria-label="A card display in the crowd"></canvas>
+    <div class="cap"><p id="cap">The home end is getting the cards ready…</p><div class="chips" id="chips" role="group" aria-label="Title race to show"></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="wide">Scarves out</h2>
+    <p class="sub">Every game this week, knitted half and half: the model's chance of a home win, a draw and an away win, with its pick lit up.</p>
+    <div class="rail"></div>
+    <div class="scarves" id="scarves"></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="wide">The title races</h2>
+    <p class="sub">Each league's favourite, with its chance of winning the title.</p>
+    <div class="string" id="bunting"></div>
+  </section>
+
+  <section class="sec lowgrid">
+    <div class="zine"><h2 class="wide">Who's scoring?</h2><p class="sub">This week's likeliest scorers across the five leagues.</p><ol id="zine"></ol></div>
+    <div class="turn">
+      <h2 class="wide">Turnstiles</h2>
+      <a class="gate" href="../../league/"><span class="no px">1-8</span><b>The leagues</b><span>Every match, table and scorer in the top five leagues.</span></a>
+      <a class="gate" href="../../trivia/"><span class="no px">9</span><b>Daily trivia</b><span id="tq">Three questions a day, against the clock.</span></a>
+      <a class="gate" href="../../ucl/"><span class="no px">10</span><b>UCL Fantasy</b><span>Squad, captain, transfers and chips.</span></a>
+      <p class="record" id="record"></p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">Probabilities, not promises. Football data provided by the Football-Data.org API; results from openfootball and football-data.co.uk.</footer>
+<script>
+window.ZXG_ROOT = "../../"; window.ZXG_LAYOUT = "terrace";
+/* Shared helpers for the Zero xG pages. */
+const $ = (s, el) => (el || document).querySelector(s);
+const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pct = (p) => p == null ? "" : (p >= 0.995 ? ">99%" : p > 0 && p < 0.005 ? "<1%" : Math.round(p * 100) + "%");
+const fmtDay = new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric", month: "short" });
+const fmtTime = new Intl.DateTimeFormat(undefined, { hour: "2-digit", minute: "2-digit" });
+const fmtDate = new Intl.DateTimeFormat(undefined, { day: "numeric", month: "short" });
+const store = {
+  get(k) { try { return localStorage.getItem("zxg:" + k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem("zxg:" + k, v); } catch (e) { /* storage unavailable */ } }
+};
+
+async function loadData(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error("data " + r.status);
+  return r.json();
+}
+
+/* A plain shield in the club's colours with its three-letter code (not the club's crest). */
+function shield(club, size) {
+  size = size || 20;
+  const c = (club && club.c) || ["#8b97a8", "#ffffff"];
+  const light = (hex) => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) > 186; };
+  const txt = light(c[0]) ? (light(c[1]) ? "#142033" : c[1]) : (c[1] === c[0] ? "#ffffff" : (light(c[1]) ? c[1] : "#ffffff"));
+  const stroke = light(c[0]) ? "#8f9bb0" : "none";
+  const code = size >= 30 && club && club.tla ? `<text x="12" y="16.2" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="7.2" fill="${txt}">${esc(club.tla)}</text>` : "";
+  return `<svg class="shield" width="${size}" height="${Math.round(size * 1.15)}" viewBox="0 0 24 27.6" aria-hidden="true">
+    <path d="M12 1.2 22.4 4.6v8.3c0 6.6-4.5 11.1-10.4 13.5C6.1 24 1.6 19.5 1.6 12.9V4.6Z" fill="${c[0]}" stroke="${stroke}" stroke-width="1.4"/>
+    <path d="M1.6 9.4h20.8v3.6H1.6Z" fill="${c[1]}" opacity="${code ? 0 : 1}"/>${code}</svg>`;
+}
+
+/* Line chart with a crosshair tooltip. series: [{name, color, values (null = gap), dashedUntil}] */
+function lineChart(el, opt) {
+  const W = Math.max(300, Math.round(el.getBoundingClientRect().width) || 640), H = opt.height || (W < 500 ? 210 : 240), P = { l: 38, r: opt.labels ? 110 : 14, t: 12, b: 26 };
+  const xs = opt.xs, n = xs.length;
+  if (n < 2) { el.innerHTML = `<div class="empty">${esc(opt.empty || "Not enough data yet.")}</div>`; return; }
+  const all = opt.series.flatMap((s) => s.values.filter((v) => v != null));
+  let lo = opt.min != null ? opt.min : Math.min(...all), hi = opt.max != null ? opt.max : Math.max(...all);
+  if (hi - lo < 1e-9) { hi = lo + 1; }
+  const x = (i) => P.l + (W - P.l - P.r) * i / (n - 1);
+  const y = (v) => P.t + (H - P.t - P.b) * (1 - (v - lo) / (hi - lo));
+  const ticks = opt.ticks || [lo, (lo + hi) / 2, hi];
+  let g = ticks.map((t) => `<line x1="${P.l}" x2="${W - P.r}" y1="${y(t)}" y2="${y(t)}" stroke="var(--soft)"/><text x="${P.l - 6}" y="${y(t) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${esc((opt.tfmt || opt.yfmt) ? (opt.tfmt || opt.yfmt)(t) : t)}</text>`).join("");
+  const step = Math.max(1, Math.ceil(n / (W < 500 ? 4 : 6)));
+  for (let i = 0; i < n; i += step) g += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle" font-size="11" fill="var(--muted)">${esc(opt.xfmt ? opt.xfmt(xs[i]) : xs[i])}</text>`;
+  const lines = opt.series.map((s) => {
+    const pts = s.values.map((v, i) => v == null ? null : [x(i), y(v)]);
+    const path = (from, to) => {
+      let d = "", pen = false;
+      for (let i = from; i <= to; i++) {
+        const q = pts[i];
+        if (!q) { pen = false; continue; }
+        d += (pen ? " L" : " M") + q[0].toFixed(1) + "," + q[1].toFixed(1); pen = true;
+      }
+      return d;
+    };
+    const du = s.dashedUntil == null ? -1 : s.dashedUntil;
+    const dash = du > 0 ? path(0, du) : "";
+    const solid = path(Math.max(0, du), n - 1);
+    let lab = "";
+    if (opt.labels) {
+      const i = s.values.map((v, k) => v == null ? -1 : k).filter((k) => k >= 0).pop();
+      if (i != null) lab = `<text x="${x(i) + 6}" y="${y(s.values[i]) + 4 + (s.dy || 0)}" font-size="12" font-weight="600" fill="${s.color}">${esc(s.name)} ${esc(opt.yfmt ? opt.yfmt(s.values[i]) : s.values[i])}</text>`;
+    }
+    return `<path d="${dash}" fill="none" stroke="${s.color}" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round" opacity=".9"/>
+      <path d="${solid}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>${lab}`;
+  }).join("");
+  el.innerHTML = `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opt.aria || "chart")}">${g}${lines}
+    <line class="xh" x1="0" x2="0" y1="${P.t}" y2="${H - P.b}" stroke="var(--muted)" stroke-width="1" opacity="0"/>
+    <rect x="${P.l}" y="${P.t}" width="${W - P.l - P.r}" height="${H - P.t - P.b}" fill="transparent"/></svg><div class="tip" hidden></div></div>`;
+  const svg = $("svg", el), tip = $(".tip", el), xh = $(".xh", el);
+  const move = (ev) => {
+    const r = svg.getBoundingClientRect();
+    const px = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left;
+    const sx = px * W / r.width;
+    const i = Math.max(0, Math.min(n - 1, Math.round((sx - P.l) / (W - P.l - P.r) * (n - 1))));
+    xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("opacity", ".4");
+    tip.hidden = false;
+    tip.innerHTML = `<b>${esc(opt.xfmt ? opt.xfmt(xs[i], true) : xs[i])}</b><br>` + opt.series.filter((s) => s.values[i] != null)
+      .map((s) => `<span style="color:${s.color}">&#9632;</span> ${esc(s.name)}: ${esc(opt.yfmt ? opt.yfmt(s.values[i]) : s.values[i])}`).join("<br>");
+    const left = x(i) * r.width / W;
+    tip.style.left = Math.min(r.width - tip.offsetWidth - 4, Math.max(0, left + 10)) + "px";
+    tip.style.top = "4px";
+  };
+  svg.addEventListener("mousemove", move);
+  svg.addEventListener("touchstart", move, { passive: true });
+  svg.addEventListener("touchmove", move, { passive: true });
+  svg.addEventListener("mouseleave", () => { tip.hidden = true; xh.setAttribute("opacity", "0"); });
+}
+
+/* A shareable image of a match forecast (1080 x 1080). */
+async function shareCard(f, clubs, leagueName, url) {
+  try { await document.fonts.ready; } catch (e) { /* fonts optional */ }
+  const cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1080;
+  const g = cv.getContext("2d");
+  const C = { bg: "#142033", ink: "#ffffff", muted: "#9fb0c8", h: "#7c9cff", d: "#6b7a90", a: "#b391f0" };
+  g.fillStyle = C.bg; g.fillRect(0, 0, 1080, 1080);
+  const cond = (w, s) => `${Math.min(w, 700)} ${s}px "Barlow Condensed", "Arial Narrow", sans-serif`;
+  const sans = (w, s) => `${w} ${s}px Inter, "Segoe UI", sans-serif`;
+  g.fillStyle = C.ink; g.font = cond(700, 64); g.fillText("Zero", 72, 122);
+  const zw = g.measureText("Zero ").width;
+  g.fillStyle = C.h; g.fillText("xG", 72 + zw, 122);
+  const xw = g.measureText("xG").width;
+  g.beginPath(); g.arc(72 + zw + xw + 14, 114, 7, 0, 2 * Math.PI); g.fill();
+  const ko = new Date(f.ko);
+  g.fillStyle = C.muted; g.font = sans(500, 30); g.fillText(`${leagueName}, ${fmtDay.format(ko)} ${fmtTime.format(ko)}`, 72, 178);
+  const hc = clubs[f.home] || {}, ac = clubs[f.away] || {};
+  const drawShield = (club, cx, cy, s) => {
+    const c = club.c || ["#8b97a8", "#ffffff"];
+    g.save(); g.translate(cx - 12 * s, cy - 14 * s); g.scale(s, s);
+    const p = new Path2D("M12 1.2 22.4 4.6v8.3c0 6.6-4.5 11.1-10.4 13.5C6.1 24 1.6 19.5 1.6 12.9V4.6Z");
+    g.fillStyle = c[0]; g.fill(p); g.strokeStyle = "rgba(255,255,255,.35)"; g.lineWidth = 0.6; g.stroke(p);
+    g.fillStyle = c[1] === c[0] ? "#ffffff" : c[1]; g.font = cond(800, 7); g.textAlign = "center"; g.fillText(club.tla || "", 12, 16.5);
+    g.restore(); g.textAlign = "left";
+  };
+  drawShield(hc, 200, 330, 7); drawShield(ac, 880, 330, 7);
+  g.textAlign = "center"; g.fillStyle = C.ink; g.font = cond(800, 60);
+  g.fillText(hc.short || f.home, 200, 500); g.fillText(ac.short || f.away, 880, 500);
+  g.fillStyle = C.muted; g.font = cond(600, 44); g.fillText("v", 540, 340);
+  const p = f.p, labels = [hc.short || "Home", "Draw", ac.short || "Away"], cols = [C.h, C.d, C.a], xs = [200, 540, 880];
+  for (let i = 0; i < 3; i++) {
+    g.fillStyle = cols[i] === C.d ? C.ink : cols[i]; g.font = cond(800, 128); g.fillText(pct(p[i]), xs[i], 660);
+    g.fillStyle = C.muted; g.font = sans(500, 28); g.fillText(labels[i], xs[i], 705);
+  }
+  g.textAlign = "left";
+  let bx = 72; const bw = 936;
+  for (let i = 0; i < 3; i++) { g.fillStyle = cols[i]; const w = bw * p[i]; g.fillRect(bx, 750, w, 22); bx += w; }
+  g.fillStyle = C.ink; g.font = sans(500, 32);
+  g.fillText(`Expected goals ${f.xg[0].toFixed(1)}-${f.xg[1].toFixed(1)}   Likeliest score ${f.score}`, 72, 838);
+  const top = (f.scorers || [])[0];
+  if (top) { g.fillStyle = C.muted; g.fillText(`Likeliest scorer: ${top.player} ${pct(top.p)}`, 72, 888); }
+  g.fillStyle = C.muted; g.font = sans(500, 26);
+  g.fillText(f.status === "provisional" ? "Provisional forecast" : "Forecast saved before kick-off", 72, 990);
+  g.textAlign = "right"; g.fillText("justasudonoob.github.io/ucl_fantasy_model", 1008, 990); g.textAlign = "left";
+  const blob = await new Promise((res) => cv.toBlob(res, "image/png"));
+  const name = `zero-xg-${(hc.slug || "home")}-${(ac.slug || "away")}.png`;
+  const file = new File([blob], name, { type: "image/png" });
+  const text = `${hc.short || f.home} ${pct(p[0])}, draw ${pct(p[1])}, ${ac.short || f.away} ${pct(p[2])} (Zero xG)`;
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file], title: "Zero xG", text, url }); return "shared"; } catch (e) { if (e.name === "AbortError") return "cancelled"; }
+  }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  return "downloaded";
+}
+
+/* Install as an app, and keep a copy for offline use. */
+let installEvent = null;
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvent = e; document.dispatchEvent(new Event("zxg-installable")); });
+function registerSW(path, scope) {
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(path, { scope }).catch(() => {});
+}
+
+/* Theme picker in the top bar. */
+(function () {
+  if (typeof ZXG_SKINS === "undefined" || window.ZXG_LAYOUT) return;   // home pages have the layout picker instead
+  const bar = document.querySelector(".topbar .wrap");
+  if (!bar) return;
+  const cur = () => document.documentElement.dataset.skin || "classic";
+  const box = document.createElement("div"); box.className = "skin";
+  box.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false"><i aria-hidden="true"></i>Theme</button>
+    <ul role="menu" hidden>${Object.entries(ZXG_SKINS).map(([k, v]) => `<li><button type="button" role="menuitemradio" data-k="${k}">
+      <span class="sw" style="background:${v.sw[0]};color:${v.sw[1]};font-family:'${v.face}',serif;font-weight:700">Aa</span><b>${v.name}</b><small>${v.note}</small></button></li>`).join("")}</ul>`;
+  bar.appendChild(box);
+  const btn = box.querySelector("button"), menu = box.querySelector("ul");
+  const mark = () => menu.querySelectorAll("[data-k]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.k === cur())));
+  const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (!menu.hidden) return close();
+    Object.keys(ZXG_SKINS).forEach(zxgFonts); mark(); menu.hidden = false; btn.setAttribute("aria-expanded", "true");
+  });
+  menu.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-k]"); if (!b) return;
+    const k = b.dataset.k;
+    if (k === "classic") delete document.documentElement.dataset.skin; else { document.documentElement.dataset.skin = k; zxgFonts(k); }
+    try { localStorage.setItem("zxg:skin", k); } catch (err) { /* not saved */ }
+    mark(); close();
+  });
+  document.addEventListener("click", (e) => { if (!box.contains(e.target)) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+})();
+
+/* Shared data prep for every home-page layout. ZXG_ROOT is "./" on the site root, "../../" under /templates/. */
+const ROOT = window.ZXG_ROOT || "./";
+const KITS = {   // shirt patterns for the sticker and scarf layouts; anything not listed is a plain shirt
+  stripes: ["Brentford", "Sunderland", "Newcastle", "Crystal Palace", "Athletic Club", "Atlético", "Barcelona", "Espanyol",
+    "Real Betis", "Juventus", "Internazionale", "AC Milan", "Atalanta", "Udinese", "Bologna", "OGC Nice", "Lecce", "Sassuolo"],
+  halves: ["Genoa", "Cagliari"], sash: ["Rayo"], band: ["Stuttgart", "Paris Saint-Germain"], diagonal: ["Monaco"]
+};
+function kitOf(name) {
+  for (const [k, list] of Object.entries(KITS)) if (list.some((x) => name.includes(x))) return k;
+  return "plain";
+}
+function lum(hex) {
+  const n = parseInt((hex || "#888888").slice(1), 16);
+  const c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; });
+  return .2126 * c[0] + .7152 * c[1] + .0722 * c[2];
+}
+const onColor = (bg) => lum(bg) > .36 ? "#111318" : "#ffffff";
+const contrast = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+/* the club's second colour as text on its first, unless the pair is hard to read */
+const textOn = (bg, want) => contrast(bg, want) >= 3 ? want : onColor(bg);
+/* CSS background for a club's shirt: primary and secondary colour in the club's pattern */
+function kitCss(name, colours, scale) {
+  const [a, b] = colours, s = scale || 1;
+  switch (kitOf(name)) {
+    case "stripes": return `repeating-linear-gradient(90deg, ${a} 0 ${14 * s}px, ${b} ${14 * s}px ${28 * s}px)`;
+    case "halves": return `linear-gradient(90deg, ${a} 0 50%, ${b} 50% 100%)`;
+    case "sash": return `linear-gradient(135deg, ${a} 0 38%, ${b} 38% 52%, ${a} 52% 100%)`;
+    case "band": return `linear-gradient(90deg, ${a} 0 40%, ${b} 40% 60%, ${a} 60% 100%)`;
+    case "diagonal": return `linear-gradient(135deg, ${a} 0 50%, ${b} 50% 100%)`;
+    default: return `linear-gradient(90deg, ${b} 0 9%, ${a} 9% 91%, ${b} 91% 100%)`;
+  }
+}
+async function zxgModel() {
+  const D = await loadData(ROOT + "league/data.json");
+  const club = (n) => D.clubs[n] || { short: n, tla: n.slice(0, 3).toUpperCase(), c: ["#8b97a8", "#ffffff"], strength: 0 };
+  const now = Date.now();
+  const future = D.fixtures.filter((f) => f.p && f.p[0] != null && new Date(f.ko) > now).sort((a, b) => new Date(a.ko) - new Date(b.ko));
+  const soon = future.filter((f) => new Date(f.ko) - now < 3 * 864e5);
+  const up = (soon.length >= 6 ? soon : future).slice(0, 12);
+  const top = (f) => Math.max(...f.p);
+  const close = up.slice().sort((a, b) => top(a) - top(b))[0];
+  const fav = up.slice().sort((a, b) => top(b) - top(a))[0];
+  const pull = (f) => (club(f.home).strength || 0) + (club(f.away).strength || 0) - Math.abs(f.p[0] - f.p[2]);
+  const feature = up.slice(0, 10).sort((a, b) => pull(b) - pull(a))[0];
+  const races = D.leagues.map((L) => ({ code: L.code, name: L.name, played: L.played, left: Math.round(L.left * 2 / L.teams.length),
+    teams: L.teams.slice().sort((a, b) => b.title - a.title).slice(0, 4) }));
+  const week = (D.weeks || []).find((w) => w.current);
+  const scorers = week ? week.players.slice(0, 8) : [];
+  const B = D.backtest || {};
+  const next = (() => { const ist = 5.5 * 3600e3, day = 864e5; return Math.floor((now + ist) / day) * day + day - ist; })();
+  const link = (f) => ROOT + "league/#/m/" + encodeURIComponent(f.id);
+  const pick = (f) => { const i = f.p.indexOf(top(f)); return { i, who: i === 1 ? "Draw" : club(i === 0 ? f.home : f.away).short }; };
+  const season = new Date(Date.UTC(2026, 7, 1));
+  const issue = Math.max(1, Math.floor((now - season) / 864e5) + 1);
+  return { D, club, up, close, fav, feature, races, scorers, B, next, link, top, pick, issue, names: D.names, kitCss, onColor, textOn };
+}
+
+/* Home-page layout picker: a "Layout" button on every version of the home page. Each layout shows a
+   preview and a line about it; the choice is kept on this device and can be changed at any time. */
+(function () {
+  const ROOT = window.ZXG_ROOT || "./";
+  const DEF = "floodlights";
+  const L = [
+    { k: "floodlights", name: "Floodlights", note: "A night match: the lights come on over the pitch, fixtures run along the LED boards." },
+    { k: "programme", name: "Matchday programme", note: "A retro printed programme: halftone cover, a pools coupon of fixtures, ticket stubs." },
+    { k: "album", name: "Sticker album", note: "Every fixture is a sticker in its slot, title favourites are shiny foils." },
+    { k: "tactics", name: "Tactics board", note: "The dressing-room chalkboard: the big match drawn up in chalk and magnets." },
+    { k: "terrace", name: "Terrace", note: "The home end: a card-display tifo, a scarf for every fixture, bunting for the title races." },
+    { k: "classic", name: "Classic", note: "The original: big Zero xG title, three doors and three matches to watch." }
+  ].map((l) => Object.assign(l, { href: l.k === DEF ? ROOT + "?layout=" + l.k : ROOT + "templates/" + l.k + "/" }));
+  const cur = window.ZXG_LAYOUT || DEF;
+  const css = `
+  .zl-btn { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 60;
+    appearance: none; border: 0; border-radius: 999px; padding: 11px 18px; font: 600 14px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #142033; color: #fff; box-shadow: 0 6px 20px rgba(0,0,0,.25); cursor: pointer; }
+  .zl-btn:hover { background: #2f5bd3; }
+  .zl-back { position: fixed; inset: 0; z-index: 70; background: rgba(6,10,18,.55); display: grid; place-items: center; padding: 16px; }
+  .zl-back[hidden] { display: none; }
+  .zl-box { width: min(980px, 100%); max-height: calc(100vh - 32px); overflow: auto; border-radius: 18px; padding: 20px 22px 22px;
+    background: #fff; color: #142033; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+  .zl-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 14px; }
+  .zl-head h2 { margin: 0; font-size: 22px; } .zl-head p { margin: 0; color: #5a6880; font-size: 14px; order: 3; flex-basis: 100%; }
+  .zl-x { order: 2; margin-left: auto; appearance: none; border: 1px solid #dde3ec; background: none; border-radius: 10px; padding: 6px 12px; cursor: pointer; font: inherit; color: inherit; }
+  .zl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 14px; }
+  .zl-card { appearance: none; text-align: left; border: 1.5px solid #dde3ec; background: #fff; color: inherit; border-radius: 14px; padding: 0; overflow: hidden; cursor: pointer; display: grid; font: inherit; }
+  .zl-card:hover { border-color: #2f5bd3; }
+  .zl-card[aria-current="true"] { border-color: #2f5bd3; box-shadow: 0 0 0 2px #2f5bd3; }
+  .zl-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; display: block; background: #eef1f5; border-bottom: 1px solid #dde3ec; }
+  .zl-card span { padding: 10px 14px 12px; display: grid; gap: 2px; }
+  .zl-card b { font-size: 16px; display: flex; justify-content: space-between; gap: 8px; }
+  .zl-card b em { font-style: normal; font-size: 12px; color: #2f5bd3; }
+  .zl-card small { color: #5a6880; font-size: 13px; }
+  @media (prefers-color-scheme: dark) {
+    .zl-box, .zl-card { background: #131c2b; color: #e6ecf5; } .zl-card, .zl-x { border-color: #253247; }
+    .zl-head p, .zl-card small { color: #93a0b5; } .zl-card img { background: #0d1420; border-color: #253247; }
+  }`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const btn = document.createElement("button"); btn.className = "zl-btn"; btn.type = "button"; btn.textContent = "Layout";
+  const back = document.createElement("div"); back.className = "zl-back"; back.hidden = true;
+  back.innerHTML = `<div class="zl-box" role="dialog" aria-modal="true" aria-label="Choose a home page layout">
+    <div class="zl-head"><h2>Choose your layout</h2><p>Saved on this device. Change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
+    <div class="zl-grid">${L.map((l) => `<button class="zl-card" type="button" data-k="${l.k}" aria-current="${l.k === cur}">
+      <img src="${ROOT}icons/layouts/${l.k}.webp" alt="" loading="lazy"><span><b>${l.name}${l.k === cur ? "<em>In use</em>" : l.k === DEF ? "<em>Default</em>" : ""}</b><small>${l.note}</small></span></button>`).join("")}</div></div>`;
+  document.body.append(btn, back);
+  const open = () => { back.hidden = false; back.querySelector(".zl-x").focus(); };
+  const close = () => { back.hidden = true; btn.focus(); };
+  btn.addEventListener("click", open);
+  back.addEventListener("click", (e) => { if (e.target === back || e.target.closest(".zl-x")) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !back.hidden) close(); });
+  back.querySelectorAll(".zl-card").forEach((c) => c.addEventListener("click", () => {
+    const l = L.find((x) => x.k === c.dataset.k);
+    try { localStorage.setItem("zxg:layout", l.k); } catch (e) { /* not saved */ }
+    if (l.k === cur) { close(); return; }
+    location.href = l.href;
+  }));
+})();
+
+(function () {
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const rgb = (h) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+  const near = (a, b) => { const p = rgb(a), q = rgb(b); return Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]) < 110; };
+
+  // ---------- the card display: draw the picture small, then one card per pixel
+  const cv = $("#tifo"), g = cv.getContext("2d");
+  let cards = [], cols = 0, rows = 0, cs = 14, raf = 0;
+  function picture(race, M) {
+    const t = race.teams[0], c = M.club(t.name), [p1, p2] = c.c;
+    const bg = p1, fg = textOn(p1, p2), band = near(p1, "#111111") ? "#ffffff" : "#111111";
+    const w = cv.clientWidth, h = Math.round(w * (w < 600 ? .78 : .42));
+    cs = w < 600 ? 9 : 13; cols = Math.floor(w / cs); rows = Math.floor(h / cs);
+    cv.width = cols * cs * devicePixelRatio; cv.height = rows * cs * devicePixelRatio; cv.style.height = rows * cs + "px";
+    const o = document.createElement("canvas"); o.width = cols; o.height = rows; const x = o.getContext("2d");
+    x.fillStyle = bg; x.fillRect(0, 0, cols, rows);
+    x.fillStyle = band; x.fillRect(0, Math.round(rows * .86), cols, Math.max(2, Math.round(rows * .06)));
+    x.fillStyle = fg; x.textAlign = "center"; x.textBaseline = "alphabetic";
+    let s = Math.round(rows * .56); x.font = `900 ${s}px Archivo`; while (x.measureText(pct(t.title)).width > cols * .9 && s > 8) { s--; x.font = `900 ${s}px Archivo`; }
+    x.fillText(pct(t.title), cols / 2, Math.round(rows * .6));
+    let s2 = Math.round(rows * .2); x.font = `700 ${s2}px Silkscreen`; const nm = c.short.toUpperCase();
+    while (x.measureText(nm).width > cols * .92 && s2 > 5) { s2--; x.font = `700 ${s2}px Silkscreen`; }
+    x.fillText(nm, cols / 2, Math.round(rows * .82));
+    const px = x.getImageData(0, 0, cols, rows).data, pal = [bg, fg, band].map(rgb);
+    cards = [];
+    for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) {
+      const i = (r * cols + q) * 4, v = [px[i], px[i + 1], px[i + 2]];
+      let best = 0, bd = 1e9; pal.forEach((p, k) => { const d = (p[0] - v[0]) ** 2 + (p[1] - v[1]) ** 2 + (p[2] - v[2]) ** 2; if (d < bd) { bd = d; best = k; } });
+      const shade = 0.9 + Math.random() * 0.14, P = pal[best];
+      const crowd = Math.random() < .12 ? [214, 170, 140] : [40 + Math.random() * 30, 42 + Math.random() * 30, 48 + Math.random() * 30];
+      cards.push({ q, r, to: P.map((u) => Math.min(255, u * shade)), from: crowd, delay: q * 16 + r * 4 + Math.random() * 120 });
+    }
+  }
+  function paint(t) {
+    const d = devicePixelRatio, size = cs * d, gap = Math.max(1, Math.round(d));
+    g.fillStyle = "#0d0e10"; g.fillRect(0, 0, cv.width, cv.height);
+    let busy = false;
+    for (const k of cards) {
+      const p = Math.min(1, Math.max(0, (t - k.delay) / 260));
+      if (p < 1) busy = true;
+      const col = p < .5 ? k.from : k.to, hgt = Math.abs(Math.cos(Math.PI * p)) * (size - gap);
+      g.fillStyle = `rgb(${col[0] | 0},${col[1] | 0},${col[2] | 0})`;
+      g.fillRect(k.q * size, k.r * size + (size - gap - hgt) / 2, size - gap, Math.max(1, hgt));
+    }
+    return busy;
+  }
+  function flip() {
+    cancelAnimationFrame(raf);
+    if (still) { paint(1e9); return; }
+    const t0 = performance.now();
+    const step = (now) => { if (paint(now - t0)) raf = requestAnimationFrame(step); };
+    raf = requestAnimationFrame(step);
+  }
+
+  zxgModel().then(async (M) => {
+    try { await Promise.all([document.fonts.load("900 40px Archivo"), document.fonts.load("700 20px Silkscreen")]); } catch (e) { /* draw with fallbacks */ }
+    let cur = M.races.find((r) => r.code === "en.1") || M.races[0];
+    const show = (race) => {
+      cur = race;
+      const t = race.teams[0], c = M.club(t.name);
+      document.documentElement.style.setProperty("--lead", c.c[0] === "#ffffff" ? c.c[1] : c.c[0]);
+      picture(race, M); flip();
+      $("#cap").innerHTML = `The home end holds up the cards: <b>${esc(c.short)}</b> are <b>${pct(t.title)}</b> to win ${esc(race.name)}, with ${race.left} games left. ${esc(M.club(race.teams[1].name).short)} are next on ${pct(race.teams[1].title)}.`;
+      $$("#chips button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.c === race.code)));
+    };
+    $("#chips").innerHTML = M.races.map((r) => `<button type="button" data-c="${r.code}" aria-pressed="false">${esc(r.name)}</button>`).join("");
+    $$("#chips button").forEach((b) => b.addEventListener("click", () => show(M.races.find((r) => r.code === b.dataset.c))));
+    show(cur);
+    let rt = 0; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { picture(cur, M); paint(1e9); }, 200); });
+
+    const narrow = matchMedia("(max-width: 560px)").matches, nmOf = (c) => (narrow && c.short.length > 9 ? c.tla : c.short).toUpperCase();
+    $("#scarves").innerHTML = M.up.map((f) => { const H = M.club(f.home), A = M.club(f.away), q = M.pick(f), d = new Date(f.ko);
+      const bar = (c, dir) => `repeating-linear-gradient(90deg, ${c.c[0]} 0 34px, ${c.c[1]} 34px 46px)`;
+      const label = (c) => `background:${c.c[0]};color:${M.textOn(c.c[0], c.c[1])}`;
+      return `<a href="${M.link(f)}"><div class="scarf">
+          <span class="fringe" style="--fc:${H.c[0]}"></span>
+          <span class="half" style="background:${bar(H)}"><span class="nm px" style="${label(H)}">${esc(nmOf(H))}</span></span>
+          <span class="mid px">${f.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}</span>`).join("")}</span>
+          <span class="half" style="background:${bar(A)}"><span class="nm px" style="${label(A)}">${esc(nmOf(A))}</span></span>
+          <span class="fringe r" style="--fc:${A.c[0]}"></span></div>
+        <div class="when"><span>${esc(M.names[f.league])}</span><span>${fmtDay.format(d)}, ${fmtTime.format(d)}</span></div></a>`; }).join("");
+
+    $("#bunting").innerHTML = M.races.map((r) => { const [t, u] = r.teams, c = M.club(t.name), fg = M.textOn(c.c[0], c.c[1]);
+      return `<a class="pennant" href="${ROOT}league/" style="background:linear-gradient(180deg, ${c.c[0]} 0 76%, ${c.c[1]} 76% 81%, ${c.c[0]} 81%);color:${fg}">
+        <span class="lg">${esc(r.name)}</span><b class="wide">${pct(t.title)}</b><span class="nm">${esc(c.short)}</span><span class="ch">${esc(M.club(u.name).short)} ${pct(u.title)}</span></a>`; }).join("");
+
+    $("#zine").innerHTML = M.scorers.slice(0, 6).map((p) => `<li><span><b>${esc(p.player)}</b><small>${esc(M.club(p.club).short)}, ${p.matches} game${p.matches > 1 ? "s" : ""}, ${p.xg.toFixed(2)} xG</small></span><span class="p wide">${pct(p.p)}</span></li>`).join("");
+    const left = Math.max(0, M.next - Date.now());
+    $("#tq").textContent = `Three questions a day, against the clock. Next set in ${Math.floor(left / 36e5)} h ${Math.floor((left % 36e5) / 6e4)} min.`;
+    if (M.B.rps) $("#record").innerHTML = `Record over ${M.B.n.toLocaleString()} past matches: Zero xG <b class="wide">${M.B.rps.toFixed(3)}</b>, bookmakers <b class="wide">${M.B.rps_market.toFixed(3)}</b> (ranked probability score, lower is better). <a href="${ROOT}league/#/record" style="color:#fff;text-decoration:underline">Full record</a>`;
+  }).catch((e) => { $("#cap").textContent = "Couldn't load the forecasts. Refresh to try again."; console.error(e); });
+  registerSW(ROOT + "sw.js", ROOT);
+})();
+</script>
+</body>
+</html>

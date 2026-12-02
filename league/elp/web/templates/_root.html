@@ -1,0 +1,11 @@
+<script>
+/* Site root: old links to the UCL page (it used to live here) keep working, and a visitor who picked another
+   layout gets it. ?layout=<name> sets the choice. */
+(function () {
+  if (/^#(matchday|players|matches|clubs|my-team|lab|league|guide)\b/.test(location.hash)) { location.replace("ucl/" + location.hash); return; }
+  var all = ["floodlights", "programme", "album", "tactics", "terrace", "classic"], k = null, q = location.search.match(/[?&]layout=([a-z]+)/);
+  try { if (q && all.indexOf(q[1]) > -1) localStorage.setItem("zxg:layout", q[1]); k = localStorage.getItem("zxg:layout"); } catch (e) {}
+  if (q && history.replaceState) history.replaceState(null, "", location.pathname + location.hash);
+  if (k && k !== "{{DEFAULT}}" && all.indexOf(k) > -1) location.replace("templates/" + k + "/" + location.hash);
+})();
+</script>

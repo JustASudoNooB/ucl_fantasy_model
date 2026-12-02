@@ -7,22 +7,12 @@
 <meta name="description" content="Football forecasts that keep score: every top-5 league match and scorer, the title races and Champions League Fantasy picks, saved before kick-off and graded after.">
 <meta name="theme-color" content="#eef1f5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0a1320" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="{{ROOT}}manifest.webmanifest">
+<link rel="icon" href="{{ROOT}}icons/icon-192.png">
+<link rel="apple-touch-icon" href="{{ROOT}}icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
-<script>
-  // old links to the UCL page (it used to live at the site root) keep working
-  if (/^#(matchday|players|matches|clubs|my-team|lab|league|guide)\b/.test(location.hash)) location.replace("ucl/" + location.hash);
-</script>
-<script>
-/* layout saved on this device: open it instead of the classic home page (?layout=classic shows this one) */
-(function () { var k = null; try { k = localStorage.getItem("zxg:layout"); } catch (e) {}
-  if (/[?&]layout=classic/.test(location.search)) { try { localStorage.setItem("zxg:layout", "classic"); } catch (e) {} if (history.replaceState) history.replaceState(null, "", location.pathname + location.hash); return; }
-  if (k && /^[1-4]$/.test(k)) location.replace("templates/" + k + "/" + location.hash); })();
-</script>
 <script>
 /* theme saved on this device: set before the page paints and load its fonts */
 var ZXG_SKINS = {
@@ -65,17 +55,17 @@ function zxgFonts(k) {
 </head>
 <body>
 <header class="topbar"><div class="wrap">
-  <a class="brand" href="./" aria-label="Zero xG home">Zero <span class="xg">xG</span></a>
-  <nav class="nav" aria-label="Sections"><a href="league/">Leagues</a><a href="league/#/scorers">Scorers</a><a href="league/#/record">Record</a><a href="trivia/">Trivia</a><a href="ucl/">UCL Fantasy</a></nav>
+  <a class="brand" href="{{ROOT}}" aria-label="Zero xG home">Zero <span class="xg">xG</span></a>
+  <nav class="nav" aria-label="Sections"><a href="{{ROOT}}league/">Leagues</a><a href="{{ROOT}}league/#/scorers">Scorers</a><a href="{{ROOT}}league/#/record">Record</a><a href="{{ROOT}}trivia/">Trivia</a><a href="{{ROOT}}ucl/">UCL Fantasy</a></nav>
 </div></header>
 <main class="wrap">
   <section class="hero">
     <h1 class="mega">Zero <span class="xg">xG</span></h1>
     <p class="lead">Football forecasts that keep score. Every prediction is saved before kick-off, graded after the final whistle and compared with the bookmakers.</p>
     <div class="doors">
-      <a class="door primary" href="league/"><b>Top-5 leagues</b><span>Every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, this week's likeliest scorers and the title races.</span></a>
-      <a class="door" href="ucl/"><b>UCL Fantasy</b><span>Squad, captain, transfers and chips for Champions League Fantasy, with every player's expected points.</span></a>
-      <a class="door" href="trivia/"><b>Daily trivia</b><span>Three questions a day, the same for everyone, against the clock. Scores are saved and ranked, with leaderboards for groups of friends.</span></a>
+      <a class="door primary" href="{{ROOT}}league/"><b>Top-5 leagues</b><span>Every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, this week's likeliest scorers and the title races.</span></a>
+      <a class="door" href="{{ROOT}}ucl/"><b>UCL Fantasy</b><span>Squad, captain, transfers and chips for Champions League Fantasy, with every player's expected points.</span></a>
+      <a class="door" href="{{ROOT}}trivia/"><b>Daily trivia</b><span>Three questions a day, the same for everyone, against the clock. Scores are saved and ranked, with leaderboards for groups of friends.</span></a>
     </div>
   </section>
   <section><h2>Three to watch</h2><p class="sub">From the next three days of league football.</p><div class="three" id="three"><div class="empty">Loading…</div></div></section>
@@ -87,18 +77,18 @@ function zxgFonts(k) {
   <p>Data: <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a>, <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a>, the UEFA Champions League Fantasy feed, and football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API.</p>
 </footer>
 <script>
-window.ZXG_ROOT = "./"; window.ZXG_LAYOUT = "classic";
+window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "classic";
 /*COMMON_JS*/
 /*LAYOUT_JS*/
 (function () {
-  loadData("league/data.json").then((D) => {
+  loadData(ZXG_ROOT + "league/data.json").then((D) => {
     const club = (n) => D.clubs[n] || { short: n, c: ["#8b97a8", "#fff"] };
     const soon = D.fixtures.filter((f) => f.p && f.p[0] != null && new Date(f.ko) - Date.now() < 3 * 864e5 && new Date(f.ko) > Date.now());
     const cards = [];
     if (soon.length) {
       const close = soon.slice().sort((a, b) => Math.max(...a.p) - Math.max(...b.p))[0];
       const fav = soon.slice().sort((a, b) => Math.max(...b.p) - Math.max(...a.p))[0];
-      const card = (f, kind, line) => `<a class="card pick" href="league/#/m/${encodeURIComponent(f.id)}"><span class="k">${kind}, ${esc(D.names[f.league])}, ${fmtDay.format(new Date(f.ko))}</span>
+      const card = (f, kind, line) => `<a class="card pick" href="{{ROOT}}league/#/m/${encodeURIComponent(f.id)}"><span class="k">${kind}, ${esc(D.names[f.league])}, ${fmtDay.format(new Date(f.ko))}</span>
         <span class="t"><span class="club">${shield(club(f.home), 18)}<span class="nm">${esc(club(f.home).short)}</span></span><span class="club">${shield(club(f.away), 18)}<span class="nm">${esc(club(f.away).short)}</span></span></span>${line}</a>`;
       cards.push(card(close, "Closest call", `<span class="n">${pct(close.p[0])} / ${pct(close.p[1])} / ${pct(close.p[2])}</span><span class="muted">home win, draw, away win</span>`));
       if (fav !== close) { const i = fav.p.indexOf(Math.max(...fav.p)); const who = i === 1 ? "a draw" : club(i === 0 ? fav.home : fav.away).short; cards.push(card(fav, "Biggest favourite", `<span class="n">${pct(fav.p[i])}</span><span class="muted">for ${esc(who)}</span>`)); }
@@ -106,13 +96,13 @@ window.ZXG_ROOT = "./"; window.ZXG_LAYOUT = "classic";
     const w = (D.weeks || []).find((x) => x.current);
     if (w && w.players.length) {
       const p = w.players[0];
-      cards.push(`<a class="card pick" href="league/#/scorers"><span class="k">Likeliest scorer this week, all five leagues</span><span class="t"><span class="club">${shield(club(p.club), 18)}<span class="nm">${esc(p.player)}</span></span></span><span class="n">${pct(p.p)}</span><span class="muted">to score in ${p.matches} game${p.matches > 1 ? "s" : ""}, ${p.xg.toFixed(2)} xG</span></a>`);
+      cards.push(`<a class="card pick" href="{{ROOT}}league/#/scorers"><span class="k">Likeliest scorer this week, all five leagues</span><span class="t"><span class="club">${shield(club(p.club), 18)}<span class="nm">${esc(p.player)}</span></span></span><span class="n">${pct(p.p)}</span><span class="muted">to score in ${p.matches} game${p.matches > 1 ? "s" : ""}, ${p.xg.toFixed(2)} xG</span></a>`);
     }
     $("#three").innerHTML = cards.join("") || `<div class="empty">No league matches in the next three days.</div>`;
     const m = ((D.record || {}).sources || []).find((s) => s.source === "model"), k = ((D.record || {}).sources || []).find((s) => s.source === "market");
     const B = D.backtest || {};
-    $("#rec").innerHTML = m ? `<h2>The record so far</h2><p class="sub">${m.n} league matches graded since 1 December 2026. The model's favourite won ${pct(m.hit)}${k ? `, the bookmakers' ${pct(k.hit)}` : ""}. <a href="league/#/record">Full track record</a></p>`
-      : (B.rps ? `<h2>The record so far</h2><p class="sub">The live record started on 1 December 2026. In the backtest over ${B.n.toLocaleString()} past matches, the model's ranked probability score was ${B.rps.toFixed(4)} against ${B.rps_market.toFixed(4)} for the bookmakers' closing odds (lower is better). <a href="league/#/record">Track record</a></p>` : "");
+    $("#rec").innerHTML = m ? `<h2>The record so far</h2><p class="sub">${m.n} league matches graded since 1 December 2026. The model's favourite won ${pct(m.hit)}${k ? `, the bookmakers' ${pct(k.hit)}` : ""}. <a href="{{ROOT}}league/#/record">Full track record</a></p>`
+      : (B.rps ? `<h2>The record so far</h2><p class="sub">The live record started on 1 December 2026. In the backtest over ${B.n.toLocaleString()} past matches, the model's ranked probability score was ${B.rps.toFixed(4)} against ${B.rps_market.toFixed(4)} for the bookmakers' closing odds (lower is better). <a href="{{ROOT}}league/#/record">Track record</a></p>` : "");
   }).catch(() => { $("#three").innerHTML = `<div class="empty">Could not load today's forecasts.</div>`; });
 
   const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
@@ -125,7 +115,7 @@ window.ZXG_ROOT = "./"; window.ZXG_LAYOUT = "classic";
     });
     $("#install-btn").addEventListener("click", async () => { if (!installEvent) return; installEvent.prompt(); await installEvent.userChoice.catch(() => {}); installEvent = null; $("#install").hidden = true; });
   }
-  registerSW("sw.js", "./");
+  registerSW(ZXG_ROOT + "sw.js", ZXG_ROOT);
 })();
 </script>
 </body>

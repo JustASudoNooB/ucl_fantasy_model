@@ -1,230 +1,232 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>
+/* Site root: old links to the UCL page (it used to live here) keep working, and a visitor who picked another
+   layout gets it. ?layout=<name> sets the choice. */
+(function () {
+  if (/^#(matchday|players|matches|clubs|my-team|lab|league|guide)\b/.test(location.hash)) { location.replace("ucl/" + location.hash); return; }
+  var all = ["floodlights", "programme", "album", "tactics", "terrace", "classic"], k = null, q = location.search.match(/[?&]layout=([a-z]+)/);
+  try { if (q && all.indexOf(q[1]) > -1) localStorage.setItem("zxg:layout", q[1]); k = localStorage.getItem("zxg:layout"); } catch (e) {}
+  if (q && history.replaceState) history.replaceState(null, "", location.pathname + location.hash);
+  if (k && k !== "floodlights" && all.indexOf(k) > -1) location.replace("templates/" + k + "/" + location.hash);
+})();
+</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Zero xG</title>
 <meta name="description" content="Football forecasts that keep score: every top-5 league match and scorer, the title races and Champions League Fantasy picks, saved before kick-off and graded after.">
-<meta name="theme-color" content="#eef1f5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a1320" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#03060a">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
-<script>
-  // old links to the UCL page (it used to live at the site root) keep working
-  if (/^#(matchday|players|matches|clubs|my-team|lab|league|guide)\b/.test(location.hash)) location.replace("ucl/" + location.hash);
-</script>
-<script>
-/* layout saved on this device: open it instead of the classic home page (?layout=classic shows this one) */
-(function () { var k = null; try { k = localStorage.getItem("zxg:layout"); } catch (e) {}
-  if (/[?&]layout=classic/.test(location.search)) { try { localStorage.setItem("zxg:layout", "classic"); } catch (e) {} if (history.replaceState) history.replaceState(null, "", location.pathname + location.hash); return; }
-  if (k && /^[1-4]$/.test(k)) location.replace("templates/" + k + "/" + location.hash); })();
-</script>
-<script>
-/* theme saved on this device: set before the page paints and load its fonts */
-var ZXG_SKINS = {
-  classic: { name: "Classic", note: "Navy and cobalt, condensed headings", fonts: "", sw: ["#142033", "#2f5bd3"], face: "Barlow Condensed" },
-  pitch: { name: "Pitch", note: "Grass green, sporty condensed type", fonts: "Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;500;600", sw: ["#10261b", "#13784b"], face: "Saira Condensed" },
-  editorial: { name: "Editorial", note: "Serif headlines, crimson accent", fonts: "Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600", sw: ["#161616", "#a3233a"], face: "Fraunces" },
-  terrace: { name: "Terrace", note: "Bold poster type, orange accent", fonts: "Oswald:wght@500;600&family=Work+Sans:wght@400;500;600", sw: ["#1b1b1b", "#d9480f"], face: "Oswald" },
-  midnight: { name: "Midnight", note: "Always dark, gold and serif", fonts: "DM+Serif+Display&family=DM+Sans:wght@400;500;600", sw: ["#0b1220", "#d4af5a"], face: "DM Serif Display" }
-};
-function zxgFonts(k) {
-  var f = ZXG_SKINS[k] && ZXG_SKINS[k].fonts;
-  if (!f || document.getElementById("font-" + k)) return;
-  var l = document.createElement("link"); l.id = "font-" + k; l.rel = "stylesheet";
-  l.href = "https://fonts.googleapis.com/css2?family=" + f + "&display=swap"; document.head.appendChild(l);
-}
-(function () { var k = null; try { k = localStorage.getItem("zxg:skin"); } catch (e) {} if (k && ZXG_SKINS[k] && k !== "classic") { document.documentElement.dataset.skin = k; zxgFonts(k); } })();
-</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600&display=swap">
 <style>
-/* Zero xG design tokens: Barlow Condensed for headings, team names and big numbers, Inter for text.
-   Cool paper, navy ink, one cobalt accent for the brand and the active place; data colours kept apart. */
-:root {
-  --paper: #f2f4f7; --surface: #ffffff; --ink: #142033; --muted: #5a6880; --line: #d9dfe8; --soft: #e9edf3;
-  --cobalt: #2f5bd3; --heat: #2f5bd3; --gold: #a8740a; --red: #c23440; --amber: #c27a12; --green: #2f8a57;
-  --draw: #aab4c3; --away: #7a4fc4; --s1: #2f5bd3; --s2: #d0582a; --s3: #17917f; --s4: #8a4fc4; --s5: #c23f73;
-  --accent: #2f5bd3; --mark: var(--accent); --dw: 700;
-  --shadow: 0 1px 2px rgba(20, 32, 51, .06);
-  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
-  --text: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #0d1420; --surface: #131c2b; --ink: #e6ecf5; --muted: #93a0b5; --line: #253247; --soft: #1a2536;
-    --cobalt: #7c9cff; --heat: #6d8ff5; --gold: #e0b341; --red: #f06a74; --amber: #e8a043; --green: #57c38a;
-    --draw: #556378; --away: #b391f0; --s1: #7c9cff; --s2: #f08a5d; --s3: #3cc4ae; --s4: #b391f0; --s5: #ef7aa6;
-    --accent: #7c9cff;
-    --shadow: none;
-    color-scheme: dark;
-  }
-}
+/* Floodlights: a night match. The lights come on over the pitch, the featured match hangs in the
+   broadcast score bug, and every fixture runs along the LED boards at the side of the pitch. */
+:root { --night: #03060a; --stand: #070c12; --panel: #0c131c; --line: #1a2533; --ink: #eef3f8; --muted: #8d9aab;
+  --grass-a: #1f7042; --grass-b: #1a6139; --chalk: rgba(238, 247, 238, .8); --lamp: #fff6d8; --gold: #f2c75c;
+  --home: #7c9cff; --draw: #5b6779; --away: #b391f0; color-scheme: dark; }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0; background: var(--paper); color: var(--ink);
-  font-family: var(--text); font-size: 15px; line-height: 1.5; font-variant-numeric: tabular-nums;
-  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+html { background: var(--night); }
+body { margin: 0; background: var(--night); color: var(--ink); font: 15px/1.5 Inter, "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.d { font-family: "Big Shoulders Display", "Arial Narrow", sans-serif; font-weight: 900; letter-spacing: .01em; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* ---------- header, floating over the stadium */
+header { position: absolute; inset: 0 0 auto; z-index: 5; padding-top: env(safe-area-inset-top, 0px); }
+header .wrap { display: flex; align-items: center; gap: 20px; height: 64px; }
+.logo { font-size: 30px; line-height: 1; white-space: nowrap; color: var(--lamp); text-shadow: 0 0 18px rgba(255, 246, 216, .35); }
+.logo b { color: var(--gold); font-weight: 900; }
+nav { margin-left: auto; display: flex; gap: 22px; font-weight: 500; color: rgba(238, 243, 248, .72); overflow-x: auto; scrollbar-width: none; }
+nav a { white-space: nowrap; } nav a:hover { color: #fff; }
+
+/* ---------- the stadium */
+.stadium { position: relative; height: clamp(600px, 82vh, 740px); overflow: hidden; isolation: isolate;
+  background: radial-gradient(120% 70% at 50% 0%, #0b1622 0%, #050a10 55%, var(--night) 100%); }
+.stand { position: absolute; left: -5%; right: -5%; top: 34%; height: 22%; z-index: 1;
+  background:
+    radial-gradient(circle, var(--fan, #7c9cff) 0 1px, transparent 1.6px) 0 0 / 9px 7px,
+    radial-gradient(circle, rgba(255, 255, 255, .5) 0 .8px, transparent 1.3px) 4px 3px / 7px 6px,
+    linear-gradient(#0a1119, #111c27);
+  clip-path: polygon(0 32%, 100% 32%, 100% 100%, 0 100%); opacity: .38; }
+.stand::before { content: ""; position: absolute; inset: 0 0 auto; height: 32%; background: #04080c; }
+.roof { position: absolute; left: -5%; right: -5%; top: 30%; height: 4%; z-index: 1; background: linear-gradient(#141d27, #0a1018); clip-path: polygon(3% 0, 97% 0, 100% 100%, 0 100%); }
+.pitchwrap { position: absolute; left: -30%; right: -30%; bottom: -2%; height: 50%; perspective: 520px; perspective-origin: 50% -40%; z-index: 2; }
+.pitch { position: absolute; inset: 0; transform: rotateX(58deg); transform-origin: 50% 100%;
+  background: repeating-linear-gradient(90deg, var(--grass-a) 0 5.55%, var(--grass-b) 5.55% 11.1%); box-shadow: 0 -30px 80px rgba(0, 0, 0, .6) inset; }
+.pitch svg { position: absolute; inset: 4% 22% 0; width: 56%; height: 96%; }
+.pitch svg * { fill: none; stroke: var(--chalk); stroke-width: .35; }
+.boardline { position: absolute; left: 0; right: 0; bottom: 49%; height: 10px; z-index: 2; background: linear-gradient(90deg, #0e1520, #182331, #0e1520); box-shadow: 0 0 22px rgba(124, 156, 255, .25); }
+.mast { position: absolute; z-index: 3; bottom: 47%; width: 6px; background: linear-gradient(#2a3442, #0e141c); }
+.mast i { position: absolute; left: 50%; top: -22px; width: 74px; height: 30px; transform: translateX(-50%); border-radius: 3px;
+  background: #1b2430 radial-gradient(circle, #3a4656 0 2.4px, transparent 3px) 2px 2px / 9px 9px; box-shadow: 0 0 0 2px #10171f; }
+.m1 { left: 5%; height: 36%; } .m2 { left: 23%; height: 29%; } .m3 { right: 23%; height: 29%; } .m4 { right: 5%; height: 36%; }
+.m2 i, .m3 i { width: 56px; height: 24px; }
+.beam { position: absolute; z-index: 3; top: 0; bottom: 0; width: 70%; pointer-events: none; mix-blend-mode: screen; opacity: 0;
+  background: linear-gradient(180deg, rgba(255, 246, 216, .38), rgba(255, 246, 216, .06) 70%, transparent); filter: blur(3px); }
+.b1 { left: 2%; clip-path: polygon(3% 17%, 9% 17%, 70% 100%, 14% 100%); }
+.b2 { left: 18%; clip-path: polygon(6% 26%, 13% 26%, 62% 100%, 18% 100%); }
+.b3 { right: 18%; clip-path: polygon(87% 26%, 94% 26%, 82% 100%, 38% 100%); }
+.b4 { right: 2%; clip-path: polygon(91% 17%, 97% 17%, 86% 100%, 30% 100%); }
+.glow { position: absolute; z-index: 3; width: 180px; height: 180px; margin: -90px 0 0 -90px; border-radius: 50%; opacity: 0; pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 246, 216, .55), rgba(255, 246, 216, .12) 35%, transparent 70%); }
+.dark { position: absolute; inset: 0; z-index: 4; background: #000; opacity: .82; pointer-events: none; }
+.lit .dark { animation: dim 1.6s .3s ease-out forwards; }
+.lit .beam, .lit .glow { animation: on .9s ease-out forwards; }
+.lit .mast i { animation: lamp .9s ease-out forwards; }
+.lit .x1 { animation-delay: .25s !important; } .lit .x4 { animation-delay: .55s !important; } .lit .x2 { animation-delay: .85s !important; } .lit .x3 { animation-delay: 1.1s !important; }
+@keyframes on { 0% { opacity: 0; } 12% { opacity: .9; } 18% { opacity: .15; } 30% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes lamp { 0%, 11% { background-color: #1b2430; } 12%, 100% { background-color: #fffbe9; box-shadow: 0 0 0 2px #10171f, 0 0 26px 6px rgba(255, 246, 216, .55); } }
+@keyframes dim { to { opacity: 0; } }
+
+/* ---------- broadcast score bug */
+.bug { position: absolute; z-index: 6; left: 50%; top: 24%; width: min(900px, calc(100% - 32px)); transform: translate(-50%, 0);
+  display: grid; gap: 14px; padding: 16px 18px 18px; border-radius: 16px; color: var(--ink);
+  background: linear-gradient(180deg, rgba(8, 13, 20, .86), rgba(8, 13, 20, .74)); border: 1px solid rgba(255, 255, 255, .12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.lit .bug { animation: rise .7s 1.35s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes rise { from { opacity: 0; transform: translate(-50%, 18px); } to { opacity: 1; transform: translate(-50%, 0); } }
+.bug .k { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--muted); font-weight: 500; }
+.bug .k b { color: var(--gold); font-weight: 600; }
+.score { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); grid-template-areas: "h n a"; align-items: stretch; border-radius: 10px; overflow: hidden; }
+.score .h { grid-area: h; } .score .nums { grid-area: n; } .score .a { grid-area: a; }
+.team { display: flex; align-items: center; gap: 12px; padding: 10px 16px; min-width: 0; font-size: clamp(22px, 3.4vw, 36px); line-height: 1; }
+.team.h { justify-content: flex-end; text-align: right; }
+.team .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nums { display: grid; grid-template-columns: repeat(3, auto); background: #05080d; }
+.nums div { display: grid; justify-items: center; padding: 6px 12px 8px; border-left: 1px solid rgba(255, 255, 255, .08); }
+.nums div:first-child { border-left: 0; }
+.nums b { font-size: clamp(36px, 6vw, 62px); line-height: .95; font-variant-numeric: tabular-nums; }
+.nums small { font-size: 11px; color: var(--muted); font-weight: 600; }
+.nums .fav b { color: var(--gold); text-shadow: 0 0 18px rgba(242, 199, 92, .4); }
+.tri { display: flex; gap: 3px; height: 8px; border-radius: 4px; overflow: hidden; }
+.tri i:nth-child(1) { background: var(--home); } .tri i:nth-child(2) { background: var(--draw); } .tri i:nth-child(3) { background: var(--away); }
+.facts { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 13.5px; color: var(--muted); }
+.facts b { color: var(--ink); font-weight: 600; }
+
+/* ---------- LED perimeter boards */
+.boards { position: relative; z-index: 2; background: #020305; border-block: 3px solid #1a222c; overflow: hidden; height: 62px; }
+.track { display: flex; width: max-content; height: 100%; align-items: center; animation: run 70s linear infinite;
+  -webkit-mask-image: radial-gradient(circle, #000 55%, transparent 62%); mask-image: radial-gradient(circle, #000 55%, transparent 62%);
+  -webkit-mask-size: 4px 4px; mask-size: 4px 4px; }
+.boards:hover .track { animation-play-state: paused; }
+@keyframes run { to { transform: translateX(-50%); } }
+.ad { display: flex; align-items: center; gap: 14px; padding: 0 34px; height: 100%; font-size: 34px; line-height: 1; white-space: nowrap; color: #fff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, .6); border-right: 4px solid #0b0f14; }
+.ad .sq { width: 26px; height: 34px; }
+.ad .p { color: var(--gold); text-shadow: 0 0 12px rgba(242, 199, 92, .7); }
+.ad .p.dim { color: #9aa6b6; text-shadow: none; }
+.ad.brand { background: #0b1a33; color: var(--lamp); }
+
+/* ---------- below the pitch */
+main { background: linear-gradient(var(--stand), var(--night) 60%); padding-bottom: 40px; }
+.grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 20px; padding-top: 34px; }
+h2 { font-size: 30px; line-height: 1; margin: 0 0 14px; color: var(--lamp); }
+h2 small { font-family: Inter, sans-serif; font-weight: 500; font-size: 13px; color: var(--muted); letter-spacing: 0; margin-left: 10px; }
+.lower { display: grid; gap: 8px; }
+.lt { display: grid; grid-template-columns: 86px minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.lt:hover { border-color: #33465e; }
+.lt .tm { font-size: 12px; color: var(--muted); padding: 0 10px; line-height: 1.25; }
+.lt .tm b { display: block; color: var(--ink); font-size: 15px; font-family: "Big Shoulders Display", sans-serif; font-weight: 800; }
+.lt .s { display: flex; align-items: center; gap: 10px; padding: 12px 12px; font-size: 21px; line-height: 1; min-width: 0; }
+.lt .s.h { justify-content: flex-end; }
+.lt .s .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lt .s.h { border-left: 6px solid var(--hc); } .lt .s.a { border-right: 6px solid var(--ac); }
+.lt .pp { display: grid; grid-template-columns: repeat(3, 44px); text-align: center; font-size: 22px; background: #070b11; align-self: stretch; align-items: center; }
+.lt .pp span { color: #6f7c8d; } .lt .pp span.on { color: var(--gold); }
+.screen { background: #05080c; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; position: relative; overflow: hidden; }
+.screen::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(255, 255, 255, .025) 0 1px, transparent 1px 3px); }
+.race { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 10px 0; border-top: 1px solid var(--line); align-items: center; }
+.race:first-of-type { border-top: 0; padding-top: 2px; }
+.race .lg { grid-column: 1 / -1; font-size: 12px; color: var(--muted); }
+.race .who { display: flex; align-items: center; gap: 9px; font-weight: 600; font-size: 16px; min-width: 0; }
+.race .p { font-size: 34px; line-height: 1; color: var(--gold); }
+.race .ch { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); }
+.boot { margin-top: 20px; }
+.sc { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.sc:first-of-type { border-top: 0; }
+.sc .n { color: var(--muted); font-size: 18px; }
+.sc b { display: block; font-weight: 600; } .sc small { color: var(--muted); font-size: 12.5px; }
+.sc .p { font-size: 28px; color: var(--lamp); }
+.gates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 34px; }
+.gate { display: grid; grid-template-columns: auto 1fr; gap: 2px 16px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.gate:hover { border-color: var(--gold); }
+.gate .l { grid-row: span 2; width: 58px; height: 58px; border-radius: 10px; display: grid; place-items: center; font-size: 40px; line-height: 1; background: var(--lamp); color: #0b0f14; }
+.gate b { font-size: 24px; line-height: 1.05; } .gate span { color: var(--muted); font-size: 13.5px; }
+.record { margin-top: 26px; color: var(--muted); font-size: 13.5px; display: flex; gap: 8px 20px; flex-wrap: wrap; align-items: baseline; }
+.record b { font-family: "Big Shoulders Display", sans-serif; font-weight: 900; font-size: 26px; color: var(--ink); }
+footer { color: #6d7a8b; font-size: 12.5px; padding: 0 0 30px; }
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; }
+  .gates { grid-template-columns: 1fr; }
+  .stadium { height: 640px; }
+  .bug { top: 20%; padding: 14px 12px 14px; }
+  .score { grid-template-columns: 1fr 1fr; grid-template-areas: "h a" "n n"; }
+  .team { padding: 10px 12px; gap: 8px; font-size: 24px; }
+  .team svg { width: 24px; height: auto; flex: none; }
+  .team.h { justify-content: flex-start; text-align: left; flex-direction: row-reverse; }
+  .nums { grid-template-columns: repeat(3, 1fr); }
+  .nums div { padding: 8px 4px 8px; }
+  .m2, .m3, .b2, .b3 { display: none; }
+  .lt { grid-template-columns: 62px minmax(0, 1fr) auto minmax(0, 1fr); }
+  .lt .s { font-size: 18px; padding: 12px 8px; gap: 6px; }
+  .lt .s .full { display: none; }
+  .lt .tm { font-size: 11px; padding: 0 6px; } .lt .tm b { font-size: 14px; }
+  .lt .pp { grid-template-columns: repeat(3, 34px); font-size: 19px; }
 }
-a { color: var(--accent); text-underline-offset: 2px; }
-button { font: inherit; color: inherit; }
-.wrap {
-  max-width: 1120px; margin: 0 auto;
-  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+@media (min-width: 861px) { .lt .s .tla { display: none; } }
+.team .tla { display: none; }
+@media (max-width: 560px) { header .wrap { flex-wrap: wrap; height: auto; padding-block: 12px 6px; gap: 4px; } nav { margin-left: 0; width: 100%; gap: 18px; } .bug { top: 22%; } .lt .s svg { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .lit .dark, .lit .beam, .lit .glow, .lit .mast i, .lit .bug { animation: none; }
+  .dark { opacity: 0; } .beam, .glow { opacity: 1; } .mast i { background-color: #fffbe9; }
+  .track { animation: none; flex-wrap: wrap; width: auto; } .boards { height: auto; }
 }
-.cond, h1, h2, h3, .tab, .big {
-  font-family: var(--display); font-weight: var(--dw); letter-spacing: .01em;
-}
-h1 { font-size: clamp(36px, 6vw, 56px); line-height: .95; margin: 0; }
-h2 { font-size: 30px; line-height: 1.05; margin: 0 0 6px; text-wrap: balance; }
-h3 { font-size: 22px; line-height: 1.1; margin: 0 0 6px; }
-.sub { color: var(--muted); margin: 0 0 14px; max-width: 70ch; }
-.muted { color: var(--muted); }
-.small { font-size: 13px; }
-section { padding-block: 26px 4px; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.fade { animation: fade .18s ease-out; }
-@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
-
-/* top bar */
-.topbar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--paper); z-index: 30; }
-.topbar { top: env(safe-area-inset-top, 0px); }
-.topbar .wrap { display: flex; align-items: center; gap: 4px 18px; flex-wrap: wrap; padding-block: 8px; }
-.brand { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink); line-height: 1;
-  font-family: var(--display); font-weight: var(--dw); font-size: 26px; letter-spacing: .01em; }
-.xg { color: var(--accent); }
-.brand::after { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); display: inline-block; transform: translateY(5px); }
-.nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
-.nav::-webkit-scrollbar { display: none; }
-.nav a { text-decoration: none; color: var(--muted); font-weight: 500; padding: 6px 10px; border-radius: 8px; white-space: nowrap; }
-.nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -3px 0 var(--mark); border-radius: 0; }
-.nav a:hover { color: var(--ink); }
-@media (max-width: 560px) { .nav { margin-left: -10px; width: calc(100% + 10px); } }
-
-/* cards, chips, tables */
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
-.chip { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 2px 9px; border: 1.5px solid currentColor; white-space: nowrap; line-height: 1.5; }
-.c-saved { color: var(--green); } .c-prov { color: var(--muted); } .c-live { color: var(--red); }
-.v-hit { color: var(--green); } .v-close { color: var(--muted); } .v-miss { color: var(--amber); } .v-upset { color: var(--red); }
-.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-table { border-collapse: collapse; width: 100%; font-size: 14px; }
-th, td { padding: 8px 10px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--soft); }
-th { font-weight: 600; color: var(--muted); font-size: 12.5px; background: var(--surface); }
-tbody tr:last-child td { border-bottom: 0; }
-td.l, th.l { text-align: left; }
-.pct-title { color: var(--gold); font-weight: 600; } .pct-ucl { color: var(--cobalt); font-weight: 600; }
-.pct-down { color: var(--red); font-weight: 600; } .zero { color: var(--muted); font-weight: 400; }
-.empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 12px; padding: 16px; color: var(--muted); }
-
-/* club badge */
-.club { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
-.club .nm { overflow: hidden; text-overflow: ellipsis; }
-.shield { flex: none; display: block; }
-a.club { color: inherit; text-decoration: none; }
-a.club:hover .nm { text-decoration: underline; }
-
-/* probability bar */
-.bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: var(--soft); }
-.bar span { display: block; height: 100%; }
-.bar .h { background: var(--cobalt); } .bar .d { background: var(--draw); } .bar .a { background: var(--away); }
-.probs { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin-top: 5px; }
-.probs .pa { text-align: right; }
-.probs strong { font-weight: 600; }
-
-/* chart tooltip */
-.chart { position: relative; }
-.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
-.chart .tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
-  padding: 6px 9px; font-size: 12.5px; box-shadow: 0 4px 14px rgba(0, 0, 0, .12); white-space: nowrap; z-index: 2; }
-.chart .tip b { font-weight: 600; }
-.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--muted); margin-top: 6px; }
-.legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
-
-footer.foot { color: var(--muted); font-size: 13px; padding-block: 36px 44px; }
-footer.foot p { margin: 4px 0; max-width: 90ch; }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
-
-/* ----- themes (chosen in the top bar, remembered per device). Data colours stay meaningful in every theme. */
-:root[data-skin="pitch"] { --display: "Saira Condensed", "Arial Narrow", sans-serif; --text: "Source Sans 3", "Segoe UI", sans-serif;
-  --paper: #eef3ef; --surface: #ffffff; --ink: #10261b; --muted: #55685c; --line: #d2ddd5; --soft: #e2eae4; --accent: #13784b; }
-:root[data-skin="editorial"] { --display: Fraunces, Georgia, serif; --text: Inter, "Segoe UI", sans-serif; --dw: 650;
-  --paper: #f6f6f4; --surface: #ffffff; --ink: #161616; --muted: #5d5d5d; --line: #dedede; --soft: #ececea; --accent: #a3233a; }
-:root[data-skin="terrace"] { --display: Oswald, "Arial Narrow", sans-serif; --text: "Work Sans", "Segoe UI", sans-serif; --dw: 600;
-  --paper: #f3f3f1; --surface: #ffffff; --ink: #1b1b1b; --muted: #5f5f5f; --line: #dcdcd8; --soft: #ebebe7; --accent: #d9480f; }
-@media (prefers-color-scheme: dark) {
-  :root[data-skin="pitch"] { --paper: #08130d; --surface: #0f1d15; --ink: #e4efe8; --muted: #8fa598; --line: #1f3428; --soft: #152519; --accent: #4cc38a; }
-  :root[data-skin="editorial"] { --paper: #121212; --surface: #1b1b1b; --ink: #eeeeec; --muted: #a0a0a0; --line: #2e2e2e; --soft: #232323; --accent: #ef6b7f; }
-  :root[data-skin="terrace"] { --paper: #141414; --surface: #1d1d1d; --ink: #f0f0ee; --muted: #a3a3a3; --line: #303030; --soft: #252525; --accent: #ff7a3d; }
-}
-:root[data-skin="midnight"] { --display: "DM Serif Display", Georgia, serif; --text: "DM Sans", "Segoe UI", sans-serif; --dw: 400;
-  --paper: #0b1220; --surface: #121b2e; --ink: #ede7d8; --muted: #9aa3b5; --line: #243049; --soft: #18233a; --accent: #d4af5a;
-  --cobalt: #7c9cff; --heat: #6d8ff5; --gold: #e0b341; --red: #f06a74; --amber: #e8a043; --green: #57c38a;
-  --draw: #556378; --away: #b391f0; --s1: #7c9cff; --s2: #f08a5d; --s3: #3cc4ae; --s4: #b391f0; --s5: #ef7aa6;
-  --shadow: none; color-scheme: dark; }
-.skin { position: relative; order: 3; }
-@media (max-width: 560px) { .skin { order: 1; margin-left: auto; } .nav { order: 2; } .skin > button { font-size: 12px; } }
-.skin > button { appearance: none; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px;
-  padding: 4px 10px 4px 6px; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; }
-.skin > button i { width: 16px; height: 16px; border-radius: 50%; background: conic-gradient(var(--accent) 0 50%, var(--ink) 0); display: inline-block; }
-.skin ul { position: absolute; right: 0; top: calc(100% + 6px); z-index: 40; list-style: none; margin: 0; padding: 6px; width: 250px;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .18); }
-.skin li button { appearance: none; width: 100%; border: 0; background: none; color: var(--ink); display: grid; grid-template-columns: 40px 1fr;
-  align-items: center; gap: 2px 10px; text-align: left; padding: 8px; border-radius: 8px; cursor: pointer; }
-.skin li button:hover, .skin li button[aria-checked="true"] { background: var(--soft); }
-.skin li .sw { grid-row: span 2; width: 40px; height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 20px; }
-.skin li b { font-size: 14px; } .skin li small { color: var(--muted); font-size: 12px; }
-
-.hero { padding-block: 44px 8px; }
-.mega { font-size: clamp(64px, 15vw, 132px); line-height: .9; letter-spacing: -.01em; }
-.lead { font-size: clamp(17px, 2.4vw, 20px); max-width: 52ch; margin: 16px 0 0; }
-.doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
-.door { display: grid; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; color: inherit; text-decoration: none; box-shadow: var(--shadow); }
-.door:hover { border-color: var(--accent); }
-.door b { font-family: var(--display); font-weight: var(--dw); font-size: 34px; line-height: 1; }
-.door span { color: var(--muted); }
-.door.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); box-shadow: inset 6px 0 0 var(--mark); }
-.door.primary span { color: color-mix(in oklab, var(--paper) 75%, var(--ink)); }
-.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.pick { display: grid; gap: 8px; color: inherit; text-decoration: none; }
-.pick:hover { border-color: var(--accent); }
-.pick .k { color: var(--muted); font-size: 13px; }
-.pick .t { font-family: var(--display); font-weight: var(--dw); font-size: 22px; line-height: 1.1; display: grid; gap: 4px; }
-.pick .n { font-family: var(--display); font-weight: var(--dw); font-size: 42px; line-height: 1; color: var(--accent); }
-.btn { appearance: none; border: 1.5px solid var(--ink); background: var(--ink); color: var(--paper); border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
-.btn:hover { box-shadow: inset 0 -3px 0 var(--mark); }
-@media (max-width: 760px) { .doors, .three { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap">
-  <a class="brand" href="./" aria-label="Zero xG home">Zero <span class="xg">xG</span></a>
-  <nav class="nav" aria-label="Sections"><a href="league/">Leagues</a><a href="league/#/scorers">Scorers</a><a href="league/#/record">Record</a><a href="trivia/">Trivia</a><a href="ucl/">UCL Fantasy</a></nav>
-</div></header>
-<main class="wrap">
-  <section class="hero">
-    <h1 class="mega">Zero <span class="xg">xG</span></h1>
-    <p class="lead">Football forecasts that keep score. Every prediction is saved before kick-off, graded after the final whistle and compared with the bookmakers.</p>
-    <div class="doors">
-      <a class="door primary" href="league/"><b>Top-5 leagues</b><span>Every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, this week's likeliest scorers and the title races.</span></a>
-      <a class="door" href="ucl/"><b>UCL Fantasy</b><span>Squad, captain, transfers and chips for Champions League Fantasy, with every player's expected points.</span></a>
-      <a class="door" href="trivia/"><b>Daily trivia</b><span>Three questions a day, the same for everyone, against the clock. Scores are saved and ranked, with leaderboards for groups of friends.</span></a>
+<header><div class="wrap"><a class="logo d" href="./">ZERO <b>xG</b></a>
+  <nav aria-label="Sections"><a href="./league/">Leagues</a><a href="./league/#/scorers">Scorers</a><a href="./league/#/record">Record</a><a href="./trivia/">Trivia</a><a href="./ucl/">UCL Fantasy</a></nav></div></header>
+<section class="stadium" id="stadium" aria-label="Featured match">
+  <div class="roof"></div><div class="stand" id="stand"></div>
+  <div class="boardline"></div>
+  <div class="pitchwrap"><div class="pitch"><svg viewBox="0 0 105 68" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="0.5" y="0.5" width="104" height="67"/><line x1="52.5" y1="0.5" x2="52.5" y2="67.5"/><circle cx="52.5" cy="34" r="9.15"/>
+    <rect x="0.5" y="13.85" width="16.5" height="40.3"/><rect x="0.5" y="24.85" width="5.5" height="18.3"/>
+    <rect x="88" y="13.85" width="16.5" height="40.3"/><rect x="99" y="24.85" width="5.5" height="18.3"/></svg></div></div>
+  <div class="mast m1"><i class="x1"></i></div><div class="mast m2"><i class="x2"></i></div><div class="mast m3"><i class="x3"></i></div><div class="mast m4"><i class="x4"></i></div>
+  <div class="beam b1 x1"></div><div class="beam b2 x2"></div><div class="beam b3 x3"></div><div class="beam b4 x4"></div>
+  <div class="glow x1" style="left:6%;top:17%"></div><div class="glow x4" style="left:94%;top:17%"></div>
+  <div class="dark"></div>
+  <a class="bug" id="bug" href="./league/"><span class="k">Loading tonight's match…</span></a>
+</section>
+<div class="boards" aria-label="Upcoming fixtures"><div class="track" id="track"></div></div>
+<main>
+  <div class="wrap">
+    <div class="grid">
+      <section><h2 class="d">Under the lights<small id="span"></small></h2><div class="lower" id="lower"></div></section>
+      <section>
+        <div class="screen"><h2 class="d">Title races</h2><div id="races"></div></div>
+        <div class="screen boot"><h2 class="d">Golden boot watch<small>chance to score this week</small></h2><div id="boot"></div></div>
+      </section>
     </div>
-  </section>
-  <section><h2>Three to watch</h2><p class="sub">From the next three days of league football.</p><div class="three" id="three"><div class="empty">Loading…</div></div></section>
-  <section id="rec"></section>
-  <section id="install" hidden><h2>Keep it on your phone</h2><p class="sub" id="install-text"></p><button class="btn" id="install-btn" type="button" hidden>Install Zero xG</button></section>
+    <div class="gates">
+      <a class="gate" href="./league/"><span class="l d">A</span><b class="d">Leagues</b><span>Every match in the top five leagues, title races and the scoring charts.</span></a>
+      <a class="gate" href="./trivia/"><span class="l d">B</span><b class="d">Daily trivia</b><span id="tq">Three questions a day, against the clock.</span></a>
+      <a class="gate" href="./ucl/"><span class="l d">C</span><b class="d">UCL Fantasy</b><span>Squad, captain, transfers and chips for Champions League Fantasy.</span></a>
+    </div>
+    <div class="record" id="record"></div>
+  </div>
 </main>
-<footer class="wrap foot">
-  <p>Probabilities, not promises, and not betting advice. Free, with no account and no tracking.</p>
-  <p>Data: <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a>, <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a>, the UEFA Champions League Fantasy feed, and football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API.</p>
-</footer>
+<footer class="wrap">Probabilities, not promises. Football data provided by the Football-Data.org API; results from openfootball and football-data.co.uk.</footer>
 <script>
-window.ZXG_ROOT = "./"; window.ZXG_LAYOUT = "classic";
+window.ZXG_ROOT = "./"; window.ZXG_LAYOUT = "floodlights";
 /* Shared helpers for the Zero xG pages. */
 const $ = (s, el) => (el || document).querySelector(s);
 const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
@@ -409,18 +411,77 @@ function registerSW(path, scope) {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
 })();
 
+/* Shared data prep for every home-page layout. ZXG_ROOT is "./" on the site root, "../../" under /templates/. */
+const ROOT = window.ZXG_ROOT || "./";
+const KITS = {   // shirt patterns for the sticker and scarf layouts; anything not listed is a plain shirt
+  stripes: ["Brentford", "Sunderland", "Newcastle", "Crystal Palace", "Athletic Club", "Atlético", "Barcelona", "Espanyol",
+    "Real Betis", "Juventus", "Internazionale", "AC Milan", "Atalanta", "Udinese", "Bologna", "OGC Nice", "Lecce", "Sassuolo"],
+  halves: ["Genoa", "Cagliari"], sash: ["Rayo"], band: ["Stuttgart", "Paris Saint-Germain"], diagonal: ["Monaco"]
+};
+function kitOf(name) {
+  for (const [k, list] of Object.entries(KITS)) if (list.some((x) => name.includes(x))) return k;
+  return "plain";
+}
+function lum(hex) {
+  const n = parseInt((hex || "#888888").slice(1), 16);
+  const c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; });
+  return .2126 * c[0] + .7152 * c[1] + .0722 * c[2];
+}
+const onColor = (bg) => lum(bg) > .36 ? "#111318" : "#ffffff";
+const contrast = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+/* the club's second colour as text on its first, unless the pair is hard to read */
+const textOn = (bg, want) => contrast(bg, want) >= 3 ? want : onColor(bg);
+/* CSS background for a club's shirt: primary and secondary colour in the club's pattern */
+function kitCss(name, colours, scale) {
+  const [a, b] = colours, s = scale || 1;
+  switch (kitOf(name)) {
+    case "stripes": return `repeating-linear-gradient(90deg, ${a} 0 ${14 * s}px, ${b} ${14 * s}px ${28 * s}px)`;
+    case "halves": return `linear-gradient(90deg, ${a} 0 50%, ${b} 50% 100%)`;
+    case "sash": return `linear-gradient(135deg, ${a} 0 38%, ${b} 38% 52%, ${a} 52% 100%)`;
+    case "band": return `linear-gradient(90deg, ${a} 0 40%, ${b} 40% 60%, ${a} 60% 100%)`;
+    case "diagonal": return `linear-gradient(135deg, ${a} 0 50%, ${b} 50% 100%)`;
+    default: return `linear-gradient(90deg, ${b} 0 9%, ${a} 9% 91%, ${b} 91% 100%)`;
+  }
+}
+async function zxgModel() {
+  const D = await loadData(ROOT + "league/data.json");
+  const club = (n) => D.clubs[n] || { short: n, tla: n.slice(0, 3).toUpperCase(), c: ["#8b97a8", "#ffffff"], strength: 0 };
+  const now = Date.now();
+  const future = D.fixtures.filter((f) => f.p && f.p[0] != null && new Date(f.ko) > now).sort((a, b) => new Date(a.ko) - new Date(b.ko));
+  const soon = future.filter((f) => new Date(f.ko) - now < 3 * 864e5);
+  const up = (soon.length >= 6 ? soon : future).slice(0, 12);
+  const top = (f) => Math.max(...f.p);
+  const close = up.slice().sort((a, b) => top(a) - top(b))[0];
+  const fav = up.slice().sort((a, b) => top(b) - top(a))[0];
+  const pull = (f) => (club(f.home).strength || 0) + (club(f.away).strength || 0) - Math.abs(f.p[0] - f.p[2]);
+  const feature = up.slice(0, 10).sort((a, b) => pull(b) - pull(a))[0];
+  const races = D.leagues.map((L) => ({ code: L.code, name: L.name, played: L.played, left: Math.round(L.left * 2 / L.teams.length),
+    teams: L.teams.slice().sort((a, b) => b.title - a.title).slice(0, 4) }));
+  const week = (D.weeks || []).find((w) => w.current);
+  const scorers = week ? week.players.slice(0, 8) : [];
+  const B = D.backtest || {};
+  const next = (() => { const ist = 5.5 * 3600e3, day = 864e5; return Math.floor((now + ist) / day) * day + day - ist; })();
+  const link = (f) => ROOT + "league/#/m/" + encodeURIComponent(f.id);
+  const pick = (f) => { const i = f.p.indexOf(top(f)); return { i, who: i === 1 ? "Draw" : club(i === 0 ? f.home : f.away).short }; };
+  const season = new Date(Date.UTC(2026, 7, 1));
+  const issue = Math.max(1, Math.floor((now - season) / 864e5) + 1);
+  return { D, club, up, close, fav, feature, races, scorers, B, next, link, top, pick, issue, names: D.names, kitCss, onColor, textOn };
+}
+
 /* Home-page layout picker: a "Layout" button on every version of the home page. Each layout shows a
    preview and a line about it; the choice is kept on this device and can be changed at any time. */
 (function () {
   const ROOT = window.ZXG_ROOT || "./";
+  const DEF = "floodlights";
   const L = [
-    { k: "classic", name: "Classic", note: "The original: big Zero xG title, three doors and three matches to watch.", href: ROOT + "?layout=classic" },
-    { k: "1", name: "Matchday", note: "The biggest match up top with a fixture list beside it, then title races and scorers.", href: ROOT + "templates/1/" },
-    { k: "2", name: "Scoreboard", note: "A dark stadium board: every upcoming match as a row of lit percentages.", href: ROOT + "templates/2/" },
-    { k: "3", name: "Front page", note: "A sports newspaper: masthead, a lead story from the numbers, tables and fixtures.", href: ROOT + "templates/3/" },
-    { k: "4", name: "Club colours", note: "Tiles in the clubs' own colours: title favourite, closest call, scorer, trivia.", href: ROOT + "templates/4/" }
-  ];
-  const cur = window.ZXG_LAYOUT || "classic";
+    { k: "floodlights", name: "Floodlights", note: "A night match: the lights come on over the pitch, fixtures run along the LED boards." },
+    { k: "programme", name: "Matchday programme", note: "A retro printed programme: halftone cover, a pools coupon of fixtures, ticket stubs." },
+    { k: "album", name: "Sticker album", note: "Every fixture is a sticker in its slot, title favourites are shiny foils." },
+    { k: "tactics", name: "Tactics board", note: "The dressing-room chalkboard: the big match drawn up in chalk and magnets." },
+    { k: "terrace", name: "Terrace", note: "The home end: a card-display tifo, a scarf for every fixture, bunting for the title races." },
+    { k: "classic", name: "Classic", note: "The original: big Zero xG title, three doors and three matches to watch." }
+  ].map((l) => Object.assign(l, { href: l.k === DEF ? ROOT + "?layout=" + l.k : ROOT + "templates/" + l.k + "/" }));
+  const cur = window.ZXG_LAYOUT || DEF;
   const css = `
   .zl-btn { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 60;
     appearance: none; border: 0; border-radius: 999px; padding: 11px 18px; font: 600 14px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -452,7 +513,7 @@ function registerSW(path, scope) {
   back.innerHTML = `<div class="zl-box" role="dialog" aria-modal="true" aria-label="Choose a home page layout">
     <div class="zl-head"><h2>Choose your layout</h2><p>Saved on this device. Change it whenever you like.</p><button class="zl-x" type="button">Close</button></div>
     <div class="zl-grid">${L.map((l) => `<button class="zl-card" type="button" data-k="${l.k}" aria-current="${l.k === cur}">
-      <img src="${ROOT}icons/layouts/${l.k}.webp" alt="" loading="lazy"><span><b>${l.name}${l.k === cur ? "<em>In use</em>" : ""}</b><small>${l.note}</small></span></button>`).join("")}</div></div>`;
+      <img src="${ROOT}icons/layouts/${l.k}.webp" alt="" loading="lazy"><span><b>${l.name}${l.k === cur ? "<em>In use</em>" : l.k === DEF ? "<em>Default</em>" : ""}</b><small>${l.note}</small></span></button>`).join("")}</div></div>`;
   document.body.append(btn, back);
   const open = () => { back.hidden = false; back.querySelector(".zl-x").focus(); };
   const close = () => { back.hidden = true; btn.focus(); };
@@ -468,41 +529,51 @@ function registerSW(path, scope) {
 })();
 
 (function () {
-  loadData("league/data.json").then((D) => {
-    const club = (n) => D.clubs[n] || { short: n, c: ["#8b97a8", "#fff"] };
-    const soon = D.fixtures.filter((f) => f.p && f.p[0] != null && new Date(f.ko) - Date.now() < 3 * 864e5 && new Date(f.ko) > Date.now());
-    const cards = [];
-    if (soon.length) {
-      const close = soon.slice().sort((a, b) => Math.max(...a.p) - Math.max(...b.p))[0];
-      const fav = soon.slice().sort((a, b) => Math.max(...b.p) - Math.max(...a.p))[0];
-      const card = (f, kind, line) => `<a class="card pick" href="league/#/m/${encodeURIComponent(f.id)}"><span class="k">${kind}, ${esc(D.names[f.league])}, ${fmtDay.format(new Date(f.ko))}</span>
-        <span class="t"><span class="club">${shield(club(f.home), 18)}<span class="nm">${esc(club(f.home).short)}</span></span><span class="club">${shield(club(f.away), 18)}<span class="nm">${esc(club(f.away).short)}</span></span></span>${line}</a>`;
-      cards.push(card(close, "Closest call", `<span class="n">${pct(close.p[0])} / ${pct(close.p[1])} / ${pct(close.p[2])}</span><span class="muted">home win, draw, away win</span>`));
-      if (fav !== close) { const i = fav.p.indexOf(Math.max(...fav.p)); const who = i === 1 ? "a draw" : club(i === 0 ? fav.home : fav.away).short; cards.push(card(fav, "Biggest favourite", `<span class="n">${pct(fav.p[i])}</span><span class="muted">for ${esc(who)}</span>`)); }
-    }
-    const w = (D.weeks || []).find((x) => x.current);
-    if (w && w.players.length) {
-      const p = w.players[0];
-      cards.push(`<a class="card pick" href="league/#/scorers"><span class="k">Likeliest scorer this week, all five leagues</span><span class="t"><span class="club">${shield(club(p.club), 18)}<span class="nm">${esc(p.player)}</span></span></span><span class="n">${pct(p.p)}</span><span class="muted">to score in ${p.matches} game${p.matches > 1 ? "s" : ""}, ${p.xg.toFixed(2)} xG</span></a>`);
-    }
-    $("#three").innerHTML = cards.join("") || `<div class="empty">No league matches in the next three days.</div>`;
-    const m = ((D.record || {}).sources || []).find((s) => s.source === "model"), k = ((D.record || {}).sources || []).find((s) => s.source === "market");
-    const B = D.backtest || {};
-    $("#rec").innerHTML = m ? `<h2>The record so far</h2><p class="sub">${m.n} league matches graded since 1 December 2026. The model's favourite won ${pct(m.hit)}${k ? `, the bookmakers' ${pct(k.hit)}` : ""}. <a href="league/#/record">Full track record</a></p>`
-      : (B.rps ? `<h2>The record so far</h2><p class="sub">The live record started on 1 December 2026. In the backtest over ${B.n.toLocaleString()} past matches, the model's ranked probability score was ${B.rps.toFixed(4)} against ${B.rps_market.toFixed(4)} for the bookmakers' closing odds (lower is better). <a href="league/#/record">Track record</a></p>` : "");
-  }).catch(() => { $("#three").innerHTML = `<div class="empty">Could not load today's forecasts.</div>`; });
+  const stadium = $("#stadium");
+  requestAnimationFrame(() => stadium.classList.add("lit"));
+  zxgModel().then((M) => {
+    const f = M.feature;
+    if (!f) { $("#bug").innerHTML = `<span class="k">No league matches in the next few days.</span>`; return; }
+    const h = M.club(f.home), a = M.club(f.away), ko = new Date(f.ko), pk = M.pick(f);
+    $("#stand").style.setProperty("--fan", h.c[0] === "#ffffff" ? h.c[1] : h.c[0]);
+    const slab = (c, side) => `background:linear-gradient(${side === "h" ? 90 : 270}deg, ${c.c[0]}, ${c.c[0]} 70%, rgba(0,0,0,.25)); color:${M.onColor(c.c[0])}`;
+    $("#bug").href = M.link(f);
+    $("#bug").innerHTML = `<span class="k"><span><b>${esc(M.names[f.league])}</b></span><span>${fmtDay.format(ko)}, ${fmtTime.format(ko)} your time</span></span>
+      <div class="score">
+        <div class="team h d" style="${slab(h, "h")}"><span class="nm"><span class="full">${esc(h.short)}</span><span class="tla">${esc(h.tla)}</span></span>${shield(h, 36)}</div>
+        <div class="nums d">${["Home", "Draw", "Away"].map((l, i) => `<div class="${i === pk.i ? "fav" : ""}"><b>${pct(f.p[i])}</b><small>${l}</small></div>`).join("")}</div>
+        <div class="team a d" style="${slab(a, "a")}">${shield(a, 36)}<span class="nm"><span class="full">${esc(a.short)}</span><span class="tla">${esc(a.tla)}</span></span></div>
+      </div>
+      <div class="tri">${f.p.map((x) => `<i style="width:${x * 100}%"></i>`).join("")}</div>
+      <div class="facts"><span>Expected goals <b>${f.xg[0].toFixed(1)} v ${f.xg[1].toFixed(1)}</b></span><span>Likeliest score <b>${esc(f.score)}</b></span>${f.market ? `<span>Bookmakers <b>${f.market.map(pct).join(" / ")}</b></span>` : ""}<span>Pick: <b>${esc(pk.who)}</b></span></div>`;
 
-  const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  if (!standalone) {
-    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
-    if (ios) { $("#install").hidden = false; $("#install-text").textContent = "On iPhone or iPad: tap Share, then Add to Home Screen. It opens full screen and keeps the last forecasts for offline use."; }
-    document.addEventListener("zxg-installable", () => {
-      $("#install").hidden = false; $("#install-btn").hidden = false;
-      $("#install-text").textContent = "Install it like an app: an icon on your home screen, full screen, and the last forecasts kept for offline use.";
-    });
-    $("#install-btn").addEventListener("click", async () => { if (!installEvent) return; installEvent.prompt(); await installEvent.userChoice.catch(() => {}); installEvent = null; $("#install").hidden = true; });
-  }
-  registerSW("sw.js", "./");
+    const ad = (x) => { const H = M.club(x.home), A = M.club(x.away), q = M.pick(x);
+      return `<a class="ad d" href="${M.link(x)}"><span class="sq" style="background:${H.c[0]}"></span>${esc(H.tla)}
+        ${x.p.map((v, i) => `<span class="p ${i === q.i ? "" : "dim"}">${Math.round(v * 100)}</span>`).join("")}${esc(A.tla)}<span class="sq" style="background:${A.c[0]}"></span></a>`; };
+    const items = `<span class="ad brand d">ZERO xG FORECASTS</span>` + M.up.map(ad).join("");
+    $("#track").innerHTML = items + items;
+
+    const first = new Date(M.up[0].ko), last = new Date(M.up[M.up.length - 1].ko);
+    $("#span").textContent = fmtDay.format(first) === fmtDay.format(last) ? fmtDay.format(first) : `${fmtDay.format(first)} to ${fmtDay.format(last)}`;
+    $("#lower").innerHTML = M.up.map((x) => { const H = M.club(x.home), A = M.club(x.away), d = new Date(x.ko), q = M.pick(x);
+      return `<a class="lt" href="${M.link(x)}" style="--hc:${H.c[0] === "#ffffff" ? H.c[1] : H.c[0]};--ac:${A.c[0] === "#ffffff" ? A.c[1] : A.c[0]}">
+        <span class="tm"><b>${fmtTime.format(d)}</b>${fmtDate.format(d)}</span>
+        <span class="s h d"><span class="nm"><span class="full">${esc(H.short)}</span><span class="tla">${esc(H.tla)}</span></span>${shield(H, 22)}</span>
+        <span class="pp d">${x.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}</span>`).join("")}</span>
+        <span class="s a d">${shield(A, 22)}<span class="nm"><span class="full">${esc(A.short)}</span><span class="tla">${esc(A.tla)}</span></span></span></a>`; }).join("");
+
+    $("#races").innerHTML = M.races.map((r) => { const [t, u] = r.teams, c = M.club(t.name);
+      return `<a class="race" href="${ROOT}league/"><span class="lg">${esc(r.name)}, ${r.left} games left</span>
+        <span class="who">${shield(c, 22)}${esc(c.short)}</span><span class="p d">${pct(t.title)}</span>
+        <span class="ch">Next: ${esc(M.club(u.name).short)} ${pct(u.title)}</span></a>`; }).join("");
+    $("#boot").innerHTML = M.scorers.slice(0, 5).map((p, i) => `<div class="sc"><span class="n d">${i + 1}</span><span><b>${esc(p.player)}</b><small>${esc(M.club(p.club).short)}, ${p.matches} game${p.matches > 1 ? "s" : ""}, ${p.xg.toFixed(2)} xG</small></span><span class="p d">${pct(p.p)}</span></div>`).join("") || `<p class="sc">No games this week.</p>`;
+
+    const left = Math.max(0, M.next - Date.now());
+    $("#tq").textContent = `Three questions a day, against the clock. New set in ${Math.floor(left / 36e5)} h ${Math.floor((left % 36e5) / 6e4)} min.`;
+    const B = M.B;
+    if (B.rps) $("#record").innerHTML = `<span>Track record over ${B.n.toLocaleString()} past matches, ranked probability score (lower is better):</span><span>Zero xG <b>${B.rps.toFixed(3)}</b></span><span>Bookmakers' closing odds <b>${B.rps_market.toFixed(3)}</b></span><a href="${ROOT}league/#/record" style="color:var(--gold)">Full record</a>`;
+  }).catch(() => { $("#bug").innerHTML = `<span class="k">Couldn't load the forecasts. Refresh to try again.</span>`; });
+  registerSW(ROOT + "sw.js", ROOT);
 })();
 </script>
 </body>

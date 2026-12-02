@@ -310,6 +310,12 @@ def _icons(out: Path) -> None:
         im.save(out / name)
 
 
+# Home page layouts, in the order the layout picker shows them; DEFAULT_LAYOUT is what the site root shows to a
+# visitor who hasn't picked one.
+LAYOUTS = ("floodlights", "programme", "album", "tactics", "terrace", "classic")
+DEFAULT_LAYOUT = "floodlights"
+
+
 def build(path: Path = OUT) -> str:
     data = collect()
     SITE.mkdir(parents=True, exist_ok=True)
@@ -318,19 +324,29 @@ def build(path: Path = OUT) -> str:
     common = (WEB / "common.js").read_text(encoding="utf-8")
     layout = (WEB / "layout.js").read_text(encoding="utf-8")
     stamp = data["built_at"]
-    for src, dst in (("app.html", path), ("home.html", SITE / "home.html"), ("trivia.html", SITE / "trivia.html")):
-        html = (WEB / src).read_text(encoding="utf-8")
-        html = html.replace("/*BASE_CSS*/", base).replace("/*COMMON_JS*/", common).replace("__BUILD__", stamp)
-        html = html.replace("/*LAYOUT_JS*/", layout)
-        dst.write_text(html, encoding="utf-8")
-    # home-page template previews: site/templates/<n>.html, served at /templates/<n>/
-    tdir = WEB / "templates"
-    if tdir.exists():
-        prep = (tdir / "_prep.js").read_text(encoding="utf-8")
-        (SITE / "templates").mkdir(exist_ok=True)
-        for t in sorted(tdir.glob("*.html")):
-            html = t.read_text(encoding="utf-8").replace("/*COMMON_JS*/", common).replace("/*PREP_JS*/", prep).replace("/*LAYOUT_JS*/", layout)
-            (SITE / "templates" / t.name).write_text(html, encoding="utf-8")
+    def render(src: Path, root: str = "") -> str:
+        html = src.read_text(encoding="utf-8")
+        for a, b in (("/*BASE_CSS*/", base), ("/*COMMON_JS*/", common), ("/*PREP_JS*/", prep), ("/*LAYOUT_JS*/", layout),
+                     ("__BUILD__", stamp), ("{{ROOT}}", root), ("{{DEFAULT}}", DEFAULT_LAYOUT)):
+            html = html.replace(a, b)
+        return html
+
+    prep = (WEB / "templates" / "_prep.js").read_text(encoding="utf-8")
+    for src, dst in (("app.html", path), ("trivia.html", SITE / "trivia.html")):
+        dst.write_text(render(WEB / src), encoding="utf-8")
+    # home page layouts: every layout at /templates/<name>/, and the default one also at the site root
+    tdir = SITE / "templates"
+    tdir.mkdir(exist_ok=True)
+    for old in tdir.glob("*.html"):
+        if old.stem not in LAYOUTS:
+            old.unlink()
+    for name in LAYOUTS:
+        src = WEB / "home.html" if name == "classic" else WEB / "templates" / f"{name}.html"
+        if src.exists():
+            (tdir / f"{name}.html").write_text(render(src, "../../"), encoding="utf-8")
+    src = WEB / "home.html" if DEFAULT_LAYOUT == "classic" else WEB / "templates" / f"{DEFAULT_LAYOUT}.html"
+    root_html = render(src, "./").replace("<head>", "<head>\n" + render(WEB / "templates" / "_root.html", "./"), 1)
+    (SITE / "home.html").write_text(root_html, encoding="utf-8")
     (SITE / "sw.js").write_text((WEB / "sw.js").read_text(encoding="utf-8").replace("__BUILD__", stamp), encoding="utf-8")
     (SITE / "manifest.webmanifest").write_text((WEB / "manifest.webmanifest").read_text(encoding="utf-8"), encoding="utf-8")
     if not (SITE / "icons" / "icon-512.png").exists():

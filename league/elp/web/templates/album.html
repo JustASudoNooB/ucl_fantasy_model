@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zero xG</title>
+<meta name="description" content="Football forecasts that keep score: every top-5 league match and scorer, the title races and Champions League Fantasy picks, saved before kick-off and graded after.">
+<meta name="theme-color" content="#16409a">
+<link rel="manifest" href="{{ROOT}}manifest.webmanifest">
+<link rel="icon" href="{{ROOT}}icons/icon-192.png">
+<link rel="apple-touch-icon" href="{{ROOT}}icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Sticker album: the week as a collector's album. Fixtures are stickers in numbered slots, painted in both
+   clubs' shirts; the title favourites are shiny foils; the likeliest scorers are player cards. */
+:root { --page: #16409a; --page-2: #1a4aaf; --slot: rgba(255, 255, 255, .07); --slot-line: rgba(176, 202, 255, .45); --num: #a9c3ff;
+  --ink: #111521; --white: #ffffff; --muted: #5d6475; --gold: #ffcf3f; --home: #2f5bd3; --draw: #9aa3b2; --away: #7a4fc4;
+  --foil: conic-gradient(from 210deg at 50% 50%, #ffd1ec, #c4f1ff, #d8ffcf, #fff3b8, #ffd4c4, #e7d1ff, #ffd1ec); color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #fff; font: 15px/1.45 Inter, "Segoe UI", system-ui, sans-serif;
+  background-color: var(--page);
+  background-image: linear-gradient(90deg, rgba(0, 0, 0, .18), transparent 3%, transparent 97%, rgba(0, 0, 0, .18)),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, .035) 0 2px, transparent 2px 14px),
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, .035) 0 2px, transparent 2px 14px); }
+a { color: inherit; text-decoration: none; }
+.c { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 800; }
+.ci { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 800; font-style: italic; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+header .wrap { display: flex; align-items: center; gap: 18px; padding-block: 16px; flex-wrap: wrap; }
+.logo { position: relative; display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 14px 7px; border-radius: 10px; background: var(--foil); color: var(--ink); font-size: 26px; line-height: 1; box-shadow: 0 0 0 4px #fff, 0 6px 14px rgba(0, 0, 0, .3); transform: rotate(-3deg); }
+.logo b { color: #c4002f; }
+nav { margin-left: auto; display: flex; gap: 20px; font-weight: 600; color: rgba(255, 255, 255, .85); overflow-x: auto; }
+nav a { flex: none; white-space: nowrap; }
+nav a:hover { color: var(--gold); }
+
+.cover { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 30px; align-items: end; padding: 18px 0 8px; }
+.cover h1 { margin: 0; font-size: clamp(56px, 10vw, 118px); line-height: .85; text-transform: none; }
+.cover h1 span { display: block; color: var(--gold); }
+.cover p { margin: 10px 0 0; max-width: 54ch; color: rgba(255, 255, 255, .86); font-size: 16.5px; }
+.count { display: grid; justify-items: center; background: #fff; color: var(--ink); border-radius: 50%; width: 150px; height: 150px; place-content: center; transform: rotate(8deg); box-shadow: 0 0 0 6px var(--gold), 0 10px 24px rgba(0, 0, 0, .3); text-align: center; }
+.count b { font-size: 64px; line-height: .9; } .count span { font-weight: 700; font-size: 13px; color: var(--muted); max-width: 11ch; }
+
+.pagehead { display: flex; align-items: baseline; gap: 14px; margin: 40px 0 16px; border-bottom: 2px solid var(--slot-line); padding-bottom: 8px; }
+.pagehead h2 { margin: 0; font-size: 40px; line-height: 1; }
+.pagehead span { color: var(--num); font-weight: 600; font-size: 14px; }
+.pagehead .pg { margin-left: auto; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 18px; color: var(--num); }
+
+.slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 22px 18px; }
+.slot { position: relative; border: 2px dashed var(--slot-line); border-radius: 14px; background: var(--slot); padding: 10px; }
+.slot .no { position: absolute; left: 10px; top: -12px; background: var(--page); padding: 0 6px; color: var(--num); font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 18px; }
+.sticker { display: grid; grid-template-rows: auto auto; background: #fff; color: var(--ink); border-radius: 9px; padding: 6px; box-shadow: 0 1px 0 rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .28);
+  transform: rotate(var(--r, 0deg)) perspective(700px) rotateX(var(--ry, 0deg)) rotateY(var(--rx, 0deg)); transition: transform .18s ease, box-shadow .18s ease; position: relative; overflow: hidden; }
+.sticker:hover { box-shadow: 0 14px 30px rgba(0, 0, 0, .35); }
+.sticker::after { content: ""; position: absolute; inset: 0; border-radius: 9px; pointer-events: none; opacity: 0; transition: opacity .2s;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 30%), rgba(255, 255, 255, .55), transparent 45%); mix-blend-mode: soft-light; }
+.sticker:hover::after { opacity: 1; }
+.kits { display: grid; grid-template-columns: 1fr 1fr; height: 128px; border-radius: 5px; overflow: hidden; position: relative; }
+.kit { display: grid; place-items: center; align-content: center; gap: 6px; position: relative; }
+.kit svg { filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .35)); }
+.kit b { font-size: 26px; line-height: 1; color: #fff; -webkit-text-stroke: 1px rgba(0, 0, 0, .35); text-shadow: 0 2px 4px rgba(0, 0, 0, .45); }
+.vs { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-8deg); background: #fff; color: var(--ink); border-radius: 6px; padding: 1px 7px 2px; font-size: 18px; box-shadow: 0 2px 5px rgba(0, 0, 0, .35); }
+.meta { display: flex; justify-content: space-between; gap: 6px; font-size: 11.5px; color: var(--muted); padding: 7px 2px 5px; font-weight: 600; white-space: nowrap; }
+.meta span:first-child { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.ps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.ps span { text-align: center; border-radius: 5px; background: #eef0f5; padding: 4px 0 3px; font-size: 22px; line-height: 1; }
+.ps span small { display: block; font-family: Inter, sans-serif; font-style: normal; font-weight: 600; font-size: 9.5px; color: var(--muted); margin-top: 2px; }
+.ps span.on { background: var(--fc); color: var(--fo); }
+.ps span.on small { color: inherit; opacity: .8; }
+.names { font-size: 15px; line-height: 1.15; padding: 2px 2px 6px; }
+
+.foils { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+.foil { background: var(--foil); background-size: 200% 200%; }
+.foil .in { display: grid; justify-items: center; text-align: center; gap: 6px; padding: 16px 8px 12px; }
+.foil .lg { font-weight: 700; font-size: 12px; color: #3b4152; }
+.foil .p { font-size: 52px; line-height: .9; }
+.foil .nm { font-size: 22px; line-height: 1; }
+.foil .ch { font-size: 12px; color: #3b4152; }
+.foil .shine { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, .7) 45%, transparent 60%); background-size: 250% 100%; animation: sweep 4.5s ease-in-out infinite; mix-blend-mode: overlay; }
+@keyframes sweep { 0%, 60% { background-position: 120% 0; } 100% { background-position: -120% 0; } }
+
+.players { display: grid; grid-template-columns: repeat(auto-fill, minmax(176px, 1fr)); gap: 22px 16px; }
+.player .shirt { height: 150px; border-radius: 5px; position: relative; overflow: hidden; display: grid; place-items: end center; }
+.player .shirt svg.body { width: 86%; height: auto; display: block; }
+.player .pct { position: absolute; right: 6px; top: 6px; width: 50px; height: 50px; border-radius: 50%; background: #fff; color: var(--ink); display: grid; place-items: center; font-size: 20px; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+.player .bar { background: var(--ink); color: #fff; margin: -2px 0 0; padding: 6px 8px 7px; border-radius: 0 0 5px 5px; }
+.player .bar b { display: block; font-size: 19px; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.player .bar small { font-size: 11px; color: #c2c8d6; }
+
+.packs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 8px; }
+.pack { position: relative; display: grid; align-content: space-between; gap: 18px; min-height: 210px; padding: 30px 22px 28px; color: var(--ink); background: var(--foil); background-size: 160% 160%;
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 16px 100%, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) 50% / 16px 100%;
+  -webkit-mask-composite: source-in; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 16px 100%, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) 50% / 16px 100%; mask-composite: intersect;
+  transition: transform .18s ease; }
+.pack:hover { transform: translateY(-4px) rotate(-1deg); }
+.pack .k { font-weight: 700; font-size: 13px; color: #3b4152; }
+.pack b { font-size: 40px; line-height: .95; }
+.pack span.d { color: #2e3445; }
+.pack .open { justify-self: start; background: var(--ink); color: #fff; border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 14px; }
+.pack.dark { background: linear-gradient(135deg, #0f1730, #24305c 60%, #0f1730); color: #fff; }
+.pack.dark .k, .pack.dark span.d { color: #c7cfe6; } .pack.dark .open { background: var(--gold); color: var(--ink); }
+.record { margin: 34px 0 0; color: rgba(255, 255, 255, .82); }
+.record b { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 24px; color: #fff; }
+footer { color: rgba(255, 255, 255, .7); font-size: 12.5px; padding: 26px 0 30px; }
+
+.slap { animation: slap .5s cubic-bezier(.2, 1.4, .4, 1) both; }
+@keyframes slap { from { opacity: 0; transform: rotate(calc(var(--r, 0deg) - 10deg)) scale(1.25); } to { opacity: 1; transform: rotate(var(--r, 0deg)); } }
+@media (max-width: 960px) { .foils { grid-template-columns: repeat(3, minmax(0, 1fr)); } .packs { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  header .wrap { gap: 10px; } nav { margin-left: 0; width: 100%; }
+  .cover { grid-template-columns: 1fr; } .count { width: 116px; height: 116px; justify-self: end; margin-top: -40px; } .count b { font-size: 48px; }
+  .slots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
+  .slot { padding: 6px; } .kits { height: 104px; } .kit b { font-size: 21px; } .kit svg { width: 30px; height: auto; }
+  .ps span { font-size: 18px; } .names { font-size: 13.5px; } .meta { font-size: 10.5px; }
+  .foils { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .players { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pagehead h2 { font-size: 32px; } .pagehead span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .slap, .foil .shine { animation: none; } .sticker, .pack { transition: none; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo ci" href="{{ROOT}}">Zero <b>xG</b></a>
+  <nav aria-label="Sections"><a href="{{ROOT}}league/">Leagues</a><a href="{{ROOT}}league/#/scorers">Scorers</a><a href="{{ROOT}}league/#/record">Record</a><a href="{{ROOT}}trivia/">Trivia</a><a href="{{ROOT}}ucl/">UCL Fantasy</a></nav></div></header>
+<main class="wrap">
+  <section class="cover">
+    <div><h1 class="ci">Sticker album<span id="wk">This week</span></h1>
+      <p>Every match of the week is a sticker, painted in both clubs' shirts with the model's chance of each result. The shiny ones are the title favourites.</p></div>
+    <div class="count"><b class="c" id="count">0</b><span>stickers this week</span></div>
+  </section>
+
+  <div class="pagehead"><h2 class="ci">The fixtures</h2><span>Home win, draw, away win; the model's pick is filled in</span><span class="pg">Pages 2 and 3</span></div>
+  <div class="slots" id="slots"></div>
+
+  <div class="pagehead"><h2 class="ci">Shiny stickers: title favourites</h2><span>Chance of winning the league</span><span class="pg">Page 4</span></div>
+  <div class="foils" id="foils"></div>
+
+  <div class="pagehead"><h2 class="ci">Golden boot</h2><span>Chance to score this week</span><span class="pg">Page 5</span></div>
+  <div class="players" id="players"></div>
+
+  <div class="pagehead"><h2 class="ci">Open a pack</h2><span class="pg">Back cover</span></div>
+  <div class="packs">
+    <a class="pack" href="{{ROOT}}trivia/"><span class="k">Today's pack, 3 questions</span><b class="ci">Daily trivia</b><span class="d" id="tq">Easy, medium and hard, against the clock.</span><span class="open">Open the pack</span></a>
+    <a class="pack dark" href="{{ROOT}}league/"><span class="k">The full collection</span><b class="ci">All five leagues</b><span class="d">Every match, table and scorer in the top five leagues.</span><span class="open">Browse the leagues</span></a>
+    <a class="pack" href="{{ROOT}}ucl/"><span class="k">European edition</span><b class="ci">UCL Fantasy</b><span class="d">Squad, captain, transfers and chips for Champions League Fantasy.</span><span class="open">Pick your team</span></a>
+  </div>
+  <p class="record" id="record"></p>
+</main>
+<footer class="wrap">Probabilities, not promises. Football data provided by the Football-Data.org API; results from openfootball and football-data.co.uk. No real stickers were harmed.</footer>
+<script>
+window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "album";
+/*COMMON_JS*/
+/*PREP_JS*/
+/*LAYOUT_JS*/
+(function () {
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const tilt = (n) => ((n * 37) % 7 - 3) * 0.45;
+  const BODY = `<svg class="body" viewBox="0 0 120 110" aria-hidden="true"><path d="M60 8c11 0 19 9 19 21s-8 22-19 22-19-10-19-22S49 8 60 8z" fill="rgba(0,0,0,.42)"/><path d="M14 110c2-26 16-42 30-47 5 6 10 9 16 9s11-3 16-9c14 5 28 21 30 47z" fill="rgba(0,0,0,.42)"/></svg>`;
+  zxgModel().then((M) => {
+    const d0 = new Date(M.up[0].ko);
+    $("#wk").textContent = `Week of ${new Intl.DateTimeFormat(undefined, { day: "numeric", month: "long" }).format(d0)}`;
+    $("#count").textContent = M.up.length;
+    $("#slots").innerHTML = M.up.map((f, n) => { const H = M.club(f.home), A = M.club(f.away), q = M.pick(f), d = new Date(f.ko);
+      const fc = q.i === 1 ? "#5f6878" : (q.i === 0 ? H : A).c[0] === "#ffffff" ? (q.i === 0 ? H : A).c[1] : (q.i === 0 ? H : A).c[0];
+      return `<div class="slot"><span class="no">${String(n + 1).padStart(3, "0")}</span>
+        <a class="sticker ${still ? "" : "slap"}" href="${M.link(f)}" style="--r:${tilt(n)}deg;--fc:${fc};--fo:${M.onColor(fc)};animation-delay:${.15 + n * .06}s">
+          <div class="kits"><div class="kit" style="background:${M.kitCss(f.home, H.c, .7)}">${shield(H, 38)}<b class="ci">${esc(H.tla)}</b></div>
+            <div class="kit" style="background:${M.kitCss(f.away, A.c, .7)}">${shield(A, 38)}<b class="ci">${esc(A.tla)}</b></div><span class="vs ci">v</span></div>
+          <div class="meta"><span>${esc(M.names[f.league])}</span><span>${fmtDate.format(d)} ${fmtTime.format(d).replace(/:00(?= |$)/, "")}</span></div>
+          <div class="names ci">${esc(H.short)} v ${esc(A.short)}</div>
+          <div class="ps ci">${f.p.map((v, i) => `<span class="${i === q.i ? "on" : ""}">${Math.round(v * 100)}<small>${["Home", "Draw", "Away"][i]}</small></span>`).join("")}</div>
+        </a></div>`; }).join("");
+
+    $("#foils").innerHTML = M.races.map((r, n) => { const [t, u] = r.teams, c = M.club(t.name);
+      return `<div class="slot"><span class="no">F${n + 1}</span><a class="sticker foil ${still ? "" : "slap"}" href="${ROOT}league/" style="--r:${tilt(n + 3)}deg;animation-delay:${.9 + n * .08}s">
+        <div class="in">${shield(c, 64)}<span class="nm ci">${esc(c.short)}</span><span class="p ci">${pct(t.title)}</span><span class="lg">${esc(r.name)}, ${r.left} games left</span><span class="ch">Next: ${esc(M.club(u.name).short)} ${pct(u.title)}</span></div><span class="shine"></span></a></div>`; }).join("");
+
+    $("#players").innerHTML = M.scorers.slice(0, 6).map((p, n) => { const c = M.club(p.club);
+      return `<div class="slot"><span class="no">P${n + 1}</span><div class="sticker player ${still ? "" : "slap"}" style="--r:${tilt(n + 5)}deg;animation-delay:${1.2 + n * .07}s">
+        <div class="shirt" style="background:${M.kitCss(p.club, c.c, .9)}">${BODY}<span class="pct ci">${pct(p.p)}</span></div>
+        <div class="bar"><b class="ci">${esc(p.player)}</b><small>${esc(c.short)}, ${p.matches} game${p.matches > 1 ? "s" : ""}, ${p.xg.toFixed(2)} xG</small></div></div></div>`; }).join("");
+
+    const left = Math.max(0, M.next - Date.now());
+    $("#tq").textContent = `Easy, medium and hard, against the clock. A new pack in ${Math.floor(left / 36e5)} h ${Math.floor((left % 36e5) / 6e4)} min.`;
+    if (M.B.rps) $("#record").innerHTML = `Our record over ${M.B.n.toLocaleString()} past matches: ranked probability score <b>${M.B.rps.toFixed(3)}</b>, bookmakers' closing odds <b>${M.B.rps_market.toFixed(3)}</b> (lower is better). <a href="${ROOT}league/#/record" style="color:var(--gold)">Full record</a>`;
+
+    if (!still) document.querySelectorAll(".sticker").forEach((el) => {
+      el.addEventListener("pointermove", (e) => { const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        el.style.setProperty("--rx", `${(x - .5) * 14}deg`); el.style.setProperty("--ry", `${(.5 - y) * 14}deg`);
+        el.style.setProperty("--mx", `${x * 100}%`); el.style.setProperty("--my", `${y * 100}%`); });
+      el.addEventListener("pointerleave", () => { el.style.setProperty("--rx", "0deg"); el.style.setProperty("--ry", "0deg"); });
+      el.addEventListener("animationend", () => el.classList.remove("slap"), { once: true });
+    });
+  }).catch(() => { $("#slots").innerHTML = `<p>Couldn't load the forecasts. Refresh to try again.</p>`; });
+  registerSW(ROOT + "sw.js", ROOT);
+})();
+</script>
+</body>
+</html>

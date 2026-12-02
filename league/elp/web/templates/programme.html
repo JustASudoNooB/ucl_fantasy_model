@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zero xG</title>
+<meta name="description" content="Football forecasts that keep score: every top-5 league match and scorer, the title races and Champions League Fantasy picks, saved before kick-off and graded after.">
+<meta name="theme-color" content="#f2f1ec">
+<link rel="manifest" href="{{ROOT}}manifest.webmanifest">
+<link rel="icon" href="{{ROOT}}icons/icon-192.png">
+<link rel="apple-touch-icon" href="{{ROOT}}icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<style>
+/* Matchday programme: the week's forecasts printed like a 1980s programme. Two spot colours on newsprint,
+   a halftone cover, the fixtures as a pools coupon marked by the model, and ticket stubs for the way in. */
+:root { --paper: #f2f1ec; --ink: #171717; --muted: #575757; --red: #d0222b; --blue: #1d3d96; --grid: #9fb3dd; --wash: #e4e7ef; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 15.5px/1.5 Archivo, "Arial", sans-serif; font-stretch: 100%;
+  background-color: var(--paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+a { color: inherit; text-decoration: none; }
+.slab { font-family: "Alfa Slab One", Rockwell, Georgia, serif; font-weight: 400; letter-spacing: .005em; }
+.nar { font-stretch: 72%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+
+header .wrap { display: flex; align-items: center; gap: 18px; padding-block: 14px 10px; border-bottom: 3px solid var(--ink); flex-wrap: wrap; }
+.logo { font-size: 24px; line-height: 1; } .logo b { color: var(--red); font-weight: 400; }
+nav { margin-left: auto; display: flex; gap: 20px; font-weight: 700; font-stretch: 78%; font-size: 17px; overflow-x: auto; }
+nav a { flex: none; white-space: nowrap; }
+nav a:hover { color: var(--red); }
+
+/* ---------- cover */
+.cover { margin-top: 22px; border: 10px solid var(--blue); padding: 10px; background: var(--paper); position: relative; }
+.cover-in { border: 3px solid var(--red); position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); min-height: 520px; }
+.band { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: var(--red); color: #fff; padding: 8px 18px; font-weight: 800; font-stretch: 80%; font-size: 17px; letter-spacing: .02em; }
+.masthead { padding: 18px 22px 24px; display: grid; align-content: start; gap: 18px; position: relative; z-index: 2; }
+.title { background: var(--blue); color: var(--paper); font-size: clamp(84px, 13vw, 170px); line-height: .82; padding: 18px 22px 14px; width: max-content; max-width: 100%; transform: rotate(-2deg); box-shadow: 8px 8px 0 var(--red); }
+.title span { color: #ffd54a; }
+.big { display: grid; gap: 4px; max-width: 30ch; }
+.big .k { font-weight: 800; font-stretch: 78%; color: var(--red); font-size: 18px; }
+.big b { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: clamp(30px, 4vw, 46px); line-height: 1; }
+.big span { color: var(--muted); }
+.pickline { display: inline-flex; gap: 10px; align-items: baseline; margin-top: 6px; font-weight: 800; font-stretch: 80%; font-size: 22px; }
+.pickline em { font-style: normal; background: var(--ink); color: var(--paper); padding: 2px 10px; }
+.art { position: relative; min-height: 360px; }
+.ball { position: absolute; width: min(520px, 108%); aspect-ratio: 1; right: -16%; top: 6%; }
+.ball svg { width: 100%; height: 100%; display: block; }
+.tone { position: absolute; inset: 0; border-radius: 50%;
+  background: radial-gradient(circle at 34% 30%, transparent 0 34%, rgba(29, 61, 150, .55) 62%, var(--blue) 86%);
+  -webkit-mask: radial-gradient(circle, #000 42%, transparent 47%) 0 0 / 9px 9px; mask: radial-gradient(circle, #000 42%, transparent 47%) 0 0 / 9px 9px; }
+.badge { position: absolute; z-index: 3; left: 6%; bottom: 8%; width: 132px; height: 132px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; text-align: center; transform: rotate(-12deg); box-shadow: 0 0 0 5px var(--paper), 0 0 0 8px var(--red); }
+.badge span { font-weight: 800; font-stretch: 75%; font-size: 15px; line-height: 1.1; }
+.badge b { display: block; font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 38px; line-height: 1; }
+.issue { position: absolute; z-index: 3; right: 14px; bottom: 12px; text-align: right; font-weight: 800; font-stretch: 75%; font-size: 15px; background: var(--paper); padding: 6px 10px; border: 2px solid var(--ink); }
+.inside { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-weight: 700; font-stretch: 80%; font-size: 17px; }
+.inside li::before { content: ""; display: inline-block; width: 9px; height: 9px; background: var(--red); margin-right: 9px; transform: translateY(-1px); }
+
+/* ---------- inside spread */
+.spread { margin-top: 30px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: #f7f6f2; border: 1px solid #cfcdc4; box-shadow: 0 14px 30px rgba(0, 0, 0, .12); position: relative; }
+.spread::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 40px; margin-left: -20px; background: linear-gradient(90deg, transparent, rgba(0, 0, 0, .09) 45%, rgba(0, 0, 0, .16) 50%, rgba(0, 0, 0, .09) 55%, transparent); pointer-events: none; }
+.page { padding: 26px 30px 30px; min-width: 0; }
+.folio { display: flex; justify-content: space-between; font-weight: 700; font-stretch: 75%; color: var(--muted); font-size: 14px; border-bottom: 1px solid var(--ink); padding-bottom: 6px; margin-bottom: 16px; }
+h2 { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 34px; line-height: 1; margin: 0 0 6px; }
+h2 span { color: var(--red); }
+.lede { margin: 0 0 14px; color: var(--muted); }
+.coupon { width: 100%; border-collapse: collapse; background: #fff; border: 2px solid var(--blue); font-variant-numeric: tabular-nums; }
+.coupon th { background: var(--blue); color: #fff; font-weight: 800; font-stretch: 80%; padding: 6px 8px; font-size: 14px; text-align: left; }
+.coupon th.c { text-align: center; width: 52px; }
+.coupon td { border-top: 1px solid var(--grid); padding: 7px 8px; font-size: 15px; vertical-align: middle; }
+.coupon td.n { color: var(--blue); font-weight: 800; width: 34px; }
+.coupon td.m { font-weight: 700; font-stretch: 85%; }
+.coupon td.m small { display: block; font-weight: 500; color: var(--muted); font-size: 12px; font-stretch: 85%; }
+.coupon td.c { text-align: center; border-left: 1px solid var(--grid); font-weight: 700; position: relative; width: 52px; }
+.coupon td.c.on { color: var(--red); }
+.coupon td.c.on svg { position: absolute; inset: 3px; width: calc(100% - 6px); height: calc(100% - 6px); overflow: visible; }
+.coupon td.c.on path { fill: none; stroke: var(--red); stroke-width: 2.2; stroke-linecap: round; opacity: .9; vector-effect: non-scaling-stroke; }
+.coupon tr:hover td.m { color: var(--blue); }
+.stamp { animation: stamp .45s cubic-bezier(.2, 1.6, .4, 1) both; }
+@keyframes stamp { from { transform: scale(1.8) rotate(-8deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.races { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; margin-bottom: 24px; }
+.mini { border-top: 3px solid var(--ink); padding-top: 6px; }
+.mini h3 { margin: 0 0 4px; font-weight: 800; font-stretch: 78%; font-size: 18px; display: flex; justify-content: space-between; }
+.mini h3 small { color: var(--muted); font-weight: 600; font-size: 13px; }
+.mini div { display: flex; justify-content: space-between; font-size: 14.5px; padding: 2px 0; border-bottom: 1px dotted #b9b7ae; }
+.mini div:first-of-type { font-weight: 700; }
+.mini div b { font-variant-numeric: tabular-nums; }
+.mini div:first-of-type b { color: var(--red); }
+.boot { display: grid; gap: 0; margin-bottom: 24px; }
+.boot div { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 8px; align-items: baseline; padding: 5px 0; border-bottom: 1px dotted #b9b7ae; }
+.boot .n { font-family: "Alfa Slab One", Georgia, serif; color: var(--blue); }
+.boot b { font-weight: 700; } .boot small { color: var(--muted); font-size: 13px; }
+.boot .p { font-family: "Alfa Slab One", Georgia, serif; font-size: 20px; }
+.notes { background: var(--wash); border-left: 6px solid var(--blue); padding: 12px 16px; }
+.notes p { margin: 0 0 8px; } .notes p:last-child { margin: 0; }
+.notes .sig { font-weight: 800; font-stretch: 78%; color: var(--blue); }
+
+/* ---------- ticket stubs */
+.stubs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 30px 0 8px; }
+.ticket { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 84px; background: #fff; border: 2px solid var(--ink); min-height: 132px; }
+.ticket::before, .ticket::after { content: ""; position: absolute; width: 22px; height: 22px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); right: 73px; }
+.ticket::before { top: -13px; border-top-color: transparent; border-left-color: transparent; transform: rotate(45deg); }
+.ticket::after { bottom: -13px; border-bottom-color: transparent; border-right-color: transparent; transform: rotate(45deg); }
+.ticket .main { padding: 12px 14px; display: grid; gap: 2px; align-content: start; }
+.ticket .main .k { font-weight: 800; font-stretch: 75%; color: var(--red); font-size: 14px; }
+.ticket .main b { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.05; }
+.ticket .main span { color: var(--muted); font-size: 13.5px; }
+.ticket .stub { border-left: 2px dashed var(--ink); display: grid; place-items: center; align-content: center; gap: 4px; padding: 8px 4px; text-align: center; font-weight: 800; font-stretch: 72%; font-size: 13px; }
+.ticket .stub i { width: 54px; height: 34px; background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 5px, transparent 5px 8px, var(--ink) 8px 11px, transparent 11px 12px); }
+.ticket:hover { box-shadow: 6px 6px 0 var(--blue); transform: translate(-2px, -2px); }
+.ticket { transition: transform .12s ease, box-shadow .12s ease; }
+.record { margin: 16px 0 0; font-weight: 600; font-stretch: 85%; color: var(--muted); }
+.record b { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; color: var(--ink); font-size: 20px; }
+footer { color: var(--muted); font-size: 12.5px; padding: 18px 0 30px; border-top: 1px solid #c9c7be; margin-top: 18px; }
+@media (max-width: 900px) {
+  .cover-in { grid-template-columns: 1fr; }
+  .art { min-height: 300px; order: 3; }
+  .ball { width: 92%; right: -18%; top: -6%; }
+  .spread { grid-template-columns: 1fr; }
+  .spread::before { display: none; }
+  .page + .page { border-top: 2px dashed #b9b7ae; }
+  .stubs { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .cover { border-width: 7px; padding: 6px; }
+  .masthead { padding: 14px 14px 18px; }
+  .title { box-shadow: 6px 6px 0 var(--red); }
+  .page { padding: 20px 14px 22px; }
+  .races { grid-template-columns: 1fr; }
+  .coupon th.c, .coupon td.c { width: 42px; padding-inline: 2px; }
+  .badge { width: 104px; height: 104px; } .badge b { font-size: 30px; }
+}
+@media (prefers-reduced-motion: reduce) { .stamp { animation: none; } .ticket { transition: none; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo slab" href="{{ROOT}}">Zero <b>xG</b></a>
+  <nav aria-label="Sections"><a href="{{ROOT}}league/">Leagues</a><a href="{{ROOT}}league/#/scorers">Scorers</a><a href="{{ROOT}}league/#/record">Record</a><a href="{{ROOT}}trivia/">Trivia</a><a href="{{ROOT}}ucl/">UCL Fantasy</a></nav></div></header>
+<main class="wrap">
+  <section class="cover" aria-label="This week's programme">
+    <div class="cover-in">
+      <div class="band"><span>Official matchday programme</span><span>Season 2026-27</span></div>
+      <div class="masthead">
+        <div class="title slab">ZERO<br><span>xG</span></div>
+        <a class="big" id="feature" href="{{ROOT}}league/"><span class="k">Tonight's big match</span><b>Loading…</b></a>
+        <ul class="inside" id="inside"></ul>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="ball"><svg viewBox="-100 -100 200 200">
+          <defs><clipPath id="bc"><circle r="97"/></clipPath></defs>
+          <circle r="98" fill="#fff"/>
+          <g clip-path="url(#bc)">
+            <g fill="#171717"><polygon points="0,-30 28.5,-9.3 17.6,24.3 -17.6,24.3 -28.5,-9.3"/></g>
+            <g fill="#171717" id="outer"></g>
+            <g stroke="#171717" stroke-width="2.6" id="seams"></g>
+          </g>
+          <circle r="98" fill="none" stroke="#171717" stroke-width="4"/>
+        </svg><div class="tone"></div></div>
+        <div class="badge"><div><span>Price</span><b>FREE</b><span>All five leagues</span></div></div>
+        <div class="issue" id="issue"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="spread">
+    <div class="page">
+      <div class="folio"><span>2</span><span>The pools coupon</span></div>
+      <h2>Check your <span>coupon</span></h2>
+      <p class="lede">The model's chance of a home win (1), a draw (X) and an away win (2) in each match, with the box it would mark.</p>
+      <table class="coupon"><thead><tr><th>No.</th><th>Match</th><th class="c">1</th><th class="c">X</th><th class="c">2</th></tr></thead><tbody id="coupon"></tbody></table>
+    </div>
+    <div class="page">
+      <div class="folio"><span>Title races</span><span>3</span></div>
+      <h2>Who wins the <span>league?</span></h2>
+      <p class="lede">Chance of finishing top, from 10,000 simulations of the rest of each season.</p>
+      <div class="races" id="races"></div>
+      <h2>The golden <span>boot</span></h2>
+      <p class="lede">This week's likeliest scorers, all five leagues.</p>
+      <div class="boot" id="boot"></div>
+      <div class="notes" id="notes"></div>
+    </div>
+  </section>
+
+  <section class="stubs" aria-label="Sections">
+    <a class="ticket" href="{{ROOT}}trivia/"><div class="main"><span class="k">Admit one</span><b>Daily trivia</b><span id="tq">Three questions, against the clock.</span></div><div class="stub"><i></i>Row Z<br>Seat 0</div></a>
+    <a class="ticket" href="{{ROOT}}league/"><div class="main"><span class="k">Season ticket</span><b>The leagues</b><span>Every match, table and scorer in the top five leagues.</span></div><div class="stub"><i></i>Block A<br>All games</div></a>
+    <a class="ticket" href="{{ROOT}}ucl/"><div class="main"><span class="k">Away end</span><b>UCL Fantasy</b><span>Squad, captain, transfers and chips.</span></div><div class="stub"><i></i>Gate C<br>Europe</div></a>
+  </section>
+  <p class="record" id="record"></p>
+</main>
+<footer class="wrap">Printed by Zero xG. Probabilities, not promises. Football data provided by the Football-Data.org API; results from openfootball and football-data.co.uk.</footer>
+<script>
+window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "programme";
+/*COMMON_JS*/
+/*PREP_JS*/
+/*LAYOUT_JS*/
+(function () {
+  // the ball: five outer pentagons around the centre one, and the seams between them
+  const P = (cx, cy, r, rot) => Array.from({ length: 5 }, (_, i) => { const a = rot + i * 2 * Math.PI / 5; return [cx + r * Math.sin(a), cy - r * Math.cos(a)]; });
+  let outer = "", seams = "";
+  const inner = P(0, 0, 30, 0);
+  for (let i = 0; i < 5; i++) {
+    const a = i * 2 * Math.PI / 5 + Math.PI / 5, cx = 84 * Math.sin(a), cy = -84 * Math.cos(a);
+    outer += `<polygon points="${P(cx, cy, 30, a + Math.PI).map((p) => p.join(",")).join(" ")}"/>`;
+    const v = inner[i], w = [v[0] * 1.95, v[1] * 1.95];
+    seams += `<line x1="${v[0]}" y1="${v[1]}" x2="${w[0]}" y2="${w[1]}"/>`;
+  }
+  $("#outer").innerHTML = outer; $("#seams").innerHTML = seams;
+
+  const X = `<svg viewBox="0 0 40 30" aria-hidden="true"><path d="M33 9 C 30 2, 9 2, 5 11 C 1 21, 14 28, 24 27 C 34 26, 39 18, 35 9 C 33 5, 27 3, 22 4"/></svg>`;
+  zxgModel().then((M) => {
+    const f = M.feature, h = M.club(f.home), a = M.club(f.away), ko = new Date(f.ko), pk = M.pick(f);
+    $("#feature").href = M.link(f);
+    $("#feature").innerHTML = `<span class="k">The big match, ${esc(M.names[f.league])}</span><b>${esc(h.short)} v ${esc(a.short)}</b>
+      <span>Kick-off ${fmtTime.format(ko)}, ${fmtDay.format(ko)}. Expected goals ${f.xg[0].toFixed(1)} v ${f.xg[1].toFixed(1)}.</span>
+      <span class="pickline">Our pick <em>${esc(pk.who)} ${pct(f.p[pk.i])}</em></span>`;
+    $("#issue").innerHTML = `Issue No. ${M.issue}<br>${new Intl.DateTimeFormat(undefined, { weekday: "long", day: "numeric", month: "long" }).format(new Date())}`;
+    $("#inside").innerHTML = [`The pools coupon: ${M.up.length} fixtures marked`, "Title races in five leagues", "The golden boot race", "Your free ticket to the daily trivia"].map((x) => `<li>${x}</li>`).join("");
+
+    $("#coupon").innerHTML = M.up.map((x, n) => { const H = M.club(x.home), A = M.club(x.away), q = M.pick(x), d = new Date(x.ko);
+      return `<tr><td class="n">${n + 1}</td><td class="m"><a href="${M.link(x)}">${esc(H.short)} v ${esc(A.short)}</a><small>${esc(M.names[x.league])}, ${fmtDay.format(d)} ${fmtTime.format(d)}</small></td>
+        ${x.p.map((v, i) => `<td class="c ${i === q.i ? "on" : ""}">${Math.round(v * 100)}${i === q.i ? `<span class="stamp" style="position:absolute;inset:0;animation-delay:${.35 + n * .07}s">${X}</span>` : ""}</td>`).join("")}</tr>`; }).join("");
+
+    $("#races").innerHTML = M.races.map((r) => `<div class="mini"><h3>${esc(r.name)}<small>${r.left} left</small></h3>${r.teams.slice(0, 3).map((t) => `<div><span>${esc(M.club(t.name).short)}</span><b>${pct(t.title)}</b></div>`).join("")}</div>`).join("");
+    $("#boot").innerHTML = M.scorers.slice(0, 6).map((p, i) => `<div><span class="n">${i + 1}</span><span><b>${esc(p.player)}</b> <small>${esc(M.club(p.club).short)}, ${p.matches} game${p.matches > 1 ? "s" : ""}</small></span><span class="p">${pct(p.p)}</span></div>`).join("");
+
+    const R = M.races.slice().sort((x, y) => (y.teams[0].title - y.teams[1].title) - (x.teams[0].title - x.teams[1].title));
+    const tight = M.races.slice().sort((x, y) => (x.teams[0].title - x.teams[1].title) - (y.teams[0].title - y.teams[1].title))[0];
+    const c = M.close, lead = R[0];
+    $("#notes").innerHTML = `<p>${esc(M.club(lead.teams[0].name).short)} are the surest of the leaders: ${pct(lead.teams[0].title)} to win ${esc(lead.name)} with ${lead.left} games to go. The tightest race is ${esc(tight.name)}, where ${esc(M.club(tight.teams[0].name).short)} (${pct(tight.teams[0].title)}) lead ${esc(M.club(tight.teams[1].name).short)} (${pct(tight.teams[1].title)}).</p>
+      ${c ? `<p>Hardest to call this week: ${esc(M.club(c.home).short)} v ${esc(M.club(c.away).short)}, ${c.p.map(pct).join(" / ")}.</p>` : ""}
+      <p class="sig">From the model's notebook</p>`;
+
+    const left = Math.max(0, M.next - Date.now());
+    $("#tq").textContent = `Three questions a day. New set in ${Math.floor(left / 36e5)} h ${Math.floor((left % 36e5) / 6e4)} min.`;
+    if (M.B.rps) $("#record").innerHTML = `Our record over ${M.B.n.toLocaleString()} past matches: ranked probability score <b>${M.B.rps.toFixed(3)}</b>, against <b>${M.B.rps_market.toFixed(3)}</b> for the bookmakers' closing odds (lower is better). <a href="${ROOT}league/#/record" style="color:var(--red)">Full record</a>`;
+  }).catch(() => { $("#feature").innerHTML = `<b>Couldn't load the forecasts.</b><span>Refresh to try again.</span>`; });
+  registerSW(ROOT + "sw.js", ROOT);
+})();
+</script>
+</body>
+</html>

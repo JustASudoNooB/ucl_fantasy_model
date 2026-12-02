@@ -128,3 +128,20 @@ compare with friends, with the same questions for everyone so the comparison is 
   Players can't read tables or call the question functions; a no-answer counts the full time.
 - The generator's seed derives from the secret key, so the public code can't predict the picks; CI prints counts
   only. Difficulty: base by kind, plus age and league. Starting values; recalibrate from answer rates.
+
+**2026-12-02 · Home page layouts.**
+Zero asked for artistic, football-themed layouts to choose from (after looking at TopBinz and Krillion), with a
+default and a picker people can change at any time. Five layouts, each built on one piece of the game's own world,
+plus the original as Classic:
+- Floodlights (default): a night match. Floodlights switch on over a pitch drawn in perspective, the featured
+  match sits in a broadcast score bug, and every fixture scrolls along dot-matrix LED pitch-side boards.
+- Matchday programme: two spot colours on newsprint, a halftone cover, the fixtures as a pools coupon with the
+  model's pick circled, ticket stubs as the doors.
+- Sticker album: fixtures as stickers in numbered slots painted in both clubs' shirt patterns (stripes, halves,
+  sash, band), title favourites as holographic foils, scorers as player cards; no player likenesses.
+- Tactics board: the featured match drawn in chalk with both sides as magnets, notes as the team talk, the rest
+  of the week on pinned paper and sticky notes.
+- Terrace: a card-display tifo of a title favourite (switchable by league), every fixture as a knitted
+  half-and-half scarf, the title races as bunting.
+Each layout lives at /templates/<name>/; the site root shows the default (site.py DEFAULT_LAYOUT) and sends a
+visitor to the layout they picked. Club-colour text checks contrast and falls back to black or white.
