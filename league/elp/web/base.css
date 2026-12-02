@@ -1,21 +1,20 @@
-/* Zero xG design tokens. Type: Archivo, one family across widths (expanded for the wordmark, condensed
-   for headings, team names and big numbers, normal for text). Colour: cool paper, navy ink, a yellow
-   highlighter for the brand and the active place, and data colours kept apart from it. */
+/* Zero xG design tokens: Barlow Condensed for headings, team names and big numbers, Inter for text.
+   Cool paper, navy ink, one cobalt accent for the brand and the active place; data colours kept apart. */
 :root {
-  --paper: #eef1f5; --surface: #ffffff; --ink: #0f1b2d; --muted: #586579; --line: #d5dce6; --soft: #e6ebf2;
-  --mark: #ffd84d; --on-mark: #0f1b2d;
-  --cobalt: #2b59d1; --heat: #2b59d1; --gold: #a46f00; --red: #c23440; --amber: #b8730f; --green: #2f8a57;
-  --draw: #a9b3c2; --away: #7b4fc8; --s1: #2b59d1; --s2: #d0582a; --s3: #17917f; --s4: #8a4fc4; --s5: #c23f73;
-  --shadow: 0 1px 2px rgba(15, 27, 45, .06);
-  --display: Archivo, "Arial Narrow", "Helvetica Neue", sans-serif;
-  --text: Archivo, "Segoe UI", system-ui, -apple-system, sans-serif;
+  --paper: #f2f4f7; --surface: #ffffff; --ink: #142033; --muted: #5a6880; --line: #d9dfe8; --soft: #e9edf3;
+  --cobalt: #2f5bd3; --heat: #2f5bd3; --gold: #a8740a; --red: #c23440; --amber: #c27a12; --green: #2f8a57;
+  --draw: #aab4c3; --away: #7a4fc4; --s1: #2f5bd3; --s2: #d0582a; --s3: #17917f; --s4: #8a4fc4; --s5: #c23f73;
+  --mark: var(--cobalt);
+  --shadow: 0 1px 2px rgba(20, 32, 51, .06);
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --text: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #0a1320; --surface: #111c2e; --ink: #e9eef6; --muted: #94a2b7; --line: #22314a; --soft: #172438;
-    --cobalt: #7ea0ff; --heat: #6f92f7; --gold: #e6b84a; --red: #f06a74; --amber: #e8a043; --green: #57c38a;
-    --draw: #56657b; --away: #b495f2; --s1: #7ea0ff; --s2: #f08a5d; --s3: #3cc4ae; --s4: #b495f2; --s5: #ef7aa6;
+    --paper: #0d1420; --surface: #131c2b; --ink: #e6ecf5; --muted: #93a0b5; --line: #253247; --soft: #1a2536;
+    --cobalt: #7c9cff; --heat: #6d8ff5; --gold: #e0b341; --red: #f06a74; --amber: #e8a043; --green: #57c38a;
+    --draw: #556378; --away: #b391f0; --s1: #7c9cff; --s2: #f08a5d; --s3: #3cc4ae; --s4: #b391f0; --s5: #ef7aa6;
     --shadow: none;
     color-scheme: dark;
   }
@@ -34,7 +33,7 @@ button { font: inherit; color: inherit; }
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
 .cond, h1, h2, h3, .tab, .big {
-  font-family: var(--display); font-stretch: 75%; font-weight: 800; letter-spacing: 0;
+  font-family: var(--display); font-weight: 700; letter-spacing: .01em;
 }
 h1 { font-size: clamp(36px, 6vw, 56px); line-height: .95; margin: 0; }
 h2 { font-size: 30px; line-height: 1.05; margin: 0 0 6px; text-wrap: balance; }
@@ -52,11 +51,10 @@ section { padding-block: 26px 4px; }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--paper); z-index: 30; }
 .topbar { top: env(safe-area-inset-top, 0px); }
 .topbar .wrap { display: flex; align-items: center; gap: 4px 18px; flex-wrap: wrap; padding-block: 8px; }
-.brand { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink); line-height: 1; }
-.brand .w { font-family: var(--display); font-stretch: 125%; font-weight: 800; font-size: 22px; letter-spacing: -.01em; }
-.xg { display: inline-block; font-family: var(--display); font-stretch: 75%; font-weight: 800; font-style: italic;
-  background: var(--mark); color: var(--on-mark); border-radius: 4px; padding: .06em .28em .02em .2em; line-height: 1; }
-.brand .xg { font-size: 22px; }
+.brand { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink); line-height: 1;
+  font-family: var(--display); font-weight: 700; font-size: 26px; letter-spacing: .01em; }
+.xg { color: var(--cobalt); }
+.brand::after { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--cobalt); display: inline-block; transform: translateY(5px); }
 .nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .nav::-webkit-scrollbar { display: none; }
 .nav a { text-decoration: none; color: var(--muted); font-weight: 500; padding: 6px 10px; border-radius: 8px; white-space: nowrap; }

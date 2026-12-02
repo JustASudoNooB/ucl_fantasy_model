@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,700..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <script>
   // old links to the UCL page (it used to live at the site root) keep working
   if (/^#(matchday|players|matches|clubs|my-team|lab|league|guide)\b/.test(location.hash)) location.replace("ucl/" + location.hash);
@@ -20,15 +20,12 @@
 <style>
 /*BASE_CSS*/
 .hero { padding-block: 44px 8px; }
-.mega { font-size: clamp(60px, 14vw, 128px); line-height: .9; display: flex; align-items: center; flex-wrap: wrap; gap: .12em; }
-.mega .w { font-stretch: 125%; letter-spacing: -.02em; }
-.mega .xg { font-size: .92em; padding: .04em .22em 0 .14em; border-radius: .08em; transform-origin: left center; animation: mark .5s .15s cubic-bezier(.2, .8, .2, 1) both; }
-@keyframes mark { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.mega { font-size: clamp(64px, 15vw, 132px); line-height: .9; letter-spacing: -.01em; }
 .lead { font-size: clamp(17px, 2.4vw, 20px); max-width: 52ch; margin: 16px 0 0; }
 .doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
 .door { display: grid; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; color: inherit; text-decoration: none; box-shadow: var(--shadow); }
 .door:hover { border-color: var(--cobalt); }
-.door b { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 34px; line-height: 1; }
+.door b { font-family: var(--display); font-weight: 700; font-size: 34px; line-height: 1; }
 .door span { color: var(--muted); }
 .door.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); box-shadow: inset 6px 0 0 var(--mark); }
 .door.primary span { color: color-mix(in oklab, var(--paper) 75%, var(--ink)); }
@@ -36,8 +33,8 @@
 .pick { display: grid; gap: 8px; color: inherit; text-decoration: none; }
 .pick:hover { border-color: var(--cobalt); }
 .pick .k { color: var(--muted); font-size: 13px; }
-.pick .t { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 22px; line-height: 1.1; display: grid; gap: 4px; }
-.pick .n { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 42px; line-height: 1; color: var(--ink); }
+.pick .t { font-family: var(--display); font-weight: 700; font-size: 22px; line-height: 1.1; display: grid; gap: 4px; }
+.pick .n { font-family: var(--display); font-weight: 700; font-size: 42px; line-height: 1; color: var(--cobalt); }
 .btn { appearance: none; border: 1.5px solid var(--ink); background: var(--ink); color: var(--paper); border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
 .btn:hover { box-shadow: inset 0 -3px 0 var(--mark); }
 @media (max-width: 760px) { .doors, .three { grid-template-columns: 1fr; } }
@@ -45,12 +42,12 @@
 </head>
 <body>
 <header class="topbar"><div class="wrap">
-  <a class="brand" href="./" aria-label="Zero xG home"><span class="w">Zero</span><span class="xg">xG</span></a>
+  <a class="brand" href="./" aria-label="Zero xG home">Zero <span class="xg">xG</span></a>
   <nav class="nav" aria-label="Sections"><a href="league/">Leagues</a><a href="league/#/scorers">Scorers</a><a href="league/#/record">Record</a><a href="trivia/">Trivia</a><a href="ucl/">UCL Fantasy</a></nav>
 </div></header>
 <main class="wrap">
   <section class="hero">
-    <h1 class="mega" aria-label="Zero xG"><span class="w">Zero</span><span class="xg">xG</span></h1>
+    <h1 class="mega">Zero <span class="xg">xG</span></h1>
     <p class="lead">Football forecasts that keep score. Every prediction is saved before kick-off, graded after the final whistle and compared with the bookmakers.</p>
     <div class="doors">
       <a class="door primary" href="league/"><b>Top-5 leagues</b><span>Every Premier League, La Liga, Bundesliga, Serie A and Ligue 1 match, this week's likeliest scorers and the title races.</span></a>

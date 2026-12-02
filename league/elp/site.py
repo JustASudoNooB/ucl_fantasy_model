@@ -295,7 +295,7 @@ def _icons(out: Path) -> None:
     font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf"
     for size, name, pad in ((192, "icon-192.png", 0.0), (512, "icon-512.png", 0.0), (512, "icon-maskable-512.png", 0.12),
                             (180, "apple-touch-icon.png", 0.0)):
-        im = Image.new("RGB", (size, size), "#0f1b2d")
+        im = Image.new("RGB", (size, size), "#142033")
         d = ImageDraw.Draw(im)
         try:
             f = ImageFont.truetype(font_path, int(size * (0.36 - pad)))
