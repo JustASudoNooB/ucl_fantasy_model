@@ -14,7 +14,7 @@ import json
 import httpx
 import pandas as pd
 
-from .config import LEAGUES, MATCHES, ODDS, SECOND, SECOND_DIV, SEASON
+from .config import LEAGUES, MATCHES, ODDS, ROOT, SECOND, SECOND_DIV, SEASON
 from .data import match_id
 from .names import club_key, name_map
 
@@ -154,6 +154,42 @@ def upcoming() -> str:
     return f"upcoming odds: {up.id.notna().sum()}/{len(up)} matched"
 
 
+ARCHIVE_COLS = ["Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "HS", "AS", "HST", "AST", "HF", "AF", "HC", "AC",
+                "HY", "AY", "HR", "AR", "PSH", "PSD", "PSA", "PSCH", "PSCD", "PSCA", "AvgH", "AvgD", "AvgA",
+                "AvgCH", "AvgCD", "AvgCA", "B365H", "B365D", "B365A", "BbAvH", "BbAvD", "BbAvA"]
+ARCHIVE_SEASONS = [f"{y}-{str(y + 1)[2:]}" for y in range(2012, 2023)]
+
+
+def archive(seasons: list[str] = ARCHIVE_SEASONS) -> str:
+    """Past seasons of football-data.co.uk results and match statistics, both divisions, for training the
+    learned models (data/archive/{season}_{code}.csv, club names in this project's spelling). Kept apart
+    from data/matches so the match model and the app are unchanged by it."""
+    out = ROOT / "data" / "archive"
+    out.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for season in seasons:
+        yy = season[2:4] + season[5:7]
+        for code, div in _divs().items():
+            path = out / f"{season}_{code}.csv"
+            if path.exists():
+                continue
+            r = _get(f"{FD}/mmz4281/{yy}/{div}.csv")
+            if r.status_code != 200:
+                continue
+            try:
+                df = _csv(r.content).dropna(subset=["HomeTeam", "AwayTeam", "FTHG", "FTAG"])
+            except Exception:  # noqa: BLE001
+                continue
+            df["date"] = pd.to_datetime(df["Date"], dayfirst=True, errors="coerce").dt.strftime("%Y-%m-%d")
+            own, other = _names(code)
+            nm = name_map(sorted(set(df.HomeTeam) | set(df.AwayTeam)), own, other)
+            df["home"], df["away"] = df.HomeTeam.map(nm), df.AwayTeam.map(nm)
+            keep = ["date", "home", "away"] + [c for c in ARCHIVE_COLS[4:] if c in df]
+            df[keep].dropna(subset=["date"]).to_csv(path, index=False)
+            n += 1
+    return f"archive: {n} files"
+
+
 def run(history: bool = False) -> str:
     from . import scorers
     msgs = [f"openfootball: {', '.join(openfootball())}", f"results: {', '.join(results())}"]
@@ -164,6 +200,10 @@ def run(history: bool = False) -> str:
     if history:
         for s in ("2023-24", "2024-25", "2025-26"):
             msgs.append(f"{s}: {', '.join(results(s))}")
+        try:
+            msgs.append(archive())
+        except Exception as e:  # noqa: BLE001
+            msgs.append(f"archive failed: {type(e).__name__}")
     try:
         msgs.append(upcoming())
     except Exception as e:  # noqa: BLE001
