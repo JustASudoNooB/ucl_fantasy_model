@@ -19,7 +19,7 @@ defaults:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
         with: { fetch-depth: 0 }      # full history: Zero's picks are timed by the commit that added them
@@ -31,6 +31,8 @@ jobs:
         env:
           UFE_FOOTBALL_DATA_KEY: ${{ secrets.UFE_FOOTBALL_DATA_KEY }}
         continue-on-error: true
+      - name: Models (after any new results - extend the out-of-sample record, refit the combined weights, retrain the trees)
+        run: python -m elp learn
       - name: Grade finished matches, then freeze new forecasts
         run: |
           python -m elp grade
@@ -47,7 +49,7 @@ jobs:
         run: |
           git config user.name "elp-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data ledger picks reports site
+          git add data ledger picks reports site models
           git diff --cached --quiet && exit 0
           git commit -q -m "league: forecasts and grades $(date -u +%FT%H%MZ)"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 10; done

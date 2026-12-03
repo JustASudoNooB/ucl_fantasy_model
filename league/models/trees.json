@@ -1,0 +1,71 @@
+{
+ "trained_on": {
+  "de.1": 4383,
+  "de.2": 4401,
+  "en.1": 5440,
+  "en.2": 7959,
+  "es.1": 5459,
+  "es.2": 6641,
+  "fr.1": 5105,
+  "fr.2": 5187,
+  "it.1": 5450,
+  "it.2": 5922
+ },
+ "matches": 55947,
+ "features": [
+  "h_elo",
+  "h_gf",
+  "h_ga",
+  "h_sf",
+  "h_sa",
+  "h_tf",
+  "h_ta",
+  "h_cf",
+  "h_ca",
+  "h_pts",
+  "h_vgf",
+  "h_vga",
+  "h_rest",
+  "h_n",
+  "h_up",
+  "a_elo",
+  "a_gf",
+  "a_ga",
+  "a_sf",
+  "a_sa",
+  "a_tf",
+  "a_ta",
+  "a_cf",
+  "a_ca",
+  "a_pts",
+  "a_vgf",
+  "a_vga",
+  "a_rest",
+  "a_n",
+  "a_up",
+  "elo_d",
+  "tier",
+  "lg"
+ ],
+ "rounds": 800,
+ "half": 6.0,
+ "weights": {
+  "with_market": {
+   "weights": {
+    "stat": 0.0,
+    "trees": 0.0,
+    "market": 1.0854
+   },
+   "n": 4100,
+   "logloss": 0.9684
+  },
+  "without_market": {
+   "weights": {
+    "stat": 0.1166,
+    "trees": 0.92
+   },
+   "n": 4100,
+   "logloss": 0.9794
+  }
+ }
+}

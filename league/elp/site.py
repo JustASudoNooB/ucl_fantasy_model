@@ -20,9 +20,10 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
-from . import __version__, grade, history, ledger, matchup, model, players, predict, scorers, season
+from . import __version__, ensemble, grade, history, learn, ledger, matchup, model, players, predict, scorers, season
 from .colors import colors
 from .config import LEAGUES, REPORTS, ROOT, SEASON
 from .data import kickoff_utc, load, same_fixture
@@ -123,6 +124,7 @@ def collect() -> dict:
     sg = players.grade()
     mk = predict.market_now()
     fits = {lg: model.fit(lg, df, asof, model.promoted_clubs(df, lg, SEASON)) for lg in LEAGUES}
+    fc = ensemble.Forecaster(df, fits, mk)
     lists = {lg: scorers.load(lg).dropna(subset=["team"]) for lg in LEAGUES}
     stats = {lg: players.club_stats(df, lg, now) for lg in LEAGUES}
     nums = {lg: matchup.numbers(lg) for lg in LEAGUES}
@@ -156,6 +158,45 @@ def collect() -> dict:
                             season=season_sc.get((x["team"], x["player"]))))
         return sorted(out, key=lambda x: -x["xg"])
 
+
+    SRC = {"model": "stat", "trees": "trees", "combined": "combined", "market": "market"}
+
+    def msum(g, row=None, live=False):
+        """One model's numbers for the app: frozen ledger values when there are any, else from the grid."""
+        g = np.asarray(g, float)
+        g = g / g.sum()
+        out = ensemble.summary(g)
+        if row is not None and row.get("p_home"):
+            out["p"] = [_num(row["p_home"]), _num(row["p_draw"]), _num(row["p_away"])]
+            if row.get("xg_home"):
+                out["xg"] = [_r(row["xg_home"], 2), _r(row["xg_away"], 2)]
+                out["over"], out["btts"] = _num(row["p_over25"]), _num(row["p_btts"])
+                out["top"] = row.get("top_score") or out["top"]
+        if live:
+            out["live"] = True
+        return out
+
+    def models_of(mid, lg, home, away, rec=None, det=None):
+        """Every model's forecast for one match: frozen if saved before kick-off, else today's."""
+        rec, live = rec or {}, fc.grids(lg, mid, home, away)
+        frozen = (det or {}).get("models", {})
+        st = np.asarray(det["grid"], float) if det and "grid" in det else live["stat"]
+        out = {"stat": msum(st, rec.get("model"))}
+        for k in ("trees", "combined"):
+            if k in rec and k in frozen:
+                out[k] = msum(frozen[k], rec[k])
+            elif live.get(k) is not None:
+                out[k] = msum(live[k], live=bool(rec))
+        q = None
+        if "market" in rec and rec["market"].get("p_home"):
+            q = [float(rec["market"][x]) for x in ("p_home", "p_draw", "p_away")]
+        elif mk.get(mid):
+            q = list(mk[mid])
+        if q is not None:
+            out["market"] = msum(ensemble.reweight(st / st.sum(), q))
+            out["market"]["p"] = [round(x, 4) for x in q]
+        return out
+
     fixtures, seen = [], set()
     graded_ids = set(g.id) if not g.empty else set()
     cur = df[(df.season == SEASON) & df.hg.isna()]
@@ -180,7 +221,8 @@ def collect() -> dict:
                              market=[_num(rec["market"][k]) for k in ("p_home", "p_draw", "p_away")] if "market" in rec else None,
                              grid=det["grid"], home_adv=det.get("home_adv"),
                              scorers=scorer_list(frozen_sc.get(mid, []), m["home"], m["away"]),
-                             tbc=not _time(m.get("time")), pre=matchup.preview(m["league"], m["home"], m["away"], nums[m["league"]])))
+                             tbc=not _time(m.get("time")), pre=matchup.preview(m["league"], m["home"], m["away"], nums[m["league"]]),
+                             m=models_of(mid, m["league"], m["home"], m["away"], rec, det)))
         seen.add(mid)
     for r in predict.upcoming(df, 8 * 24).itertuples():
         if r.id in seen or any(same_fixture(r.id, x) for x in seen):
@@ -196,7 +238,8 @@ def collect() -> dict:
                              score=s["top_score"], market=[_r(x, 4) for x in q] if q else None,
                              grid=det["grid"], home_adv=det["home_adv"],
                              scorers=scorer_list(sc, r.home, r.away),
-                             tbc=not _time(r.time), pre=matchup.preview(r.league, r.home, r.away, nums[r.league])))
+                             tbc=not _time(r.time), pre=matchup.preview(r.league, r.home, r.away, nums[r.league]),
+                             m=models_of(r.id, r.league, r.home, r.away)))
     fixtures.sort(key=lambda f: f["ko"])
     for f in fixtures:
         f["pick"] = model.pick_score(f["grid"])
@@ -205,6 +248,7 @@ def collect() -> dict:
     results = []
     sg_by = {k: d for k, d in sg.groupby("id")} if not sg.empty else {}
     if not g.empty:
+        gsrc = {(x.id, x.source): x for x in g.itertuples()}
         gm = g[g.source == "model"].copy()
         gm["ko"] = [kickoff_utc(r.league, r.date, by[r.id]["model"]["time"]) for r in gm.itertuples()]
         for r in gm.sort_values("ko", ascending=False).itertuples():
@@ -214,7 +258,14 @@ def collect() -> dict:
             scd = sg_by.get(r.id)
             scored = [] if scd is None else [dict(player=x.player, side="h" if x.team == r.home else "a", goals=int(x.goals),
                                                   p=_r(x.p_score)) for x in scd[scd.goals > 0].itertuples()]
-            results.append(dict(id=r.id, league=r.league, ko=_iso(r.ko), home=r.home, away=r.away, result=r.result,
+            ms = {}
+            for src, key2 in SRC.items():
+                gr = gsrc.get((r.id, src))
+                if gr is not None:
+                    row = rec.get(src, {})
+                    ms[key2] = dict(p=[_num(row.get("p_home")), _num(row.get("p_draw")), _num(row.get("p_away"))],
+                                    pr=_num(gr.p_result), rps=_num(getattr(gr, "rps", None)), v=getattr(gr, "verdict", None))
+            results.append(dict(id=r.id, league=r.league, ko=_iso(r.ko), home=r.home, away=r.away, result=r.result, ms=ms,
                                 outcome=r.outcome, p=[_num(m.get("p_home")), _num(m.get("p_draw")), _num(m.get("p_away"))],
                                 p_result=_num(r.p_result), verdict=r.verdict, rps=_num(getattr(r, "rps", None)),
                                 market=None if k is None else _num(k[key]), scorers=scored,
@@ -265,20 +316,22 @@ def collect() -> dict:
     # track record
     record = {}
     if not g.empty:
-        both = g[g.source.isin(["model", "market"])].pivot_table(index=["id", "date"], columns="source", values="rps")
-        both = both.dropna().reset_index().sort_values("date") if {"model", "market"} <= set(both.columns) else pd.DataFrame()
+        both = g[g.source.isin(list(SRC))].pivot_table(index=["id", "date"], columns="source", values="rps")
+        both = both.dropna(subset=["model", "market"]).reset_index().sort_values("date") if {"model", "market"} <= set(both.columns) else pd.DataFrame()
         timeline = []
         if not both.empty:
-            cm = both.model.expanding().mean()
-            ck = both.market.expanding().mean()
-            for i, (d, a, b) in enumerate(zip(both.date, cm, ck)):
+            run = {SRC[c]: both[c].expanding().mean() for c in SRC if c in both}
+            for i, d in enumerate(both.date):
                 if i + 1 == len(both) or both.date.iloc[i + 1] != d:
-                    timeline.append(dict(date=d, n=i + 1, model=round(float(a), 4), market=round(float(b), 4)))
+                    t = dict(date=d, n=i + 1, model=round(float(run["stat"].iloc[i]), 4), market=round(float(run["market"].iloc[i]), 4))
+                    for k, v in run.items():
+                        t[k] = None if pd.isna(v.iloc[i]) else round(float(v.iloc[i]), 4)
+                    timeline.append(t)
         srcs = []
-        for src in ("model", "market"):
+        for src in ("model", "market", "trees", "combined"):
             d = g[g.source == src]
             if len(d):
-                srcs.append(dict(source=src, n=int(len(d)), hit=_num(d.hit.mean()), rps=_num(d.rps.mean())))
+                srcs.append(dict(source=src, key=SRC[src], n=int(len(d)), hit=_num(d.hit.mean()), rps=_num(d.rps.mean())))
         m = g[(g.source == "model") & g.verdict.notna()] if "verdict" in g else g.iloc[0:0]
         verdicts = m.verdict.value_counts().to_dict() if len(m) else {}
         record = dict(sources=srcs, timeline=timeline, verdicts={k: int(v) for k, v in verdicts.items()})
@@ -299,6 +352,21 @@ def collect() -> dict:
     summ = {r["variant"]: r for r in sb.get("summary", [])}
     if want in summ and "no-skill" in summ:
         backtest["tables"] = dict(model=summ[want], base=summ["no-skill"], seasons=sb.get("seasons"))
+
+    bt_m = ensemble.record()
+    live_m = {x["key"]: x for x in record.get("sources", [])}
+    tm = learn.meta()
+    ABOUT = {"combined": "A blend of the other three, weighted by how well each has forecast matches it had not seen. "
+                         "Refitted after every matchday.",
+             "stat": "Team strengths from goals and shots on target (Dixon-Coles), refitted after every result.",
+             "trees": "Gradient-boosted trees trained on every season since 2012-13, both divisions: Elo, form, shots, corners, rest. "
+                      "Retrained after every matchday.",
+             "market": "The bookmakers' average odds with their margin removed. They price in team news, so they "
+                       "know about injuries and line-ups that the free data doesn't."}
+    order = ["combined", "stat", "trees", "market"]
+    best = min((k for k in order if bt_m.get(k, {}).get("all")), key=lambda k: bt_m[k]["all"]["rps"], default="combined")
+    models = dict(order=order, recommended=best, weights=ensemble.weights(), trained=tm.get("matches"),
+                  info={k: dict(name=ensemble.NAMES[k], about=ABOUT[k], backtest=bt_m.get(k, {}), live=live_m.get(k)) for k in order})
 
     leagues = []
     for lg in seas.get("leagues", []):
@@ -322,7 +390,7 @@ def collect() -> dict:
             for s in seas.get("golden_shoe", [])[:15]]
     return dict(version=__version__, made_at=seas.get("made_at"), built_at=_iso(now), sims=seas.get("sims"),
                 names={c: LONG[c] for c in LEAGUES}, clubs=clubs, leagues=leagues, fixtures=fixtures, results=results[:300],
-                weeks=week_out, record=record, scorer_record=players.summary(sg), backtest=backtest, golden_shoe=shoe,
+                weeks=week_out, record=record, models=models, scorer_record=players.summary(sg), backtest=backtest, golden_shoe=shoe,
                 avg={lg: nums[lg].get("avg", {}) for lg in LEAGUES}, clubs_n={lg: nums[lg].get("clubs") for lg in LEAGUES},
                 h2h_since=matchup.since())
 

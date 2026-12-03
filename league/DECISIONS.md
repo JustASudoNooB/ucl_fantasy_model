@@ -173,3 +173,29 @@ percentages, and pointed at the score prediction.
   once per league season). Match and scorer grading both use the date the match was played.
 - A fixture that moves after freezing isn't frozen a second time, the app shows the new kick-off, and a
   moved match isn't listed twice.
+
+**2026-12-03 · v0.9.0 · Four models to choose from, retrained after every matchday.**
+Zero asked for the UCL engine's approach (several models, combined, retrained) on Zero xG, with viewers able to
+pick the model they see.
+- Trees (elp/learn.py): LightGBM, Poisson objective, one row per side: Elo (newcomers inherit the leavers'
+  average), exponentially weighted goals, shots, shots on target, corners and points (half-life 6 matches),
+  venue form, rest days, matches this season, promoted flag, the opponent's same, league. Trained on both
+  divisions since 2012-13 (football-data.co.uk archive, data/archive/, fetched once by `sync --history`): 55,947
+  matches. 800 rounds (250: 0.1987 / 0.2009 / 0.2010; 450: 0.1982 / 0.2004 / 0.2006; 800: 0.1978 / 0.2002 / 0.2006).
+- Out-of-sample record (models/oos.csv, 4,100 top-flight matches since 2024-25): statistical refitted each
+  Monday, trees retrained monthly on earlier matches, bookmakers' pre-match odds (not closing). RPS by season
+  2024-25 / 2025-26 / 2026-27: statistical 0.2003 / 0.2020 / 0.1999; trees 0.1978 / 0.2002 / 0.2006;
+  bookmakers 0.1940 / 0.1978 / 0.1970.
+- Combined: log-linear pool, weights by log loss on that record. With odds: statistical 0, trees 0,
+  bookmakers 1.09 (a slight sharpening of the odds). Without odds: statistical 0.12, trees 0.92. Weights fitted
+  on 2024-26 only gave 0.1966 on 2026-27 (odds alone 0.1970). The models add nothing the odds don't already
+  carry; the odds price team news the free data lacks. Weights will move if a model improves.
+- A draw boost was tested and rejected (RPS 0.1999 -> 0.2001-0.2004 on held-out matches).
+- `elp learn` runs on every workflow run: when any league has new results it extends the record (tree
+  forecasts from a booster trained before the new matches), refits the weights and retrains the trees.
+  The booster itself is not committed (1.4 MB; retrained in seconds).
+- Trees and Combined are frozen in the ledger beside the statistical and market rows and graded the same
+  way. Score grids for Bookmakers and Combined reshape the statistical grid to their home/draw/away chances.
+- App: a Model button on every page (kept on the device, Combined recommended by lowest out-of-sample RPS);
+  match pages compare all four; the Record page compares them by season and live. Scorer chances scale with
+  the chosen model's expected goals. Season tables stay on the statistical model.

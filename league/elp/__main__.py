@@ -1,10 +1,10 @@
-"""python -m elp sync [--history] | predict [--hours 30] | grade | backtest | season-backtest [--sims] | season [--freeze] | history | site | daily
+"""python -m elp sync [--history] | learn [--force|--rebuild] | predict [--hours 30] | grade | backtest | season-backtest [--sims] | season [--freeze] | history | site | daily
                 | trivia [--days 7] [--dry-run] [--show]"""
 from __future__ import annotations
 
 import argparse
 
-from . import backtest, evaluate, grade, history, predict, season, site, sync, trivia
+from . import backtest, ensemble, evaluate, grade, history, predict, season, site, sync, trivia
 
 
 def main() -> None:
@@ -13,6 +13,8 @@ def main() -> None:
     s = sub.add_parser("sync"); s.add_argument("--history", action="store_true")
     p = sub.add_parser("predict"); p.add_argument("--hours", type=int, default=30)
     sub.add_parser("grade")
+    le = sub.add_parser("learn", help="after new results: extend the out-of-sample record, refit weights, retrain trees")
+    le.add_argument("--force", action="store_true"); le.add_argument("--rebuild", action="store_true")
     sub.add_parser("backtest")
     sb = sub.add_parser("season-backtest"); sb.add_argument("--sims", type=int, default=2000)
     se = sub.add_parser("season"); se.add_argument("--freeze", action="store_true"); se.add_argument("--sims", type=int, default=season.N)
@@ -28,6 +30,10 @@ def main() -> None:
         print(sync.run(history=a.history))
     elif a.cmd == "predict":
         print(predict.run(hours=a.hours))
+    elif a.cmd == "learn":
+        if a.rebuild:
+            ensemble.OOS.unlink(missing_ok=True)
+        print(ensemble.learn_run(force=a.force or a.rebuild))
     elif a.cmd == "grade":
         print(grade.run())
     elif a.cmd == "season":

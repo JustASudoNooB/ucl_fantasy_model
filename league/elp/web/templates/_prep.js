@@ -32,6 +32,7 @@ function kitCss(name, colours, scale) {
 }
 async function zxgModel() {
   const D = await loadData(ROOT + "league/data.json");
+  modelPicker(D, () => location.reload());
   const club = (n) => D.clubs[n] || { short: n, tla: n.slice(0, 3).toUpperCase(), c: ["#8b97a8", "#ffffff"], strength: 0 };
   const now = Date.now();
   const future = D.fixtures.filter((f) => f.p && f.p[0] != null && new Date(f.ko) > now).sort((a, b) => new Date(a.ko) - new Date(b.ko));

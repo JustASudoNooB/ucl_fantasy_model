@@ -88,6 +88,7 @@ window.ZXG_ROOT = "{{ROOT}}"; window.ZXG_LAYOUT = "classic";
 /*LAYOUT_JS*/
 (function () {
   loadData(ZXG_ROOT + "league/data.json").then((D) => {
+    modelPicker(D, () => location.reload());
     const club = (n) => D.clubs[n] || { short: n, c: ["#8b97a8", "#fff"] };
     const soon = D.fixtures.filter((f) => f.p && f.p[0] != null && new Date(f.ko) - Date.now() < 3 * 864e5 && new Date(f.ko) > Date.now());
     const cards = [];

@@ -39,7 +39,7 @@ def grades() -> pd.DataFrame:
         if r.p_over25 not in ("", None) and not pd.isna(r.p_over25):
             g["over_hit"] = float((float(r.p_over25) >= .5) == (hg + ag >= 3))
             g["btts_hit"] = float((float(r.p_btts) >= .5) == (hg > 0 and ag > 0))
-        sp = r.top_score if r.source == "model" else r.score_pick
+        sp = r.top_score if r.source in ("model", "trees", "combined") else r.score_pick
         if isinstance(sp, str) and sp.strip():
             g["score_hit"] = float(sp.strip() == f"{hg}-{ag}")
         rows.append(g)

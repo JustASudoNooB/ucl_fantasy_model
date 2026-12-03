@@ -1,0 +1,19 @@
+{
+ "with_market": {
+  "weights": {
+   "stat": 0.0,
+   "trees": 0.0,
+   "market": 1.0854
+  },
+  "n": 4100,
+  "logloss": 0.9684
+ },
+ "without_market": {
+  "weights": {
+   "stat": 0.1166,
+   "trees": 0.92
+  },
+  "n": 4100,
+  "logloss": 0.9794
+ }
+}

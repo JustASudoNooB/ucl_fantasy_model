@@ -135,6 +135,11 @@ td.pl { white-space: normal; min-width: 0; width: 100%; }
   .strip { grid-auto-columns: 12px; }
   .grid td, .grid th { width: 40px; height: 34px; font-size: 11.5px; }
 }
+.mtab { font-size: 14px; } .mtab td, .mtab th { padding: 6px 5px; } .mtab td.l { white-space: normal; } .mtab tr.on td { background: color-mix(in srgb, var(--cobalt) 10%, transparent); font-weight: 600; }
+.mtab td.fav-c { color: var(--cobalt); font-weight: 600; } .mtab .tags { font-size: 11.5px; font-weight: 400; margin-top: 2px; }
+.rec { display: inline-block; font-size: 11px; font-weight: 600; color: #fff; background: #1f7a4d; border-radius: 999px; padding: 1px 7px; vertical-align: 1px; }
+.mcmp td, .mcmp th { padding: 8px; white-space: nowrap; } .mcmp .tags { font-size: 11.5px; font-weight: 400; margin-top: 2px; } .mcmp tr.on td { font-weight: 600; }
+footer.foot { padding-bottom: 88px; }
 </style>
 </head>
 <body>
@@ -146,7 +151,7 @@ td.pl { white-space: normal; min-width: 0; width: 100%; }
 </div></header>
 <main class="wrap" id="view"><p class="loading">Loading forecasts…</p></main>
 <footer class="wrap foot">
-  <p>Probabilities, not promises, and not betting advice. Match forecasts come from a Dixon-Coles team model per league that learns from goals and shots on target; scorer forecasts from each player's share of his club's goals. Every forecast is saved before kick-off and graded after. <span id="stamp"></span></p>
+  <p>Probabilities, not promises, and not betting advice. Match forecasts come from four models you can choose between (Combined, Statistical, Trees, Bookmakers); scorer forecasts from each player's share of his club's goals, scaled to the chosen model's expected goals. Every forecast is saved before kick-off and graded after. <span id="stamp"></span></p>
   <p>Data: fixtures and results from <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a> and <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a> (also shots and bookmakers' odds). Top scorers: football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API. Club badges are plain shields in club colours, not the clubs' crests.</p>
 </footer>
 <script>
@@ -193,7 +198,7 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     const mk = r.market != null ? ` Bookmakers ${pct(r.market)}.` : "";
     const sc = r.scorers && r.scorers.length ? ` Scored: ${r.scorers.map((s) => `${esc(s.player)} (${pct(s.p)})`).join(", ")}.` : "";
     return `<a class="res" href="#/m/${enc(r.id)}">${when(r.ko)}<div><div class="score">${cname(r.home, 18, false)}<span>${hg}-${ag}</span>${cname(r.away, 18, false)}</div>
-      <div class="meta">Model gave this result ${pct(r.p_result)}.${mk}${sc}</div></div><span class="chip v-${esc(r.verdict || "hit")}">${esc(r.verdict || "hit")}</span></a>`;
+      <div class="meta">${esc(MODEL_SHORT[r.shown] || "Model")} gave this result ${pct(r.p_result)}.${mk}${sc}</div></div><span class="chip v-${esc(r.verdict || "hit")}">${esc(r.verdict || "hit")}</span></a>`;
   }
 
   /* ---------------------------------------------------------------- league view */
@@ -285,6 +290,18 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
   }
 
   /* ---------------------------------------------------------------- match view */
+  function modelTable(f, hc, ac) {
+    const rows = (D.models.order || []).filter((k) => f.m[k]).map((k) => {
+      const m = f.m[k], fi = m.p.indexOf(Math.max(...m.p));
+      const c = (i) => `<td class="${i === fi ? "fav-c" : ""}">${pct(m.p[i])}</td>`;
+      const tags = [k === D.models.recommended ? '<span class="rec">recommended</span>' : "", m.live ? '<span class="muted">today*</span>' : ""].filter(Boolean).join(" ");
+      return `<tr${k === f.shown ? ' class="on"' : ""}><td class="l">${esc(MODEL_SHORT[k])}${tags ? `<div class="tags">${tags}</div>` : ""}</td>${c(0)}${c(1)}${c(2)}<td>${esc(m.pick ? m.pick[0] : m.top)}</td></tr>`;
+    }).join("");
+    const anyLive = (D.models.order || []).some((k) => f.m[k] && f.m[k].live);
+    return `<div class="scroll" style="margin-top:10px"><table class="mtab"><thead><tr><th class="l">Model</th><th>${esc(hc.tla || hc.short)}</th><th>Draw</th><th>${esc(ac.tla || ac.short)}</th><th>Score</th></tr></thead><tbody>${rows}</tbody></table></div>
+      ${anyLive ? `<p class="meta">* Not saved before kick-off (the model was added after this match was saved), so it uses today's data and isn't graded.</p>` : ""}`;
+  }
+
   function matchView(id) {
     setNav("l");
     const f = D.fixtures.find((x) => x.id === id), r = D.results.find((x) => x.id === id);
@@ -299,14 +316,16 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
         <a class="side" href="#/c/${ac.slug}">${shield(ac, 54)}${esc(ac.short)}</a></div>`;
     if (r) {
       html += `<div class="card" style="margin-top:16px"><span class="chip v-${esc(r.verdict || "hit")}">${esc(r.verdict || "hit")}</span>
-        <span style="margin-left:8px">The model gave this result ${pct(r.p_result)}${r.market != null ? `; the bookmakers ${pct(r.market)}` : ""}.</span>
+        <span style="margin-left:8px">${esc(MODEL_SHORT[r.shown] || "The model")} gave this result ${pct(r.p_result)}${r.market != null ? `; the bookmakers ${pct(r.market)}` : ""}.</span>
+        ${r.ms ? `<p class="meta">${Object.entries(r.ms).filter(([k]) => k !== r.shown).map(([k, v]) => `${esc(MODEL_SHORT[k])} ${pct(v.pr)}`).join(", ")}</p>` : ""}
         ${r.scorers && r.scorers.length ? `<p class="meta">Scorers among those forecast: ${r.scorers.map((s) => `${esc(s.player)} ${s.goals > 1 ? `(${s.goals})` : ""} had ${pct(s.p)}`).join(", ")}.</p>` : (r.scorer_graded ? `<p class="meta">None of the forecast scorers scored.</p>` : "")}</div>`;
     }
     if (p && p[0] != null) {
       const fi = p.indexOf(Math.max(...p)), fv = (i) => i === fi ? " fav" : "";
       html += `<div class="card" style="margin-top:16px"><div class="bigp"><div class="${fv(0)}"><div class="big" style="color:var(--cobalt)">${pct(p[0])}</div><span>${esc(hc.short)} win</span></div>
         <div class="${fv(1)}"><div class="big">${pct(p[1])}</div><span>Draw</span></div><div class="${fv(2)}"><div class="big" style="color:var(--away)">${pct(p[2])}</div><span>${esc(ac.short)} win</span></div></div>${bar(p)}
-        ${f && f.market ? `<p class="meta">Bookmakers: ${pct(f.market[0])}, ${pct(f.market[1])}, ${pct(f.market[2])}.</p>` : ""}
+        <p class="meta">Forecast: <b>${esc(MODEL_SHORT[f ? f.shown : D.model] || "")}</b> model${f && f.shown !== D.model ? ` (no bookmakers' odds for this match yet, so this is the Combined forecast)` : ""}. Change it with the Model button.</p>
+        ${f && f.m ? modelTable(f, hc, ac) : ""}
         ${f ? `<p class="meta">${f.status === "provisional" ? "Provisional: today's model. The forecast that gets graded is saved about a day before kick-off." : `Saved ${fmtDay.format(new Date(f.saved_at))} ${fmtTime.format(new Date(f.saved_at))} and never changed.`}</p>` : ""}</div>`;
     }
     if (f) {
@@ -483,18 +502,19 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
   function recordView() {
     setNav("record");
     const R = D.record || {}, B = D.backtest || {};
-    const model = (R.sources || []).find((s) => s.source === "model"), market = (R.sources || []).find((s) => s.source === "market");
+    const model = (R.sources || []).find((s) => s.key === D.model) || (R.sources || []).find((s) => s.source === "model"), market = (R.sources || []).find((s) => s.source === "market");
+    const MN = esc(MODEL_SHORT[model ? model.key : D.model] || "Model");
     const results = D.results || [];
     let html = `<section><h2>Track record</h2><p class="sub">Every forecast is saved before kick-off and never changed, so this record cannot be edited after the fact. Lower is better for RPS (ranked probability score), the standard score for home/draw/away forecasts.</p>`;
     if (model) {
       html += `<div class="facts"><div class="card fact"><div class="big cond">${model.n}</div><p>Matches graded since 1 December 2026.</p></div>
-        <div class="card fact"><div class="big cond">${pct(model.hit)}</div><p>Model's favourite won${market ? `; the bookmakers' favourite ${pct(market.hit)}` : ""}.</p></div>
-        <div class="card fact"><div class="big cond">${model.rps.toFixed(3)}</div><p>Model RPS${market ? `; bookmakers ${market.rps.toFixed(3)}` : ""}.</p></div></div>
-        <h3 style="margin-top:18px">Model against the bookmakers, running average</h3><div id="tl"></div>`;
+        <div class="card fact"><div class="big cond">${pct(model.hit)}</div><p>${MN}'s favourite won${market ? `; the bookmakers' favourite ${pct(market.hit)}` : ""}.</p></div>
+        <div class="card fact"><div class="big cond">${model.rps.toFixed(3)}</div><p>${MN} RPS${market ? `; bookmakers ${market.rps.toFixed(3)}` : ""}.</p></div></div>
+        <h3 style="margin-top:18px">${MN} against the bookmakers, running average</h3><div id="tl"></div>`;
     } else {
       html += `<div class="empty">No match graded yet: the record started on 1 December 2026. Until it fills up, the numbers below come from the backtest.</div>`;
     }
-    html += `</section><section class="two"><div><h3>Calibration</h3><p class="sub" id="cal-sub"></p><div id="cal"></div></div><div id="roundup"></div></section>`;
+    html += `</section>` + compareModels() + `<section class="two"><div><h3>Calibration</h3><p class="sub" id="cal-sub"></p><div id="cal"></div></div><div id="roundup"></div></section>`;
     const vs = results.filter((r) => r.market != null && r.p_result != null).map((r) => ({ r, d: r.p_result - r.market }));
     if (vs.length) {
       const best = vs.slice().sort((a, b) => b.d - a.d).slice(0, 5), worst = vs.slice().sort((a, b) => a.d - b.d).slice(0, 5);
@@ -510,12 +530,26 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     html += `</div></section>`;
     view.innerHTML = html;
     if (model && R.timeline && R.timeline.length) {
-      lineChart($("#tl"), { xs: R.timeline.map((t) => t.date), tfmt: (v) => v.toFixed(3), series: [{ name: "Model", color: "var(--s1)", values: R.timeline.map((t) => t.model) }, { name: "Bookmakers", color: "var(--s2)", values: R.timeline.map((t) => t.market) }],
+      lineChart($("#tl"), { xs: R.timeline.map((t) => t.date), tfmt: (v) => v.toFixed(3), series: [{ name: MODEL_SHORT[model.key] || "Model", color: "var(--s1)", values: R.timeline.map((t) => t[model.key] != null ? t[model.key] : t.model) }, { name: "Bookmakers", color: "var(--s2)", values: R.timeline.map((t) => t.market) }],
         yfmt: (v) => v.toFixed(3), labels: true, aria: "Running RPS", empty: "The running average appears after the second matchday graded.",
         xfmt: (d, long) => long ? fmtDay.format(new Date(d)) : fmtDate.format(new Date(d)) });
     }
     calibration(results);
     roundup(results);
+  }
+
+  function compareModels() {
+    const M = D.models; if (!M) return "";
+    const seasons = Object.keys(M.info.stat.backtest || {}).filter((x) => x !== "all").sort();
+    const cell = (b) => b ? `${pct(b.hit)} <span class="muted small">${b.rps.toFixed(3)}</span>` : "–";
+    const rows = M.order.map((k) => { const i = M.info[k], lv = i.live;
+      return `<tr${k === D.model ? ' class="on"' : ""}><td class="l">${esc(i.name)}${k === M.recommended ? '<div class="tags"><span class="rec">recommended</span></div>' : ""}</td>
+        ${seasons.map((x) => `<td>${cell((i.backtest || {})[x])}</td>`).join("")}<td>${lv && lv.n ? `${pct(lv.hit)} <span class="muted small">${lv.rps.toFixed(3)} · ${lv.n}</span>` : "–"}</td></tr>`; }).join("");
+    const w = (M.weights || {}).with_market, wo = (M.weights || {}).without_market;
+    const wtxt = (x) => x ? Object.entries(x.weights).map(([k, v]) => `${MODEL_SHORT[k]} ${v.toFixed(2)}`).join(", ") : "";
+    return `<section><h3>Compare the models</h3><p class="sub">Results right, with the accuracy score (RPS, lower is better) beside it. Season columns are tests on matches each model hadn't seen; the last column is the live record, saved before kick-off. Your pick is in bold.</p>
+      <div class="scroll"><table class="mcmp"><thead><tr><th class="l">Model</th>${seasons.map((x) => `<th>${esc(x)}</th>`).join("")}<th>Live</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <p class="meta">How Combined weighs them, refitted after every matchday: with odds ${esc(wtxt(w))}; without odds ${esc(wtxt(wo))}. A weight of 0 means that model added nothing the others didn't already know. The bookmakers carry team news (injuries, line-ups) that the free data lacks, which is why they lead. Trees retrained on ${(M.trained || 0).toLocaleString()} matches.</p></section>`;
   }
 
   function calibration(results) {
@@ -613,6 +647,7 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     D = data;
     if (D.made_at) { const t = new Date(D.made_at); $("#stamp").textContent = `Updated ${fmtDay.format(t)}, ${fmtTime.format(t)} (your time). Model v${D.version}.`; }
     window.addEventListener("hashchange", route);
+    modelPicker(D, () => route());
     route();
   }).catch(() => { view.innerHTML = `<div class="empty" style="margin-top:20px">Could not load the forecasts. Check the connection and reload.</div>`; });
   registerSW("../sw.js", "../");

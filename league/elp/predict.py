@@ -8,7 +8,7 @@ from datetime import timedelta
 import numpy as np
 import pandas as pd
 
-from . import __version__, ledger, model, players
+from . import __version__, ensemble, ledger, model, players
 from .config import LEAGUES, ODDS, PICKS, ROOT, SEASON
 from .data import kickoff_utc, load
 
@@ -41,8 +41,9 @@ def read_details() -> dict[str, dict]:
     return out
 
 
-def save_details(df: pd.DataFrame, fits: dict) -> int:
-    """Details for every saved match forecast that has not kicked off and has none yet."""
+def save_details(df: pd.DataFrame, fits: dict, fc: "ensemble.Forecaster | None" = None) -> int:
+    """Details for every saved match forecast that has not kicked off and has none yet, with the other
+    models' score grids (trees, bookmakers, combined) frozen beside the statistical one."""
     have = read_details()
     now = ledger.now()
     todo = [r for r in ledger.read() if r["source"] == "model" and r["id"] not in have
@@ -58,6 +59,9 @@ def save_details(df: pd.DataFrame, fits: dict) -> int:
                 fits[lg] = model.fit(lg, df, asof, model.promoted_clubs(df, lg, SEASON))
             d = dict(id=r["id"], made_at=now.isoformat(timespec="seconds"), version=__version__,
                      **detail(fits[lg], r["home"], r["away"]))
+            if fc is not None:
+                gs = fc.grids(lg, r["id"], r["home"], r["away"])
+                d["models"] = {k: np.round(g[:GRID, :GRID], 4).tolist() for k, g in gs.items() if g is not None and k != "stat"}
             f.write(json.dumps(d, separators=(",", ":")) + "\n")
     return len(todo)
 
@@ -97,6 +101,7 @@ def run(hours: int = 30, template_days: int = 8) -> str:
     fits = {lg: model.fit(lg, df, asof, model.promoted_clubs(df, lg, SEASON)) for lg in up.league.unique()}
     made = ledger.now().isoformat(timespec="seconds")
     mk = market_now()
+    fc = ensemble.Forecaster(df, fits, mk)
     rows = []
     for g in up.itertuples():
         s = model.summarise(fits[g.league].scores(g.home, g.away))
@@ -104,11 +109,17 @@ def run(hours: int = 30, template_days: int = 8) -> str:
         base = dict(id=g.id, league=g.league, season=g.season, round=g.round, date=g.date, time=g.time,
                     home=g.home, away=g.away, made_at=made, version=__version__)
         rows.append(dict(base, source="model", pick="HDA"[p.index(max(p))], **s))
+        gs = fc.grids(g.league, g.id, g.home, g.away)
+        for src in ("trees", "combined"):
+            if gs.get(src) is not None:
+                t = model.summarise(gs[src])
+                q = (t["p_home"], t["p_draw"], t["p_away"])
+                rows.append(dict(base, source=src, pick="HDA"[q.index(max(q))], **t))
         if g.id in mk:
             q = mk[g.id]
             rows.append(dict(base, source="market", p_home=q[0], p_draw=q[1], p_away=q[2], pick="HDA"[q.index(max(q))]))
     n = ledger.append(rows)
-    nd = save_details(df, fits)
+    nd = save_details(df, fits, fc)
     sc = players.freeze(df)
     return (f"{len(up)} matches in the next {hours} hours: {n} new ledger rows, {nd} match details; {sc}; "
             f"{nz} of Zero's picks recorded")
