@@ -1,0 +1,381 @@
+fixture,gw,kickoff_time,home,away,finished,hg,ag
+1,1,2026-08-21T19:00:00Z,Arsenal,Coventry City,True,3.0,0.0
+4,1,2026-08-22T11:30:00Z,Hull City,Man Utd,True,2.0,0.0
+3,1,2026-08-22T14:00:00Z,Everton,Crystal Palace,True,2.0,0.0
+5,1,2026-08-22T14:00:00Z,Ipswich Town,Sunderland,True,2.0,1.0
+6,1,2026-08-22T14:00:00Z,Nott'm Forest,Leeds,True,0.0,1.0
+2,1,2026-08-22T16:30:00Z,Brentford,Spurs,True,3.0,0.0
+7,1,2026-08-23T13:00:00Z,Brighton,Aston Villa,True,4.0,0.0
+8,1,2026-08-23T13:00:00Z,Man City,Bournemouth,True,2.0,1.0
+9,1,2026-08-23T15:30:00Z,Newcastle,Liverpool,True,2.0,2.0
+10,1,2026-08-24T19:00:00Z,Fulham,Chelsea,True,2.0,3.0
+11,2,2026-08-28T19:00:00Z,Crystal Palace,Man City,True,1.0,4.0
+14,2,2026-08-29T11:30:00Z,Liverpool,Nott'm Forest,True,2.0,2.0
+12,2,2026-08-29T14:00:00Z,Bournemouth,Everton,True,1.0,1.0
+13,2,2026-08-29T14:00:00Z,Coventry City,Hull City,True,0.0,1.0
+15,2,2026-08-29T16:30:00Z,Spurs,Newcastle,True,0.0,2.0
+16,2,2026-08-30T13:00:00Z,Chelsea,Brighton,True,4.0,3.0
+17,2,2026-08-30T13:00:00Z,Leeds,Brentford,True,1.0,1.0
+19,2,2026-08-30T13:00:00Z,Sunderland,Fulham,True,1.0,0.0
+18,2,2026-08-30T15:30:00Z,Man Utd,Ipswich Town,True,5.0,2.0
+20,2,2026-08-31T19:00:00Z,Aston Villa,Arsenal,True,0.0,1.0
+21,3,2026-09-04T19:00:00Z,Ipswich Town,Liverpool,True,0.0,2.0
+27,3,2026-09-05T11:30:00Z,Newcastle,Bournemouth,True,2.0,2.0
+22,3,2026-09-05T14:00:00Z,Brentford,Sunderland,True,1.0,1.0
+23,3,2026-09-05T14:00:00Z,Brighton,Leeds,True,1.0,1.0
+24,3,2026-09-05T14:00:00Z,Fulham,Crystal Palace,True,2.0,3.0
+26,3,2026-09-05T14:00:00Z,Man City,Coventry City,True,1.0,0.0
+28,3,2026-09-05T14:00:00Z,Nott'm Forest,Spurs,True,0.0,0.0
+25,3,2026-09-05T16:30:00Z,Hull City,Aston Villa,True,0.0,0.0
+30,3,2026-09-06T13:00:00Z,Everton,Man Utd,True,2.0,2.0
+29,3,2026-09-06T15:30:00Z,Arsenal,Chelsea,True,2.0,1.0
+31,4,2026-09-12T14:00:00Z,Aston Villa,Nott'm Forest,True,1.0,2.0
+32,4,2026-09-12T14:00:00Z,Bournemouth,Brentford,True,2.0,2.0
+33,4,2026-09-12T14:00:00Z,Chelsea,Hull City,True,2.0,2.0
+34,4,2026-09-12T14:00:00Z,Crystal Palace,Ipswich Town,True,2.0,3.0
+35,4,2026-09-12T14:00:00Z,Liverpool,Fulham,True,0.0,0.0
+37,4,2026-09-12T16:30:00Z,Spurs,Everton,True,0.0,0.0
+36,4,2026-09-12T19:00:00Z,Sunderland,Arsenal,True,0.0,2.0
+38,4,2026-09-13T13:00:00Z,Coventry City,Brighton,True,0.0,5.0
+39,4,2026-09-13T15:30:00Z,Man Utd,Man City,True,0.0,1.0
+40,4,2026-09-14T19:00:00Z,Leeds,Newcastle,True,4.0,1.0
+41,5,2026-09-18T19:00:00Z,Brentford,Chelsea,True,3.0,0.0
+48,5,2026-09-19T11:30:00Z,Spurs,Aston Villa,True,2.0,3.0
+42,5,2026-09-19T14:00:00Z,Brighton,Arsenal,True,3.0,0.0
+43,5,2026-09-19T14:00:00Z,Everton,Ipswich Town,True,1.0,0.0
+46,5,2026-09-19T14:00:00Z,Newcastle,Hull City,True,2.0,1.0
+47,5,2026-09-19T16:30:00Z,Nott'm Forest,Coventry City,True,0.0,1.0
+49,5,2026-09-20T13:00:00Z,Bournemouth,Liverpool,True,0.0,1.0
+44,5,2026-09-20T13:00:00Z,Leeds,Crystal Palace,True,0.0,0.0
+45,5,2026-09-20T13:00:00Z,Man City,Sunderland,True,5.0,3.0
+50,5,2026-09-20T15:30:00Z,Fulham,Man Utd,True,1.0,1.0
+51,6,2026-10-10T11:30:00Z,Arsenal,Leeds,True,2.0,1.0
+52,6,2026-10-10T14:00:00Z,Aston Villa,Brentford,True,2.0,2.0
+53,6,2026-10-10T14:00:00Z,Chelsea,Bournemouth,True,5.0,1.0
+57,6,2026-10-10T14:00:00Z,Ipswich Town,Fulham,True,2.0,1.0
+60,6,2026-10-10T14:00:00Z,Sunderland,Brighton,True,0.0,2.0
+59,6,2026-10-10T16:30:00Z,Man Utd,Spurs,True,1.0,1.0
+55,6,2026-10-11T13:00:00Z,Crystal Palace,Nott'm Forest,True,3.0,1.0
+56,6,2026-10-11T13:00:00Z,Hull City,Everton,True,2.0,2.0
+58,6,2026-10-11T15:30:00Z,Liverpool,Man City,True,0.0,3.0
+54,6,2026-10-12T19:00:00Z,Coventry City,Newcastle,True,4.0,1.0
+64,7,2026-10-17T11:30:00Z,Everton,Chelsea,True,0.0,2.0
+62,7,2026-10-17T14:00:00Z,Brentford,Liverpool,True,1.0,2.0
+65,7,2026-10-17T14:00:00Z,Fulham,Hull City,True,1.0,0.0
+67,7,2026-10-17T14:00:00Z,Man City,Ipswich Town,True,3.0,2.0
+68,7,2026-10-17T16:30:00Z,Newcastle,Aston Villa,True,0.0,1.0
+61,7,2026-10-18T13:00:00Z,Bournemouth,Sunderland,True,2.0,0.0
+63,7,2026-10-18T13:00:00Z,Brighton,Crystal Palace,True,5.0,0.0
+66,7,2026-10-18T13:00:00Z,Leeds,Man Utd,True,1.0,1.0
+69,7,2026-10-18T15:30:00Z,Nott'm Forest,Arsenal,True,0.0,1.0
+70,7,2026-10-19T19:00:00Z,Spurs,Coventry City,True,3.0,1.0
+77,8,2026-10-23T19:00:00Z,Ipswich Town,Nott'm Forest,True,1.0,1.0
+72,8,2026-10-24T11:30:00Z,Aston Villa,Man City,True,2.0,1.0
+71,8,2026-10-24T14:00:00Z,Arsenal,Everton,True,2.0,0.0
+74,8,2026-10-24T14:00:00Z,Coventry City,Fulham,True,0.0,1.0
+73,8,2026-10-24T16:30:00Z,Chelsea,Spurs,True,0.0,2.0
+75,8,2026-10-25T14:00:00Z,Crystal Palace,Newcastle,True,0.0,2.0
+76,8,2026-10-25T14:00:00Z,Hull City,Brentford,True,1.0,1.0
+78,8,2026-10-25T14:00:00Z,Liverpool,Brighton,True,2.0,0.0
+79,8,2026-10-25T14:00:00Z,Man Utd,Bournemouth,True,0.0,3.0
+80,8,2026-10-25T16:30:00Z,Sunderland,Leeds,True,0.0,0.0
+84,9,2026-10-31T12:30:00Z,Chelsea,Man Utd,True,2.0,0.0
+82,9,2026-10-31T15:00:00Z,Bournemouth,Leeds,True,2.0,0.0
+83,9,2026-10-31T15:00:00Z,Brentford,Nott'm Forest,True,2.0,0.0
+85,9,2026-10-31T15:00:00Z,Coventry City,Sunderland,True,3.0,1.0
+86,9,2026-10-31T15:00:00Z,Hull City,Ipswich Town,True,2.0,2.0
+88,9,2026-10-31T15:00:00Z,Man City,Brighton,True,0.0,1.0
+90,9,2026-10-31T17:30:00Z,Spurs,Crystal Palace,True,2.0,0.0
+81,9,2026-10-31T20:00:00Z,Aston Villa,Fulham,True,1.0,1.0
+87,9,2026-11-01T16:30:00Z,Liverpool,Arsenal,True,0.0,1.0
+89,9,2026-11-02T20:00:00Z,Newcastle,Everton,True,0.0,1.0
+94,10,2026-11-06T20:00:00Z,Everton,Coventry City,True,3.0,1.0
+97,10,2026-11-07T12:30:00Z,Leeds,Spurs,True,1.0,0.0
+91,10,2026-11-07T15:00:00Z,Arsenal,Hull City,True,1.0,0.0
+95,10,2026-11-07T15:00:00Z,Fulham,Newcastle,True,1.0,1.0
+99,10,2026-11-07T17:30:00Z,Nott'm Forest,Man City,True,3.0,1.0
+92,10,2026-11-08T14:00:00Z,Brighton,Brentford,True,2.0,0.0
+93,10,2026-11-08T14:00:00Z,Crystal Palace,Liverpool,True,1.0,3.0
+96,10,2026-11-08T14:00:00Z,Ipswich Town,Bournemouth,True,1.0,2.0
+100,10,2026-11-08T14:00:00Z,Sunderland,Chelsea,True,1.0,0.0
+98,10,2026-11-08T16:30:00Z,Man Utd,Aston Villa,True,4.0,4.0
+108,11,2026-11-21T12:30:00Z,Man City,Fulham,True,1.0,1.0
+101,11,2026-11-21T15:00:00Z,Aston Villa,Sunderland,True,0.0,0.0
+102,11,2026-11-21T15:00:00Z,Bournemouth,Nott'm Forest,True,2.0,0.0
+104,11,2026-11-21T15:00:00Z,Chelsea,Leeds,True,1.0,4.0
+105,11,2026-11-21T15:00:00Z,Coventry City,Crystal Palace,True,3.0,2.0
+110,11,2026-11-21T15:00:00Z,Spurs,Ipswich Town,True,2.0,0.0
+109,11,2026-11-21T17:30:00Z,Newcastle,Arsenal,True,2.0,2.0
+106,11,2026-11-22T14:00:00Z,Hull City,Brighton,True,2.0,0.0
+107,11,2026-11-22T16:30:00Z,Liverpool,Man Utd,True,4.0,0.0
+103,11,2026-11-23T20:00:00Z,Brentford,Everton,True,4.0,0.0
+119,12,2026-11-27T20:00:00Z,Nott'm Forest,Chelsea,True,3.0,2.0
+117,12,2026-11-28T15:00:00Z,Leeds,Coventry City,True,3.0,0.0
+118,12,2026-11-28T15:00:00Z,Man Utd,Brentford,True,0.0,4.0
+116,12,2026-11-28T17:30:00Z,Ipswich Town,Aston Villa,True,2.0,2.0
+114,12,2026-11-29T12:00:00Z,Everton,Liverpool,True,1.0,1.0
+112,12,2026-11-29T14:05:00Z,Brighton,Newcastle,True,0.0,1.0
+113,12,2026-11-29T14:05:00Z,Crystal Palace,Hull City,True,2.0,3.0
+115,12,2026-11-29T14:05:00Z,Fulham,Bournemouth,True,1.0,2.0
+120,12,2026-11-29T14:05:00Z,Sunderland,Spurs,True,0.0,2.0
+111,12,2026-11-29T16:30:00Z,Arsenal,Man City,True,2.0,2.0
+125,13,2026-12-01T20:00:00Z,Coventry City,Ipswich Town,False,2.0,0.0
+124,13,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,False,2.0,1.0
+126,13,2026-12-02T19:30:00Z,Hull City,Nott'm Forest,False,1.0,1.0
+127,13,2026-12-02T19:30:00Z,Liverpool,Sunderland,False,2.0,1.0
+128,13,2026-12-02T19:30:00Z,Man City,Leeds,False,2.0,0.0
+121,13,2026-12-02T20:15:00Z,Aston Villa,Everton,False,2.0,1.0
+122,13,2026-12-02T20:15:00Z,Bournemouth,Brighton,False,0.0,0.0
+123,13,2026-12-02T20:15:00Z,Brentford,Arsenal,False,1.0,1.0
+129,13,2026-12-02T20:15:00Z,Newcastle,Man Utd,False,2.0,1.0
+130,13,2026-12-03T20:00:00Z,Spurs,Fulham,False,,
+134,14,2026-12-05T12:30:00Z,Chelsea,Liverpool,False,,
+131,14,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,False,,
+132,14,2026-12-05T15:00:00Z,Bournemouth,Hull City,False,,
+136,14,2026-12-05T15:00:00Z,Leeds,Ipswich Town,False,,
+137,14,2026-12-05T15:00:00Z,Man Utd,Coventry City,False,,
+139,14,2026-12-05T17:30:00Z,Nott'm Forest,Brighton,False,,
+133,14,2026-12-05T20:00:00Z,Brentford,Man City,False,,
+135,14,2026-12-06T14:00:00Z,Everton,Fulham,False,,
+138,14,2026-12-06T14:00:00Z,Newcastle,Sunderland,False,,
+140,14,2026-12-06T16:30:00Z,Spurs,Arsenal,False,,
+145,15,2026-12-12T15:00:00Z,Fulham,Brentford,False,,
+147,15,2026-12-12T15:00:00Z,Ipswich Town,Newcastle,False,,
+148,15,2026-12-12T15:00:00Z,Liverpool,Leeds,False,,
+149,15,2026-12-12T17:30:00Z,Man City,Chelsea,False,,
+141,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth,False,,
+142,15,2026-12-13T14:00:00Z,Brighton,Everton,False,,
+150,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,False,,
+143,15,2026-12-13T16:30:00Z,Coventry City,Aston Villa,False,,
+144,15,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,False,,
+146,15,2026-12-14T20:00:00Z,Hull City,Spurs,False,,
+153,16,2026-12-19T12:30:00Z,Brentford,Newcastle,False,,
+152,16,2026-12-19T15:00:00Z,Bournemouth,Coventry City,False,,
+156,16,2026-12-19T15:00:00Z,Leeds,Fulham,False,,
+158,16,2026-12-19T15:00:00Z,Man City,Hull City,False,,
+157,16,2026-12-19T17:30:00Z,Liverpool,Spurs,False,,
+154,16,2026-12-20T14:00:00Z,Brighton,Ipswich Town,False,,
+159,16,2026-12-20T14:00:00Z,Nott'm Forest,Everton,False,,
+160,16,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,False,,
+151,16,2026-12-20T16:30:00Z,Arsenal,Man Utd,False,,
+155,16,2026-12-21T20:00:00Z,Chelsea,Aston Villa,False,,
+161,17,2026-12-26T12:30:00Z,Aston Villa,Leeds,False,,
+164,17,2026-12-26T15:00:00Z,Everton,Sunderland,False,,
+165,17,2026-12-26T15:00:00Z,Fulham,Brighton,False,,
+167,17,2026-12-26T15:00:00Z,Ipswich Town,Brentford,False,,
+170,17,2026-12-26T15:00:00Z,Spurs,Bournemouth,False,,
+166,17,2026-12-26T17:30:00Z,Hull City,Liverpool,False,,
+169,17,2026-12-26T20:00:00Z,Newcastle,Man City,False,,
+162,17,2026-12-27T14:00:00Z,Coventry City,Chelsea,False,,
+168,17,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest,False,,
+163,17,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,False,,
+176,18,2026-12-29T19:30:00Z,Hull City,Leeds,False,,
+180,18,2026-12-29T19:30:00Z,Spurs,Brighton,False,,
+174,18,2026-12-29T20:15:00Z,Everton,Man City,False,,
+172,18,2026-12-30T19:30:00Z,Coventry City,Brentford,False,,
+173,18,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth,False,,
+175,18,2026-12-30T19:30:00Z,Fulham,Arsenal,False,,
+178,18,2026-12-30T19:30:00Z,Man Utd,Sunderland,False,,
+179,18,2026-12-30T19:30:00Z,Newcastle,Nott'm Forest,False,,
+171,18,2026-12-30T20:15:00Z,Aston Villa,Liverpool,False,,
+177,18,2026-12-30T20:15:00Z,Ipswich Town,Chelsea,False,,
+186,19,2027-01-01T20:00:00Z,Leeds,Everton,False,,
+184,19,2027-01-02T12:30:00Z,Brighton,Man Utd,False,,
+181,19,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,False,,
+183,19,2027-01-02T15:00:00Z,Brentford,Crystal Palace,False,,
+187,19,2027-01-02T15:00:00Z,Liverpool,Coventry City,False,,
+189,19,2027-01-02T15:00:00Z,Nott'm Forest,Fulham,False,,
+190,19,2027-01-02T15:00:00Z,Sunderland,Hull City,False,,
+182,19,2027-01-02T17:30:00Z,Bournemouth,Aston Villa,False,,
+185,19,2027-01-03T14:00:00Z,Chelsea,Newcastle,False,,
+188,19,2027-01-03T16:30:00Z,Man City,Spurs,False,,
+191,20,2027-01-05T19:30:00Z,Arsenal,Brentford,False,,
+192,20,2027-01-05T19:30:00Z,Brighton,Bournemouth,False,,
+194,20,2027-01-05T19:30:00Z,Everton,Aston Villa,False,,
+199,20,2027-01-05T19:30:00Z,Nott'm Forest,Hull City,False,,
+200,20,2027-01-05T20:15:00Z,Sunderland,Liverpool,False,,
+193,20,2027-01-06T19:30:00Z,Crystal Palace,Chelsea,False,,
+195,20,2027-01-06T19:30:00Z,Fulham,Spurs,False,,
+196,20,2027-01-06T19:30:00Z,Ipswich Town,Coventry City,False,,
+197,20,2027-01-06T20:15:00Z,Leeds,Man City,False,,
+198,20,2027-01-07T20:00:00Z,Man Utd,Newcastle,False,,
+205,21,2027-01-16T12:30:00Z,Coventry City,Everton,False,,
+204,21,2027-01-16T15:00:00Z,Chelsea,Sunderland,False,,
+206,21,2027-01-16T15:00:00Z,Hull City,Arsenal,False,,
+207,21,2027-01-16T15:00:00Z,Liverpool,Crystal Palace,False,,
+208,21,2027-01-16T15:00:00Z,Man City,Nott'm Forest,False,,
+209,21,2027-01-16T15:00:00Z,Newcastle,Fulham,False,,
+201,21,2027-01-16T17:30:00Z,Aston Villa,Man Utd,False,,
+202,21,2027-01-17T14:00:00Z,Bournemouth,Ipswich Town,False,,
+210,21,2027-01-17T16:30:00Z,Spurs,Leeds,False,,
+203,21,2027-01-18T20:00:00Z,Brentford,Brighton,False,,
+215,22,2027-01-23T15:00:00Z,Fulham,Aston Villa,False,,
+216,22,2027-01-23T15:00:00Z,Ipswich Town,Hull City,False,,
+211,22,2027-01-23T17:30:00Z,Arsenal,Newcastle,False,,
+212,22,2027-01-23T20:00:00Z,Brighton,Man City,False,,
+213,22,2027-01-24T14:00:00Z,Crystal Palace,Spurs,False,,
+214,22,2027-01-24T14:00:00Z,Everton,Brentford,False,,
+219,22,2027-01-24T14:00:00Z,Nott'm Forest,Bournemouth,False,,
+220,22,2027-01-24T14:00:00Z,Sunderland,Coventry City,False,,
+218,22,2027-01-24T16:30:00Z,Man Utd,Liverpool,False,,
+217,22,2027-01-25T20:00:00Z,Leeds,Chelsea,False,,
+227,23,2027-01-30T12:30:00Z,Liverpool,Everton,False,,
+221,23,2027-01-30T15:00:00Z,Aston Villa,Ipswich Town,False,,
+229,23,2027-01-30T15:00:00Z,Newcastle,Brighton,False,,
+224,23,2027-01-30T17:30:00Z,Chelsea,Nott'm Forest,False,,
+222,23,2027-01-31T14:00:00Z,Bournemouth,Fulham,False,,
+225,23,2027-01-31T14:00:00Z,Coventry City,Leeds,False,,
+226,23,2027-01-31T14:00:00Z,Hull City,Crystal Palace,False,,
+230,23,2027-01-31T14:00:00Z,Spurs,Sunderland,False,,
+228,23,2027-01-31T16:30:00Z,Man City,Arsenal,False,,
+223,23,2027-02-01T20:00:00Z,Brentford,Man Utd,False,,
+231,24,2027-02-06T15:00:00Z,Arsenal,Liverpool,False,,
+232,24,2027-02-06T15:00:00Z,Brighton,Hull City,False,,
+233,24,2027-02-06T15:00:00Z,Crystal Palace,Coventry City,False,,
+234,24,2027-02-06T15:00:00Z,Everton,Newcastle,False,,
+235,24,2027-02-06T15:00:00Z,Fulham,Man City,False,,
+236,24,2027-02-06T15:00:00Z,Ipswich Town,Spurs,False,,
+237,24,2027-02-06T15:00:00Z,Leeds,Bournemouth,False,,
+238,24,2027-02-06T15:00:00Z,Man Utd,Chelsea,False,,
+239,24,2027-02-06T15:00:00Z,Nott'm Forest,Brentford,False,,
+240,24,2027-02-06T15:00:00Z,Sunderland,Aston Villa,False,,
+241,25,2027-02-10T20:00:00Z,Aston Villa,Bournemouth,False,,
+242,25,2027-02-10T20:00:00Z,Coventry City,Liverpool,False,,
+243,25,2027-02-10T20:00:00Z,Crystal Palace,Brentford,False,,
+244,25,2027-02-10T20:00:00Z,Everton,Leeds,False,,
+245,25,2027-02-10T20:00:00Z,Fulham,Nott'm Forest,False,,
+246,25,2027-02-10T20:00:00Z,Hull City,Sunderland,False,,
+247,25,2027-02-10T20:00:00Z,Ipswich Town,Arsenal,False,,
+248,25,2027-02-10T20:00:00Z,Man Utd,Brighton,False,,
+249,25,2027-02-10T20:00:00Z,Newcastle,Chelsea,False,,
+250,25,2027-02-10T20:00:00Z,Spurs,Man City,False,,
+251,26,2027-02-20T15:00:00Z,Arsenal,Fulham,False,,
+252,26,2027-02-20T15:00:00Z,Bournemouth,Crystal Palace,False,,
+253,26,2027-02-20T15:00:00Z,Brentford,Coventry City,False,,
+254,26,2027-02-20T15:00:00Z,Brighton,Spurs,False,,
+255,26,2027-02-20T15:00:00Z,Chelsea,Ipswich Town,False,,
+256,26,2027-02-20T15:00:00Z,Leeds,Aston Villa,False,,
+257,26,2027-02-20T15:00:00Z,Liverpool,Hull City,False,,
+258,26,2027-02-20T15:00:00Z,Man City,Newcastle,False,,
+259,26,2027-02-20T15:00:00Z,Nott'm Forest,Man Utd,False,,
+260,26,2027-02-20T15:00:00Z,Sunderland,Everton,False,,
+261,27,2027-02-27T15:00:00Z,Aston Villa,Chelsea,False,,
+262,27,2027-02-27T15:00:00Z,Coventry City,Bournemouth,False,,
+263,27,2027-02-27T15:00:00Z,Crystal Palace,Sunderland,False,,
+264,27,2027-02-27T15:00:00Z,Everton,Nott'm Forest,False,,
+265,27,2027-02-27T15:00:00Z,Fulham,Leeds,False,,
+266,27,2027-02-27T15:00:00Z,Hull City,Man City,False,,
+267,27,2027-02-27T15:00:00Z,Ipswich Town,Brighton,False,,
+268,27,2027-02-27T15:00:00Z,Man Utd,Arsenal,False,,
+269,27,2027-02-27T15:00:00Z,Newcastle,Brentford,False,,
+270,27,2027-02-27T15:00:00Z,Spurs,Liverpool,False,,
+271,28,2027-03-03T20:00:00Z,Arsenal,Crystal Palace,False,,
+272,28,2027-03-03T20:00:00Z,Bournemouth,Spurs,False,,
+273,28,2027-03-03T20:00:00Z,Brentford,Ipswich Town,False,,
+274,28,2027-03-03T20:00:00Z,Brighton,Fulham,False,,
+275,28,2027-03-03T20:00:00Z,Chelsea,Coventry City,False,,
+276,28,2027-03-03T20:00:00Z,Leeds,Hull City,False,,
+277,28,2027-03-03T20:00:00Z,Liverpool,Aston Villa,False,,
+278,28,2027-03-03T20:00:00Z,Man City,Everton,False,,
+279,28,2027-03-03T20:00:00Z,Nott'm Forest,Newcastle,False,,
+280,28,2027-03-03T20:00:00Z,Sunderland,Man Utd,False,,
+281,29,2027-03-13T15:00:00Z,Aston Villa,Hull City,False,,
+282,29,2027-03-13T15:00:00Z,Bournemouth,Newcastle,False,,
+283,29,2027-03-13T15:00:00Z,Chelsea,Arsenal,False,,
+284,29,2027-03-13T15:00:00Z,Coventry City,Man City,False,,
+285,29,2027-03-13T15:00:00Z,Crystal Palace,Fulham,False,,
+286,29,2027-03-13T15:00:00Z,Leeds,Brighton,False,,
+287,29,2027-03-13T15:00:00Z,Liverpool,Ipswich Town,False,,
+288,29,2027-03-13T15:00:00Z,Man Utd,Everton,False,,
+290,29,2027-03-13T15:00:00Z,Spurs,Nott'm Forest,False,,
+289,29,2027-03-13T15:00:00Z,Sunderland,Brentford,False,,
+291,30,2027-03-20T15:00:00Z,Arsenal,Sunderland,False,,
+292,30,2027-03-20T15:00:00Z,Brentford,Bournemouth,False,,
+293,30,2027-03-20T15:00:00Z,Brighton,Coventry City,False,,
+294,30,2027-03-20T15:00:00Z,Everton,Spurs,False,,
+295,30,2027-03-20T15:00:00Z,Fulham,Liverpool,False,,
+296,30,2027-03-20T15:00:00Z,Hull City,Chelsea,False,,
+297,30,2027-03-20T15:00:00Z,Ipswich Town,Crystal Palace,False,,
+298,30,2027-03-20T15:00:00Z,Man City,Man Utd,False,,
+299,30,2027-03-20T15:00:00Z,Newcastle,Leeds,False,,
+300,30,2027-03-20T15:00:00Z,Nott'm Forest,Aston Villa,False,,
+301,31,2027-04-10T14:00:00Z,Aston Villa,Brighton,False,,
+302,31,2027-04-10T14:00:00Z,Bournemouth,Man City,False,,
+303,31,2027-04-10T14:00:00Z,Chelsea,Fulham,False,,
+304,31,2027-04-10T14:00:00Z,Coventry City,Arsenal,False,,
+305,31,2027-04-10T14:00:00Z,Crystal Palace,Everton,False,,
+306,31,2027-04-10T14:00:00Z,Leeds,Nott'm Forest,False,,
+307,31,2027-04-10T14:00:00Z,Liverpool,Newcastle,False,,
+308,31,2027-04-10T14:00:00Z,Man Utd,Hull City,False,,
+310,31,2027-04-10T14:00:00Z,Spurs,Brentford,False,,
+309,31,2027-04-10T14:00:00Z,Sunderland,Ipswich Town,False,,
+311,32,2027-04-17T14:00:00Z,Arsenal,Aston Villa,False,,
+312,32,2027-04-17T14:00:00Z,Brentford,Leeds,False,,
+313,32,2027-04-17T14:00:00Z,Brighton,Chelsea,False,,
+314,32,2027-04-17T14:00:00Z,Everton,Bournemouth,False,,
+315,32,2027-04-17T14:00:00Z,Fulham,Sunderland,False,,
+316,32,2027-04-17T14:00:00Z,Hull City,Coventry City,False,,
+317,32,2027-04-17T14:00:00Z,Ipswich Town,Man Utd,False,,
+318,32,2027-04-17T14:00:00Z,Man City,Crystal Palace,False,,
+319,32,2027-04-17T14:00:00Z,Newcastle,Spurs,False,,
+320,32,2027-04-17T14:00:00Z,Nott'm Forest,Liverpool,False,,
+321,33,2027-04-24T14:00:00Z,Aston Villa,Coventry City,False,,
+322,33,2027-04-24T14:00:00Z,Bournemouth,Arsenal,False,,
+323,33,2027-04-24T14:00:00Z,Brentford,Fulham,False,,
+324,33,2027-04-24T14:00:00Z,Chelsea,Man City,False,,
+325,33,2027-04-24T14:00:00Z,Everton,Brighton,False,,
+326,33,2027-04-24T14:00:00Z,Leeds,Liverpool,False,,
+327,33,2027-04-24T14:00:00Z,Man Utd,Crystal Palace,False,,
+328,33,2027-04-24T14:00:00Z,Newcastle,Ipswich Town,False,,
+329,33,2027-04-24T14:00:00Z,Nott'm Forest,Sunderland,False,,
+330,33,2027-04-24T14:00:00Z,Spurs,Hull City,False,,
+331,34,2027-05-01T14:00:00Z,Arsenal,Spurs,False,,
+332,34,2027-05-01T14:00:00Z,Brighton,Nott'm Forest,False,,
+333,34,2027-05-01T14:00:00Z,Coventry City,Man Utd,False,,
+334,34,2027-05-01T14:00:00Z,Crystal Palace,Aston Villa,False,,
+335,34,2027-05-01T14:00:00Z,Fulham,Everton,False,,
+336,34,2027-05-01T14:00:00Z,Hull City,Bournemouth,False,,
+337,34,2027-05-01T14:00:00Z,Ipswich Town,Leeds,False,,
+338,34,2027-05-01T14:00:00Z,Liverpool,Chelsea,False,,
+339,34,2027-05-01T14:00:00Z,Man City,Brentford,False,,
+340,34,2027-05-01T14:00:00Z,Sunderland,Newcastle,False,,
+341,35,2027-05-08T14:00:00Z,Bournemouth,Man Utd,False,,
+342,35,2027-05-08T14:00:00Z,Brentford,Aston Villa,False,,
+343,35,2027-05-08T14:00:00Z,Brighton,Sunderland,False,,
+344,35,2027-05-08T14:00:00Z,Everton,Hull City,False,,
+345,35,2027-05-08T14:00:00Z,Fulham,Ipswich Town,False,,
+346,35,2027-05-08T14:00:00Z,Leeds,Arsenal,False,,
+347,35,2027-05-08T14:00:00Z,Man City,Liverpool,False,,
+348,35,2027-05-08T14:00:00Z,Newcastle,Coventry City,False,,
+349,35,2027-05-08T14:00:00Z,Nott'm Forest,Crystal Palace,False,,
+350,35,2027-05-08T14:00:00Z,Spurs,Chelsea,False,,
+351,36,2027-05-15T14:00:00Z,Arsenal,Nott'm Forest,False,,
+352,36,2027-05-15T14:00:00Z,Aston Villa,Newcastle,False,,
+353,36,2027-05-15T14:00:00Z,Chelsea,Everton,False,,
+354,36,2027-05-15T14:00:00Z,Coventry City,Spurs,False,,
+355,36,2027-05-15T14:00:00Z,Crystal Palace,Brighton,False,,
+356,36,2027-05-15T14:00:00Z,Hull City,Fulham,False,,
+357,36,2027-05-15T14:00:00Z,Ipswich Town,Man City,False,,
+358,36,2027-05-15T14:00:00Z,Liverpool,Brentford,False,,
+359,36,2027-05-15T14:00:00Z,Man Utd,Leeds,False,,
+360,36,2027-05-15T14:00:00Z,Sunderland,Bournemouth,False,,
+361,37,2027-05-23T14:00:00Z,Bournemouth,Chelsea,False,,
+362,37,2027-05-23T14:00:00Z,Brentford,Hull City,False,,
+363,37,2027-05-23T14:00:00Z,Brighton,Liverpool,False,,
+364,37,2027-05-23T14:00:00Z,Everton,Arsenal,False,,
+365,37,2027-05-23T14:00:00Z,Fulham,Coventry City,False,,
+366,37,2027-05-23T14:00:00Z,Leeds,Sunderland,False,,
+367,37,2027-05-23T14:00:00Z,Man City,Aston Villa,False,,
+368,37,2027-05-23T14:00:00Z,Newcastle,Crystal Palace,False,,
+369,37,2027-05-23T14:00:00Z,Nott'm Forest,Ipswich Town,False,,
+370,37,2027-05-23T14:00:00Z,Spurs,Man Utd,False,,
+371,38,2027-05-30T15:00:00Z,Arsenal,Brighton,False,,
+372,38,2027-05-30T15:00:00Z,Aston Villa,Spurs,False,,
+373,38,2027-05-30T15:00:00Z,Chelsea,Brentford,False,,
+374,38,2027-05-30T15:00:00Z,Coventry City,Nott'm Forest,False,,
+375,38,2027-05-30T15:00:00Z,Crystal Palace,Leeds,False,,
+376,38,2027-05-30T15:00:00Z,Hull City,Newcastle,False,,
+377,38,2027-05-30T15:00:00Z,Ipswich Town,Everton,False,,
+378,38,2027-05-30T15:00:00Z,Liverpool,Bournemouth,False,,
+379,38,2027-05-30T15:00:00Z,Man Utd,Fulham,False,,
+380,38,2027-05-30T15:00:00Z,Sunderland,Man City,False,,

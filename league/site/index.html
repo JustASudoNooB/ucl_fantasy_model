@@ -295,7 +295,7 @@ footer.foot { padding-bottom: 88px; }
 <main class="wrap" id="view"><p class="loading">Loading forecasts…</p></main>
 <footer class="wrap foot">
   <p>Probabilities, not promises, and not betting advice. Match forecasts come from four models you can choose between (Combined, Statistical, Trees, Bookmakers); scorer forecasts from each player's share of his club's goals, scaled to the chosen model's expected goals. Every forecast is saved before kick-off and graded after. <span id="stamp"></span></p>
-  <p>Data: fixtures and results from <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a> and <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a> (also shots and bookmakers' odds). Top scorers: football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API. Club badges are plain shields in club colours, not the clubs' crests.</p>
+  <p>Data: fixtures and results from <a href="https://github.com/openfootball" target="_blank" rel="noopener">openfootball</a> and <a href="https://www.football-data.co.uk" target="_blank" rel="noopener">football-data.co.uk</a> (also shots and bookmakers' odds). Top scorers: football data provided by the <a href="https://www.football-data.org" target="_blank" rel="noopener">Football-Data.org</a> API. Premier League player data: <a href="https://fantasy.premierleague.com" target="_blank" rel="noopener">Fantasy Premier League</a>, past seasons via the <a href="https://github.com/vaastav/Fantasy-Premier-League" target="_blank" rel="noopener">vaastav/Fantasy-Premier-League</a> archive. Club badges are plain shields in club colours, not the clubs' crests.</p>
 </footer>
 <script>
 /* Shared helpers for the Zero xG pages. */
@@ -814,7 +814,9 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
         <section class="two"><div><h3>Score grid</h3><p class="sub">Chance of each final score; ${esc(hc.short)} goals down the side.</p><div class="scroll" style="padding:8px">${grid(f.grid)}</div></div>
         <div><h3>Why</h3><p class="sub">Ratings are multiples of an average ${esc(L ? L.name : "")} club.</p>${why(hc, ac, f)}</div></section>
         ${f.pre ? `<section class="two">${h2hBlock(f, hc, ac)}${seasonBlock(f, hc, ac, L)}</section>` : ""}
-        <section><h3>Likeliest scorers</h3><p class="sub">Chance to score at least once: his share of his club's goals, times his club's expected goals here, times how often he plays. Season goals are league goals. The free data has no line-ups, injuries, suspensions or player records against a given club, so a player who is out still shows.</p>
+        <section><h3>Likeliest scorers</h3><p class="sub">${m.league === "en.1"
+          ? "Chance to score at least once, from a model trained on every Premier League player-match since 2022-23 (FPL data): how often he starts, his expected goals per 90 and share of his club's, and both clubs' expected goals here. Players FPL lists as injured, suspended or unavailable are left out; doubtful ones are scaled by FPL's percentage. Line-ups come out an hour before kick-off, after this forecast."
+          : "Chance to score at least once: his share of his club's goals, times his club's expected goals here, times how often he plays. Season goals are league goals. The free data for this league has no line-ups, injuries or suspensions, so a player who is out still shows."}</p>
         <div class="two">${scorerCol(f, "h", hc)}${scorerCol(f, "a", ac)}</div></section>
         <p><button class="btn" id="share" type="button">Share this forecast</button> <span class="muted small" id="share-msg"></span></p>`;
     }
@@ -860,7 +862,7 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     const list = (f.scorers || []).filter((s) => s.side === side).slice(0, 6);
     const max = Math.max(0.5, ...list.map((s) => s.p));
     return `<div class="card"><h3>${shield(c, 18)} ${esc(c.short)}</h3><div class="sc-list">` +
-      (list.length ? list.map((s) => `<div class="sc"><div>${esc(s.player)}${seasonLine(s.season)}<div class="b"><i style="width:${s.p / max * 100}%"></i></div></div><div style="text-align:right"><b>${pct(s.p)}</b><div class="muted small">xG ${s.xg.toFixed(2)}</div></div></div>`).join("")
+      (list.length ? list.map((s) => `<div class="sc"><div>${esc(s.player)}${seasonLine(s.season)}${s.flag ? `<div class="season" style="color:var(--amber)">${esc(s.flag)}</div>` : ""}<div class="b"><i style="width:${s.p / max * 100}%"></i></div></div><div style="text-align:right"><b>${pct(s.p)}</b><div class="muted small">xG ${s.xg.toFixed(2)}</div></div></div>`).join("")
         : `<p class="muted">No scorer data for this club yet.</p>`) + `</div></div>`;
   }
 
@@ -1027,7 +1029,10 @@ window.ZXG_ROOT = "../"; window.ZXG_INNER = true;
     const wtxt = (x) => x ? Object.entries(x.weights).map(([k, v]) => `${MODEL_SHORT[k]} ${v.toFixed(2)}`).join(", ") : "";
     return `<section><h3>Compare the models</h3><p class="sub">Results right, with the accuracy score (RPS, lower is better) beside it. Season columns are tests on matches each model hadn't seen; the last column is the live record, saved before kick-off. Your pick is in bold.</p>
       <div class="scroll"><table class="mcmp"><thead><tr><th class="l">Model</th>${seasons.map((x) => `<th>${esc(x)}</th>`).join("")}<th>Live</th></tr></thead><tbody>${rows}</tbody></table></div>
-      <p class="meta">How Combined weighs them, refitted after every matchday: with odds ${esc(wtxt(w))}; without odds ${esc(wtxt(wo))}. A weight of 0 means that model added nothing the others didn't already know. The bookmakers carry team news (injuries, line-ups) that the free data lacks, which is why they lead. Trees retrained on ${(M.trained || 0).toLocaleString()} matches.</p></section>`;
+      <p class="meta">How Combined weighs them, refitted after every matchday: with odds ${esc(wtxt(w))}; without odds ${esc(wtxt(wo))}. A weight of 0 means that model added nothing the others didn't already know. The bookmakers carry team news (injuries, line-ups) that the free data lacks, which is why they lead. Trees retrained on ${(M.trained || 0).toLocaleString()} matches.</p>
+      ${M.scorers ? `<h3 style="margin-top:18px">Premier League scorers</h3><p class="sub">The FPL scorer model against the old season-share formula, on past seasons it hadn't seen (retrained monthly). Lower log loss is better; "expected" should match "scored".</p>
+      <div class="scroll"><table class="mcmp"><thead><tr><th class="l">Season</th><th>Log loss</th><th>Old</th><th>Scored</th><th>Expected</th><th>Old</th><th>Top pick scored</th></tr></thead><tbody>
+      ${Object.entries(M.scorers.seasons || {}).map(([k, v]) => `<tr><td class="l">${esc(k)}</td><td>${v.logloss.toFixed(4)}</td><td>${v.logloss_old.toFixed(4)}</td><td>${v.scored}</td><td>${Math.round(v.expected)}</td><td>${Math.round(v.expected_old)}</td><td>${pct(v.top_pick)} <span class="muted small">old ${pct(v.top_pick_old)}</span></td></tr>`).join("")}</tbody></table></div>` : ""}</section>`;
   }
 
   function calibration(results) {

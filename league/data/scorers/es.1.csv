@@ -1,101 +1,101 @@
 player,team_fd,tla,position,goals,assists,penalties,played,read_at,team
-Raphinha,FC Barcelona,FCB,Offence,19,2,4,14,2026-12-03T06:57:40+00:00,FC Barcelona
-Kylian Mbappé,Real Madrid CF,RMA,Offence,14,3,3,15,2026-12-03T06:57:40+00:00,Real Madrid CF
-Yassir Zabiri,Real Racing Club de Santander,SAN,Offence,12,0,0,14,2026-12-03T06:57:40+00:00,Real Racing Club de Santander
-Lamine Yamal,FC Barcelona,FCB,Offence,12,11,1,15,2026-12-03T06:57:40+00:00,FC Barcelona
-Ante Budimir,CA Osasuna,OSA,Offence,9,0,4,14,2026-12-03T06:57:40+00:00,CA Osasuna
-Fermín López,FC Barcelona,FCB,Midfield,8,5,0,13,2026-12-03T06:57:40+00:00,FC Barcelona
-Roberto Fernández,RCD Espanyol de Barcelona,ESP,Offence,7,0,0,14,2026-12-03T06:57:40+00:00,RCD Espanyol de Barcelona
-Sergio Camello,Rayo Vallecano de Madrid,RAY,Offence,7,2,0,14,2026-12-03T06:57:40+00:00,Rayo Vallecano de Madrid
-Adrián,Málaga CF,MAL,Offence,7,1,0,10,2026-12-03T06:57:40+00:00,Málaga CF
-Pierre-Emerick Aubameyang,RC Deportivo La Coruña,DEP,Offence,6,2,0,11,2026-12-03T06:57:40+00:00,RC Deportivo La Coruña
-Álex Baena,Club Atlético de Madrid,ATL,Midfield,6,4,0,15,2026-12-03T06:57:40+00:00,Club Atlético de Madrid
-Fer Niño,Elche CF,ELC,Offence,6,0,1,14,2026-12-03T06:57:40+00:00,Elche CF
-Lucas Boyé,Deportivo Alavés,ALA,Offence,6,1,1,13,2026-12-03T06:57:40+00:00,Deportivo Alavés
-Alejandro Grimaldo,Club Atlético de Madrid,ATL,Defence,6,2,4,15,2026-12-03T06:57:40+00:00,Club Atlético de Madrid
-Jude Bellingham,Real Madrid CF,RMA,Midfield,5,4,0,14,2026-12-03T06:57:40+00:00,Real Madrid CF
-Georges Mikautadze,Villarreal CF,VIL,Offence,5,1,2,14,2026-12-03T06:57:40+00:00,Villarreal CF
-Luka Sučić,Real Sociedad de Fútbol,RSO,Midfield,5,0,0,15,2026-12-03T06:57:40+00:00,Real Sociedad de Fútbol
-Brugui,Levante UD,LEV,Offence,5,1,0,13,2026-12-03T06:57:40+00:00,Levante UD
-Álex Berenguer,Athletic Club,ATH,Offence,5,4,2,14,2026-12-03T06:57:40+00:00,Athletic Club
-Mariano Díaz,Deportivo Alavés,ALA,Offence,4,5,0,14,2026-12-03T06:57:40+00:00,Deportivo Alavés
-Isaac,Sevilla FC,SEV,Offence,4,2,0,13,2026-12-03T06:57:40+00:00,Sevilla FC
-Giuliano Simeone,Club Atlético de Madrid,ATL,Offence,4,2,0,15,2026-12-03T06:57:40+00:00,Club Atlético de Madrid
-Pablo García,Real Racing Club de Santander,SAN,Offence,4,0,0,14,2026-12-03T06:57:40+00:00,Real Racing Club de Santander
-Orri Oskarsson,Real Sociedad de Fútbol,RSO,Offence,4,0,0,13,2026-12-03T06:57:40+00:00,Real Sociedad de Fútbol
-Arda Guler,Real Madrid CF,RMA,Midfield,4,6,0,15,2026-12-03T06:57:40+00:00,Real Madrid CF
-Iván Romero,Levante UD,LEV,Offence,4,0,0,14,2026-12-03T06:57:40+00:00,Levante UD
-Jonathan David,Club Atlético de Madrid,ATL,Offence,4,2,0,12,2026-12-03T06:57:40+00:00,Club Atlético de Madrid
-Álvaro García,Rayo Vallecano de Madrid,RAY,Offence,3,2,0,13,2026-12-03T06:57:40+00:00,Rayo Vallecano de Madrid
-Pape Gueye,Villarreal CF,VIL,Midfield,3,0,1,13,2026-12-03T06:57:40+00:00,Villarreal CF
-Kang-in Lee,Club Atlético de Madrid,ATL,Midfield,3,1,0,15,2026-12-03T06:57:40+00:00,Club Atlético de Madrid
-Rodrigo Riquelme,Real Betis Balompié,BET,Offence,3,0,0,14,2026-12-03T06:57:40+00:00,Real Betis Balompié
-Carlos Espí,Real Madrid CF,RMA,Offence,3,0,0,15,2026-12-03T06:57:40+00:00,Real Madrid CF
-Bartra,Real Betis Balompié,BET,Defence,3,0,0,14,2026-12-03T06:57:40+00:00,Real Betis Balompié
-Nico Williams,Athletic Club,ATH,Offence,3,2,0,12,2026-12-03T06:57:40+00:00,Athletic Club
-Martin Satriano,Getafe CF,GET,Offence,3,2,0,14,2026-12-03T06:57:40+00:00,Getafe CF
-Iñaki Williams,Athletic Club,ATH,Offence,3,3,0,14,2026-12-03T06:57:40+00:00,Athletic Club
-Ferran Jutglà,RC Celta de Vigo,CEL,Offence,3,0,0,14,2026-12-03T06:57:40+00:00,RC Celta de Vigo
-Gabriel Jesus,FC Barcelona,FCB,Offence,3,1,0,12,2026-12-03T06:57:40+00:00,FC Barcelona
-Abdessamad Ezzalzouli,Real Betis Balompié,BET,Offence,3,0,0,11,2026-12-03T06:57:40+00:00,Real Betis Balompié
-Pablo Duran,RC Celta de Vigo,CEL,Offence,3,0,0,13,2026-12-03T06:57:40+00:00,RC Celta de Vigo
-Yan Diomandé,Real Madrid CF,RMA,Offence,3,3,0,15,2026-12-03T06:57:40+00:00,Real Madrid CF
-Gonçalo Guedes,Real Sociedad de Fútbol,RSO,Offence,3,1,0,14,2026-12-03T06:57:40+00:00,Real Sociedad de Fútbol
-Félix Correia,Sevilla FC,SEV,Offence,3,2,0,11,2026-12-03T06:57:40+00:00,Sevilla FC
-Mikel Oyarzabal,Real Sociedad de Fútbol,RSO,Offence,3,4,0,14,2026-12-03T06:57:40+00:00,Real Sociedad de Fútbol
-Jorge de Frutos,Rayo Vallecano de Madrid,RAY,Offence,3,2,0,12,2026-12-03T06:57:40+00:00,Rayo Vallecano de Madrid
-Nicolas Pépé,Villarreal CF,VIL,Offence,2,1,0,11,2026-12-03T06:57:40+00:00,Villarreal CF
-Aitor Paredes Casamichana,Athletic Club,ATH,Defence,2,0,0,13,2026-12-03T06:57:40+00:00,Athletic Club
-Gerard Moreno,Villarreal CF,VIL,Offence,2,0,1,12,2026-12-03T06:57:40+00:00,Villarreal CF
-Enes Ünal,Getafe CF,GET,Offence,2,1,0,13,2026-12-03T06:57:40+00:00,Getafe CF
-Karim Adeyemi,FC Barcelona,FCB,Offence,2,2,0,15,2026-12-03T06:57:40+00:00,FC Barcelona
-Vinicius Junior,Real Madrid CF,RMA,Offence,2,3,0,11,2026-12-03T06:57:40+00:00,Real Madrid CF
-Buba,Elche CF,ELC,Defence,2,0,0,12,2026-12-03T06:57:40+00:00,Elche CF
-Adrián de la Fuente,Levante UD,LEV,Defence,2,0,0,12,2026-12-03T06:57:40+00:00,Levante UD
-Ander Barrenetxea,Real Sociedad de Fútbol,RSO,Offence,2,2,0,12,2026-12-03T06:57:40+00:00,Real Sociedad de Fútbol
-Miguel Ángel Sierra,Sevilla FC,SEV,Offence,2,0,0,8,2026-12-03T06:57:40+00:00,Sevilla FC
-Umar Sadiq,Valencia CF,VAL,Offence,2,0,0,7,2026-12-03T06:57:40+00:00,Valencia CF
-Roberto Navarro,Athletic Club,ATH,Offence,2,0,0,14,2026-12-03T06:57:40+00:00,Athletic Club
-Oihan Sancet,Athletic Club,ATH,Midfield,2,0,0,10,2026-12-03T06:57:40+00:00,Athletic Club
-Canales,Real Racing Club de Santander,SAN,Midfield,2,1,1,14,2026-12-03T06:57:40+00:00,Real Racing Club de Santander
-Cucho Hernández,Real Betis Balompié,BET,Offence,2,2,0,11,2026-12-03T06:57:40+00:00,Real Betis Balompié
-Carlos Dotor,Málaga CF,MAL,Midfield,2,0,0,13,2026-12-03T06:57:40+00:00,Málaga CF
-Alberto Moleiro,Villarreal CF,VIL,Offence,2,5,0,14,2026-12-03T06:57:40+00:00,Villarreal CF
-Germán Valera,Elche CF,ELC,Offence,2,2,0,14,2026-12-03T06:57:40+00:00,Elche CF
-Youssouf Fofana,Sevilla FC,SEV,Midfield,2,3,0,11,2026-12-03T06:57:40+00:00,Sevilla FC
-Antonio Rüdiger,Real Madrid CF,RMA,Defence,2,0,0,15,2026-12-03T06:57:40+00:00,Real Madrid CF
-Anthony Gordon,FC Barcelona,FCB,Offence,2,5,0,15,2026-12-03T06:57:40+00:00,FC Barcelona
-Mario Soriano,RC Deportivo La Coruña,DEP,Midfield,2,2,0,14,2026-12-03T06:57:40+00:00,RC Deportivo La Coruña
-Isco,Real Betis Balompié,BET,Midfield,2,2,1,14,2026-12-03T06:57:40+00:00,Real Betis Balompié
-Nsongo Tonfack,RC Deportivo La Coruña,DEP,Offence,2,0,0,14,2026-12-03T06:57:40+00:00,RC Deportivo La Coruña
-Dani Requena,Levante UD,LEV,Midfield,2,1,0,13,2026-12-03T06:57:40+00:00,Levante UD
-Dani Olmo,FC Barcelona,FCB,Midfield,2,4,0,12,2026-12-03T06:57:40+00:00,FC Barcelona
-Julián Álvarez,Club Atlético de Madrid,ATL,Offence,2,5,0,11,2026-12-03T06:57:40+00:00,Club Atlético de Madrid
-Kike Salas,Sevilla FC,SEV,Defence,2,0,0,12,2026-12-03T06:57:40+00:00,Sevilla FC
-Tajon Buchanan,Villarreal CF,VIL,Offence,2,0,0,12,2026-12-03T06:57:40+00:00,Villarreal CF
-Ángel Pérez,Deportivo Alavés,ALA,Defence,2,4,0,13,2026-12-03T06:57:40+00:00,Deportivo Alavés
-Nahuel Tenaglia,Deportivo Alavés,ALA,Defence,1,0,0,14,2026-12-03T06:57:40+00:00,Deportivo Alavés
-Mikel Rodríguez,Deportivo Alavés,ALA,Midfield,1,0,0,3,2026-12-03T06:57:40+00:00,Deportivo Alavés
-Jon Guridi,Sevilla FC,SEV,Midfield,1,0,1,13,2026-12-03T06:57:40+00:00,Sevilla FC
-Peque,Sevilla FC,SEV,Offence,1,1,1,13,2026-12-03T06:57:40+00:00,Sevilla FC
-Andrés Martín,Real Racing Club de Santander,SAN,Offence,1,0,1,6,2026-12-03T06:57:40+00:00,Real Racing Club de Santander
-Sergio Martínez,Real Racing Club de Santander,SAN,Midfield,1,0,0,4,2026-12-03T06:57:40+00:00,Real Racing Club de Santander
-Tyrhys Dolan,RCD Espanyol de Barcelona,ESP,Offence,1,1,0,14,2026-12-03T06:57:40+00:00,RCD Espanyol de Barcelona
-Marc Aguado,Elche CF,ELC,Midfield,1,0,0,10,2026-12-03T06:57:40+00:00,Elche CF
-Oso,Sevilla FC,SEV,Offence,1,1,0,2,2026-12-03T06:57:40+00:00,Sevilla FC
-Chidera Ejuke,Sevilla FC,SEV,Offence,1,0,0,14,2026-12-03T06:57:40+00:00,Sevilla FC
-Álex Calatrava,RCD Espanyol de Barcelona,ESP,Midfield,1,0,0,11,2026-12-03T06:57:40+00:00,RCD Espanyol de Barcelona
-Marc Pubill,Club Atlético de Madrid,ATL,Defence,1,0,0,13,2026-12-03T06:57:40+00:00,Club Atlético de Madrid
-Chupete,Málaga CF,MAL,Offence,1,0,1,14,2026-12-03T06:57:40+00:00,Málaga CF
-Iago Aspas,RC Celta de Vigo,CEL,Offence,1,1,0,13,2026-12-03T06:57:40+00:00,RC Celta de Vigo
-Kike Barja,CA Osasuna,OSA,Offence,1,0,0,13,2026-12-03T06:57:40+00:00,CA Osasuna
-Enzo Bardeli,Levante UD,LEV,Midfield,1,1,0,11,2026-12-03T06:57:40+00:00,Levante UD
-Jon Olasagasti,Levante UD,LEV,Midfield,1,2,0,14,2026-12-03T06:57:40+00:00,Levante UD
-Ademola Lookman,Club Atlético de Madrid,ATL,Offence,1,0,0,12,2026-12-03T06:57:40+00:00,Club Atlético de Madrid
-Troy Parrott,Real Betis Balompié,BET,Offence,1,1,0,13,2026-12-03T06:57:40+00:00,Real Betis Balompié
-Andrei Rațiu,Rayo Vallecano de Madrid,RAY,Defence,1,1,0,11,2026-12-03T06:57:40+00:00,Rayo Vallecano de Madrid
-Luismi Cruz,RC Deportivo La Coruña,DEP,Offence,1,2,0,14,2026-12-03T06:57:40+00:00,RC Deportivo La Coruña
-Zakaria Eddahchouri,RC Deportivo La Coruña,DEP,Offence,1,0,0,8,2026-12-03T06:57:40+00:00,RC Deportivo La Coruña
-Pedri,FC Barcelona,FCB,Midfield,1,4,0,15,2026-12-03T06:57:40+00:00,FC Barcelona
-Pablo Ibáñez Tébar,Deportivo Alavés,ALA,Midfield,1,0,0,14,2026-12-03T06:57:40+00:00,Deportivo Alavés
-Lucas Stassin,Sevilla FC,SEV,Offence,1,1,0,9,2026-12-03T06:57:40+00:00,Sevilla FC
+Raphinha,FC Barcelona,FCB,Offence,19,2,4,14,2026-12-03T07:04:10+00:00,FC Barcelona
+Kylian Mbappé,Real Madrid CF,RMA,Offence,14,3,3,15,2026-12-03T07:04:10+00:00,Real Madrid CF
+Yassir Zabiri,Real Racing Club de Santander,SAN,Offence,12,0,0,14,2026-12-03T07:04:10+00:00,Real Racing Club de Santander
+Lamine Yamal,FC Barcelona,FCB,Offence,12,11,1,15,2026-12-03T07:04:10+00:00,FC Barcelona
+Ante Budimir,CA Osasuna,OSA,Offence,9,0,4,14,2026-12-03T07:04:10+00:00,CA Osasuna
+Fermín López,FC Barcelona,FCB,Midfield,8,5,0,13,2026-12-03T07:04:10+00:00,FC Barcelona
+Roberto Fernández,RCD Espanyol de Barcelona,ESP,Offence,7,0,0,14,2026-12-03T07:04:10+00:00,RCD Espanyol de Barcelona
+Sergio Camello,Rayo Vallecano de Madrid,RAY,Offence,7,2,0,14,2026-12-03T07:04:10+00:00,Rayo Vallecano de Madrid
+Adrián,Málaga CF,MAL,Offence,7,1,0,10,2026-12-03T07:04:10+00:00,Málaga CF
+Pierre-Emerick Aubameyang,RC Deportivo La Coruña,DEP,Offence,6,2,0,11,2026-12-03T07:04:10+00:00,RC Deportivo La Coruña
+Álex Baena,Club Atlético de Madrid,ATL,Midfield,6,4,0,15,2026-12-03T07:04:10+00:00,Club Atlético de Madrid
+Fer Niño,Elche CF,ELC,Offence,6,0,1,14,2026-12-03T07:04:10+00:00,Elche CF
+Lucas Boyé,Deportivo Alavés,ALA,Offence,6,1,1,13,2026-12-03T07:04:10+00:00,Deportivo Alavés
+Alejandro Grimaldo,Club Atlético de Madrid,ATL,Defence,6,2,4,15,2026-12-03T07:04:10+00:00,Club Atlético de Madrid
+Jude Bellingham,Real Madrid CF,RMA,Midfield,5,4,0,14,2026-12-03T07:04:10+00:00,Real Madrid CF
+Georges Mikautadze,Villarreal CF,VIL,Offence,5,1,2,14,2026-12-03T07:04:10+00:00,Villarreal CF
+Luka Sučić,Real Sociedad de Fútbol,RSO,Midfield,5,0,0,15,2026-12-03T07:04:10+00:00,Real Sociedad de Fútbol
+Brugui,Levante UD,LEV,Offence,5,1,0,13,2026-12-03T07:04:10+00:00,Levante UD
+Álex Berenguer,Athletic Club,ATH,Offence,5,4,2,14,2026-12-03T07:04:10+00:00,Athletic Club
+Mariano Díaz,Deportivo Alavés,ALA,Offence,4,5,0,14,2026-12-03T07:04:10+00:00,Deportivo Alavés
+Isaac,Sevilla FC,SEV,Offence,4,2,0,13,2026-12-03T07:04:10+00:00,Sevilla FC
+Giuliano Simeone,Club Atlético de Madrid,ATL,Offence,4,2,0,15,2026-12-03T07:04:10+00:00,Club Atlético de Madrid
+Pablo García,Real Racing Club de Santander,SAN,Offence,4,0,0,14,2026-12-03T07:04:10+00:00,Real Racing Club de Santander
+Orri Oskarsson,Real Sociedad de Fútbol,RSO,Offence,4,0,0,13,2026-12-03T07:04:10+00:00,Real Sociedad de Fútbol
+Arda Guler,Real Madrid CF,RMA,Midfield,4,6,0,15,2026-12-03T07:04:10+00:00,Real Madrid CF
+Iván Romero,Levante UD,LEV,Offence,4,0,0,14,2026-12-03T07:04:10+00:00,Levante UD
+Jonathan David,Club Atlético de Madrid,ATL,Offence,4,2,0,12,2026-12-03T07:04:10+00:00,Club Atlético de Madrid
+Álvaro García,Rayo Vallecano de Madrid,RAY,Offence,3,2,0,13,2026-12-03T07:04:10+00:00,Rayo Vallecano de Madrid
+Pape Gueye,Villarreal CF,VIL,Midfield,3,0,1,13,2026-12-03T07:04:10+00:00,Villarreal CF
+Kang-in Lee,Club Atlético de Madrid,ATL,Midfield,3,1,0,15,2026-12-03T07:04:10+00:00,Club Atlético de Madrid
+Rodrigo Riquelme,Real Betis Balompié,BET,Offence,3,0,0,14,2026-12-03T07:04:10+00:00,Real Betis Balompié
+Carlos Espí,Real Madrid CF,RMA,Offence,3,0,0,15,2026-12-03T07:04:10+00:00,Real Madrid CF
+Bartra,Real Betis Balompié,BET,Defence,3,0,0,14,2026-12-03T07:04:10+00:00,Real Betis Balompié
+Nico Williams,Athletic Club,ATH,Offence,3,2,0,12,2026-12-03T07:04:10+00:00,Athletic Club
+Martin Satriano,Getafe CF,GET,Offence,3,2,0,14,2026-12-03T07:04:10+00:00,Getafe CF
+Iñaki Williams,Athletic Club,ATH,Offence,3,3,0,14,2026-12-03T07:04:10+00:00,Athletic Club
+Ferran Jutglà,RC Celta de Vigo,CEL,Offence,3,0,0,14,2026-12-03T07:04:10+00:00,RC Celta de Vigo
+Gabriel Jesus,FC Barcelona,FCB,Offence,3,1,0,12,2026-12-03T07:04:10+00:00,FC Barcelona
+Abdessamad Ezzalzouli,Real Betis Balompié,BET,Offence,3,0,0,11,2026-12-03T07:04:10+00:00,Real Betis Balompié
+Pablo Duran,RC Celta de Vigo,CEL,Offence,3,0,0,13,2026-12-03T07:04:10+00:00,RC Celta de Vigo
+Yan Diomandé,Real Madrid CF,RMA,Offence,3,3,0,15,2026-12-03T07:04:10+00:00,Real Madrid CF
+Gonçalo Guedes,Real Sociedad de Fútbol,RSO,Offence,3,1,0,14,2026-12-03T07:04:10+00:00,Real Sociedad de Fútbol
+Félix Correia,Sevilla FC,SEV,Offence,3,2,0,11,2026-12-03T07:04:10+00:00,Sevilla FC
+Mikel Oyarzabal,Real Sociedad de Fútbol,RSO,Offence,3,4,0,14,2026-12-03T07:04:10+00:00,Real Sociedad de Fútbol
+Jorge de Frutos,Rayo Vallecano de Madrid,RAY,Offence,3,2,0,12,2026-12-03T07:04:10+00:00,Rayo Vallecano de Madrid
+Nicolas Pépé,Villarreal CF,VIL,Offence,2,1,0,11,2026-12-03T07:04:10+00:00,Villarreal CF
+Aitor Paredes Casamichana,Athletic Club,ATH,Defence,2,0,0,13,2026-12-03T07:04:10+00:00,Athletic Club
+Gerard Moreno,Villarreal CF,VIL,Offence,2,0,1,12,2026-12-03T07:04:10+00:00,Villarreal CF
+Enes Ünal,Getafe CF,GET,Offence,2,1,0,13,2026-12-03T07:04:10+00:00,Getafe CF
+Karim Adeyemi,FC Barcelona,FCB,Offence,2,2,0,15,2026-12-03T07:04:10+00:00,FC Barcelona
+Vinicius Junior,Real Madrid CF,RMA,Offence,2,3,0,11,2026-12-03T07:04:10+00:00,Real Madrid CF
+Buba,Elche CF,ELC,Defence,2,0,0,12,2026-12-03T07:04:10+00:00,Elche CF
+Adrián de la Fuente,Levante UD,LEV,Defence,2,0,0,12,2026-12-03T07:04:10+00:00,Levante UD
+Ander Barrenetxea,Real Sociedad de Fútbol,RSO,Offence,2,2,0,12,2026-12-03T07:04:10+00:00,Real Sociedad de Fútbol
+Miguel Ángel Sierra,Sevilla FC,SEV,Offence,2,0,0,8,2026-12-03T07:04:10+00:00,Sevilla FC
+Umar Sadiq,Valencia CF,VAL,Offence,2,0,0,7,2026-12-03T07:04:10+00:00,Valencia CF
+Roberto Navarro,Athletic Club,ATH,Offence,2,0,0,14,2026-12-03T07:04:10+00:00,Athletic Club
+Oihan Sancet,Athletic Club,ATH,Midfield,2,0,0,10,2026-12-03T07:04:10+00:00,Athletic Club
+Canales,Real Racing Club de Santander,SAN,Midfield,2,1,1,14,2026-12-03T07:04:10+00:00,Real Racing Club de Santander
+Cucho Hernández,Real Betis Balompié,BET,Offence,2,2,0,11,2026-12-03T07:04:10+00:00,Real Betis Balompié
+Carlos Dotor,Málaga CF,MAL,Midfield,2,0,0,13,2026-12-03T07:04:10+00:00,Málaga CF
+Alberto Moleiro,Villarreal CF,VIL,Offence,2,5,0,14,2026-12-03T07:04:10+00:00,Villarreal CF
+Germán Valera,Elche CF,ELC,Offence,2,2,0,14,2026-12-03T07:04:10+00:00,Elche CF
+Youssouf Fofana,Sevilla FC,SEV,Midfield,2,3,0,11,2026-12-03T07:04:10+00:00,Sevilla FC
+Antonio Rüdiger,Real Madrid CF,RMA,Defence,2,0,0,15,2026-12-03T07:04:10+00:00,Real Madrid CF
+Anthony Gordon,FC Barcelona,FCB,Offence,2,5,0,15,2026-12-03T07:04:10+00:00,FC Barcelona
+Mario Soriano,RC Deportivo La Coruña,DEP,Midfield,2,2,0,14,2026-12-03T07:04:10+00:00,RC Deportivo La Coruña
+Isco,Real Betis Balompié,BET,Midfield,2,2,1,14,2026-12-03T07:04:10+00:00,Real Betis Balompié
+Nsongo Tonfack,RC Deportivo La Coruña,DEP,Offence,2,0,0,14,2026-12-03T07:04:10+00:00,RC Deportivo La Coruña
+Dani Requena,Levante UD,LEV,Midfield,2,1,0,13,2026-12-03T07:04:10+00:00,Levante UD
+Dani Olmo,FC Barcelona,FCB,Midfield,2,4,0,12,2026-12-03T07:04:10+00:00,FC Barcelona
+Julián Álvarez,Club Atlético de Madrid,ATL,Offence,2,5,0,11,2026-12-03T07:04:10+00:00,Club Atlético de Madrid
+Kike Salas,Sevilla FC,SEV,Defence,2,0,0,12,2026-12-03T07:04:10+00:00,Sevilla FC
+Tajon Buchanan,Villarreal CF,VIL,Offence,2,0,0,12,2026-12-03T07:04:10+00:00,Villarreal CF
+Ángel Pérez,Deportivo Alavés,ALA,Defence,2,4,0,13,2026-12-03T07:04:10+00:00,Deportivo Alavés
+Nahuel Tenaglia,Deportivo Alavés,ALA,Defence,1,0,0,14,2026-12-03T07:04:10+00:00,Deportivo Alavés
+Mikel Rodríguez,Deportivo Alavés,ALA,Midfield,1,0,0,3,2026-12-03T07:04:10+00:00,Deportivo Alavés
+Jon Guridi,Sevilla FC,SEV,Midfield,1,0,1,13,2026-12-03T07:04:10+00:00,Sevilla FC
+Peque,Sevilla FC,SEV,Offence,1,1,1,13,2026-12-03T07:04:10+00:00,Sevilla FC
+Andrés Martín,Real Racing Club de Santander,SAN,Offence,1,0,1,6,2026-12-03T07:04:10+00:00,Real Racing Club de Santander
+Sergio Martínez,Real Racing Club de Santander,SAN,Midfield,1,0,0,4,2026-12-03T07:04:10+00:00,Real Racing Club de Santander
+Tyrhys Dolan,RCD Espanyol de Barcelona,ESP,Offence,1,1,0,14,2026-12-03T07:04:10+00:00,RCD Espanyol de Barcelona
+Marc Aguado,Elche CF,ELC,Midfield,1,0,0,10,2026-12-03T07:04:10+00:00,Elche CF
+Oso,Sevilla FC,SEV,Offence,1,1,0,2,2026-12-03T07:04:10+00:00,Sevilla FC
+Chidera Ejuke,Sevilla FC,SEV,Offence,1,0,0,14,2026-12-03T07:04:10+00:00,Sevilla FC
+Álex Calatrava,RCD Espanyol de Barcelona,ESP,Midfield,1,0,0,11,2026-12-03T07:04:10+00:00,RCD Espanyol de Barcelona
+Marc Pubill,Club Atlético de Madrid,ATL,Defence,1,0,0,13,2026-12-03T07:04:10+00:00,Club Atlético de Madrid
+Chupete,Málaga CF,MAL,Offence,1,0,1,14,2026-12-03T07:04:10+00:00,Málaga CF
+Iago Aspas,RC Celta de Vigo,CEL,Offence,1,1,0,13,2026-12-03T07:04:10+00:00,RC Celta de Vigo
+Kike Barja,CA Osasuna,OSA,Offence,1,0,0,13,2026-12-03T07:04:10+00:00,CA Osasuna
+Enzo Bardeli,Levante UD,LEV,Midfield,1,1,0,11,2026-12-03T07:04:10+00:00,Levante UD
+Jon Olasagasti,Levante UD,LEV,Midfield,1,2,0,14,2026-12-03T07:04:10+00:00,Levante UD
+Ademola Lookman,Club Atlético de Madrid,ATL,Offence,1,0,0,12,2026-12-03T07:04:10+00:00,Club Atlético de Madrid
+Troy Parrott,Real Betis Balompié,BET,Offence,1,1,0,13,2026-12-03T07:04:10+00:00,Real Betis Balompié
+Andrei Rațiu,Rayo Vallecano de Madrid,RAY,Defence,1,1,0,11,2026-12-03T07:04:10+00:00,Rayo Vallecano de Madrid
+Luismi Cruz,RC Deportivo La Coruña,DEP,Offence,1,2,0,14,2026-12-03T07:04:10+00:00,RC Deportivo La Coruña
+Zakaria Eddahchouri,RC Deportivo La Coruña,DEP,Offence,1,0,0,8,2026-12-03T07:04:10+00:00,RC Deportivo La Coruña
+Pedri,FC Barcelona,FCB,Midfield,1,4,0,15,2026-12-03T07:04:10+00:00,FC Barcelona
+Pablo Ibáñez Tébar,Deportivo Alavés,ALA,Midfield,1,0,0,14,2026-12-03T07:04:10+00:00,Deportivo Alavés
+Lucas Stassin,Sevilla FC,SEV,Offence,1,1,0,9,2026-12-03T07:04:10+00:00,Sevilla FC
