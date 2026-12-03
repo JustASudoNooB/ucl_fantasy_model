@@ -48,3 +48,10 @@ def test_pool_weights():
     assert np.allclose(ensemble.pool(ps, {"stat": 1.0, "trees": 0.0}), ps["stat"])
     p = ensemble.pool(ps, {"stat": 0.5, "trees": 0.5})
     assert abs(p.sum() - 1) < 1e-12 and ps["trees"][0] < p[0] < ps["stat"][0]
+
+
+def test_fpl_display_names():
+    from elp.fpl import display
+    assert display("Bukayo Saka", "Saka") == "Bukayo Saka"
+    assert display("Gabriel dos Santos Magalhães", "Gabriel") == "Gabriel"
+    assert display("Bruno Borges Fernandes", "B.Fernandes") == "Bruno Fernandes"

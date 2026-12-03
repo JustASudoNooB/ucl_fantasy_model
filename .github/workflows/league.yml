@@ -31,6 +31,9 @@ jobs:
         env:
           UFE_FOOTBALL_DATA_KEY: ${{ secrets.UFE_FOOTBALL_DATA_KEY }}
         continue-on-error: true
+      - name: Premier League player data (FPL archive and live API)
+        run: python -m elp fpl-sync
+        continue-on-error: true
       - name: Models (after any new results - extend the out-of-sample record, refit the combined weights, retrain the trees)
         run: python -m elp learn
       - name: Grade finished matches, then freeze new forecasts

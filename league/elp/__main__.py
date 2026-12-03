@@ -13,6 +13,7 @@ def main() -> None:
     s = sub.add_parser("sync"); s.add_argument("--history", action="store_true")
     p = sub.add_parser("predict"); p.add_argument("--hours", type=int, default=30)
     sub.add_parser("grade")
+    sub.add_parser("fpl-sync", help="Premier League player data: FPL archive and live API (GitHub Actions)")
     le = sub.add_parser("learn", help="after new results: extend the out-of-sample record, refit weights, retrain trees")
     le.add_argument("--force", action="store_true"); le.add_argument("--rebuild", action="store_true")
     sub.add_parser("backtest")
@@ -30,6 +31,9 @@ def main() -> None:
         print(sync.run(history=a.history))
     elif a.cmd == "predict":
         print(predict.run(hours=a.hours))
+    elif a.cmd == "fpl-sync":
+        from . import fpl
+        print(fpl.sync())
     elif a.cmd == "learn":
         if a.rebuild:
             ensemble.OOS.unlink(missing_ok=True)

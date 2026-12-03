@@ -70,9 +70,36 @@ def club_stats(df: pd.DataFrame, league: str, before: datetime | None = None) ->
     return {k: (v[0], v[1]) for k, v in out.items()}
 
 
+_FPL: dict = {}
+
+
+def fpl_live(df: pd.DataFrame | None = None):
+    """The Premier League FPL scorer model (elp.fpl), built once per run; None without FPL data."""
+    if "live" not in _FPL:
+        from . import fpl
+        live = None
+        try:
+            d = load() if df is None else df
+            ours = sorted(set(d[(d.league == "en.1") & (d.season == SEASON)].home))
+            live = fpl.Live(ours, scorers.load("en.1").dropna(subset=["team"]))
+            live = live if live.ok else None
+        except Exception as e:  # noqa: BLE001
+            print(f"fpl scorer model unavailable: {type(e).__name__}: {e}")
+        _FPL["live"] = live
+    return _FPL["live"]
+
+
 def forecast(league: str, home: str, away: str, xg_home: float, xg_away: float,
-             sc: pd.DataFrame, clubs: dict[str, tuple[int, int]]) -> list[dict]:
-    """Scorer forecasts for one match from the clubs' expected goals and the current scorer list."""
+             sc: pd.DataFrame, clubs: dict[str, tuple[int, int]], date: str | None = None) -> list[dict]:
+    """Scorer forecasts for one match from the clubs' expected goals. Premier League: the FPL model
+    (every registered player, availability flags applied) when its data is present; otherwise, and in the
+    other leagues, the current scorer list."""
+    if league == "en.1" and date is not None:
+        live = fpl_live()
+        if live is not None:
+            rows = live.forecast(home, away, date, xg_home, xg_away)
+            if rows:
+                return rows
     out = []
     for team, lam in ((home, xg_home), (away, xg_away)):
         played_c, gf_c = clubs.get(team, (0, 0))
@@ -141,7 +168,7 @@ def freeze(df: pd.DataFrame | None = None) -> str:
         if lg not in cache:
             cache[lg] = (scorers.load(lg).dropna(subset=["team"]), club_stats(df, lg, now))
         sc, clubs = cache[lg]
-        for x in forecast(lg, m["home"], m["away"], float(m["xg_home"]), float(m["xg_away"]), sc, clubs):
+        for x in forecast(lg, m["home"], m["away"], float(m["xg_home"]), float(m["xg_away"]), sc, clubs, m["date"]):
             rows.append(dict(x, id=m["id"], league=lg, season=m["season"], date=m["date"], time=m["time"],
                              home=m["home"], away=m["away"], made_at=made, version=__version__))
     n = _append(rows)
@@ -203,6 +230,18 @@ def grade() -> pd.DataFrame:
         h = hist[lg]
         cands = [t for t in reads[lg] if t >= ko + SETTLE]
         for team in {r["team"] for r in rs}:
+            if lg == "en.1":                                   # Premier League: FPL's per-match minutes and goals
+                live = fpl_live(df)
+                fr = live.results(team, date) if live is not None else None
+                if fr is not None:
+                    for r in (x for x in rs if x["team"] == team):
+                        v = fr.get(r["player"])
+                        if v is None:
+                            continue
+                        out.append(dict(id=mid, league=lg, date=date, week=week_of(ko), team=team, player=r["player"],
+                                        p_score=float(r["p_score"]), p_base=float(r["p_base"]), xg=float(r["xg"]),
+                                        played=v[0], goals=v[1] if v[0] else 0, scored=int(v[0] == 1 and v[1] > 0)))
+                    continue
             club = h[h.team == team]
             names = set(club.player)
             after = None

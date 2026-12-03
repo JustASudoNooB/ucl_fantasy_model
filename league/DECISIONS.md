@@ -199,3 +199,18 @@ pick the model they see.
 - App: a Model button on every page (kept on the device, Combined recommended by lowest out-of-sample RPS);
   match pages compare all four; the Record page compares them by season and live. Scorer chances scale with
   the chosen model's expected goals. Season tables stay on the statistical model.
+
+**2026-12-03 · v0.9.0 · Premier League scorers from FPL data.**
+- elp/fpl.py: LightGBM (binary) for "scores at least once", trained on every registered Premier League
+  player in every match since 2022-23 (FPL archive, vaastav/Fantasy-Premier-League, MIT; the latest game
+  weeks and availability flags from the official FPL API on GitHub Actions, `elp fpl-sync`). Inputs: position,
+  start and minutes rates (half-life 5 matches), xG and goals per 90 and share of club xG (half-life 19),
+  both clubs' expected goals (training: FPL team xG; live: the statistical model's rates), home, rest, games.
+- Tested against the old season-share formula on the same data, retrained monthly (log loss, lower is better):
+  2024-25 0.1170 v 0.1189, 2025-26 0.1044 v 0.1073, 2026-27 0.1237 v 0.1309. Scorers expected v scored:
+  987 / 1,061 old v 967; 931 / 1,004 v 895; 212 / 256 v 213 (the old formula over-forecast by about a fifth this
+  season, as on 2 December). Top pick per club scored 28.0 / 25.4 / 25.6% v 27.3 / 24.1 / 23.9%.
+- Live: every registered player, not only the top 100 scorers; injured, suspended or unavailable players left
+  out; doubtful ones scaled by FPL's percentage. Names follow football-data.org's spelling when they match.
+  Premier League scorer forecasts are graded from FPL's per-match minutes and goals.
+- Other leagues keep the season-share formula: no free player-match data with terms that allow it.

@@ -154,8 +154,11 @@ def collect() -> dict:
         out = []
         for x in rs:
             side = "h" if x["team"] == side_home else "a"
+            ss = season_sc.get((x["team"], x["player"]))
+            if ss is None and x.get("goals_before") not in (None, ""):
+                ss = dict(g=_int(x.get("goals_before")), a=None, pen=None, gp=_int(x.get("played_before")))
             out.append(dict(side=side, player=x["player"], p=_r(x["p_score"]), xg=_r(x["xg"]), play=_r(x["p_play"], 2),
-                            season=season_sc.get((x["team"], x["player"]))))
+                            season=ss, flag=x.get("flag") or None))
         return sorted(out, key=lambda x: -x["xg"])
 
 
@@ -230,7 +233,7 @@ def collect() -> dict:
         fit = fits[r.league]
         s = model.summarise(fit.scores(r.home, r.away))
         det = predict.detail(fit, r.home, r.away)
-        sc = players.forecast(r.league, r.home, r.away, s["xg_home"], s["xg_away"], lists[r.league], stats[r.league])
+        sc = players.forecast(r.league, r.home, r.away, s["xg_home"], s["xg_away"], lists[r.league], stats[r.league], r.date)
         q = mk.get(r.id)
         fixtures.append(dict(id=r.id, league=r.league, ko=_iso(r.ko), home=r.home, away=r.away, status="provisional",
                              p=[_r(s["p_home"], 4), _r(s["p_draw"], 4), _r(s["p_away"], 4)],
@@ -365,7 +368,9 @@ def collect() -> dict:
                        "know about injuries and line-ups that the free data doesn't."}
     order = ["combined", "stat", "trees", "market"]
     best = min((k for k in order if bt_m.get(k, {}).get("all")), key=lambda k: bt_m[k]["all"]["rps"], default="combined")
+    fb = learn.MODELS / "fpl_backtest.json"
     models = dict(order=order, recommended=best, weights=ensemble.weights(), trained=tm.get("matches"),
+                  scorers=json.loads(fb.read_text()) if fb.exists() else None,
                   info={k: dict(name=ensemble.NAMES[k], about=ABOUT[k], backtest=bt_m.get(k, {}), live=live_m.get(k)) for k in order})
 
     leagues = []

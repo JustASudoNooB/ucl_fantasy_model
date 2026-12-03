@@ -1,0 +1,35 @@
+{
+ "seasons": {
+  "2024-25": {
+   "n": 26989,
+   "scored": 967,
+   "logloss": 0.117,
+   "logloss_old": 0.1189,
+   "expected": 986.9,
+   "expected_old": 1060.9,
+   "top_pick": 0.2797,
+   "top_pick_old": 0.273
+  },
+  "2025-26": {
+   "n": 29065,
+   "scored": 895,
+   "logloss": 0.1044,
+   "logloss_old": 0.1073,
+   "expected": 930.6,
+   "expected_old": 1003.7,
+   "top_pick": 0.2541,
+   "top_pick_old": 0.2405
+  },
+  "2026-27": {
+   "n": 5952,
+   "scored": 213,
+   "logloss": 0.1237,
+   "logloss_old": 0.1309,
+   "expected": 211.9,
+   "expected_old": 256.4,
+   "top_pick": 0.2556,
+   "top_pick_old": 0.2389
+  }
+ },
+ "note": "monthly retraining on earlier matches; old = the season-share formula on the same data"
+}
