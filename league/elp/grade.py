@@ -12,21 +12,25 @@ import pandas as pd
 
 from . import ledger, scoring
 from .config import LEAGUES, REPORTS
-from .data import load
+from .data import load, played_by_fixture, result_id
 
 
 def grades() -> pd.DataFrame:
     led = pd.DataFrame(ledger.read())
     if led.empty:
         return led
-    res = load().set_index("id")
-    rows = []
+    df = load()
+    fx = played_by_fixture(df)
+    res = df.set_index("id")
+    rows, done = [], set()
     for r in led.itertuples():
-        if r.id not in res.index or pd.isna(res.loc[r.id, "hg"]):
+        rid = result_id(r.id, fx)                       # the result may carry another date if the match moved
+        if rid is None or (rid, r.source) in done:
             continue
-        hg, ag = int(res.loc[r.id, "hg"]), int(res.loc[r.id, "ag"])
+        done.add((rid, r.source))
+        hg, ag = int(res.loc[rid, "hg"]), int(res.loc[rid, "ag"])
         o = scoring.outcome(hg, ag)
-        g = dict(id=r.id, league=r.league, date=r.date, home=r.home, away=r.away, source=r.source,
+        g = dict(id=r.id, league=r.league, date=rid.split("|", 2)[1], home=r.home, away=r.away, source=r.source,
                  result=f"{hg}-{ag}", outcome=o, pick=r.pick, hit=float(r.pick == o))
         if r.p_home not in ("", None) and not pd.isna(r.p_home):
             p = (float(r.p_home), float(r.p_draw), float(r.p_away))

@@ -25,7 +25,7 @@ import pandas as pd
 from . import __version__, grade, history, ledger, matchup, model, players, predict, scorers, season
 from .colors import colors
 from .config import LEAGUES, REPORTS, ROOT, SEASON
-from .data import kickoff_utc, load
+from .data import kickoff_utc, load, same_fixture
 
 SITE = ROOT / "site"
 WEB = Path(__file__).parent / "web"
@@ -158,11 +158,19 @@ def collect() -> dict:
 
     fixtures, seen = [], set()
     graded_ids = set(g.id) if not g.empty else set()
+    cur = df[(df.season == SEASON) & df.hg.isna()]
+    cur_ids = {(r.league, r.home, r.away): r for r in cur.itertuples()}
+    moved = {}
+    for mid, rec in by.items():
+        c = cur_ids.get(tuple(mid.split("|", 3)[i] for i in (0, 2, 3)))
+        if c is not None and c.id != mid and same_fixture(c.id, mid):
+            moved[mid] = (c.date, c.time if isinstance(c.time, str) else "")
     for mid, rec in by.items():
         m = rec.get("model")
         if m is None or mid in graded_ids:
             continue
-        ko = kickoff_utc(m["league"], m["date"], m["time"])
+        now_fx = moved.get(mid)                         # the fixture list moved this match since it was frozen
+        ko = kickoff_utc(m["league"], now_fx[0], now_fx[1]) if now_fx else kickoff_utc(m["league"], m["date"], m["time"])
         det = details.get(mid) or predict.detail(fits[m["league"]], m["home"], m["away"])
         fixtures.append(dict(id=mid, league=m["league"], ko=_iso(ko), home=m["home"], away=m["away"],
                              status="started" if ko <= now else "saved", saved_at=m["made_at"],
@@ -175,7 +183,7 @@ def collect() -> dict:
                              tbc=not _time(m.get("time")), pre=matchup.preview(m["league"], m["home"], m["away"], nums[m["league"]])))
         seen.add(mid)
     for r in predict.upcoming(df, 8 * 24).itertuples():
-        if r.id in seen:
+        if r.id in seen or any(same_fixture(r.id, x) for x in seen):
             continue
         fit = fits[r.league]
         s = model.summarise(fit.scores(r.home, r.away))

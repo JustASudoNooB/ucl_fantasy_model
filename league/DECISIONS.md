@@ -163,3 +163,13 @@ percentages, and pointed at the score prediction.
 - Not shown because no free source we use has them: a player's record against a given club, suspensions,
   injuries and line-ups. The pages say so.
 - Fixtures whose kick-off time the league hasn't set show "time TBC" instead of the 12:00 placeholder.
+
+**2026-12-03 · v0.8.1 · Moved fixtures still get graded.**
+- A forecast's id carries the fixture date. Two of the first ten frozen forecasts had dates the real
+  fixtures didn't keep: Coventry v Ipswich was played a day earlier than the fixture list said, and
+  Spurs v Fulham moved to the next day. Results arrive under the real date, so grading by exact id
+  would never have found them.
+- Forecasts now match results on league and clubs with dates at most four days apart (a club pair meets
+  once per league season). Match and scorer grading both use the date the match was played.
+- A fixture that moves after freezing isn't frozen a second time, the app shows the new kick-off, and a
+  moved match isn't listed twice.

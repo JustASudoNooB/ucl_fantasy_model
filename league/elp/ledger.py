@@ -22,9 +22,13 @@ def read() -> list[dict]:
 
 
 def append(rows: list[dict]) -> int:
-    """Write rows whose (id, source) is not already recorded. Returns the number written."""
-    have = {(r["id"], r["source"]) for r in read()}
-    new = [r for r in rows if (r["id"], r["source"]) not in have]
+    """Write rows whose (match, source) is not already recorded. A match counts as recorded when the
+    same fixture was frozen under another date (it moved), so a rescheduled match is forecast once."""
+    from .data import same_fixture
+    have: dict[str, list[str]] = {}
+    for r in read():
+        have.setdefault(r["source"], []).append(r["id"])
+    new = [r for r in rows if not any(same_fixture(r["id"], x) for x in have.get(r["source"], []))]
     if not new:
         return 0
     LEDGER.parent.mkdir(parents=True, exist_ok=True)

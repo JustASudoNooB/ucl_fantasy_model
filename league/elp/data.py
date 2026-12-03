@@ -14,6 +14,44 @@ def match_id(league: str, date: str, home: str, away: str) -> str:
     return f"{league}|{date}|{home}|{away}"
 
 
+# A fixture can move after its forecast is frozen (rescheduled, or the fixture list had the wrong day),
+# and the result then arrives under a different id. Forecasts and results are matched on league and
+# clubs with the dates at most this many days apart; a club pair meets once per league season.
+DATE_SLACK = 4
+
+
+def _days(a: str, b: str) -> int:
+    return abs((datetime.fromisoformat(a[:10]) - datetime.fromisoformat(b[:10])).days)
+
+
+def same_fixture(a: str, b: str) -> bool:
+    if a == b:
+        return True
+    if a.count("|") < 3 or b.count("|") < 3:
+        return False
+    la, da, ha, aa = a.split("|", 3)
+    lb, db, hb, ab = b.split("|", 3)
+    return (la, ha, aa) == (lb, hb, ab) and _days(da, db) <= DATE_SLACK
+
+
+def played_by_fixture(df: pd.DataFrame) -> dict[tuple, list[str]]:
+    """(league, home, away) -> ids of finished matches."""
+    out: dict[tuple, list[str]] = {}
+    for mid in df[df.hg.notna()].id:
+        lg, _, h, a = mid.split("|", 3)
+        out.setdefault((lg, h, a), []).append(mid)
+    return out
+
+
+def result_id(mid: str, played: dict[tuple, list[str]]) -> str | None:
+    """Id of the finished match a forecast id refers to: the same id, or the nearest date within
+    DATE_SLACK days for the same league and clubs."""
+    lg, d, h, a = mid.split("|", 3)
+    c = [(_days(d, x.split("|", 2)[1]), x) for x in played.get((lg, h, a), [])]
+    c = [x for x in c if x[0] <= DATE_SLACK]
+    return min(c)[1] if c else None
+
+
 def load(codes: list[str] | None = None) -> pd.DataFrame:
     rows = []
     for p in sorted(MATCHES.glob("*.json")):

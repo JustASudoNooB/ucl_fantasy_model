@@ -29,7 +29,7 @@ import pandas as pd
 
 from . import __version__, ledger, scorers
 from .config import LEAGUES, ROOT, SEASON
-from .data import kickoff_utc, load
+from .data import kickoff_utc, load, played_by_fixture, result_id
 
 LEDGER = ROOT / "ledger" / "scorers.csv"
 HISTORY = ROOT / "data" / "scorers" / "history"
@@ -182,7 +182,7 @@ def grade() -> pd.DataFrame:
     if not rows:
         return pd.DataFrame()
     df = load()
-    played = df[df.hg.notna()].set_index("id")
+    fx = played_by_fixture(df)
     now = ledger.now()
     out = []
     hist, reads = {}, {}
@@ -191,8 +191,12 @@ def grade() -> pd.DataFrame:
         by_match.setdefault(r["id"], []).append(r)
     for mid, rs in by_match.items():
         lg = rs[0]["league"]
-        ko = kickoff_utc(lg, rs[0]["date"], rs[0]["time"])
-        if mid not in played.index or now < ko + SETTLE:
+        rid = result_id(mid, fx)
+        if rid is None:
+            continue
+        date = rid.split("|", 2)[1]                            # the day it was played, if the match moved
+        ko = kickoff_utc(lg, date, rs[0]["time"])
+        if now < ko + SETTLE:
             continue
         if lg not in hist:
             hist[lg], reads[lg] = _history(lg), _reads(lg)
@@ -222,7 +226,7 @@ def grade() -> pd.DataFrame:
                 dp, dg = a[1] - b[1], a[0] - b[0]
                 if dp < 0 or dp > 1 or dg < 0:
                     continue                                  # unclear: two matches between reads, or a correction
-                out.append(dict(id=mid, league=lg, date=r["date"], week=week_of(ko), team=team, player=r["player"],
+                out.append(dict(id=mid, league=lg, date=date, week=week_of(ko), team=team, player=r["player"],
                                 p_score=float(r["p_score"]), p_base=float(r["p_base"]), xg=float(r["xg"]),
                                 played=dp, goals=dg if dp else 0, scored=int(dp == 1 and dg > 0)))
     g = pd.DataFrame(out)

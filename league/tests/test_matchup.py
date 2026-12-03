@@ -57,3 +57,19 @@ def test_pick_agrees_with_the_likeliest_result():
     best = max(("H", s["p_home"]), ("D", s["p_draw"]), ("A", s["p_away"]), key=lambda x: x[1])[0]
     assert ("H" if h > a else "D" if h == a else "A") == best
     assert abs(p - m[h, a]) < 1e-4
+
+
+def test_moved_fixture_finds_its_result():
+    """A forecast frozen under one date grades against the result recorded under another (the match
+    moved, or the fixture list had the wrong day), and only within a few days."""
+    import pandas as pd
+    from elp.data import played_by_fixture, result_id, same_fixture
+    df = pd.DataFrame(dict(id=["en.1|2026-12-01|Coventry City FC|Ipswich Town FC",
+                               "en.1|2027-04-10|Ipswich Town FC|Coventry City FC"], hg=[2, pd.NA]))
+    fx = played_by_fixture(df)
+    assert result_id("en.1|2026-12-02|Coventry City FC|Ipswich Town FC", fx) == df.id[0]
+    assert result_id("en.1|2026-12-01|Coventry City FC|Ipswich Town FC", fx) == df.id[0]
+    assert result_id("en.1|2026-12-09|Coventry City FC|Ipswich Town FC", fx) is None
+    assert result_id("en.1|2027-04-10|Ipswich Town FC|Coventry City FC", fx) is None     # not played yet
+    assert same_fixture("en.1|2026-12-02|A|B", "en.1|2026-12-03|A|B")
+    assert not same_fixture("en.1|2026-12-02|A|B", "en.1|2026-12-02|B|A")
