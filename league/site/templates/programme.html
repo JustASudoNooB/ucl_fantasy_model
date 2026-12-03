@@ -212,7 +212,122 @@ const store = {
 async function loadData(url) {
   const r = await fetch(url, { cache: "no-cache" });
   if (!r.ok) throw new Error("data " + r.status);
-  return r.json();
+  const d = await r.json();
+  if (d && d.models && d.fixtures) applyModel(d, modelKey(d));
+  return d;
+}
+
+/* ---- forecast models: the viewer picks which one the pages show (kept on this device) ---- */
+const MODEL_KEYS = ["combined", "stat", "trees", "market"];
+function modelKey(D) {
+  const k = store.get("model");
+  return MODEL_KEYS.includes(k) ? k : ((D && D.models && D.models.recommended) || "combined");
+}
+/* Point every fixture's headline numbers (and its scorers' chances, which scale with the club's expected
+   goals) at model k. Idempotent: the per-model numbers in f.m and the original scorer numbers are kept. */
+function applyModel(D, k) {
+  D.model = k;
+  const byId = {};
+  (D.fixtures || []).forEach((f) => {
+    byId[f.id] = f;
+    if (!f.m) return;
+    const use = f.m[k] ? k : (f.m.combined ? "combined" : "stat");
+    const m = f.m[use], st = f.m.stat;
+    f.shown = use;
+    f.p = m.p; f.xg = m.xg; f.over = m.over; f.btts = m.btts; f.score = m.top; f.pick = m.pick; f.grid = m.grid;
+    f.ratio = [st.xg[0] ? m.xg[0] / st.xg[0] : 1, st.xg[1] ? m.xg[1] / st.xg[1] : 1];
+    (f.scorers || []).forEach((x) => {
+      if (x.xg0 == null) { x.xg0 = x.xg; }
+      x.xg = x.xg0 * f.ratio[x.side === "h" ? 0 : 1];
+      x.p = 1 - Math.exp(-x.xg);
+    });
+    if (f.scorers) f.scorers.sort((a, b) => b.xg - a.xg);
+  });
+  (D.weeks || []).forEach((w) => {
+    w.players.forEach((e) => {
+      let tot = 0;
+      e.fx.forEach((x) => {
+        if (x.xg0 == null) { x.xg0 = x.xg; x.score0 = x.score; }
+        const f = byId[x.id];
+        x.xg = f && f.ratio && x.g == null ? x.xg0 * f.ratio[x.h ? 0 : 1] : x.xg0;
+        x.p = 1 - Math.exp(-x.xg);
+        x.score = f && f.pick && x.g == null ? f.pick[0] : x.score0;
+        tot += x.xg;
+      });
+      e.xg = tot; e.p = 1 - Math.exp(-tot);
+    });
+    w.players.sort((a, b) => b.xg - a.xg);
+  });
+  (D.results || []).forEach((r) => {
+    if (!r.ms) return;
+    if (!r.ms0) r.ms0 = { p: r.p, pr: r.p_result, v: r.verdict, rps: r.rps };
+    const m = r.ms[k === "stat" ? "stat" : k] || null;
+    r.shown = m ? k : "stat";
+    const b = m || r.ms0;
+    r.p = b.p || r.ms0.p; r.p_result = b.pr != null ? b.pr : r.ms0.pr; r.verdict = b.v || r.ms0.v; r.rps = b.rps != null ? b.rps : r.ms0.rps;
+  });
+  return D;
+}
+const MODEL_SHORT = { combined: "Combined", stat: "Statistical", trees: "Trees", market: "Bookmakers" };
+/* "Model" button and chooser. onPick(k) re-renders the page (or reloads it). */
+function modelPicker(D, onPick) {
+  if (!D || !D.models || document.querySelector(".zm-btn")) return;
+  const css = `
+  .zm-btn { position: fixed; left: max(16px, env(safe-area-inset-left, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 60;
+    appearance: none; border: 0; border-radius: 999px; padding: 11px 16px; font: 600 14px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #142033; color: #fff; box-shadow: 0 6px 20px rgba(0,0,0,.25); cursor: pointer; max-width: calc(50vw - 24px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .zm-btn:hover { background: #2f5bd3; } .zm-btn small { font-weight: 500; opacity: .75; margin-right: 6px; }
+  .zm-back { position: fixed; inset: 0; z-index: 70; background: rgba(6,10,18,.55); display: grid; place-items: center; padding: 16px; }
+  .zm-back[hidden] { display: none; }
+  .zm-box { width: min(760px, 100%); max-height: calc(100vh - 32px); overflow: auto; border-radius: 18px; padding: 20px 22px 22px;
+    background: #fff; color: #142033; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+  .zm-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 14px; }
+  .zm-head h2 { margin: 0; font-size: 22px; } .zm-head p { margin: 0; color: #5a6880; font-size: 14px; order: 3; flex-basis: 100%; }
+  .zm-x { order: 2; margin-left: auto; appearance: none; border: 1px solid #dde3ec; background: none; border-radius: 10px; padding: 6px 12px; cursor: pointer; font: inherit; color: inherit; }
+  .zm-list { display: grid; gap: 10px; }
+  .zm-card { appearance: none; text-align: left; border: 1.5px solid #dde3ec; background: #fff; color: inherit; border-radius: 14px; padding: 12px 14px; cursor: pointer; font: inherit; display: grid; gap: 4px; }
+  .zm-card:hover { border-color: #2f5bd3; } .zm-card[aria-current="true"] { border-color: #2f5bd3; box-shadow: 0 0 0 2px #2f5bd3; }
+  .zm-card b { font-size: 16px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+  .zm-card em { font-style: normal; font-size: 12px; font-weight: 600; color: #fff; background: #1f7a4d; border-radius: 999px; padding: 2px 8px; }
+  .zm-card em.use { background: #2f5bd3; }
+  .zm-card small { color: #5a6880; font-size: 13.5px; } .zm-card .zm-num { color: #142033; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+  @media (prefers-color-scheme: dark) {
+    .zm-box, .zm-card { background: #131c2b; color: #e6ecf5; } .zm-card, .zm-x { border-color: #253247; }
+    .zm-head p, .zm-card small { color: #93a0b5; } .zm-card .zm-num { color: #e6ecf5; }
+  }`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  const M = D.models, season = Object.keys((M.info.stat || {}).backtest || {}).filter((s) => s !== "all").sort().pop();
+  const line = (k) => {
+    const i = M.info[k], b = (i.backtest || {})[season], lv = i.live;
+    const parts = [];
+    if (b) parts.push(`This season so far (tested on ${b.n} matches it hadn't seen): ${pct(b.hit)} of results right, accuracy score ${b.rps.toFixed(3)}`);
+    if (lv && lv.n) parts.push(`live since 1 December: ${lv.n} graded, ${pct(lv.hit)} right`);
+    return parts.join("; ") + (parts.length ? "." : "");
+  };
+  const btn = document.createElement("button"); btn.className = "zm-btn"; btn.type = "button";
+  const label = () => { btn.innerHTML = `<small>Model</small>${esc(MODEL_SHORT[D.model] || "Combined")}`; };
+  label();
+  const back = document.createElement("div"); back.className = "zm-back"; back.hidden = true;
+  const render = () => {
+    back.innerHTML = `<div class="zm-box" role="dialog" aria-modal="true" aria-label="Choose a forecast model">
+    <div class="zm-head"><h2>Choose a forecast model</h2><p>Every page shows the model you pick: match chances, predicted scores, scorer chances. All four are saved before kick-off and graded after, so you can compare them on the Record page. Lower accuracy score is better. Saved on this device.</p><button class="zm-x" type="button">Close</button></div>
+    <div class="zm-list">${M.order.map((k) => `<button class="zm-card" type="button" data-k="${k}" aria-current="${k === D.model}">
+      <b>${esc(M.info[k].name)}${k === M.recommended ? "<em>Recommended</em>" : ""}${k === D.model ? '<em class="use">In use</em>' : ""}</b>
+      <small>${esc(M.info[k].about)}</small><span class="zm-num">${esc(line(k))}</span></button>`).join("")}</div>
+    <p style="margin:14px 0 0;color:#5a6880;font-size:13px">Bookmakers' odds appear a few days before a match; until then that choice shows the Combined forecast. Season tables and title chances always use the statistical model.</p></div>`;
+    back.querySelectorAll(".zm-card").forEach((c) => c.addEventListener("click", () => {
+      const k = c.dataset.k;
+      store.set("model", k);
+      applyModel(D, k); label(); close();
+      if (onPick) onPick(k);
+    }));
+  };
+  const open = () => { render(); back.hidden = false; back.querySelector(".zm-x").focus(); };
+  const close = () => { back.hidden = true; btn.focus(); };
+  btn.addEventListener("click", open);
+  back.addEventListener("click", (e) => { if (e.target === back || e.target.closest(".zm-x")) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !back.hidden) close(); });
+  document.body.append(btn, back);
 }
 
 /* A plain shield in the club's colours with its three-letter code (not the club's crest). */
@@ -384,6 +499,7 @@ function kitCss(name, colours, scale) {
 }
 async function zxgModel() {
   const D = await loadData(ROOT + "league/data.json");
+  modelPicker(D, () => location.reload());
   const club = (n) => D.clubs[n] || { short: n, tla: n.slice(0, 3).toUpperCase(), c: ["#8b97a8", "#ffffff"], strength: 0 };
   const now = Date.now();
   const future = D.fixtures.filter((f) => f.p && f.p[0] != null && new Date(f.ko) > now).sort((a, b) => new Date(a.ko) - new Date(b.ko));
