@@ -239,7 +239,7 @@ element,name,web,team,position,status,chance,news
 199,Walter Benítez,Benitez,Crystal Palace,GKP,a,,
 202,Chris Richards,Richards,Crystal Palace,DEF,a,,
 203,Jaydee Canvot,Canvot,Crystal Palace,DEF,a,,
-204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,a,,
+204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,d,75.0,Unspecified injury - 75% chance of playing
 205,Borna Sosa,Sosa,Crystal Palace,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season
 206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,i,0.0,Knee injury - Unknown return date
 207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,a,100.0,
@@ -357,7 +357,7 @@ element,name,web,team,position,status,chance,news
 563,Hidemasa Morita,Morita,Hull City,MID,i,0.0,Groin injury - Unknown return date
 572,Konstantinos Tzolakis,Tzolakis,Hull City,GKP,a,,
 574,Jens Hjertø-Dahl,Hjertø-Dahl,Hull City,MID,a,,
-576,Elliot Stroud,Stroud,Hull City,MID,a,,
+576,Elliot Stroud,Stroud,Hull City,MID,d,75.0,Calf injury - 75% chance of playing
 585,Lucas Herrington,Herrington,Hull City,DEF,a,,
 586,Nobel Mendy,Mendy,Hull City,DEF,a,100.0,
 589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,a,100.0,
@@ -408,7 +408,7 @@ element,name,web,team,position,status,chance,news
 327,Jaka Bijol,Bijol,Leeds,DEF,a,,
 329,Joe Rodon,Rodon,Leeds,DEF,a,100.0,
 330,Jayden Bogle,Bogle,Leeds,DEF,a,100.0,
-331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,d,75.0,Back injury - 75% chance of playing
+331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,d,50.0,Back injury - 50% chance of playing
 332,James Justin,Justin,Leeds,DEF,a,,
 333,Sebastiaan Bornauw,Bornauw,Leeds,DEF,u,0.0,Has joined Hamburg SV on loan for the rest of the season
 334,Tarik Muharemović,Muharemović,Leeds,DEF,a,,
@@ -419,7 +419,7 @@ element,name,web,team,position,status,chance,news
 339,Sean Longstaff,Longstaff,Leeds,MID,a,,
 341,Wilfried Gnonto,Gnonto,Leeds,MID,u,0.0,Has joined ACF Fiorentina on loan for the rest of the season
 342,Jack Harrison,Harrison,Leeds,MID,u,0.0,Has joined New England Revolution permanently
-343,Daniel James,James,Leeds,MID,a,100.0,
+343,Daniel James,James,Leeds,MID,i,0.0,Hamstring injury - Unknown return date
 344,Ilia Gruev,Gruev,Leeds,MID,a,100.0,
 345,Tanaka Ao,Tanaka,Leeds,MID,a,,
 346,Dominic Calvert-Lewin,Calvert-Lewin,Leeds,FWD,a,100.0,
@@ -657,7 +657,7 @@ element,name,web,team,position,status,chance,news
 540,Arthur Masuaku,Masuaku,Sunderland,DEF,u,0.0,Has joined Konyaspor permanently
 541,Thomas Meunier,Meunier,Sunderland,DEF,s,0.0,Suspended until 20 Dec
 542,Enzo Le Fée,E.Le Fée,Sunderland,MID,i,0.0,Knee injury - Expected back 13 Dec
-543,Habib Diarra,Diarra,Sunderland,MID,i,0.0,Muscular injury - Unknown return date
+543,Habib Diarra,Diarra,Sunderland,MID,d,50.0,Muscular injury - 50% chance of playing
 544,Granit Xhaka,Xhaka,Sunderland,MID,i,0.0,Calf injury - Unknown return date
 545,Noah Sadiki,Sadiki,Sunderland,MID,a,,
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
@@ -666,7 +666,7 @@ element,name,web,team,position,status,chance,news
 549,Chemsdine Talbi,Talbi,Sunderland,MID,a,,
 550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,a,,
 551,Nilson Angulo,N.Angulo,Sunderland,MID,a,,
-552,Brian Brobbey,Brobbey,Sunderland,FWD,i,0.0,Muscular injury - Unknown return date
+552,Brian Brobbey,Brobbey,Sunderland,FWD,d,50.0,Muscular injury - 50% chance of playing
 553,Wilson Isidor,Isidor,Sunderland,FWD,a,100.0,
 612,Dayann Méthalie,Methalie,Sunderland,DEF,a,100.0,
 613,Jules Ahoka,Ahoka,Sunderland,MID,a,,

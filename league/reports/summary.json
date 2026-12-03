@@ -1,0 +1,26 @@
+{
+ "by_source": [
+  {
+   "source": "market",
+   "n": 9,
+   "hit": 0.667,
+   "rps": 0.147,
+   "logloss": 0.879,
+   "brier": 0.511,
+   "over_hit": NaN,
+   "btts_hit": NaN,
+   "score_hit": NaN
+  },
+  {
+   "source": "model",
+   "n": 9,
+   "hit": 0.667,
+   "rps": 0.142,
+   "logloss": 0.867,
+   "brier": 0.499,
+   "over_hit": 0.556,
+   "btts_hit": 0.556,
+   "score_hit": 0.222
+  }
+ ]
+}

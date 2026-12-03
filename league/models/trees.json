@@ -2,16 +2,16 @@
  "trained_on": {
   "de.1": 4383,
   "de.2": 4401,
-  "en.1": 5440,
+  "en.1": 5449,
   "en.2": 7959,
-  "es.1": 5459,
+  "es.1": 5461,
   "es.2": 6641,
   "fr.1": 5105,
   "fr.2": 5187,
   "it.1": 5450,
   "it.2": 5922
  },
- "matches": 55947,
+ "matches": 55958,
  "features": [
   "h_elo",
   "h_gf",
@@ -54,18 +54,18 @@
    "weights": {
     "stat": 0.0,
     "trees": 0.0,
-    "market": 1.0854
+    "market": 1.0879
    },
-   "n": 4100,
-   "logloss": 0.9684
+   "n": 4111,
+   "logloss": 0.9678
   },
   "without_market": {
    "weights": {
-    "stat": 0.1166,
-    "trees": 0.92
+    "stat": 0.1137,
+    "trees": 0.9258
    },
-   "n": 4100,
-   "logloss": 0.9794
+   "n": 4111,
+   "logloss": 0.9788
   }
  }
 }

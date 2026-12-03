@@ -1,0 +1,19 @@
+id,league,date,home,away,source,result,outcome,pick,hit,p_result,rps,logloss,brier,verdict,over_hit,btts_hit,score_hit
+en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,Liverpool FC,Sunderland AFC,model,2-1,H,H,1.0,0.6483,0.07078429000000001,0.4334017268011871,0.18909258,hit,1.0,0.0,0.0
+en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,Liverpool FC,Sunderland AFC,market,2-1,H,H,1.0,0.7265,0.04261332999999999,0.3195167959717994,0.11460461999999999,hit,,,
+en.1|2026-12-02|Hull City AFC|Nottingham Forest FC,en.1,2026-12-02,Hull City AFC,Nottingham Forest FC,model,1-1,D,H,0.0,0.2844,0.12802108999999998,1.2573735810530513,0.76812554,miss,1.0,1.0,1.0
+en.1|2026-12-02|Hull City AFC|Nottingham Forest FC,en.1,2026-12-02,Hull City AFC,Nottingham Forest FC,market,1-1,D,A,0.0,0.2689,0.147847365,1.313415715707318,0.8302989100000001,miss,,,
+en.1|2026-12-02|Chelsea FC|Crystal Palace FC,en.1,2026-12-02,Chelsea FC,Crystal Palace FC,model,2-1,H,H,1.0,0.5693,0.11366136999999996,0.5633477430251008,0.27848917999999995,hit,1.0,1.0,0.0
+en.1|2026-12-02|Chelsea FC|Crystal Palace FC,en.1,2026-12-02,Chelsea FC,Crystal Palace FC,market,2-1,H,H,1.0,0.6011,0.09643345,0.5089939689370208,0.23921469,hit,,,
+en.1|2026-12-02|Aston Villa FC|Everton FC,en.1,2026-12-02,Aston Villa FC,Everton FC,model,2-1,H,H,1.0,0.468,0.17707644500000003,0.7592869830644903,0.42453698000000006,hit,1.0,1.0,0.0
+en.1|2026-12-02|Aston Villa FC|Everton FC,en.1,2026-12-02,Aston Villa FC,Everton FC,market,2-1,H,H,1.0,0.481,0.16881934500000004,0.731888008876376,0.40404798,hit,,,
+en.1|2026-12-02|Brentford FC|Arsenal FC,en.1,2026-12-02,Brentford FC,Arsenal FC,model,1-1,D,A,0.0,0.2598,0.15899656999999998,1.347843174745638,0.8658891799999999,miss,0.0,1.0,1.0
+en.1|2026-12-02|Brentford FC|Arsenal FC,en.1,2026-12-02,Brentford FC,Arsenal FC,market,1-1,D,A,0.0,0.2608,0.15114851999999998,1.3440014489296392,0.8487136800000001,miss,,,
+en.1|2026-12-02|Coventry City FC|Ipswich Town FC,en.1,2026-12-01,Coventry City FC,Ipswich Town FC,model,2-0,H,H,1.0,0.4688,0.180736,0.7575790407193342,0.42371585,hit,0.0,0.0,0.0
+en.1|2026-12-02|Coventry City FC|Ipswich Town FC,en.1,2026-12-01,Coventry City FC,Ipswich Town FC,market,2-0,H,H,1.0,0.3943,0.23924765000000003,0.9306432380985556,0.55232869,hit,,,
+en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,Manchester City FC,Leeds United FC,model,2-0,H,H,1.0,0.6021,0.09330782500000001,0.507331734511735,0.23934411000000003,hit,0.0,0.0,0.0
+en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,Manchester City FC,Leeds United FC,market,2-0,H,H,1.0,0.5757,0.10953812500000001,0.5521685873003731,0.27046914,hit,,,
+en.1|2026-12-02|Newcastle United FC|Manchester United FC,en.1,2026-12-02,Newcastle United FC,Manchester United FC,model,2-1,H,H,1.0,0.4299,0.21460692500000003,0.8442026554799011,0.49030659000000004,hit,1.0,1.0,0.0
+en.1|2026-12-02|Newcastle United FC|Manchester United FC,en.1,2026-12-02,Newcastle United FC,Manchester United FC,market,2-1,H,H,1.0,0.4148,0.22852064499999997,0.8799588026267647,0.51790218,hit,,,
+en.1|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC,en.1,2026-12-02,AFC Bournemouth,Brighton & Hove Albion FC,model,0-0,D,H,0.0,0.2634,0.13668818,1.3340814896729563,0.8159559199999998,miss,0.0,0.0,0.0
+en.1|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC,en.1,2026-12-02,AFC Bournemouth,Brighton & Hove Albion FC,market,0-0,D,H,0.0,0.2644,0.14024709,1.3302921710046058,0.8216015400000001,miss,,,
