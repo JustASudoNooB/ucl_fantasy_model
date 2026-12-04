@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-04",
- "made_at": "2026-12-04T14:02:21+00:00",
+ "made_at": "2026-12-04T22:32:22+00:00",
  "version": "0.9.0",
  "sims": 10000,
  "leagues": [
@@ -1493,35 +1493,42 @@
      "team": "FC Barcelona",
      "goals": 19,
      "exp_goals": 35.7,
-     "top_scorer": 0.8203
+     "top_scorer": 0.8219
     },
     {
      "player": "Kylian Mbappé",
      "team": "Real Madrid CF",
      "goals": 14,
      "exp_goals": 30.1,
-     "top_scorer": 0.1631
+     "top_scorer": 0.1604
     },
     {
      "player": "Yassir Zabiri",
      "team": "Real Racing Club de Santander",
      "goals": 12,
-     "exp_goals": 24.4,
-     "top_scorer": 0.0096
+     "exp_goals": 24.3,
+     "top_scorer": 0.0109
     },
     {
      "player": "Lamine Yamal",
      "team": "FC Barcelona",
      "goals": 12,
      "exp_goals": 23.7,
-     "top_scorer": 0.0064
+     "top_scorer": 0.0065
     },
     {
      "player": "Ante Budimir",
      "team": "CA Osasuna",
      "goals": 9,
      "exp_goals": 20.2,
-     "top_scorer": 0.0006
+     "top_scorer": 0.0004
+    },
+    {
+     "player": "Roberto Fernández",
+     "team": "RCD Espanyol de Barcelona",
+     "goals": 8,
+     "exp_goals": 17.6,
+     "top_scorer": 0.0
     },
     {
      "player": "Sergio Camello",
@@ -1531,10 +1538,10 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Roberto Fernández",
-     "team": "RCD Espanyol de Barcelona",
+     "player": "Lucas Boyé",
+     "team": "Deportivo Alavés",
      "goals": 7,
-     "exp_goals": 15.6,
+     "exp_goals": 15.1,
      "top_scorer": 0.0
     },
     {
@@ -1573,13 +1580,6 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Lucas Boyé",
-     "team": "Deportivo Alavés",
-     "goals": 6,
-     "exp_goals": 12.6,
-     "top_scorer": 0.0
-    },
-    {
      "player": "Adrián",
      "team": "Málaga CF",
      "goals": 7,
@@ -1597,7 +1597,7 @@
      "player": "Pierre-Emerick Aubameyang",
      "team": "RC Deportivo La Coruña",
      "goals": 6,
-     "exp_goals": 11.4,
+     "exp_goals": 11.5,
      "top_scorer": 0.0
     },
     {
@@ -2204,77 +2204,77 @@
      "team": "Bayer 04 Leverkusen",
      "goals": 10,
      "exp_goals": 24.4,
-     "top_scorer": 0.5403
+     "top_scorer": 0.4974
     },
     {
      "player": "Niclas Füllkrug",
      "team": "SV Werder Bremen",
      "goals": 11,
      "exp_goals": 23.1,
-     "top_scorer": 0.3568
+     "top_scorer": 0.3206
+    },
+    {
+     "player": "Michael Olise",
+     "team": "FC Bayern München",
+     "goals": 7,
+     "exp_goals": 20.3,
+     "top_scorer": 0.1085
     },
     {
      "player": "Younes Ebnoutalib",
      "team": "Eintracht Frankfurt",
      "goals": 7,
      "exp_goals": 18.1,
-     "top_scorer": 0.0412
+     "top_scorer": 0.0357
     },
     {
      "player": "Felix Kalu Nmecha",
      "team": "Borussia Dortmund",
      "goals": 6,
      "exp_goals": 16.9,
-     "top_scorer": 0.0191
-    },
-    {
-     "player": "Michael Olise",
-     "team": "FC Bayern München",
-     "goals": 6,
-     "exp_goals": 16.6,
-     "top_scorer": 0.0156
+     "top_scorer": 0.0164
     },
     {
      "player": "Phillip Tietz",
      "team": "1. FSV Mainz 05",
      "goals": 7,
      "exp_goals": 15.8,
-     "top_scorer": 0.0078
+     "top_scorer": 0.0059
     },
     {
      "player": "Jonathan Burkardt",
      "team": "Eintracht Frankfurt",
      "goals": 6,
      "exp_goals": 15.7,
-     "top_scorer": 0.0096
+     "top_scorer": 0.0077
     },
     {
      "player": "Ermedin Demirovic",
      "team": "VfB Stuttgart",
      "goals": 5,
      "exp_goals": 14.9,
-     "top_scorer": 0.0052
+     "top_scorer": 0.0041
     },
     {
      "player": "Michael Gregoritsch",
      "team": "FC Augsburg",
      "goals": 7,
      "exp_goals": 14.8,
-     "top_scorer": 0.0023
+     "top_scorer": 0.0019
     },
     {
      "player": "Igor Matanovic",
      "team": "SC Freiburg",
      "goals": 6,
      "exp_goals": 13.5,
-     "top_scorer": 0.001
+     "top_scorer": 0.0007
     },
     {
      "player": "Christopher Nkunku",
      "team": "RB Leipzig",
      "goals": 6,
      "exp_goals": 12.8,
-     "top_scorer": 0.0006
+     "top_scorer": 0.0005
     },
     {
      "player": "Romulo Cruz",
@@ -2288,7 +2288,7 @@
      "team": "SC Paderborn 07",
      "goals": 5,
      "exp_goals": 11.9,
-     "top_scorer": 0.0004
+     "top_scorer": 0.0003
     },
     {
      "player": "Said El Mala",
@@ -2302,14 +2302,14 @@
      "team": "FC Bayern München",
      "goals": 4,
      "exp_goals": 11.6,
-     "top_scorer": 0.0
+     "top_scorer": 0.0001
     },
     {
      "player": "Antonio Nusa",
      "team": "RB Leipzig",
      "goals": 5,
      "exp_goals": 11.4,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Yuito Suzuki",
@@ -2333,10 +2333,10 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Dayot Upamecano",
+     "player": "Luis Díaz",
      "team": "FC Bayern München",
-     "goals": 3,
-     "exp_goals": 9.8,
+     "goals": 4,
+     "exp_goals": 10.1,
      "top_scorer": 0.0
     }
    ]
@@ -3016,117 +3016,110 @@
      "player": "Donyell Malen",
      "team": "AS Roma",
      "goals": 13,
-     "exp_goals": 24.4,
-     "top_scorer": 0.6883
+     "exp_goals": 25.3,
+     "top_scorer": 0.7635
     },
     {
      "player": "Gustavo Varela",
      "team": "AC Monza",
      "goals": 11,
      "exp_goals": 20.4,
-     "top_scorer": 0.1516
+     "top_scorer": 0.1151
+    },
+    {
+     "player": "Marcus Thuram-Ulien",
+     "team": "FC Internazionale Milano",
+     "goals": 8,
+     "exp_goals": 18.3,
+     "top_scorer": 0.0407
     },
     {
      "player": "Nikola Krstović",
      "team": "Atalanta BC",
      "goals": 8,
      "exp_goals": 18.3,
-     "top_scorer": 0.0586
-    },
-    {
-     "player": "Marcus Thuram-Ulien",
-     "team": "FC Internazionale Milano",
-     "goals": 8,
-     "exp_goals": 18.2,
-     "top_scorer": 0.0551
+     "top_scorer": 0.0473
     },
     {
      "player": "Anastasios Douvikas",
      "team": "Como 1907",
      "goals": 7,
      "exp_goals": 17.1,
-     "top_scorer": 0.0296
+     "top_scorer": 0.0223
     },
     {
      "player": "Antonio Raimondo",
      "team": "Frosinone Calcio",
      "goals": 8,
      "exp_goals": 15.8,
-     "top_scorer": 0.0088
+     "top_scorer": 0.0063
     },
     {
      "player": "Francesco Esposito",
      "team": "FC Internazionale Milano",
      "goals": 6,
-     "exp_goals": 14.1,
-     "top_scorer": 0.0029
+     "exp_goals": 14.0,
+     "top_scorer": 0.0024
     },
     {
      "player": "Milutin Osmajić",
      "team": "Genoa CFC",
      "goals": 6,
      "exp_goals": 13.6,
-     "top_scorer": 0.0021
+     "top_scorer": 0.001
     },
     {
      "player": "Alphadjo Cisse",
      "team": "AC Milan",
      "goals": 6,
      "exp_goals": 13.1,
-     "top_scorer": 0.0011
+     "top_scorer": 0.0006
     },
     {
      "player": "Daniel Maldini",
      "team": "Cagliari Calcio",
      "goals": 5,
      "exp_goals": 12.8,
-     "top_scorer": 0.0007
+     "top_scorer": 0.0002
     },
     {
      "player": "Tijjani Noslin",
      "team": "SS Lazio",
      "goals": 6,
      "exp_goals": 12.3,
-     "top_scorer": 0.0003
+     "top_scorer": 0.0002
     },
     {
      "player": "Adrien Rabiot",
      "team": "AC Milan",
      "goals": 6,
      "exp_goals": 12.0,
-     "top_scorer": 0.0004
+     "top_scorer": 0.0001
     },
     {
      "player": "Giacomo Calò",
      "team": "Frosinone Calcio",
      "goals": 5,
      "exp_goals": 11.2,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Christian Pulisic",
      "team": "AC Milan",
      "goals": 5,
      "exp_goals": 11.1,
-     "top_scorer": 0.0001
-    },
-    {
-     "player": "Davide Frattesi",
-     "team": "SS Lazio",
-     "goals": 5,
-     "exp_goals": 10.5,
-     "top_scorer": 0.0
+     "top_scorer": 0.0002
     },
     {
      "player": "Gustav Isaksen",
      "team": "SS Lazio",
      "goals": 5,
      "exp_goals": 10.5,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
-     "player": "Matias Soule",
-     "team": "AS Roma",
+     "player": "Davide Frattesi",
+     "team": "SS Lazio",
      "goals": 5,
      "exp_goals": 10.4,
      "top_scorer": 0.0
@@ -3139,11 +3132,18 @@
      "top_scorer": 0.0
     },
     {
+     "player": "Matias Soule",
+     "team": "AS Roma",
+     "goals": 5,
+     "exp_goals": 10.4,
+     "top_scorer": 0.0
+    },
+    {
      "player": "Nico Paz",
      "team": "Como 1907",
      "goals": 4,
      "exp_goals": 10.4,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Che Adams",
@@ -3728,56 +3728,56 @@
      "team": "Olympique de Marseille",
      "goals": 9,
      "exp_goals": 19.6,
-     "top_scorer": 0.3568
+     "top_scorer": 0.3446
     },
     {
      "player": "Lassine Sinayoko",
      "team": "Paris FC",
      "goals": 9,
      "exp_goals": 19.4,
-     "top_scorer": 0.3424
+     "top_scorer": 0.3295
     },
     {
      "player": "Sepe Elye Wahi",
      "team": "OGC Nice",
      "goals": 9,
      "exp_goals": 17.9,
-     "top_scorer": 0.1673
+     "top_scorer": 0.1594
     },
     {
      "player": "Esteban Lepaul",
      "team": "Stade Rennais FC 1901",
      "goals": 9,
      "exp_goals": 16.9,
-     "top_scorer": 0.0995
+     "top_scorer": 0.0949
+    },
+    {
+     "player": "Ferrán Torres",
+     "team": "Paris Saint-Germain FC",
+     "goals": 6,
+     "exp_goals": 15.4,
+     "top_scorer": 0.0494
     },
     {
      "player": "Louis Mafouta",
      "team": "Le Mans FC",
      "goals": 6,
      "exp_goals": 13.3,
-     "top_scorer": 0.0088
-    },
-    {
-     "player": "Ferrán Torres",
-     "team": "Paris Saint-Germain FC",
-     "goals": 5,
-     "exp_goals": 13.1,
-     "top_scorer": 0.0119
+     "top_scorer": 0.008
     },
     {
      "player": "Casper Tengstedt",
      "team": "Toulouse FC",
      "goals": 6,
-     "exp_goals": 12.2,
-     "top_scorer": 0.003
+     "exp_goals": 12.8,
+     "top_scorer": 0.0052
     },
     {
      "player": "Boulaye Dia",
      "team": "Stade Rennais FC 1901",
      "goals": 6,
      "exp_goals": 12.2,
-     "top_scorer": 0.0022
+     "top_scorer": 0.0017
     },
     {
      "player": "Cameron Archer",
@@ -3791,21 +3791,21 @@
      "team": "Racing Club de Lens",
      "goals": 5,
      "exp_goals": 11.8,
-     "top_scorer": 0.0019
+     "top_scorer": 0.0017
     },
     {
      "player": "Josh Maja",
      "team": "Le Havre AC",
      "goals": 5,
      "exp_goals": 11.4,
-     "top_scorer": 0.0019
+     "top_scorer": 0.0017
     },
     {
      "player": "Ludovic Ajorque",
      "team": "Stade Brestois 29",
      "goals": 5,
      "exp_goals": 11.1,
-     "top_scorer": 0.001
+     "top_scorer": 0.0009
     },
     {
      "player": "Abdallah Sima",
@@ -3819,14 +3819,14 @@
      "team": "Olympique Lyonnais",
      "goals": 4,
      "exp_goals": 10.4,
-     "top_scorer": 0.0009
+     "top_scorer": 0.0007
     },
     {
      "player": "Gessime Yassine",
      "team": "RC Strasbourg Alsace",
      "goals": 4,
      "exp_goals": 9.6,
-     "top_scorer": 0.0002
+     "top_scorer": 0.0001
     },
     {
      "player": "Igor Paixão",
@@ -3857,10 +3857,10 @@
      "top_scorer": 0.0002
     },
     {
-     "player": "Kamory Doumbia",
-     "team": "Stade Brestois 29",
+     "player": "Senny Mayulu",
+     "team": "Paris Saint-Germain FC",
      "goals": 4,
-     "exp_goals": 8.7,
+     "exp_goals": 9.1,
      "top_scorer": 0.0
     }
    ]
@@ -3872,70 +3872,77 @@
    "team": "FC Barcelona",
    "league": "La Liga",
    "exp_goals": 35.7,
-   "win": 0.7784
+   "win": 0.7757
   },
   {
    "player": "Kylian Mbappé",
    "team": "Real Madrid CF",
    "league": "La Liga",
    "exp_goals": 30.1,
-   "win": 0.151
+   "win": 0.1458
   },
   {
    "player": "Erling Haaland",
    "team": "Manchester City FC",
    "league": "Premier League",
    "exp_goals": 26.5,
-   "win": 0.035
+   "win": 0.034
+  },
+  {
+   "player": "Donyell Malen",
+   "team": "AS Roma",
+   "league": "Serie A",
+   "exp_goals": 25.3,
+   "win": 0.0134
   },
   {
    "player": "Patrik Schick",
    "team": "Bayer 04 Leverkusen",
    "league": "Bundesliga",
    "exp_goals": 24.4,
-   "win": 0.0108
-  },
-  {
-   "player": "Donyell Malen",
-   "team": "AS Roma",
-   "league": "Serie A",
-   "exp_goals": 24.4,
-   "win": 0.006
+   "win": 0.0115
   },
   {
    "player": "Yassir Zabiri",
    "team": "Real Racing Club de Santander",
    "league": "La Liga",
-   "exp_goals": 24.4,
-   "win": 0.0081
+   "exp_goals": 24.3,
+   "win": 0.0094
   },
   {
    "player": "Lamine Yamal",
    "team": "FC Barcelona",
    "league": "La Liga",
    "exp_goals": 23.7,
-   "win": 0.005
+   "win": 0.0053
   },
   {
    "player": "Niclas Füllkrug",
    "team": "SV Werder Bremen",
    "league": "Bundesliga",
    "exp_goals": 23.1,
-   "win": 0.0037
+   "win": 0.003
   },
   {
    "player": "Gustavo Varela",
    "team": "AC Monza",
    "league": "Serie A",
    "exp_goals": 20.4,
-   "win": 0.0005
+   "win": 0.0002
+  },
+  {
+   "player": "Michael Olise",
+   "team": "FC Bayern München",
+   "league": "Bundesliga",
+   "exp_goals": 20.3,
+   "win": 0.0007
   },
   {
    "player": "Ante Budimir",
    "team": "CA Osasuna",
    "league": "La Liga",
    "exp_goals": 20.2,
-   "win": 0.0006
+   "win": 0.0001
   },
   {
    "player": "Amine Gouiri",
@@ -3949,7 +3956,14 @@
    "team": "Paris FC",
    "league": "Ligue 1",
    "exp_goals": 19.4,
-   "win": 0.0002
+   "win": 0.0003
+  },
+  {
+   "player": "Marcus Thuram-Ulien",
+   "team": "FC Internazionale Milano",
+   "league": "Serie A",
+   "exp_goals": 18.3,
+   "win": 0.0001
   },
   {
    "player": "Nikola Krstović",
@@ -3957,20 +3971,6 @@
    "league": "Serie A",
    "exp_goals": 18.3,
    "win": 0.0001
-  },
-  {
-   "player": "Marcus Thuram-Ulien",
-   "team": "FC Internazionale Milano",
-   "league": "Serie A",
-   "exp_goals": 18.2,
-   "win": 0.0001
-  },
-  {
-   "player": "Younes Ebnoutalib",
-   "team": "Eintracht Frankfurt",
-   "league": "Bundesliga",
-   "exp_goals": 18.1,
-   "win": 0.0002
   }
  ],
  "source_note": "Scorers: football data provided by the Football-Data.org API. Golden Shoe here counts the top five leagues only."

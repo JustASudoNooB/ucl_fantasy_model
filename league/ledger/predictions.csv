@@ -103,3 +103,31 @@ en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-27,Matc
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Everton FC,Fulham FC,model,2026-12-04T14:02:07+00:00,0.4016,0.2914,0.3070,H,1.3502,1.1512,0.4565,0.5181,1-1,,,,0.9.0
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Everton FC,Fulham FC,trees,2026-12-04T14:02:07+00:00,0.4392,0.2757,0.2851,H,1.4341,1.1070,0.4667,0.5162,1-1,,,,0.9.0
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Everton FC,Fulham FC,combined,2026-12-04T14:02:07+00:00,0.4392,0.2752,0.2856,H,1.4090,1.0901,0.4577,0.5123,1-1,,,,0.9.0
+de.1|2026-12-05|1. FC Union Berlin|Hamburger SV,de.1,2026-27,Matchday 12,2026-12-05,,1. FC Union Berlin,Hamburger SV,market,2026-12-04T22:32:14+00:00,0.3868,0.2777,0.3355,H,,,,,,,,,0.9.0
+de.1|2026-12-05|FC Schalke 04|Borussia Dortmund,de.1,2026-27,Matchday 12,2026-12-05,,FC Schalke 04,Borussia Dortmund,market,2026-12-04T22:32:14+00:00,0.1950,0.2234,0.5815,A,,,,,,,,,0.9.0
+de.1|2026-12-05|Bayer 04 Leverkusen|Borussia Mönchengladbach,de.1,2026-27,Matchday 12,2026-12-05,,Bayer 04 Leverkusen,Borussia Mönchengladbach,market,2026-12-04T22:32:14+00:00,0.7285,0.1533,0.1182,H,,,,,,,,,0.9.0
+de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-27,Matchday 12,2026-12-05,,Eintracht Frankfurt,SV Werder Bremen,market,2026-12-04T22:32:14+00:00,0.4585,0.2417,0.2998,H,,,,,,,,,0.9.0
+de.1|2026-12-05|RB Leipzig|1. FSV Mainz 05,de.1,2026-27,Matchday 12,2026-12-05,,RB Leipzig,1. FSV Mainz 05,market,2026-12-04T22:32:14+00:00,0.6197,0.1962,0.1842,H,,,,,,,,,0.9.0
+de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-27,Matchday 12,2026-12-05,,SV 07 Elversberg,VfB Stuttgart,market,2026-12-04T22:32:14+00:00,0.2677,0.2231,0.5092,A,,,,,,,,,0.9.0
+de.1|2026-12-05|SC Freiburg|TSG 1899 Hoffenheim,de.1,2026-27,Matchday 12,2026-12-05,,SC Freiburg,TSG 1899 Hoffenheim,market,2026-12-04T22:32:14+00:00,0.5142,0.2382,0.2476,H,,,,,,,,,0.9.0
+de.1|2026-12-05|FC Bayern München|SC Paderborn 07,de.1,2026-27,Matchday 12,2026-12-05,,FC Bayern München,SC Paderborn 07,market,2026-12-04T22:32:14+00:00,0.8200,0.1055,0.0745,H,,,,,,,,,0.9.0
+de.1|2026-12-05|FC Augsburg|1. FC Köln,de.1,2026-27,Matchday 12,2026-12-05,,FC Augsburg,1. FC Köln,market,2026-12-04T22:32:14+00:00,0.4682,0.2401,0.2917,H,,,,,,,,,0.9.0
+fr.1|2026-12-05|ES Troyes AC|Olympique Lyonnais,fr.1,2026-27,Matchday 13,2026-12-05,,ES Troyes AC,Olympique Lyonnais,market,2026-12-04T22:32:14+00:00,0.2547,0.2634,0.4819,A,,,,,,,,,0.9.0
+fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-27,Matchday 13,2026-12-05,,AS Monaco FC,Angers SCO,market,2026-12-04T22:32:14+00:00,0.7488,0.1573,0.0939,H,,,,,,,,,0.9.0
+fr.1|2026-12-05|Racing Club de Lens|Le Havre AC,fr.1,2026-27,Matchday 13,2026-12-05,,Racing Club de Lens,Le Havre AC,market,2026-12-04T22:32:14+00:00,0.7131,0.1720,0.1149,H,,,,,,,,,0.9.0
+fr.1|2026-12-05|Lille OSC|AJ Auxerre,fr.1,2026-27,Matchday 13,2026-12-05,,Lille OSC,AJ Auxerre,market,2026-12-04T22:32:14+00:00,0.6439,0.2156,0.1404,H,,,,,,,,,0.9.0
+fr.1|2026-12-05|Olympique de Marseille|OGC Nice,fr.1,2026-27,Matchday 13,2026-12-05,,Olympique de Marseille,OGC Nice,market,2026-12-04T22:32:14+00:00,0.4769,0.2473,0.2758,H,,,,,,,,,0.9.0
+fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-27,Matchday 13,2026-12-05,,Stade Rennais FC 1901,Stade Brestois 29,market,2026-12-04T22:32:14+00:00,0.4672,0.2588,0.2740,H,,,,,,,,,0.9.0
+fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-27,Matchday 13,2026-12-05,,Toulouse FC,Paris Saint-Germain FC,market,2026-12-04T22:32:14+00:00,0.1461,0.1851,0.6689,A,,,,,,,,,0.9.0
+fr.1|2026-12-05|RC Strasbourg Alsace|FC Lorient,fr.1,2026-27,Matchday 13,2026-12-05,,RC Strasbourg Alsace,FC Lorient,market,2026-12-04T22:32:14+00:00,0.4606,0.2783,0.2612,H,,,,,,,,,0.9.0
+fr.1|2026-12-05|Paris FC|Le Mans FC,fr.1,2026-27,Matchday 13,2026-12-05,,Paris FC,Le Mans FC,market,2026-12-04T22:32:14+00:00,0.6491,0.2028,0.1481,H,,,,,,,,,0.9.0
+en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Tottenham Hotspur FC,Arsenal FC,market,2026-12-04T22:32:14+00:00,0.2450,0.2712,0.4837,A,,,,,,,,,0.9.0
+en.1|2026-12-05|Manchester United FC|Coventry City FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Manchester United FC,Coventry City FC,market,2026-12-04T22:32:14+00:00,0.6200,0.2080,0.1720,H,,,,,,,,,0.9.0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Leeds United FC,Ipswich Town FC,market,2026-12-04T22:32:14+00:00,0.6532,0.2036,0.1432,H,,,,,,,,,0.9.0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Newcastle United FC,Sunderland AFC,market,2026-12-04T22:32:14+00:00,0.5333,0.2510,0.2158,H,,,,,,,,,0.9.0
+en.1|2026-12-05|Chelsea FC|Liverpool FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Chelsea FC,Liverpool FC,market,2026-12-04T22:32:14+00:00,0.2885,0.2482,0.4633,A,,,,,,,,,0.9.0
+en.1|2026-12-05|Brentford FC|Manchester City FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Brentford FC,Manchester City FC,market,2026-12-04T22:32:14+00:00,0.2867,0.2430,0.4702,A,,,,,,,,,0.9.0
+en.1|2026-12-05|AFC Bournemouth|Hull City AFC,en.1,2026-27,Matchday 14,2026-12-05,15:00,AFC Bournemouth,Hull City AFC,market,2026-12-04T22:32:14+00:00,0.6802,0.1908,0.1289,H,,,,,,,,,0.9.0
+en.1|2026-12-05|Aston Villa FC|Crystal Palace FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Aston Villa FC,Crystal Palace FC,market,2026-12-04T22:32:14+00:00,0.5640,0.2303,0.2057,H,,,,,,,,,0.9.0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Nottingham Forest FC,Brighton & Hove Albion FC,market,2026-12-04T22:32:14+00:00,0.3286,0.2781,0.3933,A,,,,,,,,,0.9.0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-27,Matchday 14,2026-12-05,15:00,Everton FC,Fulham FC,market,2026-12-04T22:32:14+00:00,0.4060,0.2834,0.3106,H,,,,,,,,,0.9.0
