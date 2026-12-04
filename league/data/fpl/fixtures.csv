@@ -119,16 +119,16 @@ fixture,gw,kickoff_time,home,away,finished,hg,ag
 115,12,2026-11-29T14:05:00Z,Fulham,Bournemouth,True,1.0,2.0
 120,12,2026-11-29T14:05:00Z,Sunderland,Spurs,True,0.0,2.0
 111,12,2026-11-29T16:30:00Z,Arsenal,Man City,True,2.0,2.0
-125,13,2026-12-01T20:00:00Z,Coventry City,Ipswich Town,False,2.0,0.0
-124,13,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,False,2.0,1.0
-126,13,2026-12-02T19:30:00Z,Hull City,Nott'm Forest,False,1.0,1.0
-127,13,2026-12-02T19:30:00Z,Liverpool,Sunderland,False,2.0,1.0
-128,13,2026-12-02T19:30:00Z,Man City,Leeds,False,2.0,0.0
-121,13,2026-12-02T20:15:00Z,Aston Villa,Everton,False,2.0,1.0
-122,13,2026-12-02T20:15:00Z,Bournemouth,Brighton,False,0.0,0.0
-123,13,2026-12-02T20:15:00Z,Brentford,Arsenal,False,1.0,1.0
-129,13,2026-12-02T20:15:00Z,Newcastle,Man Utd,False,2.0,1.0
-130,13,2026-12-03T20:00:00Z,Spurs,Fulham,False,,
+125,13,2026-12-01T20:00:00Z,Coventry City,Ipswich Town,True,2.0,0.0
+124,13,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,True,2.0,1.0
+126,13,2026-12-02T19:30:00Z,Hull City,Nott'm Forest,True,1.0,1.0
+127,13,2026-12-02T19:30:00Z,Liverpool,Sunderland,True,2.0,1.0
+128,13,2026-12-02T19:30:00Z,Man City,Leeds,True,2.0,0.0
+121,13,2026-12-02T20:15:00Z,Aston Villa,Everton,True,2.0,1.0
+122,13,2026-12-02T20:15:00Z,Bournemouth,Brighton,True,0.0,0.0
+123,13,2026-12-02T20:15:00Z,Brentford,Arsenal,True,1.0,1.0
+129,13,2026-12-02T20:15:00Z,Newcastle,Man Utd,True,2.0,1.0
+130,13,2026-12-03T20:00:00Z,Spurs,Fulham,True,1.0,1.0
 134,14,2026-12-05T12:30:00Z,Chelsea,Liverpool,False,,
 131,14,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,False,,
 132,14,2026-12-05T15:00:00Z,Bournemouth,Hull City,False,,

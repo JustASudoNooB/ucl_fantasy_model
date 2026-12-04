@@ -2,25 +2,25 @@
  "by_source": [
   {
    "source": "market",
-   "n": 9,
-   "hit": 0.667,
-   "rps": 0.147,
-   "logloss": 0.879,
-   "brier": 0.511,
+   "n": 10,
+   "hit": 0.6,
+   "rps": 0.15,
+   "logloss": 0.931,
+   "brier": 0.551,
    "over_hit": NaN,
    "btts_hit": NaN,
    "score_hit": NaN
   },
   {
    "source": "model",
-   "n": 9,
-   "hit": 0.667,
-   "rps": 0.142,
-   "logloss": 0.867,
-   "brier": 0.499,
-   "over_hit": 0.556,
-   "btts_hit": 0.556,
-   "score_hit": 0.222
+   "n": 10,
+   "hit": 0.6,
+   "rps": 0.141,
+   "logloss": 0.911,
+   "brier": 0.53,
+   "over_hit": 0.5,
+   "btts_hit": 0.6,
+   "score_hit": 0.3
   }
  ]
 }
