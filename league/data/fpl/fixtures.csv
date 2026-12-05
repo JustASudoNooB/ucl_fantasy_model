@@ -129,7 +129,7 @@ fixture,gw,kickoff_time,home,away,finished,hg,ag
 123,13,2026-12-02T20:15:00Z,Brentford,Arsenal,True,1.0,1.0
 129,13,2026-12-02T20:15:00Z,Newcastle,Man Utd,True,2.0,1.0
 130,13,2026-12-03T20:00:00Z,Spurs,Fulham,True,1.0,1.0
-134,14,2026-12-05T12:30:00Z,Chelsea,Liverpool,False,,
+134,14,2026-12-05T12:30:00Z,Chelsea,Liverpool,False,2.0,0.0
 131,14,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,False,,
 132,14,2026-12-05T15:00:00Z,Bournemouth,Hull City,False,,
 136,14,2026-12-05T15:00:00Z,Leeds,Ipswich Town,False,,

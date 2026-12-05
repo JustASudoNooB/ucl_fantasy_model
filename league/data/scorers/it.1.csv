@@ -1,101 +1,101 @@
 player,team_fd,tla,position,goals,assists,penalties,played,read_at,team
-Donyell Malen,AS Roma,ROM,Offence,13,3,0,13,2026-12-04T22:30:49+00:00,AS Roma
-Gustavo Varela,AC Monza,MON,Offence,11,1,3,12,2026-12-04T22:30:49+00:00,AC Monza
-Nikola Krstović,Atalanta BC,ATA,Offence,8,2,0,13,2026-12-04T22:30:49+00:00,Atalanta BC
-Antonio Raimondo,Frosinone Calcio,FRO,Offence,8,0,0,11,2026-12-04T22:30:49+00:00,Frosinone Calcio
-Marcus Thuram-Ulien,FC Internazionale Milano,INT,Offence,8,3,0,13,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Anastasios Douvikas,Como 1907,COM,Offence,7,0,0,13,2026-12-04T22:30:49+00:00,Como 1907
-Francesco Esposito,FC Internazionale Milano,INT,Offence,6,1,0,13,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Alphadjo Cisse,AC Milan,MIL,Midfield,6,0,0,13,2026-12-04T22:30:49+00:00,AC Milan
-Adrien Rabiot,AC Milan,MIL,Midfield,6,6,0,11,2026-12-04T22:30:49+00:00,AC Milan
-Milutin Osmajić,Genoa CFC,GEN,Offence,6,1,0,12,2026-12-04T22:30:49+00:00,Genoa CFC
-Tijjani Noslin,SS Lazio,LAZ,Offence,6,4,0,13,2026-12-04T22:30:49+00:00,SS Lazio
-Che Adams,Torino FC,TOR,Offence,5,0,0,11,2026-12-04T22:30:49+00:00,Torino FC
-Davide Frattesi,SS Lazio,LAZ,Midfield,5,0,0,13,2026-12-04T22:30:49+00:00,SS Lazio
-Matias Soule,AS Roma,ROM,Offence,5,3,0,14,2026-12-04T22:30:49+00:00,AS Roma
-Rodrigo Mora,AS Roma,ROM,Midfield,5,1,0,14,2026-12-04T22:30:49+00:00,AS Roma
-Lautaro Martínez,FC Internazionale Milano,INT,Offence,5,1,0,8,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Daniel Maldini,Cagliari Calcio,CAG,Midfield,5,0,1,13,2026-12-04T22:30:49+00:00,Cagliari Calcio
-Giacomo Calò,Frosinone Calcio,FRO,Midfield,5,1,1,13,2026-12-04T22:30:49+00:00,Frosinone Calcio
-Christian Pulisic,AC Milan,MIL,Offence,5,1,0,13,2026-12-04T22:30:49+00:00,AC Milan
-Gustav Isaksen,SS Lazio,LAZ,Offence,5,2,0,13,2026-12-04T22:30:49+00:00,SS Lazio
-Kevin De Bruyne,SSC Napoli,NAP,Midfield,4,1,1,12,2026-12-04T22:30:49+00:00,SSC Napoli
-Nico Paz,Como 1907,COM,Midfield,4,4,0,13,2026-12-04T22:30:49+00:00,Como 1907
-Mateo Pellegrino,ACF Fiorentina,FIO,Offence,4,0,0,13,2026-12-04T22:30:49+00:00,ACF Fiorentina
-Franco Mastantuono,ACF Fiorentina,FIO,Offence,4,0,0,13,2026-12-04T22:30:49+00:00,ACF Fiorentina
-Diego Moreira,AC Milan,MIL,Midfield,4,4,0,11,2026-12-04T22:30:49+00:00,AC Milan
-Hakan Çalhanoğlu,FC Internazionale Milano,INT,Midfield,3,0,1,10,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Bremer,Juventus FC,JUV,Defence,3,0,0,13,2026-12-04T22:30:49+00:00,Juventus FC
-Niccolo Pisilli,AS Roma,ROM,Midfield,3,0,0,14,2026-12-04T22:30:49+00:00,AS Roma
-Gonçalo Ramos,AC Milan,MIL,Offence,3,2,1,13,2026-12-04T22:30:49+00:00,AC Milan
-Jurgen Ekkelenkamp,Udinese Calcio,UDI,Midfield,3,1,0,13,2026-12-04T22:30:49+00:00,Udinese Calcio
-Martin Baturina,Como 1907,COM,Midfield,3,1,0,13,2026-12-04T22:30:49+00:00,Como 1907
-Rasmus Højlund,SSC Napoli,NAP,Offence,3,0,0,12,2026-12-04T22:30:49+00:00,SSC Napoli
-Jay Robinson,AC Monza,MON,Offence,3,1,0,13,2026-12-04T22:30:49+00:00,AC Monza
-Simone Lontani,Parma Calcio 1913,PAR,Offence,3,0,0,13,2026-12-04T22:30:49+00:00,Parma Calcio 1913
-Giorgi Kvernadze,Frosinone Calcio,FRO,Offence,3,4,0,13,2026-12-04T22:30:49+00:00,Frosinone Calcio
-Vasilije Adzic,US Sassuolo Calcio,SAS,Midfield,3,1,0,11,2026-12-04T22:30:49+00:00,US Sassuolo Calcio
-Jacobo Ramón,Como 1907,COM,Defence,3,0,0,13,2026-12-04T22:30:49+00:00,Como 1907
-Federico Bernardeschi,Bologna FC 1909,BOL,Offence,3,0,2,14,2026-12-04T22:30:49+00:00,Bologna FC 1909
-Petar Sucic,FC Internazionale Milano,INT,Midfield,3,0,2,13,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Tommaso Pobega,Bologna FC 1909,BOL,Midfield,3,0,0,14,2026-12-04T22:30:49+00:00,Bologna FC 1909
-Scott McTominay,SSC Napoli,NAP,Midfield,3,0,0,10,2026-12-04T22:30:49+00:00,SSC Napoli
-Eljif Elmas,Atalanta BC,ATA,Midfield,3,1,0,12,2026-12-04T22:30:49+00:00,Atalanta BC
-Samuel Mbangula,Bologna FC 1909,BOL,Offence,3,0,0,11,2026-12-04T22:30:49+00:00,Bologna FC 1909
-Charles De Ketelaere,Atalanta BC,ATA,Midfield,3,3,0,13,2026-12-04T22:30:49+00:00,Atalanta BC
-Alieu Njie,ACF Fiorentina,FIO,Offence,3,2,0,13,2026-12-04T22:30:49+00:00,ACF Fiorentina
-Tomáš Bobček,Frosinone Calcio,FRO,Offence,3,0,0,11,2026-12-04T22:30:49+00:00,Frosinone Calcio
-Hassane Kamara,Udinese Calcio,UDI,Defence,2,2,0,13,2026-12-04T22:30:49+00:00,Udinese Calcio
-Piotr Zieliński,FC Internazionale Milano,INT,Midfield,2,2,1,12,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Tiago Gabriel,US Lecce,USL,Defence,2,1,0,11,2026-12-04T22:30:49+00:00,US Lecce
-Cas Odenthal,US Sassuolo Calcio,SAS,Defence,2,0,0,13,2026-12-04T22:30:49+00:00,US Sassuolo Calcio
-Domenico Berardi,US Sassuolo Calcio,SAS,Offence,2,0,0,11,2026-12-04T22:30:49+00:00,US Sassuolo Calcio
-Teun Koopmeiners,Juventus FC,JUV,Midfield,2,1,0,13,2026-12-04T22:30:49+00:00,Juventus FC
-Assane Diao,Como 1907,COM,Offence,2,1,0,7,2026-12-04T22:30:49+00:00,Como 1907
-Matteo Politano,SSC Napoli,NAP,Offence,2,3,0,13,2026-12-04T22:30:49+00:00,SSC Napoli
-Éderson,Atalanta BC,ATA,Midfield,2,0,1,13,2026-12-04T22:30:49+00:00,Atalanta BC
-Mario Hermoso,AS Roma,ROM,Defence,2,0,0,14,2026-12-04T22:30:49+00:00,AS Roma
-Akor Adams,Venezia FC,VEN,Offence,2,0,0,13,2026-12-04T22:30:49+00:00,Venezia FC
-Antoine Hainaut,Venezia FC,VEN,Defence,2,2,0,13,2026-12-04T22:30:49+00:00,Venezia FC
-Lassana Coulibaly,US Lecce,USL,Midfield,2,2,0,10,2026-12-04T22:30:49+00:00,US Lecce
-Sebastiano Esposito,US Sassuolo Calcio,SAS,Offence,2,2,0,11,2026-12-04T22:30:49+00:00,US Sassuolo Calcio
-Edon Zhegrova,Juventus FC,JUV,Offence,2,3,0,12,2026-12-04T22:30:49+00:00,Juventus FC
-José Romero,Parma Calcio 1913,PAR,Offence,2,0,0,11,2026-12-04T22:30:49+00:00,Parma Calcio 1913
-Carlos Augusto Lobaton,FC Internazionale Milano,INT,Defence,2,2,0,13,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Ange-Yoan Bonny,FC Internazionale Milano,INT,Offence,2,0,0,11,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Sandro Kulenović,Torino FC,TOR,Offence,2,0,0,13,2026-12-04T22:30:49+00:00,Torino FC
-Manu Koné,AS Roma,ROM,Midfield,2,1,0,10,2026-12-04T22:30:49+00:00,AS Roma
-Mattia Zaccagni,SS Lazio,LAZ,Offence,2,7,1,11,2026-12-04T22:30:49+00:00,SS Lazio
-Álex Jiménez,ACF Fiorentina,FIO,Defence,2,2,0,13,2026-12-04T22:30:49+00:00,ACF Fiorentina
-Junior Messias,Genoa CFC,GEN,Offence,2,2,0,13,2026-12-04T22:30:49+00:00,Genoa CFC
-Riccardo Orsolini,Bologna FC 1909,BOL,Offence,2,0,1,9,2026-12-04T22:30:49+00:00,Bologna FC 1909
-Andrea Pinamonti,SS Lazio,LAZ,Offence,2,1,0,11,2026-12-04T22:30:49+00:00,SS Lazio
-Randal Kolo Muani,Juventus FC,JUV,Offence,2,2,1,13,2026-12-04T22:30:49+00:00,Juventus FC
-Franck Kessié,Atalanta BC,ATA,Midfield,2,0,1,7,2026-12-04T22:30:49+00:00,Atalanta BC
-Kristian Thorstvedt,US Sassuolo Calcio,SAS,Midfield,2,0,0,12,2026-12-04T22:30:49+00:00,US Sassuolo Calcio
-Santiago Castro,AS Roma,ROM,Offence,2,2,0,14,2026-12-04T22:30:49+00:00,AS Roma
-Emanuele Lulli,AS Roma,ROM,Defence,2,2,0,14,2026-12-04T22:30:49+00:00,AS Roma
-Konan N'Dri,US Lecce,USL,Offence,2,0,0,13,2026-12-04T22:30:49+00:00,US Lecce
-Oliver Nielsen,SS Lazio,LAZ,Defence,2,0,0,13,2026-12-04T22:30:49+00:00,SS Lazio
-Giovanni Simeone,Torino FC,TOR,Offence,2,1,0,13,2026-12-04T22:30:49+00:00,Torino FC
-Leonardo Balerdi,AS Roma,ROM,Defence,2,0,0,13,2026-12-04T22:30:49+00:00,AS Roma
-Kenneth Taylor,SS Lazio,LAZ,Midfield,2,2,0,12,2026-12-04T22:30:49+00:00,SS Lazio
-Romano Schmid,Frosinone Calcio,FRO,Midfield,2,4,0,13,2026-12-04T22:30:49+00:00,Frosinone Calcio
-Mikael Egill Ellertsson,Genoa CFC,GEN,Midfield,2,1,0,13,2026-12-04T22:30:49+00:00,Genoa CFC
-M'Bala Nzola,Cagliari Calcio,CAG,Offence,2,0,1,7,2026-12-04T22:30:49+00:00,Cagliari Calcio
-Daniel Birligea,Frosinone Calcio,FRO,Offence,2,0,0,10,2026-12-04T22:30:49+00:00,Frosinone Calcio
-Nicolò Zaniolo,Udinese Calcio,UDI,Offence,2,1,0,8,2026-12-04T22:30:49+00:00,Udinese Calcio
-Lucas Da Cunha,Como 1907,COM,Midfield,2,0,1,13,2026-12-04T22:30:49+00:00,Como 1907
-Armand Lauriente,US Sassuolo Calcio,SAS,Offence,2,1,0,13,2026-12-04T22:30:49+00:00,US Sassuolo Calcio
-Nick Woltemade,Juventus FC,JUV,Offence,2,1,0,11,2026-12-04T22:30:49+00:00,Juventus FC
-Yann Aurel Bisseck,FC Internazionale Milano,INT,Defence,1,1,0,13,2026-12-04T22:30:49+00:00,FC Internazionale Milano
-Antonio Vergara,SSC Napoli,NAP,Midfield,1,0,0,10,2026-12-04T22:30:49+00:00,SSC Napoli
-Alessandro Romano,Cagliari Calcio,CAG,Midfield,1,0,0,13,2026-12-04T22:30:49+00:00,Cagliari Calcio
-Olaf Gorter,US Lecce,USL,Midfield,1,1,0,13,2026-12-04T22:30:49+00:00,US Lecce
-Giacomo Raspadori,Atalanta BC,ATA,Offence,1,0,0,7,2026-12-04T22:30:49+00:00,Atalanta BC
-Cristian Volpato,US Sassuolo Calcio,SAS,Offence,1,0,0,8,2026-12-04T22:30:49+00:00,US Sassuolo Calcio
-Pietro Comuzzo,Torino FC,TOR,Defence,1,0,0,13,2026-12-04T22:30:49+00:00,Torino FC
-Jakub Piotrowski,Udinese Calcio,UDI,Midfield,1,0,0,9,2026-12-04T22:30:49+00:00,Udinese Calcio
-Andrea Colpani,AC Monza,MON,Midfield,1,0,0,13,2026-12-04T22:30:49+00:00,AC Monza
-Gabriele Bracaglia,Frosinone Calcio,FRO,Defence,1,1,0,12,2026-12-04T22:30:49+00:00,Frosinone Calcio
-Nicolás González,Juventus FC,JUV,Offence,1,0,0,7,2026-12-04T22:30:49+00:00,Juventus FC
+Donyell Malen,AS Roma,ROM,Offence,13,3,0,13,2026-12-05T14:22:46+00:00,AS Roma
+Gustavo Varela,AC Monza,MON,Offence,11,1,3,13,2026-12-05T14:22:46+00:00,AC Monza
+Nikola Krstović,Atalanta BC,ATA,Offence,8,2,0,13,2026-12-05T14:22:46+00:00,Atalanta BC
+Antonio Raimondo,Frosinone Calcio,FRO,Offence,8,0,0,11,2026-12-05T14:22:46+00:00,Frosinone Calcio
+Marcus Thuram-Ulien,FC Internazionale Milano,INT,Offence,8,3,0,13,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Anastasios Douvikas,Como 1907,COM,Offence,7,0,0,14,2026-12-05T14:22:46+00:00,Como 1907
+Francesco Esposito,FC Internazionale Milano,INT,Offence,6,1,0,13,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Alphadjo Cisse,AC Milan,MIL,Midfield,6,0,0,13,2026-12-05T14:22:46+00:00,AC Milan
+Adrien Rabiot,AC Milan,MIL,Midfield,6,6,0,11,2026-12-05T14:22:46+00:00,AC Milan
+Milutin Osmajić,Genoa CFC,GEN,Offence,6,1,0,12,2026-12-05T14:22:46+00:00,Genoa CFC
+Tijjani Noslin,SS Lazio,LAZ,Offence,6,4,0,13,2026-12-05T14:22:46+00:00,SS Lazio
+Che Adams,Torino FC,TOR,Offence,5,0,0,11,2026-12-05T14:22:46+00:00,Torino FC
+Davide Frattesi,SS Lazio,LAZ,Midfield,5,0,0,13,2026-12-05T14:22:46+00:00,SS Lazio
+Matias Soule,AS Roma,ROM,Offence,5,3,0,14,2026-12-05T14:22:46+00:00,AS Roma
+Rodrigo Mora,AS Roma,ROM,Midfield,5,1,0,14,2026-12-05T14:22:46+00:00,AS Roma
+Lautaro Martínez,FC Internazionale Milano,INT,Offence,5,1,0,8,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Daniel Maldini,Cagliari Calcio,CAG,Midfield,5,0,1,13,2026-12-05T14:22:46+00:00,Cagliari Calcio
+Giacomo Calò,Frosinone Calcio,FRO,Midfield,5,1,1,13,2026-12-05T14:22:46+00:00,Frosinone Calcio
+Christian Pulisic,AC Milan,MIL,Offence,5,1,0,13,2026-12-05T14:22:46+00:00,AC Milan
+Gustav Isaksen,SS Lazio,LAZ,Offence,5,2,0,13,2026-12-05T14:22:46+00:00,SS Lazio
+Kevin De Bruyne,SSC Napoli,NAP,Midfield,4,1,1,12,2026-12-05T14:22:46+00:00,SSC Napoli
+Nico Paz,Como 1907,COM,Midfield,4,4,0,14,2026-12-05T14:22:46+00:00,Como 1907
+Mateo Pellegrino,ACF Fiorentina,FIO,Offence,4,0,0,13,2026-12-05T14:22:46+00:00,ACF Fiorentina
+Franco Mastantuono,ACF Fiorentina,FIO,Offence,4,0,0,13,2026-12-05T14:22:46+00:00,ACF Fiorentina
+Diego Moreira,AC Milan,MIL,Midfield,4,4,0,11,2026-12-05T14:22:46+00:00,AC Milan
+Hakan Çalhanoğlu,FC Internazionale Milano,INT,Midfield,3,0,1,10,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Bremer,Juventus FC,JUV,Defence,3,0,0,13,2026-12-05T14:22:46+00:00,Juventus FC
+Niccolo Pisilli,AS Roma,ROM,Midfield,3,0,0,14,2026-12-05T14:22:46+00:00,AS Roma
+Gonçalo Ramos,AC Milan,MIL,Offence,3,2,1,13,2026-12-05T14:22:46+00:00,AC Milan
+Jurgen Ekkelenkamp,Udinese Calcio,UDI,Midfield,3,1,0,13,2026-12-05T14:22:46+00:00,Udinese Calcio
+Martin Baturina,Como 1907,COM,Midfield,3,1,0,14,2026-12-05T14:22:46+00:00,Como 1907
+Rasmus Højlund,SSC Napoli,NAP,Offence,3,0,0,12,2026-12-05T14:22:46+00:00,SSC Napoli
+Jay Robinson,AC Monza,MON,Offence,3,1,0,14,2026-12-05T14:22:46+00:00,AC Monza
+Simone Lontani,Parma Calcio 1913,PAR,Offence,3,0,0,13,2026-12-05T14:22:46+00:00,Parma Calcio 1913
+Giorgi Kvernadze,Frosinone Calcio,FRO,Offence,3,4,0,13,2026-12-05T14:22:46+00:00,Frosinone Calcio
+Vasilije Adzic,US Sassuolo Calcio,SAS,Midfield,3,1,0,11,2026-12-05T14:22:46+00:00,US Sassuolo Calcio
+Jacobo Ramón,Como 1907,COM,Defence,3,0,0,14,2026-12-05T14:22:46+00:00,Como 1907
+Federico Bernardeschi,Bologna FC 1909,BOL,Offence,3,0,2,14,2026-12-05T14:22:46+00:00,Bologna FC 1909
+Petar Sucic,FC Internazionale Milano,INT,Midfield,3,0,2,13,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Tommaso Pobega,Bologna FC 1909,BOL,Midfield,3,0,0,14,2026-12-05T14:22:46+00:00,Bologna FC 1909
+Scott McTominay,SSC Napoli,NAP,Midfield,3,0,0,10,2026-12-05T14:22:46+00:00,SSC Napoli
+Eljif Elmas,Atalanta BC,ATA,Midfield,3,1,0,12,2026-12-05T14:22:46+00:00,Atalanta BC
+Samuel Mbangula,Bologna FC 1909,BOL,Offence,3,0,0,11,2026-12-05T14:22:46+00:00,Bologna FC 1909
+Charles De Ketelaere,Atalanta BC,ATA,Midfield,3,3,0,13,2026-12-05T14:22:46+00:00,Atalanta BC
+Alieu Njie,ACF Fiorentina,FIO,Offence,3,2,0,13,2026-12-05T14:22:46+00:00,ACF Fiorentina
+Tomáš Bobček,Frosinone Calcio,FRO,Offence,3,0,0,11,2026-12-05T14:22:46+00:00,Frosinone Calcio
+Hassane Kamara,Udinese Calcio,UDI,Defence,2,2,0,13,2026-12-05T14:22:46+00:00,Udinese Calcio
+Piotr Zieliński,FC Internazionale Milano,INT,Midfield,2,2,1,12,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Tiago Gabriel,US Lecce,USL,Defence,2,1,0,11,2026-12-05T14:22:46+00:00,US Lecce
+Cas Odenthal,US Sassuolo Calcio,SAS,Defence,2,0,0,13,2026-12-05T14:22:46+00:00,US Sassuolo Calcio
+Domenico Berardi,US Sassuolo Calcio,SAS,Offence,2,0,0,11,2026-12-05T14:22:46+00:00,US Sassuolo Calcio
+Teun Koopmeiners,Juventus FC,JUV,Midfield,2,1,0,13,2026-12-05T14:22:46+00:00,Juventus FC
+Assane Diao,Como 1907,COM,Offence,2,1,0,8,2026-12-05T14:22:46+00:00,Como 1907
+Matteo Politano,SSC Napoli,NAP,Offence,2,3,0,13,2026-12-05T14:22:46+00:00,SSC Napoli
+Éderson,Atalanta BC,ATA,Midfield,2,0,1,13,2026-12-05T14:22:46+00:00,Atalanta BC
+Mario Hermoso,AS Roma,ROM,Defence,2,0,0,14,2026-12-05T14:22:46+00:00,AS Roma
+Akor Adams,Venezia FC,VEN,Offence,2,0,0,13,2026-12-05T14:22:46+00:00,Venezia FC
+Antoine Hainaut,Venezia FC,VEN,Defence,2,2,0,13,2026-12-05T14:22:46+00:00,Venezia FC
+Lassana Coulibaly,US Lecce,USL,Midfield,2,2,0,10,2026-12-05T14:22:46+00:00,US Lecce
+Sebastiano Esposito,US Sassuolo Calcio,SAS,Offence,2,2,0,11,2026-12-05T14:22:46+00:00,US Sassuolo Calcio
+Edon Zhegrova,Juventus FC,JUV,Offence,2,3,0,12,2026-12-05T14:22:46+00:00,Juventus FC
+José Romero,Parma Calcio 1913,PAR,Offence,2,0,0,11,2026-12-05T14:22:46+00:00,Parma Calcio 1913
+Carlos Augusto Lobaton,FC Internazionale Milano,INT,Defence,2,2,0,13,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Ange-Yoan Bonny,FC Internazionale Milano,INT,Offence,2,0,0,11,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Sandro Kulenović,Torino FC,TOR,Offence,2,0,0,13,2026-12-05T14:22:46+00:00,Torino FC
+Manu Koné,AS Roma,ROM,Midfield,2,1,0,10,2026-12-05T14:22:46+00:00,AS Roma
+Mattia Zaccagni,SS Lazio,LAZ,Offence,2,7,1,11,2026-12-05T14:22:46+00:00,SS Lazio
+Álex Jiménez,ACF Fiorentina,FIO,Defence,2,2,0,13,2026-12-05T14:22:46+00:00,ACF Fiorentina
+Junior Messias,Genoa CFC,GEN,Offence,2,2,0,13,2026-12-05T14:22:46+00:00,Genoa CFC
+Riccardo Orsolini,Bologna FC 1909,BOL,Offence,2,0,1,9,2026-12-05T14:22:46+00:00,Bologna FC 1909
+Andrea Pinamonti,SS Lazio,LAZ,Offence,2,1,0,11,2026-12-05T14:22:46+00:00,SS Lazio
+Randal Kolo Muani,Juventus FC,JUV,Offence,2,2,1,13,2026-12-05T14:22:46+00:00,Juventus FC
+Franck Kessié,Atalanta BC,ATA,Midfield,2,0,1,7,2026-12-05T14:22:46+00:00,Atalanta BC
+Kristian Thorstvedt,US Sassuolo Calcio,SAS,Midfield,2,0,0,12,2026-12-05T14:22:46+00:00,US Sassuolo Calcio
+Santiago Castro,AS Roma,ROM,Offence,2,2,0,14,2026-12-05T14:22:46+00:00,AS Roma
+Emanuele Lulli,AS Roma,ROM,Defence,2,2,0,14,2026-12-05T14:22:46+00:00,AS Roma
+Konan N'Dri,US Lecce,USL,Offence,2,0,0,13,2026-12-05T14:22:46+00:00,US Lecce
+Oliver Nielsen,SS Lazio,LAZ,Defence,2,0,0,13,2026-12-05T14:22:46+00:00,SS Lazio
+Giovanni Simeone,Torino FC,TOR,Offence,2,1,0,13,2026-12-05T14:22:46+00:00,Torino FC
+Leonardo Balerdi,AS Roma,ROM,Defence,2,0,0,13,2026-12-05T14:22:46+00:00,AS Roma
+Kenneth Taylor,SS Lazio,LAZ,Midfield,2,2,0,12,2026-12-05T14:22:46+00:00,SS Lazio
+Romano Schmid,Frosinone Calcio,FRO,Midfield,2,4,0,13,2026-12-05T14:22:46+00:00,Frosinone Calcio
+Mikael Egill Ellertsson,Genoa CFC,GEN,Midfield,2,1,0,13,2026-12-05T14:22:46+00:00,Genoa CFC
+M'Bala Nzola,Cagliari Calcio,CAG,Offence,2,0,1,7,2026-12-05T14:22:46+00:00,Cagliari Calcio
+Daniel Birligea,Frosinone Calcio,FRO,Offence,2,0,0,10,2026-12-05T14:22:46+00:00,Frosinone Calcio
+Nicolò Zaniolo,Udinese Calcio,UDI,Offence,2,1,0,8,2026-12-05T14:22:46+00:00,Udinese Calcio
+Lucas Da Cunha,Como 1907,COM,Midfield,2,0,1,14,2026-12-05T14:22:46+00:00,Como 1907
+Armand Lauriente,US Sassuolo Calcio,SAS,Offence,2,1,0,13,2026-12-05T14:22:46+00:00,US Sassuolo Calcio
+Nick Woltemade,Juventus FC,JUV,Offence,2,1,0,11,2026-12-05T14:22:46+00:00,Juventus FC
+Yann Aurel Bisseck,FC Internazionale Milano,INT,Defence,1,1,0,13,2026-12-05T14:22:46+00:00,FC Internazionale Milano
+Antonio Vergara,SSC Napoli,NAP,Midfield,1,0,0,10,2026-12-05T14:22:46+00:00,SSC Napoli
+Alessandro Romano,Cagliari Calcio,CAG,Midfield,1,0,0,13,2026-12-05T14:22:46+00:00,Cagliari Calcio
+Olaf Gorter,US Lecce,USL,Midfield,1,1,0,13,2026-12-05T14:22:46+00:00,US Lecce
+Giacomo Raspadori,Atalanta BC,ATA,Offence,1,0,0,7,2026-12-05T14:22:46+00:00,Atalanta BC
+Cristian Volpato,US Sassuolo Calcio,SAS,Offence,1,0,0,8,2026-12-05T14:22:46+00:00,US Sassuolo Calcio
+Pietro Comuzzo,Torino FC,TOR,Defence,1,0,0,13,2026-12-05T14:22:46+00:00,Torino FC
+Jakub Piotrowski,Udinese Calcio,UDI,Midfield,1,0,0,9,2026-12-05T14:22:46+00:00,Udinese Calcio
+Andrea Colpani,AC Monza,MON,Midfield,1,0,0,14,2026-12-05T14:22:46+00:00,AC Monza
+Gabriele Bracaglia,Frosinone Calcio,FRO,Defence,1,1,0,12,2026-12-05T14:22:46+00:00,Frosinone Calcio
+Nicolás González,Juventus FC,JUV,Offence,1,0,0,7,2026-12-05T14:22:46+00:00,Juventus FC

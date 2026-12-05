@@ -190,7 +190,7 @@ element,name,web,team,position,status,chance,news
 170,Emmanuel Emegha,Emegha,Chelsea,FWD,a,100.0,
 200,Maxence Lacroix,Lacroix,Chelsea,DEF,i,0.0,Hamstring injury - Unknown return date
 560,Mike Penders,Penders,Chelsea,GKP,a,,
-561,Aaron Anselmino,Anselmino,Chelsea,DEF,i,0.0,Unspecified injury - Unknown return date
+561,Aaron Anselmino,Anselmino,Chelsea,DEF,i,0.0,Thigh injury - Unknown return date
 568,Valentín Barco,Barco,Chelsea,MID,a,,
 583,Pep Chavarría,Chavarria,Chelsea,DEF,a,100.0,
 662,Mahdi Nicoll-Jazuli,Nicoll-Jazuli,Chelsea,MID,a,,
@@ -441,7 +441,7 @@ element,name,web,team,position,status,chance,news
 354,Vitezslav Jaros,Jaros,Liverpool,GKP,i,0.0,Knee injury - Unknown return date
 355,Harvey Davies,Davies,Liverpool,GKP,a,,
 356,Virgil van Dijk,Virgil,Liverpool,DEF,a,100.0,
-357,Jeremie Frimpong,Frimpong,Liverpool,DEF,a,100.0,
+357,Jeremie Frimpong,Frimpong,Liverpool,DEF,d,75.0,Illness - 75% chance of playing
 358,Milos Kerkez,Kerkez,Liverpool,DEF,a,,
 359,Joe Gomez,Gomez,Liverpool,DEF,a,100.0,
 360,Conor Bradley,Bradley,Liverpool,DEF,i,0.0,Knee injury - Expected back 12 Dec
@@ -456,7 +456,7 @@ element,name,web,team,position,status,chance,news
 369,Rio Ngumoha,Ngumoha,Liverpool,MID,a,,
 370,Federico Chiesa,Chiesa,Liverpool,MID,a,100.0,
 371,Ryan Gravenberch,Gravenberch,Liverpool,MID,i,0.0,Foot injury - Unknown return date
-372,Alexis Mac Allister,Mac Allister,Liverpool,MID,a,,
+372,Alexis Mac Allister,Mac Allister,Liverpool,MID,s,0.0,Suspended until 19 Dec
 373,Curtis Jones,C.Jones,Liverpool,MID,u,0.0,Has joined Internazionale permanently
 374,Endo Wataru,Endo,Liverpool,MID,a,100.0,
 375,Trey Nyoni,Nyoni,Liverpool,MID,a,,
@@ -469,7 +469,7 @@ element,name,web,team,position,status,chance,news
 382,Jayden Danns,Danns,Liverpool,FWD,a,100.0,
 383,Harvey Elliott,Elliott,Liverpool,MID,u,0.0,Has joined Valencia on loan for the rest of the season
 579,Ronald Araujo,Araujo,Liverpool,DEF,a,,
-627,Bradley Barcola,Barcola,Liverpool,MID,a,,
+627,Bradley Barcola,Barcola,Liverpool,MID,s,0.0,Suspended until 19 Dec
 155,Enzo Fernández,Enzo,Man City,MID,a,,
 237,Iliman Ndiaye,Ndiaye,Man City,MID,a,,
 384,Gianluigi Donnarumma,Donnarumma,Man City,GKP,a,,
