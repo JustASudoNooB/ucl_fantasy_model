@@ -1,6 +1,6 @@
 /* Zero xG service worker: network first, so forecasts are always the latest when online; the last copy
-   of every page and of the data is kept for offline use. Built 2026-12-05T14:24:04Z. */
-const CACHE = "zxg-2026-12-05T14:24:04Z";
+   of every page and of the data is kept for offline use. Built 2026-12-05T22:20:54Z. */
+const CACHE = "zxg-2026-12-05T22:20:54Z";
 const SHELL = ["./", "./league/", "./league/data.json", "./ucl/", "./manifest.webmanifest", "./icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {

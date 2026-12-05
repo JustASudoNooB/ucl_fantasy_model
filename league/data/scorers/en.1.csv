@@ -1,101 +1,101 @@
 player,team_fd,tla,position,goals,assists,penalties,played,read_at,team
-Erling Haaland,Manchester City FC,MCI,Offence,11,0,0,13,2026-12-05T14:22:46+00:00,Manchester City FC
-Alexander Isak,Liverpool FC,LIV,Offence,7,0,0,13,2026-12-05T14:22:46+00:00,Liverpool FC
-Thierno Barry,Everton FC,EVE,Offence,6,2,0,13,2026-12-05T14:22:46+00:00,Everton FC
-Marcus Tavernier,AFC Bournemouth,BOU,Offence,6,1,0,14,2026-12-05T14:22:46+00:00,AFC Bournemouth
-Harvey Barnes,Newcastle United FC,NEW,Offence,6,2,1,13,2026-12-05T14:22:46+00:00,Newcastle United FC
-Nicolas Jackson,Aston Villa FC,AVL,Offence,6,1,0,13,2026-12-05T14:22:46+00:00,Aston Villa FC
-Evanilson,AFC Bournemouth,BOU,Offence,6,5,0,14,2026-12-05T14:22:46+00:00,AFC Bournemouth
-Oliver McBurnie,Hull City AFC,HUL,Offence,6,3,2,13,2026-12-05T14:22:46+00:00,Hull City AFC
-João Pedro,Chelsea FC,CHE,Offence,5,3,0,6,2026-12-05T14:22:46+00:00,Chelsea FC
-Morgan Rogers,Chelsea FC,CHE,Midfield,5,2,0,14,2026-12-05T14:22:46+00:00,Chelsea FC
-Rayan Cherki,Manchester City FC,MCI,Midfield,5,2,0,12,2026-12-05T14:22:46+00:00,Manchester City FC
-Dominic Calvert-Lewin,Leeds United FC,LEE,Offence,5,2,1,14,2026-12-05T14:22:46+00:00,Leeds United FC
-Kai Havertz,Arsenal FC,ARS,Offence,4,1,0,13,2026-12-05T14:22:46+00:00,Arsenal FC
-Keane Lewis-Potter,Brentford FC,BRE,Defence,4,1,0,13,2026-12-05T14:22:46+00:00,Brentford FC
-Pascal Groß,Brighton & Hove Albion FC,BHA,Midfield,4,4,2,13,2026-12-05T14:22:46+00:00,Brighton & Hove Albion FC
-Kevin Schade,Brentford FC,BRE,Offence,4,0,0,13,2026-12-05T14:22:46+00:00,Brentford FC
-Bruno Fernandes,Manchester United FC,MUN,Midfield,4,2,2,14,2026-12-05T14:22:46+00:00,Manchester United FC
-Bryan Mbeumo,Manchester United FC,MUN,Offence,4,1,0,14,2026-12-05T14:22:46+00:00,Manchester United FC
-Noah Okafor,Leeds United FC,LEE,Offence,4,0,0,13,2026-12-05T14:22:46+00:00,Leeds United FC
-Rodrigo Muniz,Fulham FC,FUL,Offence,4,0,1,13,2026-12-05T14:22:46+00:00,Fulham FC
-Emanuel Emegha,Chelsea FC,CHE,Offence,4,0,0,6,2026-12-05T14:22:46+00:00,Chelsea FC
-Bukayo Saka,Arsenal FC,ARS,Offence,3,0,1,7,2026-12-05T14:22:46+00:00,Arsenal FC
-Martin Ødegaard,Arsenal FC,ARS,Midfield,3,1,0,13,2026-12-05T14:22:46+00:00,Arsenal FC
-Emersonn,Ipswich Town FC,IPS,Offence,3,1,0,14,2026-12-05T14:22:46+00:00,Ipswich Town FC
-Kiernan Dewsbury Hall,Everton FC,EVE,Midfield,3,1,0,13,2026-12-05T14:22:46+00:00,Everton FC
-Vitaly Janelt,Brentford FC,BRE,Midfield,3,0,0,12,2026-12-05T14:22:46+00:00,Brentford FC
-Jack Hinshelwood,Brighton & Hove Albion FC,BHA,Midfield,3,0,0,8,2026-12-05T14:22:46+00:00,Brighton & Hove Albion FC
-Dominik Szoboszlai,Liverpool FC,LIV,Midfield,3,1,1,12,2026-12-05T14:22:46+00:00,Liverpool FC
-Cole Palmer,Chelsea FC,CHE,Midfield,3,3,1,14,2026-12-05T14:22:46+00:00,Chelsea FC
-Morgan Gibbs-White,Nottingham Forest FC,NOT,Midfield,3,4,2,12,2026-12-05T14:22:46+00:00,Nottingham Forest FC
-Víctor Muñoz,Liverpool FC,LIV,Offence,3,1,0,13,2026-12-05T14:22:46+00:00,Liverpool FC
-Pedro Neto,Chelsea FC,CHE,Offence,3,3,0,14,2026-12-05T14:22:46+00:00,Chelsea FC
-Leif Davis,Ipswich Town FC,IPS,Defence,3,1,0,14,2026-12-05T14:22:46+00:00,Ipswich Town FC
-Enzo Le Fée,Sunderland AFC,SUN,Midfield,3,1,3,12,2026-12-05T14:22:46+00:00,Sunderland AFC
-Jørgen Strand Larsen,Crystal Palace FC,CRY,Offence,3,1,0,12,2026-12-05T14:22:46+00:00,Crystal Palace FC
-Liam Delap,Nottingham Forest FC,NOT,Offence,3,0,0,12,2026-12-05T14:22:46+00:00,Nottingham Forest FC
-Alysson,Aston Villa FC,AVL,Offence,3,0,0,13,2026-12-05T14:22:46+00:00,Aston Villa FC
-Justin Kluivert,AFC Bournemouth,BOU,Midfield,3,2,0,11,2026-12-05T14:22:46+00:00,AFC Bournemouth
-Mohamed Belloumi,Hull City AFC,HUL,Offence,3,3,0,13,2026-12-05T14:22:46+00:00,Hull City AFC
-Charalampos Kostoulas,Brighton & Hove Albion FC,BHA,Offence,3,2,0,13,2026-12-05T14:22:46+00:00,Brighton & Hove Albion FC
-Yasin Ayari,Brighton & Hove Albion FC,BHA,Midfield,3,1,0,12,2026-12-05T14:22:46+00:00,Brighton & Hove Albion FC
-Enzo Fernández,Manchester City FC,MCI,Midfield,3,0,0,12,2026-12-05T14:22:46+00:00,Manchester City FC
-Brian Brobbey,Sunderland AFC,SUN,Offence,3,0,0,8,2026-12-05T14:22:46+00:00,Sunderland AFC
-Jack Rudoni,Coventry City FC,COV,Midfield,3,3,1,14,2026-12-05T14:22:46+00:00,Coventry City FC
-James Maddison,Tottenham Hotspur FC,TOT,Midfield,3,0,0,10,2026-12-05T14:22:46+00:00,Tottenham Hotspur FC
-Florian Wirtz,Liverpool FC,LIV,Midfield,3,5,0,14,2026-12-05T14:22:46+00:00,Liverpool FC
-Jack Clarke,Ipswich Town FC,IPS,Offence,2,1,1,14,2026-12-05T14:22:46+00:00,Ipswich Town FC
-Maxim De Cuyper,Brighton & Hove Albion FC,BHA,Defence,2,3,0,13,2026-12-05T14:22:46+00:00,Brighton & Hove Albion FC
-Anthony Elanga,Newcastle United FC,NEW,Offence,2,1,0,9,2026-12-05T14:22:46+00:00,Newcastle United FC
-Joe Willock,Newcastle United FC,NEW,Midfield,2,1,0,13,2026-12-05T14:22:46+00:00,Newcastle United FC
-Joshua King,Fulham FC,FUL,Midfield,2,1,0,13,2026-12-05T14:22:46+00:00,Fulham FC
-Dan Ndoye,Nottingham Forest FC,NOT,Offence,2,0,0,13,2026-12-05T14:22:46+00:00,Nottingham Forest FC
-Wilson Isidor,Sunderland AFC,SUN,Offence,2,0,0,11,2026-12-05T14:22:46+00:00,Sunderland AFC
-Malick Yalcouyé,Brighton & Hove Albion FC,BHA,Midfield,2,0,0,10,2026-12-05T14:22:46+00:00,Brighton & Hove Albion FC
-Jayden Bogle,Leeds United FC,LEE,Defence,2,0,0,13,2026-12-05T14:22:46+00:00,Leeds United FC
-Tyrick Mitchell,Crystal Palace FC,CRY,Defence,2,0,0,13,2026-12-05T14:22:46+00:00,Crystal Palace FC
-Zian Flemming,Ipswich Town FC,IPS,Offence,2,0,1,12,2026-12-05T14:22:46+00:00,Ipswich Town FC
-Igor Jesus,Nottingham Forest FC,NOT,Offence,2,0,0,9,2026-12-05T14:22:46+00:00,Nottingham Forest FC
-Bruno Guimarães,Arsenal FC,ARS,Midfield,2,0,0,12,2026-12-05T14:22:46+00:00,Arsenal FC
-Thiago,Brentford FC,BRE,Offence,2,2,0,10,2026-12-05T14:22:46+00:00,Brentford FC
-Fabio Carvalho,Brentford FC,BRE,Midfield,2,1,0,9,2026-12-05T14:22:46+00:00,Brentford FC
-Johan Manzambi,Aston Villa FC,AVL,Midfield,2,4,0,11,2026-12-05T14:22:46+00:00,Aston Villa FC
-Jan Paul van Hecke,Tottenham Hotspur FC,TOT,Defence,2,0,0,13,2026-12-05T14:22:46+00:00,Tottenham Hotspur FC
-Antoine Semenyo,Manchester City FC,MCI,Offence,2,3,0,8,2026-12-05T14:22:46+00:00,Manchester City FC
-Jordan Henderson,Chelsea FC,CHE,Midfield,2,1,0,9,2026-12-05T14:22:46+00:00,Chelsea FC
-John McGinn,Aston Villa FC,AVL,Midfield,2,4,1,14,2026-12-05T14:22:46+00:00,Aston Villa FC
-Kristoffer Ajer,Brentford FC,BRE,Defence,2,0,0,13,2026-12-05T14:22:46+00:00,Brentford FC
-Dominic Solanke,Tottenham Hotspur FC,TOT,Offence,2,1,0,13,2026-12-05T14:22:46+00:00,Tottenham Hotspur FC
-Yeremi Pino,Crystal Palace FC,CRY,Offence,2,1,0,13,2026-12-05T14:22:46+00:00,Crystal Palace FC
-Diego Gómez,Brighton & Hove Albion FC,BHA,Midfield,2,2,0,13,2026-12-05T14:22:46+00:00,Brighton & Hove Albion FC
-Noni Madueke,Arsenal FC,ARS,Offence,2,0,0,13,2026-12-05T14:22:46+00:00,Arsenal FC
-Julio Enciso,Ipswich Town FC,IPS,Midfield,2,3,0,14,2026-12-05T14:22:46+00:00,Ipswich Town FC
-Dango Ouattara,Brentford FC,BRE,Offence,2,3,0,13,2026-12-05T14:22:46+00:00,Brentford FC
-Tatsuhiro Sakamoto,Coventry City FC,COV,Offence,2,0,0,14,2026-12-05T14:22:46+00:00,Coventry City FC
-Taiwo Awoniyi,Coventry City FC,COV,Offence,2,0,0,9,2026-12-05T14:22:46+00:00,Coventry City FC
-Eberechi Eze,Arsenal FC,ARS,Midfield,2,0,0,13,2026-12-05T14:22:46+00:00,Arsenal FC
-Sean Longstaff,Leeds United FC,LEE,Midfield,2,1,0,14,2026-12-05T14:22:46+00:00,Leeds United FC
-Callum Wilson,Brentford FC,BRE,Offence,2,0,0,12,2026-12-05T14:22:46+00:00,Brentford FC
-João Gomes,Aston Villa FC,AVL,Midfield,2,1,0,11,2026-12-05T14:22:46+00:00,Aston Villa FC
-Brandon Thomas-Asante,Coventry City FC,COV,Offence,2,2,0,14,2026-12-05T14:22:46+00:00,Coventry City FC
-Estevao,Chelsea FC,CHE,Offence,2,0,0,14,2026-12-05T14:22:46+00:00,Chelsea FC
-Semi Ajayi,Hull City AFC,HUL,Defence,1,0,0,14,2026-12-05T14:22:46+00:00,Hull City AFC
-Nobel Mendy,Hull City AFC,HUL,Defence,1,0,0,11,2026-12-05T14:22:46+00:00,Hull City AFC
-Nilson Angulo,Sunderland AFC,SUN,Offence,1,1,0,13,2026-12-05T14:22:46+00:00,Sunderland AFC
-Anton Stach,Leeds United FC,LEE,Midfield,1,0,0,13,2026-12-05T14:22:46+00:00,Leeds United FC
-Michael Kayode,Brentford FC,BRE,Defence,1,1,0,13,2026-12-05T14:22:46+00:00,Brentford FC
-Marc Guéhi,Manchester City FC,MCI,Defence,1,1,0,13,2026-12-05T14:22:46+00:00,Manchester City FC
-Joško Gvardiol,Manchester City FC,MCI,Defence,1,4,0,13,2026-12-05T14:22:46+00:00,Manchester City FC
-Cody Gakpo,Liverpool FC,LIV,Offence,1,3,0,9,2026-12-05T14:22:46+00:00,Liverpool FC
-Gonzalo García,Fulham FC,FUL,Offence,1,0,0,13,2026-12-05T14:22:46+00:00,Fulham FC
-Alex Scott,AFC Bournemouth,BOU,Midfield,1,1,0,10,2026-12-05T14:22:46+00:00,AFC Bournemouth
-James Tarkowski,Everton FC,EVE,Defence,1,1,0,11,2026-12-05T14:22:46+00:00,Everton FC
-Liam Millar,Hull City AFC,HUL,Offence,1,0,0,2,2026-12-05T14:22:46+00:00,Hull City AFC
-Yoane Wissa,Newcastle United FC,NEW,Offence,1,1,0,13,2026-12-05T14:22:46+00:00,Newcastle United FC
-Romeo Lavia,Chelsea FC,CHE,Midfield,1,1,0,14,2026-12-05T14:22:46+00:00,Chelsea FC
-Chuba Akpom,Ipswich Town FC,IPS,Offence,1,0,0,13,2026-12-05T14:22:46+00:00,Ipswich Town FC
-Jacob Ramsey,Newcastle United FC,NEW,Midfield,1,0,0,9,2026-12-05T14:22:46+00:00,Newcastle United FC
-Luka Vušković,Brighton & Hove Albion FC,BHA,Defence,1,0,0,13,2026-12-05T14:22:46+00:00,Brighton & Hove Albion FC
-César Palacios,Fulham FC,FUL,Midfield,1,0,0,13,2026-12-05T14:22:46+00:00,Fulham FC
-Ben Chilwell,Crystal Palace FC,CRY,Defence,1,0,0,10,2026-12-05T14:22:46+00:00,Crystal Palace FC
+Erling Haaland,Manchester City FC,MCI,Offence,12,0,1,14,2026-12-05T22:19:29+00:00,Manchester City FC
+Alexander Isak,Liverpool FC,LIV,Offence,7,0,0,13,2026-12-05T22:19:29+00:00,Liverpool FC
+Dominic Calvert-Lewin,Leeds United FC,LEE,Offence,7,2,1,14,2026-12-05T22:19:29+00:00,Leeds United FC
+Thierno Barry,Everton FC,EVE,Offence,6,2,0,13,2026-12-05T22:19:29+00:00,Everton FC
+Marcus Tavernier,AFC Bournemouth,BOU,Offence,6,1,0,14,2026-12-05T22:19:29+00:00,AFC Bournemouth
+Harvey Barnes,Newcastle United FC,NEW,Offence,6,2,1,13,2026-12-05T22:19:29+00:00,Newcastle United FC
+Nicolas Jackson,Aston Villa FC,AVL,Offence,6,1,0,13,2026-12-05T22:19:29+00:00,Aston Villa FC
+Evanilson,AFC Bournemouth,BOU,Offence,6,5,0,14,2026-12-05T22:19:29+00:00,AFC Bournemouth
+Oliver McBurnie,Hull City AFC,HUL,Offence,6,3,2,13,2026-12-05T22:19:29+00:00,Hull City AFC
+João Pedro,Chelsea FC,CHE,Offence,5,3,0,6,2026-12-05T22:19:29+00:00,Chelsea FC
+Morgan Rogers,Chelsea FC,CHE,Midfield,5,2,0,14,2026-12-05T22:19:29+00:00,Chelsea FC
+Rayan Cherki,Manchester City FC,MCI,Midfield,5,2,0,13,2026-12-05T22:19:29+00:00,Manchester City FC
+Bruno Fernandes,Manchester United FC,MUN,Midfield,5,4,2,14,2026-12-05T22:19:29+00:00,Manchester United FC
+Kai Havertz,Arsenal FC,ARS,Offence,4,1,0,13,2026-12-05T22:19:29+00:00,Arsenal FC
+Keane Lewis-Potter,Brentford FC,BRE,Defence,4,1,0,14,2026-12-05T22:19:29+00:00,Brentford FC
+Pascal Groß,Brighton & Hove Albion FC,BHA,Midfield,4,4,2,14,2026-12-05T22:19:29+00:00,Brighton & Hove Albion FC
+Kevin Schade,Brentford FC,BRE,Offence,4,0,0,14,2026-12-05T22:19:29+00:00,Brentford FC
+Bryan Mbeumo,Manchester United FC,MUN,Offence,4,1,0,14,2026-12-05T22:19:29+00:00,Manchester United FC
+Alysson,Aston Villa FC,AVL,Offence,4,0,0,13,2026-12-05T22:19:29+00:00,Aston Villa FC
+Mohamed Belloumi,Hull City AFC,HUL,Offence,4,3,0,13,2026-12-05T22:19:29+00:00,Hull City AFC
+Noah Okafor,Leeds United FC,LEE,Offence,4,0,0,13,2026-12-05T22:19:29+00:00,Leeds United FC
+Jack Rudoni,Coventry City FC,COV,Midfield,4,3,2,14,2026-12-05T22:19:29+00:00,Coventry City FC
+Rodrigo Muniz,Fulham FC,FUL,Offence,4,0,1,13,2026-12-05T22:19:29+00:00,Fulham FC
+Emanuel Emegha,Chelsea FC,CHE,Offence,4,0,0,6,2026-12-05T22:19:29+00:00,Chelsea FC
+Bukayo Saka,Arsenal FC,ARS,Offence,3,0,1,7,2026-12-05T22:19:29+00:00,Arsenal FC
+Martin Ødegaard,Arsenal FC,ARS,Midfield,3,1,0,13,2026-12-05T22:19:29+00:00,Arsenal FC
+Emersonn,Ipswich Town FC,IPS,Offence,3,1,0,14,2026-12-05T22:19:29+00:00,Ipswich Town FC
+Kiernan Dewsbury Hall,Everton FC,EVE,Midfield,3,1,0,13,2026-12-05T22:19:29+00:00,Everton FC
+Vitaly Janelt,Brentford FC,BRE,Midfield,3,0,0,13,2026-12-05T22:19:29+00:00,Brentford FC
+Jack Hinshelwood,Brighton & Hove Albion FC,BHA,Midfield,3,0,0,9,2026-12-05T22:19:29+00:00,Brighton & Hove Albion FC
+Dominik Szoboszlai,Liverpool FC,LIV,Midfield,3,1,1,12,2026-12-05T22:19:29+00:00,Liverpool FC
+Cole Palmer,Chelsea FC,CHE,Midfield,3,3,1,14,2026-12-05T22:19:29+00:00,Chelsea FC
+Morgan Gibbs-White,Nottingham Forest FC,NOT,Midfield,3,4,2,13,2026-12-05T22:19:29+00:00,Nottingham Forest FC
+Víctor Muñoz,Liverpool FC,LIV,Offence,3,1,0,13,2026-12-05T22:19:29+00:00,Liverpool FC
+Pedro Neto,Chelsea FC,CHE,Offence,3,3,0,14,2026-12-05T22:19:29+00:00,Chelsea FC
+Leif Davis,Ipswich Town FC,IPS,Defence,3,1,0,14,2026-12-05T22:19:29+00:00,Ipswich Town FC
+Enzo Le Fée,Sunderland AFC,SUN,Midfield,3,1,3,12,2026-12-05T22:19:29+00:00,Sunderland AFC
+Jørgen Strand Larsen,Crystal Palace FC,CRY,Offence,3,1,0,12,2026-12-05T22:19:29+00:00,Crystal Palace FC
+Liam Delap,Nottingham Forest FC,NOT,Offence,3,0,0,12,2026-12-05T22:19:29+00:00,Nottingham Forest FC
+Justin Kluivert,AFC Bournemouth,BOU,Midfield,3,2,0,11,2026-12-05T22:19:29+00:00,AFC Bournemouth
+Charalampos Kostoulas,Brighton & Hove Albion FC,BHA,Offence,3,2,0,14,2026-12-05T22:19:29+00:00,Brighton & Hove Albion FC
+Yasin Ayari,Brighton & Hove Albion FC,BHA,Midfield,3,1,0,13,2026-12-05T22:19:29+00:00,Brighton & Hove Albion FC
+Thiago,Brentford FC,BRE,Offence,3,2,0,11,2026-12-05T22:19:29+00:00,Brentford FC
+Enzo Fernández,Manchester City FC,MCI,Midfield,3,0,0,13,2026-12-05T22:19:29+00:00,Manchester City FC
+Brian Brobbey,Sunderland AFC,SUN,Offence,3,0,0,8,2026-12-05T22:19:29+00:00,Sunderland AFC
+Matheus Cunha,Manchester United FC,MUN,Offence,3,2,0,14,2026-12-05T22:19:29+00:00,Manchester United FC
+Yeremi Pino,Crystal Palace FC,CRY,Offence,3,2,0,13,2026-12-05T22:19:29+00:00,Crystal Palace FC
+James Maddison,Tottenham Hotspur FC,TOT,Midfield,3,0,0,10,2026-12-05T22:19:29+00:00,Tottenham Hotspur FC
+Florian Wirtz,Liverpool FC,LIV,Midfield,3,5,0,14,2026-12-05T22:19:29+00:00,Liverpool FC
+Jean-Philippe Mateta,Crystal Palace FC,CRY,Offence,3,0,0,6,2026-12-05T22:19:29+00:00,Crystal Palace FC
+Jack Clarke,Ipswich Town FC,IPS,Offence,2,2,1,14,2026-12-05T22:19:29+00:00,Ipswich Town FC
+Maxim De Cuyper,Brighton & Hove Albion FC,BHA,Defence,2,3,0,14,2026-12-05T22:19:29+00:00,Brighton & Hove Albion FC
+Anthony Elanga,Newcastle United FC,NEW,Offence,2,1,0,9,2026-12-05T22:19:29+00:00,Newcastle United FC
+Joe Willock,Newcastle United FC,NEW,Midfield,2,1,0,13,2026-12-05T22:19:29+00:00,Newcastle United FC
+Joshua King,Fulham FC,FUL,Midfield,2,1,0,13,2026-12-05T22:19:29+00:00,Fulham FC
+Dan Ndoye,Nottingham Forest FC,NOT,Offence,2,0,0,14,2026-12-05T22:19:29+00:00,Nottingham Forest FC
+Wilson Isidor,Sunderland AFC,SUN,Offence,2,0,0,11,2026-12-05T22:19:29+00:00,Sunderland AFC
+Malick Yalcouyé,Brighton & Hove Albion FC,BHA,Midfield,2,0,0,10,2026-12-05T22:19:29+00:00,Brighton & Hove Albion FC
+Jayden Bogle,Leeds United FC,LEE,Defence,2,0,0,13,2026-12-05T22:19:29+00:00,Leeds United FC
+Tyrick Mitchell,Crystal Palace FC,CRY,Defence,2,0,0,13,2026-12-05T22:19:29+00:00,Crystal Palace FC
+Zian Flemming,Ipswich Town FC,IPS,Offence,2,0,1,12,2026-12-05T22:19:29+00:00,Ipswich Town FC
+Igor Jesus,Nottingham Forest FC,NOT,Offence,2,0,0,10,2026-12-05T22:19:29+00:00,Nottingham Forest FC
+Bruno Guimarães,Arsenal FC,ARS,Midfield,2,0,0,12,2026-12-05T22:19:29+00:00,Arsenal FC
+Fabio Carvalho,Brentford FC,BRE,Midfield,2,1,0,10,2026-12-05T22:19:29+00:00,Brentford FC
+Johan Manzambi,Aston Villa FC,AVL,Midfield,2,4,0,11,2026-12-05T22:19:29+00:00,Aston Villa FC
+Jan Paul van Hecke,Tottenham Hotspur FC,TOT,Defence,2,0,0,13,2026-12-05T22:19:29+00:00,Tottenham Hotspur FC
+Antoine Semenyo,Manchester City FC,MCI,Offence,2,3,0,9,2026-12-05T22:19:29+00:00,Manchester City FC
+Jordan Henderson,Chelsea FC,CHE,Midfield,2,1,0,9,2026-12-05T22:19:29+00:00,Chelsea FC
+John McGinn,Aston Villa FC,AVL,Midfield,2,4,1,14,2026-12-05T22:19:29+00:00,Aston Villa FC
+Kristoffer Ajer,Brentford FC,BRE,Defence,2,0,0,14,2026-12-05T22:19:29+00:00,Brentford FC
+Dominic Solanke,Tottenham Hotspur FC,TOT,Offence,2,1,0,13,2026-12-05T22:19:29+00:00,Tottenham Hotspur FC
+Diego Gómez,Brighton & Hove Albion FC,BHA,Midfield,2,2,0,14,2026-12-05T22:19:29+00:00,Brighton & Hove Albion FC
+Noni Madueke,Arsenal FC,ARS,Offence,2,0,0,13,2026-12-05T22:19:29+00:00,Arsenal FC
+Julio Enciso,Ipswich Town FC,IPS,Midfield,2,3,0,14,2026-12-05T22:19:29+00:00,Ipswich Town FC
+Dango Ouattara,Brentford FC,BRE,Offence,2,3,0,14,2026-12-05T22:19:29+00:00,Brentford FC
+Tatsuhiro Sakamoto,Coventry City FC,COV,Offence,2,0,0,14,2026-12-05T22:19:29+00:00,Coventry City FC
+Taiwo Awoniyi,Coventry City FC,COV,Offence,2,0,0,9,2026-12-05T22:19:29+00:00,Coventry City FC
+Florentino,Ipswich Town FC,IPS,Midfield,2,0,0,12,2026-12-05T22:19:29+00:00,Ipswich Town FC
+Eberechi Eze,Arsenal FC,ARS,Midfield,2,0,0,13,2026-12-05T22:19:29+00:00,Arsenal FC
+Sean Longstaff,Leeds United FC,LEE,Midfield,2,1,0,14,2026-12-05T22:19:29+00:00,Leeds United FC
+Callum Wilson,Brentford FC,BRE,Offence,2,0,0,12,2026-12-05T22:19:29+00:00,Brentford FC
+João Gomes,Aston Villa FC,AVL,Midfield,2,1,0,11,2026-12-05T22:19:29+00:00,Aston Villa FC
+Brandon Thomas-Asante,Coventry City FC,COV,Offence,2,2,0,14,2026-12-05T22:19:29+00:00,Coventry City FC
+Estevao,Chelsea FC,CHE,Offence,2,0,0,14,2026-12-05T22:19:29+00:00,Chelsea FC
+Brian Madjo,Aston Villa FC,AVL,Offence,2,0,0,8,2026-12-05T22:19:29+00:00,Aston Villa FC
+Semi Ajayi,Hull City AFC,HUL,Defence,1,0,0,14,2026-12-05T22:19:29+00:00,Hull City AFC
+Nobel Mendy,Hull City AFC,HUL,Defence,1,0,0,11,2026-12-05T22:19:29+00:00,Hull City AFC
+Nilson Angulo,Sunderland AFC,SUN,Offence,1,1,0,13,2026-12-05T22:19:29+00:00,Sunderland AFC
+Anton Stach,Leeds United FC,LEE,Midfield,1,0,0,13,2026-12-05T22:19:29+00:00,Leeds United FC
+Michael Kayode,Brentford FC,BRE,Defence,1,1,0,14,2026-12-05T22:19:29+00:00,Brentford FC
+Marc Guéhi,Manchester City FC,MCI,Defence,1,1,0,14,2026-12-05T22:19:29+00:00,Manchester City FC
+Joško Gvardiol,Manchester City FC,MCI,Defence,1,4,0,14,2026-12-05T22:19:29+00:00,Manchester City FC
+Cody Gakpo,Liverpool FC,LIV,Offence,1,3,0,9,2026-12-05T22:19:29+00:00,Liverpool FC
+Gonzalo García,Fulham FC,FUL,Offence,1,0,0,13,2026-12-05T22:19:29+00:00,Fulham FC
+Alex Scott,AFC Bournemouth,BOU,Midfield,1,1,0,10,2026-12-05T22:19:29+00:00,AFC Bournemouth
+James Tarkowski,Everton FC,EVE,Defence,1,1,0,11,2026-12-05T22:19:29+00:00,Everton FC
+Liam Millar,Hull City AFC,HUL,Offence,1,0,0,2,2026-12-05T22:19:29+00:00,Hull City AFC
+Yoane Wissa,Newcastle United FC,NEW,Offence,1,1,0,13,2026-12-05T22:19:29+00:00,Newcastle United FC
+Romeo Lavia,Chelsea FC,CHE,Midfield,1,1,0,14,2026-12-05T22:19:29+00:00,Chelsea FC
+Chuba Akpom,Ipswich Town FC,IPS,Offence,1,0,0,13,2026-12-05T22:19:29+00:00,Ipswich Town FC

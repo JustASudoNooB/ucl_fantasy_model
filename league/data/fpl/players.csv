@@ -157,7 +157,7 @@ element,name,web,team,position,status,chance,news
 605,Malick Yalcouyé,Yalcouyé,Brighton,MID,i,0.0,Unspecified injury - Unknown return date
 614,Jaouen Hadjam,Hadjam,Brighton,DEF,a,100.0,
 624,Amario Cozier-Duberry,Cozier-Duberry,Brighton,MID,u,0.0,Has joined Middlesbrough on loan for the rest of the season
-639,José María Andrés Baixauli,Andrés,Brighton,MID,a,100.0,
+639,José María Andrés Baixauli,Andrés,Brighton,MID,s,0.0,Suspended until 20 Dec
 652,Femi Azeez,Azeez,Brighton,MID,a,100.0,
 658,Younes Ibrahim,Ibrahim,Brighton,MID,a,,
 28,Emiliano Martínez Romero,Martinez,Chelsea,GKP,a,100.0,
@@ -330,24 +330,24 @@ element,name,web,team,position,status,chance,news
 275,Harvey Cartwright,Cartwright,Hull City,GKP,u,0.0,Has joined Grimsby Town on loan for the rest of the season
 276,Thimothée Lo-Tutala,Lo-Tutala,Hull City,GKP,u,0.0,Has joined Colchester United on loan for the rest of the season
 277,John Egan,Egan,Hull City,DEF,a,,
-278,Charlie Hughes,Hughes,Hull City,DEF,d,50.0,Groin injury - 50% chance of playing
+278,Charlie Hughes,Hughes,Hull City,DEF,a,100.0,
 279,Semi Ajayi,Ajayi,Hull City,DEF,a,100.0,
 280,Lewie Coyle,Coyle,Hull City,DEF,a,100.0,
 281,Cody Drameh,Drameh,Hull City,DEF,u,0.0,Has joined Genoa permanently
-282,Ryan Giles,Giles,Hull City,DEF,d,75.0,Thigh injury - 75% chance of playing
+282,Ryan Giles,Giles,Hull City,DEF,a,100.0,
 283,Matty Jacob,Jacob,Hull City,DEF,u,0.0,Has joined Newport County on loan until January
 284,Cathal McCarthy,McCarthy,Hull City,DEF,a,,
 285,Paddy McNair,McNair,Hull City,DEF,a,100.0,
 286,Mohamed Belloumi,Belloumi,Hull City,MID,a,100.0,
 287,Liam Millar,Millar,Hull City,MID,u,0.0,Has joined Birmingham on loan for the rest of the season
 288,Kieran Dowell,Dowell,Hull City,MID,a,,
-289,Matt Crooks,Crooks,Hull City,MID,d,75.0,Head injury - 75% chance of playing
+289,Matt Crooks,Crooks,Hull City,MID,a,100.0,
 290,Regan Slater,Slater,Hull City,MID,a,,
 291,Eliot Matazo,Matazo,Hull City,MID,i,0.0,Knee injury - Unknown return date
 292,Abdülkadir Ömür,Ömür,Hull City,MID,a,,
 293,Abu Kamara,Kamara,Hull City,MID,u,0.0,Has joined Portsmouth permanently
 294,Óscar Zambrano,Zambrano,Hull City,MID,a,100.0,
-295,Oli McBurnie,McBurnie,Hull City,FWD,s,0.0,Suspended until 14 Dec
+295,Oli McBurnie,McBurnie,Hull City,FWD,a,100.0,
 296,David Akintola,Akintola,Hull City,MID,u,0.0,Has joined Omonoia FC permanently
 297,Darko Gyabi,Gyabi,Hull City,MID,d,75.0,Thigh injury - 75% chance of playing
 298,Enis Destan,Destan,Hull City,FWD,u,0.0,Has joined Konyaspor permanently
@@ -359,12 +359,12 @@ element,name,web,team,position,status,chance,news
 574,Jens Hjertø-Dahl,Hjertø-Dahl,Hull City,MID,a,,
 576,Elliot Stroud,Stroud,Hull City,MID,d,25.0,Calf injury - 25% chance of playing
 585,Lucas Herrington,Herrington,Hull City,DEF,a,,
-586,Nobel Mendy,Mendy,Hull City,DEF,d,75.0,Head injury - 75% chance of playing
+586,Nobel Mendy,Mendy,Hull City,DEF,a,100.0,
 589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,a,100.0,
 617,Mohamed-Ali Cho,Cho,Hull City,MID,a,100.0,
 632,Ilyas Ansah,Ansah,Hull City,FWD,a,100.0,
 637,Robinio Vaz,Vaz,Hull City,FWD,a,100.0,
-638,Brooke Norton-Cuffy,Norton-Cuffy,Hull City,DEF,d,75.0,Knee injury - 75% chance of playing
+638,Brooke Norton-Cuffy,Norton-Cuffy,Hull City,DEF,a,100.0,
 642,Sorba Thomas,Thomas,Hull City,MID,a,,
 645,Christos Mouzakitis,Mouzakitis,Hull City,MID,a,,
 259,Issa Diop,Diop,Ipswich Town,DEF,a,,
@@ -408,12 +408,12 @@ element,name,web,team,position,status,chance,news
 327,Jaka Bijol,Bijol,Leeds,DEF,a,,
 329,Joe Rodon,Rodon,Leeds,DEF,a,100.0,
 330,Jayden Bogle,Bogle,Leeds,DEF,a,100.0,
-331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,d,50.0,Back injury - 50% chance of playing
+331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,a,100.0,
 332,James Justin,Justin,Leeds,DEF,a,,
 333,Sebastiaan Bornauw,Bornauw,Leeds,DEF,u,0.0,Has joined Hamburg SV on loan for the rest of the season
 334,Tarik Muharemović,Muharemović,Leeds,DEF,a,,
 335,Anton Stach,Stach,Leeds,MID,a,100.0,
-336,Noah Okafor,Okafor,Leeds,MID,a,100.0,
+336,Noah Okafor,Okafor,Leeds,MID,d,75.0,Knock - 75% chance of playing
 337,Brenden Aaronson,Aaronson,Leeds,MID,a,,
 338,Ethan Ampadu,Ampadu,Leeds,MID,a,,
 339,Sean Longstaff,Longstaff,Leeds,MID,a,,
@@ -490,7 +490,7 @@ element,name,web,team,position,status,chance,news
 400,Jérémy Doku,Doku,Man City,MID,a,100.0,
 402,Rodrigo 'Rodri' Hernandez Cascante,Rodrigo,Man City,MID,u,0.0,Has joined Barcelona permanently
 404,Tijjani Reijnders,Reijnders,Man City,MID,u,0.0,Has joined Al Qadsiah permanently
-406,Mateo Kovačić,Kovačić,Man City,MID,a,100.0,
+406,Mateo Kovačić,Kovačić,Man City,MID,d,75.0,Unspecified injury - 75% chance of playing
 407,Claudio Echeverri,Echeverri,Man City,MID,u,0.0,Has joined Benfica on loan for the rest of the season
 408,Kalvin Phillips,Phillips,Man City,MID,u,0.0,Has joined Sheffield United on loan for the rest of the season
 409,Divine Mukasa,Mukasa,Man City,MID,u,0.0,has joined West Ham on loan for the rest of the seaon.
@@ -513,11 +513,11 @@ element,name,web,team,position,status,chance,news
 415,Patrick Dorgu,Dorgu,Man Utd,MID,a,100.0,
 416,Matthijs de Ligt,De Ligt,Man Utd,DEF,a,100.0,
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
-418,Harry Maguire,Maguire,Man Utd,DEF,a,100.0,
+418,Harry Maguire,Maguire,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
 419,Lisandro Martínez,Martinez,Man Utd,DEF,a,100.0,
-420,Leny Yoro,Yoro,Man Utd,DEF,a,100.0,
+420,Leny Yoro,Yoro,Man Utd,DEF,d,75.0,Hamstring injury - 75% chance of playing
 421,Ayden Heaven,Heaven,Man Utd,DEF,a,100.0,
-422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,d,75.0,Illness - 75% chance of playing
+422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,a,100.0,
 423,Luke Shaw,Shaw,Man Utd,DEF,a,100.0,
 424,Harry Amass,Amass,Man Utd,DEF,a,,
 425,Tyler Fredricson,Fredricson,Man Utd,DEF,u,0.0,Has joined Lausanne-Sport permanently
@@ -571,7 +571,7 @@ element,name,web,team,position,status,chance,news
 664,Vakhtang Salia,Salia,Newcastle,FWD,a,,
 665,Michael Mills,Mills,Newcastle,MID,a,,
 666,Kyran Thompson,Thompson,Newcastle,MID,a,,
-167,Liam Delap,Delap,Nott'm Forest,FWD,s,0.0,Suspended until 13 Dec
+167,Liam Delap,Delap,Nott'm Forest,FWD,a,100.0,
 201,Daniel Muñoz Mejía,Muñoz,Nott'm Forest,DEF,a,,
 467,Matz Sels,Sels,Nott'm Forest,GKP,a,,
 468,John Victor Maciel Furtado,John,Nott'm Forest,GKP,a,,

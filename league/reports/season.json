@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-05",
- "made_at": "2026-12-05T14:24:01+00:00",
+ "made_at": "2026-12-05T22:20:52+00:00",
  "version": "0.9.0",
  "sims": 10000,
  "leagues": [
@@ -19,15 +19,15 @@
      "points": 30,
      "gd": 10,
      "exp_points": 81.8,
-     "title": 0.7498,
+     "title": 0.7504,
      "ucl": 0.9973,
      "relegated": 0.0,
      "playoff": 0.0,
      "positions": [
-      7498,
-      1863,
-      496,
-      116,
+      7504,
+      1858,
+      498,
+      113,
       20,
       6,
       0,
@@ -52,19 +52,19 @@
      "points": 26,
      "gd": 10,
      "exp_points": 74.3,
-     "title": 0.1835,
+     "title": 0.1829,
      "ucl": 0.9477,
      "relegated": 0.0,
      "playoff": 0.0,
      "positions": [
-      1835,
-      4737,
-      2048,
-      857,
-      322,
-      123,
-      47,
-      22,
+      1829,
+      4748,
+      2044,
+      856,
+      321,
+      125,
+      44,
+      24,
       5,
       3,
       1,
@@ -86,21 +86,21 @@
      "gd": 9,
      "exp_points": 68.9,
      "title": 0.0479,
-     "ucl": 0.7892,
+     "ucl": 0.7878,
      "relegated": 0.0,
      "playoff": 0.0,
      "positions": [
       479,
-      1984,
+      1987,
       3299,
-      2130,
-      1058,
-      526,
-      263,
-      134,
-      83,
+      2113,
+      1073,
+      528,
+      260,
+      131,
+      87,
       23,
-      14,
+      13,
       3,
       2,
       2,
@@ -118,27 +118,27 @@
      "points": 23,
      "gd": 16,
      "exp_points": 64.9,
-     "title": 0.0154,
-     "ucl": 0.5807,
+     "title": 0.0153,
+     "ucl": 0.581,
      "relegated": 0.0,
      "playoff": 0.0,
      "positions": [
-      154,
-      930,
-      2191,
-      2532,
-      1657,
-      1056,
-      627,
-      352,
-      224,
-      117,
-      93,
+      153,
+      929,
+      2177,
+      2551,
+      1652,
+      1052,
+      631,
+      355,
+      220,
+      121,
+      92,
       34,
       20,
       8,
-      2,
       3,
+      2,
       0,
       0,
       0,
@@ -152,26 +152,26 @@
      "gd": 5,
      "exp_points": 60.4,
      "title": 0.002,
-     "ucl": 0.2597,
+     "ucl": 0.2604,
      "relegated": 0.0001,
      "playoff": 0.0,
      "positions": [
       20,
-      233,
-      829,
-      1515,
-      1873,
-      1639,
-      1207,
-      914,
-      637,
-      443,
+      228,
+      833,
+      1523,
+      1867,
+      1645,
+      1202,
+      904,
+      643,
+      448,
       272,
-      187,
+      186,
       117,
-      57,
-      35,
-      15,
+      55,
+      34,
+      16,
       6,
       1,
       0,
@@ -184,26 +184,26 @@
      "points": 21,
      "gd": 13,
      "exp_points": 57.8,
-     "title": 0.0005,
-     "ucl": 0.1541,
+     "title": 0.0006,
+     "ucl": 0.1544,
      "relegated": 0.0003,
      "playoff": 0.0,
      "positions": [
-      5,
-      125,
-      474,
-      937,
-      1538,
-      1579,
-      1394,
-      1212,
-      829,
-      667,
-      484,
-      323,
-      190,
+      6,
+      126,
+      477,
+      935,
+      1535,
+      1583,
+      1399,
+      1208,
+      817,
+      671,
+      485,
+      326,
+      192,
       116,
-      73,
+      70,
       34,
       17,
       3,
@@ -218,26 +218,26 @@
      "gd": 6,
      "exp_points": 55.6,
      "title": 0.0003,
-     "ucl": 0.0893,
+     "ucl": 0.0892,
      "relegated": 0.0011,
      "playoff": 0.0,
      "positions": [
       3,
-      45,
-      242,
-      603,
+      43,
+      247,
+      599,
       969,
-      1283,
-      1324,
-      1232,
-      1162,
-      886,
-      749,
+      1278,
+      1328,
+      1235,
+      1156,
+      893,
+      752,
       513,
-      414,
-      265,
-      185,
-      83,
+      410,
+      262,
+      186,
+      84,
       31,
       11,
       0,
@@ -251,29 +251,29 @@
      "gd": 0,
      "exp_points": 55.5,
      "title": 0.0004,
-     "ucl": 0.0798,
+     "ucl": 0.0795,
      "relegated": 0.0021,
      "playoff": 0.0,
      "positions": [
       4,
-      48,
-      218,
-      528,
+      46,
+      221,
+      524,
       912,
-      1267,
+      1274,
       1308,
-      1294,
-      1166,
-      940,
-      745,
-      534,
-      454,
-      271,
-      159,
-      99,
-      32,
-      15,
-      5,
+      1287,
+      1172,
+      930,
+      751,
+      537,
+      453,
+      273,
+      160,
+      97,
+      30,
+      16,
+      4,
       1
      ]
     },
@@ -284,29 +284,29 @@
      "gd": -1,
      "exp_points": 53.3,
      "title": 0.0001,
-     "ucl": 0.037,
-     "relegated": 0.0046,
+     "ucl": 0.0371,
+     "relegated": 0.0047,
      "playoff": 0.0,
      "positions": [
       1,
       18,
-      73,
-      278,
-      609,
-      826,
-      1111,
-      1157,
-      1218,
-      1156,
+      75,
+      277,
+      607,
+      827,
+      1110,
+      1158,
+      1223,
+      1149,
       1006,
-      825,
-      637,
-      484,
-      307,
+      829,
+      643,
+      474,
+      308,
       174,
       74,
-      29,
-      16,
+      31,
+      15,
       1
      ]
     },
@@ -317,29 +317,29 @@
      "gd": -2,
      "exp_points": 52.5,
      "title": 0.0001,
-     "ucl": 0.0355,
-     "relegated": 0.0061,
+     "ucl": 0.0357,
+     "relegated": 0.0062,
      "playoff": 0.0,
      "positions": [
       1,
       10,
       78,
-      266,
-      487,
-      695,
-      984,
-      1152,
-      1126,
+      268,
+      494,
+      681,
+      986,
+      1150,
+      1136,
       1144,
       1082,
-      901,
-      706,
-      550,
-      393,
-      248,
-      116,
-      46,
-      14,
+      896,
+      708,
+      544,
+      394,
+      249,
+      117,
+      48,
+      13,
       1
      ]
     },
@@ -350,28 +350,28 @@
      "gd": 3,
      "exp_points": 49.7,
      "title": 0.0,
-     "ucl": 0.0138,
-     "relegated": 0.0138,
+     "ucl": 0.0142,
+     "relegated": 0.0136,
      "playoff": 0.0,
      "positions": [
       0,
       4,
       28,
-      106,
-      224,
-      377,
-      593,
-      775,
-      1030,
-      1141,
-      1166,
-      1111,
-      1037,
-      893,
-      640,
-      483,
-      254,
-      105,
+      110,
+      217,
+      381,
+      596,
+      779,
+      1018,
+      1153,
+      1162,
+      1107,
+      1033,
+      889,
+      647,
+      484,
+      256,
+      103,
       27,
       6
      ]
@@ -383,29 +383,29 @@
      "gd": -3,
      "exp_points": 48.0,
      "title": 0.0,
-     "ucl": 0.0061,
-     "relegated": 0.0289,
+     "ucl": 0.0062,
+     "relegated": 0.029,
      "playoff": 0.0,
      "positions": [
       0,
       1,
-      10,
-      50,
-      135,
-      232,
-      404,
-      579,
+      9,
+      52,
+      134,
+      236,
+      399,
+      578,
       693,
-      943,
+      941,
       1022,
-      1224,
-      1208,
+      1225,
+      1214,
       1059,
-      925,
+      919,
       752,
-      474,
+      476,
       185,
-      79,
+      80,
       25
      ]
     },
@@ -416,30 +416,30 @@
      "gd": -5,
      "exp_points": 46.2,
      "title": 0.0,
-     "ucl": 0.0045,
+     "ucl": 0.0044,
      "relegated": 0.0595,
      "playoff": 0.0,
      "positions": [
       0,
       1,
       6,
-      38,
+      37,
       78,
       128,
-      284,
-      417,
-      564,
-      777,
-      905,
-      1044,
-      1181,
-      1231,
-      1131,
-      944,
-      676,
-      398,
-      153,
-      44
+      280,
+      422,
+      566,
+      767,
+      917,
+      1039,
+      1192,
+      1224,
+      1135,
+      940,
+      673,
+      395,
+      155,
+      45
      ]
     },
     {
@@ -450,28 +450,28 @@
      "exp_points": 45.8,
      "title": 0.0,
      "ucl": 0.0031,
-     "relegated": 0.0586,
+     "relegated": 0.0581,
      "playoff": 0.0,
      "positions": [
       0,
       1,
       6,
       24,
-      52,
-      130,
+      54,
+      125,
       202,
-      337,
-      537,
-      696,
-      911,
-      1086,
-      1154,
-      1264,
-      1248,
-      1049,
-      717,
-      395,
-      157,
+      345,
+      538,
+      690,
+      902,
+      1085,
+      1145,
+      1287,
+      1245,
+      1051,
+      719,
+      391,
+      156,
       34
      ]
     },
@@ -483,29 +483,29 @@
      "exp_points": 43.8,
      "title": 0.0,
      "ucl": 0.0015,
-     "relegated": 0.1093,
+     "relegated": 0.1082,
      "playoff": 0.0,
      "positions": [
       0,
       0,
       2,
       13,
-      47,
-      77,
-      139,
-      210,
-      372,
+      48,
+      75,
+      140,
+      209,
+      374,
       446,
-      707,
-      907,
-      1083,
-      1262,
-      1379,
-      1305,
-      958,
-      674,
-      297,
-      122
+      705,
+      913,
+      1074,
+      1267,
+      1378,
+      1311,
+      963,
+      667,
+      296,
+      119
      ]
     },
     {
@@ -515,30 +515,30 @@
      "gd": -14,
      "exp_points": 43.2,
      "title": 0.0,
-     "ucl": 0.0007,
-     "relegated": 0.1377,
+     "ucl": 0.0005,
+     "relegated": 0.1379,
      "playoff": 0.0,
      "positions": [
       0,
       0,
       0,
-      7,
+      5,
       18,
-      47,
-      98,
+      48,
+      101,
       166,
-      284,
-      458,
-      585,
-      841,
-      1019,
-      1226,
-      1407,
-      1336,
-      1131,
-      761,
-      443,
-      173
+      281,
+      461,
+      584,
+      848,
+      1011,
+      1227,
+      1404,
+      1331,
+      1136,
+      764,
+      441,
+      174
      ]
     },
     {
@@ -549,7 +549,7 @@
      "exp_points": 37.3,
      "title": 0.0,
      "ucl": 0.0,
-     "relegated": 0.4872,
+     "relegated": 0.4873,
      "playoff": 0.0,
      "positions": [
       0,
@@ -559,19 +559,19 @@
       0,
       5,
       7,
-      26,
-      29,
+      27,
+      28,
       75,
-      99,
-      186,
-      315,
-      521,
-      797,
+      98,
+      181,
+      318,
+      523,
+      798,
       1235,
-      1833,
-      2176,
-      1785,
-      911
+      1832,
+      2175,
+      1779,
+      919
      ]
     },
     {
@@ -582,7 +582,7 @@
      "exp_points": 36.4,
      "title": 0.0,
      "ucl": 0.0,
-     "relegated": 0.5191,
+     "relegated": 0.5199,
      "playoff": 0.0,
      "positions": [
       0,
@@ -594,17 +594,17 @@
       3,
       15,
       27,
-      63,
-      110,
-      178,
-      282,
-      476,
-      728,
+      60,
+      107,
+      177,
+      285,
+      479,
+      731,
       1195,
-      1729,
-      2060,
-      1960,
-      1171
+      1719,
+      2073,
+      1949,
+      1177
      ]
     },
     {
@@ -615,7 +615,7 @@
      "exp_points": 34.0,
      "title": 0.0,
      "ucl": 0.0,
-     "relegated": 0.6836,
+     "relegated": 0.6842,
      "playoff": 0.0,
      "positions": [
       0,
@@ -623,21 +623,21 @@
       0,
       0,
       0,
-      2,
-      5,
-      6,
-      13,
-      20,
+      1,
+      4,
+      7,
+      15,
+      22,
       43,
-      88,
-      150,
-      253,
-      461,
+      86,
+      152,
+      250,
+      457,
       785,
-      1338,
-      1879,
-      2627,
-      2330
+      1336,
+      1880,
+      2633,
+      2329
      ]
     },
     {
@@ -648,7 +648,7 @@
      "exp_points": 30.3,
      "title": 0.0,
      "ucl": 0.0,
-     "relegated": 0.888,
+     "relegated": 0.8878,
      "playoff": 0.0,
      "positions": [
       0,
@@ -660,17 +660,17 @@
       0,
       0,
       0,
-      2,
+      3,
       6,
       15,
       31,
-      62,
-      130,
+      61,
+      131,
       260,
-      614,
-      1262,
-      2437,
-      5181
+      615,
+      1257,
+      2452,
+      5169
      ]
     }
    ],
@@ -678,100 +678,100 @@
     {
      "player": "Erling Haaland",
      "team": "Manchester City FC",
-     "goals": 11,
-     "exp_goals": 26.5,
-     "top_scorer": 0.9216
+     "goals": 12,
+     "exp_goals": 28.8,
+     "top_scorer": 0.9614
     },
     {
      "player": "Alexander Isak",
      "team": "Liverpool FC",
      "goals": 7,
      "exp_goals": 18.2,
-     "top_scorer": 0.048
+     "top_scorer": 0.0209
+    },
+    {
+     "player": "Dominic Calvert-Lewin",
+     "team": "Leeds United FC",
+     "goals": 7,
+     "exp_goals": 16.8,
+     "top_scorer": 0.0077
     },
     {
      "player": "Harvey Barnes",
      "team": "Newcastle United FC",
      "goals": 6,
-     "exp_goals": 14.9,
-     "top_scorer": 0.0044
+     "exp_goals": 15.0,
+     "top_scorer": 0.0017
     },
     {
      "player": "Nicolas Jackson",
      "team": "Aston Villa FC",
      "goals": 6,
      "exp_goals": 14.9,
-     "top_scorer": 0.0068
+     "top_scorer": 0.0016
     },
     {
      "player": "Marcus Tavernier",
      "team": "AFC Bournemouth",
      "goals": 6,
      "exp_goals": 14.8,
-     "top_scorer": 0.0053
+     "top_scorer": 0.0017
     },
     {
      "player": "Evanilson",
      "team": "AFC Bournemouth",
      "goals": 6,
      "exp_goals": 14.8,
-     "top_scorer": 0.0063
+     "top_scorer": 0.0018
     },
     {
      "player": "Thierno Barry",
      "team": "Everton FC",
      "goals": 6,
      "exp_goals": 14.5,
-     "top_scorer": 0.004
+     "top_scorer": 0.0015
+    },
+    {
+     "player": "Bruno Fernandes",
+     "team": "Manchester United FC",
+     "goals": 5,
+     "exp_goals": 13.8,
+     "top_scorer": 0.0006
     },
     {
      "player": "Oliver McBurnie",
      "team": "Hull City AFC",
      "goals": 6,
-     "exp_goals": 13.2,
-     "top_scorer": 0.0013
-    },
-    {
-     "player": "Dominic Calvert-Lewin",
-     "team": "Leeds United FC",
-     "goals": 5,
-     "exp_goals": 12.4,
-     "top_scorer": 0.0005
+     "exp_goals": 13.1,
+     "top_scorer": 0.0003
     },
     {
      "player": "Rayan Cherki",
      "team": "Manchester City FC",
      "goals": 5,
-     "exp_goals": 12.3,
-     "top_scorer": 0.0003
+     "exp_goals": 12.9,
+     "top_scorer": 0.0004
     },
     {
      "player": "Morgan Rogers",
      "team": "Chelsea FC",
      "goals": 5,
-     "exp_goals": 11.9,
-     "top_scorer": 0.0005
+     "exp_goals": 12.0,
+     "top_scorer": 0.0001
     },
     {
      "player": "Kai Havertz",
      "team": "Arsenal FC",
      "goals": 4,
      "exp_goals": 11.7,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Bryan Mbeumo",
      "team": "Manchester United FC",
      "goals": 4,
      "exp_goals": 11.4,
-     "top_scorer": 0.0003
-    },
-    {
-     "player": "Bruno Fernandes",
-     "team": "Manchester United FC",
-     "goals": 4,
-     "exp_goals": 11.4,
-     "top_scorer": 0.0004
+     "top_scorer": 0.0
     },
     {
      "player": "Rodrigo Muniz",
@@ -781,11 +781,18 @@
      "top_scorer": 0.0001
     },
     {
+     "player": "Alysson",
+     "team": "Aston Villa FC",
+     "goals": 4,
+     "exp_goals": 10.4,
+     "top_scorer": 0.0
+    },
+    {
      "player": "Noah Okafor",
      "team": "Leeds United FC",
      "goals": 4,
      "exp_goals": 10.2,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Pascal Groß",
@@ -805,15 +812,8 @@
      "player": "Kevin Schade",
      "team": "Brentford FC",
      "goals": 4,
-     "exp_goals": 9.5,
-     "top_scorer": 0.0001
-    },
-    {
-     "player": "Martin Ødegaard",
-     "team": "Arsenal FC",
-     "goals": 3,
-     "exp_goals": 9.2,
-     "top_scorer": 0.0001
+     "exp_goals": 9.4,
+     "top_scorer": 0.0
     }
    ]
   },
@@ -1491,37 +1491,37 @@
     {
      "player": "Raphinha",
      "team": "FC Barcelona",
-     "goals": 19,
-     "exp_goals": 35.7,
-     "top_scorer": 0.8216
+     "goals": 21,
+     "exp_goals": 40.7,
+     "top_scorer": 0.9609
     },
     {
      "player": "Kylian Mbappé",
      "team": "Real Madrid CF",
      "goals": 14,
      "exp_goals": 30.1,
-     "top_scorer": 0.1605
+     "top_scorer": 0.0367
     },
     {
      "player": "Yassir Zabiri",
      "team": "Real Racing Club de Santander",
      "goals": 12,
-     "exp_goals": 24.3,
-     "top_scorer": 0.011
+     "exp_goals": 24.4,
+     "top_scorer": 0.0009
     },
     {
      "player": "Lamine Yamal",
      "team": "FC Barcelona",
      "goals": 12,
      "exp_goals": 23.7,
-     "top_scorer": 0.0065
+     "top_scorer": 0.0014
     },
     {
      "player": "Ante Budimir",
      "team": "CA Osasuna",
      "goals": 9,
      "exp_goals": 20.2,
-     "top_scorer": 0.0004
+     "top_scorer": 0.0001
     },
     {
      "player": "Roberto Fernández",
@@ -1538,17 +1538,24 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Lucas Boyé",
-     "team": "Deportivo Alavés",
-     "goals": 7,
+     "player": "Fermín López",
+     "team": "FC Barcelona",
+     "goals": 8,
+     "exp_goals": 15.6,
+     "top_scorer": 0.0
+    },
+    {
+     "player": "Georges Mikautadze",
+     "team": "Villarreal CF",
+     "goals": 6,
      "exp_goals": 15.1,
      "top_scorer": 0.0
     },
     {
-     "player": "Fermín López",
-     "team": "FC Barcelona",
-     "goals": 8,
-     "exp_goals": 15.0,
+     "player": "Lucas Boyé",
+     "team": "Deportivo Alavés",
+     "goals": 7,
+     "exp_goals": 15.1,
      "top_scorer": 0.0
     },
     {
@@ -1580,10 +1587,10 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Georges Mikautadze",
-     "team": "Villarreal CF",
-     "goals": 5,
-     "exp_goals": 12.7,
+     "player": "Luka Sučić",
+     "team": "Real Sociedad de Fútbol",
+     "goals": 6,
+     "exp_goals": 12.6,
      "top_scorer": 0.0
     },
     {
@@ -1604,7 +1611,7 @@
      "player": "Jude Bellingham",
      "team": "Real Madrid CF",
      "goals": 5,
-     "exp_goals": 11.1,
+     "exp_goals": 11.2,
      "top_scorer": 0.0
     },
     {
@@ -1615,17 +1622,10 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Luka Sučić",
-     "team": "Real Sociedad de Fútbol",
-     "goals": 5,
-     "exp_goals": 10.7,
-     "top_scorer": 0.0
-    },
-    {
-     "player": "Giuliano Simeone",
-     "team": "Club Atlético de Madrid",
+     "player": "Álvaro García",
+     "team": "Rayo Vallecano de Madrid",
      "goals": 4,
-     "exp_goals": 9.5,
+     "exp_goals": 10.2,
      "top_scorer": 0.0
     }
    ]
@@ -2202,121 +2202,121 @@
     {
      "player": "Patrik Schick",
      "team": "Bayer 04 Leverkusen",
-     "goals": 10,
-     "exp_goals": 24.4,
-     "top_scorer": 0.4976
+     "goals": 13,
+     "exp_goals": 31.4,
+     "top_scorer": 0.9144
     },
     {
      "player": "Niclas Füllkrug",
      "team": "SV Werder Bremen",
      "goals": 11,
      "exp_goals": 23.1,
-     "top_scorer": 0.3185
+     "top_scorer": 0.0579
     },
     {
      "player": "Michael Olise",
      "team": "FC Bayern München",
      "goals": 7,
-     "exp_goals": 20.3,
-     "top_scorer": 0.1077
+     "exp_goals": 20.2,
+     "top_scorer": 0.0162
     },
     {
      "player": "Younes Ebnoutalib",
      "team": "Eintracht Frankfurt",
      "goals": 7,
      "exp_goals": 18.1,
-     "top_scorer": 0.0362
+     "top_scorer": 0.0054
+    },
+    {
+     "player": "Phillip Tietz",
+     "team": "1. FSV Mainz 05",
+     "goals": 8,
+     "exp_goals": 17.8,
+     "top_scorer": 0.0027
     },
     {
      "player": "Felix Kalu Nmecha",
      "team": "Borussia Dortmund",
      "goals": 6,
      "exp_goals": 16.9,
-     "top_scorer": 0.018
-    },
-    {
-     "player": "Phillip Tietz",
-     "team": "1. FSV Mainz 05",
-     "goals": 7,
-     "exp_goals": 15.8,
-     "top_scorer": 0.0059
+     "top_scorer": 0.0015
     },
     {
      "player": "Jonathan Burkardt",
      "team": "Eintracht Frankfurt",
      "goals": 6,
      "exp_goals": 15.7,
-     "top_scorer": 0.0072
+     "top_scorer": 0.0006
     },
     {
      "player": "Ermedin Demirovic",
      "team": "VfB Stuttgart",
      "goals": 5,
-     "exp_goals": 14.8,
-     "top_scorer": 0.004
+     "exp_goals": 14.9,
+     "top_scorer": 0.0008
     },
     {
      "player": "Michael Gregoritsch",
      "team": "FC Augsburg",
      "goals": 7,
      "exp_goals": 14.8,
-     "top_scorer": 0.0019
+     "top_scorer": 0.0003
     },
     {
      "player": "Christopher Nkunku",
      "team": "RB Leipzig",
      "goals": 6,
      "exp_goals": 13.5,
-     "top_scorer": 0.001
+     "top_scorer": 0.0001
     },
     {
      "player": "Igor Matanovic",
      "team": "SC Freiburg",
      "goals": 6,
      "exp_goals": 13.5,
-     "top_scorer": 0.0012
+     "top_scorer": 0.0001
     },
     {
      "player": "Romulo Cruz",
      "team": "RB Leipzig",
      "goals": 6,
-     "exp_goals": 12.9,
-     "top_scorer": 0.0002
+     "exp_goals": 12.8,
+     "top_scorer": 0.0001
     },
     {
      "player": "Said El Mala",
      "team": "1. FC Köln",
      "goals": 5,
      "exp_goals": 12.4,
-     "top_scorer": 0.0002
+     "top_scorer": 0.0
     },
     {
      "player": "Stefano Marino",
      "team": "SC Paderborn 07",
      "goals": 5,
      "exp_goals": 11.8,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Harry Kane",
      "team": "FC Bayern München",
      "goals": 4,
      "exp_goals": 11.6,
-     "top_scorer": 0.0001
-    },
-    {
-     "player": "Yuito Suzuki",
-     "team": "SC Freiburg",
-     "goals": 5,
-     "exp_goals": 11.5,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Antonio Nusa",
      "team": "RB Leipzig",
      "goals": 5,
      "exp_goals": 11.5,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
+    },
+    {
+     "player": "Yuito Suzuki",
+     "team": "SC Freiburg",
+     "goals": 5,
+     "exp_goals": 11.5,
+     "top_scorer": 0.0
     },
     {
      "player": "Joseph Scally",
@@ -2326,15 +2326,15 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Maurice Krattenmacher",
-     "team": "SV 07 Elversberg",
+     "player": "Luis Díaz",
+     "team": "FC Bayern München",
      "goals": 4,
      "exp_goals": 10.1,
      "top_scorer": 0.0
     },
     {
-     "player": "Luis Díaz",
-     "team": "FC Bayern München",
+     "player": "Maurice Krattenmacher",
+     "team": "SV 07 Elversberg",
      "goals": 4,
      "exp_goals": 10.1,
      "top_scorer": 0.0
@@ -3017,77 +3017,77 @@
      "team": "AS Roma",
      "goals": 13,
      "exp_goals": 25.3,
-     "top_scorer": 0.7275
+     "top_scorer": 0.5783
     },
     {
      "player": "Gustavo Varela",
      "team": "AC Monza",
-     "goals": 11,
-     "exp_goals": 21.2,
-     "top_scorer": 0.1607
+     "goals": 12,
+     "exp_goals": 23.0,
+     "top_scorer": 0.2546
     },
     {
      "player": "Marcus Thuram-Ulien",
      "team": "FC Internazionale Milano",
+     "goals": 9,
+     "exp_goals": 20.4,
+     "top_scorer": 0.0899
+    },
+    {
+     "player": "Francesco Esposito",
+     "team": "FC Internazionale Milano",
      "goals": 8,
      "exp_goals": 18.3,
-     "top_scorer": 0.037
+     "top_scorer": 0.0296
     },
     {
      "player": "Nikola Krstović",
      "team": "Atalanta BC",
      "goals": 8,
      "exp_goals": 18.3,
-     "top_scorer": 0.0441
+     "top_scorer": 0.028
     },
     {
      "player": "Anastasios Douvikas",
      "team": "Como 1907",
      "goals": 7,
      "exp_goals": 17.1,
-     "top_scorer": 0.0204
+     "top_scorer": 0.0119
     },
     {
      "player": "Antonio Raimondo",
      "team": "Frosinone Calcio",
      "goals": 8,
-     "exp_goals": 15.8,
-     "top_scorer": 0.0059
-    },
-    {
-     "player": "Francesco Esposito",
-     "team": "FC Internazionale Milano",
-     "goals": 6,
-     "exp_goals": 14.0,
-     "top_scorer": 0.0022
+     "exp_goals": 16.5,
+     "top_scorer": 0.0061
     },
     {
      "player": "Milutin Osmajić",
      "team": "Genoa CFC",
      "goals": 6,
      "exp_goals": 13.6,
-     "top_scorer": 0.001
+     "top_scorer": 0.0004
     },
     {
      "player": "Alphadjo Cisse",
      "team": "AC Milan",
      "goals": 6,
      "exp_goals": 13.1,
-     "top_scorer": 0.0006
+     "top_scorer": 0.0003
     },
     {
      "player": "Daniel Maldini",
      "team": "Cagliari Calcio",
      "goals": 5,
      "exp_goals": 12.8,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0003
     },
     {
      "player": "Tijjani Noslin",
      "team": "SS Lazio",
      "goals": 6,
      "exp_goals": 12.3,
-     "top_scorer": 0.0002
+     "top_scorer": 0.0001
     },
     {
      "player": "Adrien Rabiot",
@@ -3132,16 +3132,16 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Matias Soule",
-     "team": "AS Roma",
-     "goals": 5,
+     "player": "Nico Paz",
+     "team": "Como 1907",
+     "goals": 4,
      "exp_goals": 10.4,
      "top_scorer": 0.0
     },
     {
-     "player": "Nico Paz",
-     "team": "Como 1907",
-     "goals": 4,
+     "player": "Matias Soule",
+     "team": "AS Roma",
+     "goals": 5,
      "exp_goals": 10.4,
      "top_scorer": 0.0
     },
@@ -3728,70 +3728,70 @@
      "team": "Olympique de Marseille",
      "goals": 9,
      "exp_goals": 19.6,
-     "top_scorer": 0.3444
+     "top_scorer": 0.3388
     },
     {
      "player": "Lassine Sinayoko",
      "team": "Paris FC",
      "goals": 9,
      "exp_goals": 19.4,
-     "top_scorer": 0.3295
+     "top_scorer": 0.3239
     },
     {
      "player": "Sepe Elye Wahi",
      "team": "OGC Nice",
      "goals": 9,
      "exp_goals": 17.9,
-     "top_scorer": 0.1596
+     "top_scorer": 0.157
     },
     {
      "player": "Esteban Lepaul",
      "team": "Stade Rennais FC 1901",
      "goals": 9,
      "exp_goals": 16.9,
-     "top_scorer": 0.095
+     "top_scorer": 0.0929
     },
     {
      "player": "Ferrán Torres",
      "team": "Paris Saint-Germain FC",
      "goals": 6,
      "exp_goals": 15.4,
-     "top_scorer": 0.0494
+     "top_scorer": 0.0485
+    },
+    {
+     "player": "Cameron Archer",
+     "team": "AJ Auxerre",
+     "goals": 7,
+     "exp_goals": 14.4,
+     "top_scorer": 0.0179
     },
     {
      "player": "Louis Mafouta",
      "team": "Le Mans FC",
      "goals": 6,
      "exp_goals": 13.3,
-     "top_scorer": 0.008
+     "top_scorer": 0.0077
     },
     {
      "player": "Casper Tengstedt",
      "team": "Toulouse FC",
      "goals": 6,
      "exp_goals": 12.8,
-     "top_scorer": 0.0052
+     "top_scorer": 0.0048
     },
     {
      "player": "Boulaye Dia",
      "team": "Stade Rennais FC 1901",
      "goals": 6,
      "exp_goals": 12.2,
-     "top_scorer": 0.0017
-    },
-    {
-     "player": "Cameron Archer",
-     "team": "AJ Auxerre",
-     "goals": 6,
-     "exp_goals": 11.9,
-     "top_scorer": 0.0015
+     "top_scorer": 0.0016
     },
     {
      "player": "Florian Thauvin",
      "team": "Racing Club de Lens",
      "goals": 5,
      "exp_goals": 11.8,
-     "top_scorer": 0.0017
+     "top_scorer": 0.0014
     },
     {
      "player": "Josh Maja",
@@ -3801,6 +3801,13 @@
      "top_scorer": 0.0017
     },
     {
+     "player": "Abdallah Sima",
+     "team": "Racing Club de Lens",
+     "goals": 6,
+     "exp_goals": 11.3,
+     "top_scorer": 0.0005
+    },
+    {
      "player": "Ludovic Ajorque",
      "team": "Stade Brestois 29",
      "goals": 5,
@@ -3808,11 +3815,11 @@
      "top_scorer": 0.0009
     },
     {
-     "player": "Abdallah Sima",
-     "team": "Racing Club de Lens",
-     "goals": 6,
-     "exp_goals": 10.6,
-     "top_scorer": 0.0002
+     "player": "Matthis Abline",
+     "team": "AS Monaco FC",
+     "goals": 4,
+     "exp_goals": 10.8,
+     "top_scorer": 0.0008
     },
     {
      "player": "Ernest Nuamah",
@@ -3820,6 +3827,13 @@
      "goals": 4,
      "exp_goals": 10.4,
      "top_scorer": 0.0007
+    },
+    {
+     "player": "Amine El Ouazzani",
+     "team": "Angers SCO",
+     "goals": 5,
+     "exp_goals": 9.9,
+     "top_scorer": 0.0002
     },
     {
      "player": "Gessime Yassine",
@@ -3848,20 +3862,6 @@
      "goals": 4,
      "exp_goals": 9.4,
      "top_scorer": 0.0
-    },
-    {
-     "player": "Paris Brunner",
-     "team": "AS Monaco FC",
-     "goals": 4,
-     "exp_goals": 9.1,
-     "top_scorer": 0.0002
-    },
-    {
-     "player": "Senny Mayulu",
-     "team": "Paris Saint-Germain FC",
-     "goals": 4,
-     "exp_goals": 9.1,
-     "top_scorer": 0.0
     }
    ]
   }
@@ -3871,106 +3871,106 @@
    "player": "Raphinha",
    "team": "FC Barcelona",
    "league": "La Liga",
-   "exp_goals": 35.7,
-   "win": 0.7774
+   "exp_goals": 40.7,
+   "win": 0.8927
+  },
+  {
+   "player": "Patrik Schick",
+   "team": "Bayer 04 Leverkusen",
+   "league": "Bundesliga",
+   "exp_goals": 31.4,
+   "win": 0.0565
   },
   {
    "player": "Kylian Mbappé",
    "team": "Real Madrid CF",
    "league": "La Liga",
    "exp_goals": 30.1,
-   "win": 0.146
+   "win": 0.0304
   },
   {
    "player": "Erling Haaland",
    "team": "Manchester City FC",
    "league": "Premier League",
-   "exp_goals": 26.5,
-   "win": 0.0316
+   "exp_goals": 28.8,
+   "win": 0.0171
   },
   {
    "player": "Donyell Malen",
    "team": "AS Roma",
    "league": "Serie A",
    "exp_goals": 25.3,
-   "win": 0.0128
-  },
-  {
-   "player": "Patrik Schick",
-   "team": "Bayer 04 Leverkusen",
-   "league": "Bundesliga",
-   "exp_goals": 24.4,
-   "win": 0.0117
+   "win": 0.0012
   },
   {
    "player": "Yassir Zabiri",
    "team": "Real Racing Club de Santander",
    "league": "La Liga",
-   "exp_goals": 24.3,
-   "win": 0.0097
+   "exp_goals": 24.4,
+   "win": 0.0007
   },
   {
    "player": "Lamine Yamal",
    "team": "FC Barcelona",
    "league": "La Liga",
    "exp_goals": 23.7,
-   "win": 0.0054
+   "win": 0.0008
   },
   {
    "player": "Niclas Füllkrug",
    "team": "SV Werder Bremen",
    "league": "Bundesliga",
    "exp_goals": 23.1,
-   "win": 0.0032
+   "win": 0.0002
   },
   {
    "player": "Gustavo Varela",
    "team": "AC Monza",
    "league": "Serie A",
-   "exp_goals": 21.2,
-   "win": 0.0005
+   "exp_goals": 23.0,
+   "win": 0.0002
+  },
+  {
+   "player": "Marcus Thuram-Ulien",
+   "team": "FC Internazionale Milano",
+   "league": "Serie A",
+   "exp_goals": 20.4,
+   "win": 0.0
   },
   {
    "player": "Michael Olise",
    "team": "FC Bayern München",
    "league": "Bundesliga",
-   "exp_goals": 20.3,
-   "win": 0.0006
+   "exp_goals": 20.2,
+   "win": 0.0001
   },
   {
    "player": "Ante Budimir",
    "team": "CA Osasuna",
    "league": "La Liga",
    "exp_goals": 20.2,
-   "win": 0.0002
+   "win": 0.0001
   },
   {
    "player": "Amine Gouiri",
    "team": "Olympique de Marseille",
    "league": "Ligue 1",
    "exp_goals": 19.6,
-   "win": 0.0001
+   "win": 0.0
   },
   {
    "player": "Lassine Sinayoko",
    "team": "Paris FC",
    "league": "Ligue 1",
    "exp_goals": 19.4,
-   "win": 0.0003
+   "win": 0.0001
   },
   {
-   "player": "Marcus Thuram-Ulien",
+   "player": "Francesco Esposito",
    "team": "FC Internazionale Milano",
    "league": "Serie A",
    "exp_goals": 18.3,
-   "win": 0.0001
-  },
-  {
-   "player": "Nikola Krstović",
-   "team": "Atalanta BC",
-   "league": "Serie A",
-   "exp_goals": 18.3,
-   "win": 0.0001
+   "win": 0.0
   }
  ],
  "source_note": "Scorers: football data provided by the Football-Data.org API. Golden Shoe here counts the top five leagues only."
