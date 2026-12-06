@@ -136,9 +136,9 @@ fixture,gw,kickoff_time,home,away,finished,hg,ag
 137,14,2026-12-05T16:35:00Z,Man Utd,Coventry City,False,3.0,1.0
 139,14,2026-12-05T17:30:00Z,Nott'm Forest,Brighton,False,0.0,0.0
 133,14,2026-12-05T20:00:00Z,Brentford,Man City,False,1.0,1.0
-135,14,2026-12-06T14:00:00Z,Everton,Fulham,False,1.0,0.0
-138,14,2026-12-06T14:00:00Z,Newcastle,Sunderland,False,0.0,0.0
-140,14,2026-12-06T16:30:00Z,Spurs,Arsenal,False,,
+135,14,2026-12-06T14:00:00Z,Everton,Fulham,False,2.0,2.0
+138,14,2026-12-06T14:00:00Z,Newcastle,Sunderland,False,0.0,1.0
+140,14,2026-12-06T16:30:00Z,Spurs,Arsenal,False,1.0,1.0
 145,15,2026-12-12T15:00:00Z,Fulham,Brentford,False,,
 147,15,2026-12-12T15:00:00Z,Ipswich Town,Newcastle,False,,
 148,15,2026-12-12T15:00:00Z,Liverpool,Leeds,False,,

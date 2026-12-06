@@ -274,7 +274,7 @@ element,name,web,team,position,status,chance,news
 226,Jordan Pickford,Pickford,Everton,GKP,a,,
 227,Mark Travers,Travers,Everton,GKP,a,,
 228,Tom King,King,Everton,GKP,a,,
-229,James Tarkowski,Tarkowski,Everton,DEF,s,0.0,Suspended until 13 Dec
+229,James Tarkowski,Tarkowski,Everton,DEF,a,100.0,
 230,Jarrad Branthwaite,Branthwaite,Everton,DEF,a,100.0,
 231,Michael Keane,Keane,Everton,DEF,a,,
 232,Jake O'Brien,O'Brien,Everton,DEF,a,,
@@ -302,7 +302,7 @@ element,name,web,team,position,status,chance,news
 254,Antonee Robinson,Robinson,Fulham,DEF,a,100.0,
 255,Jorge Cuenca Barreno,J.Cuenca,Fulham,DEF,a,,
 256,Kenny Tete,Tete,Fulham,DEF,a,100.0,
-257,Calvin Bassey,Bassey,Fulham,DEF,a,,
+257,Calvin Bassey,Bassey,Fulham,DEF,s,0.0,Suspended until 19 Dec
 258,Timothy Castagne,Castagne,Fulham,DEF,a,,
 261,Alex Iwobi,Iwobi,Fulham,MID,a,,
 262,Emile Smith Rowe,Smith Rowe,Fulham,MID,i,0.0,Hip injury - Expected back 12 Dec
@@ -310,8 +310,8 @@ element,name,web,team,position,status,chance,news
 264,Oscar Bobb,Bobb,Fulham,MID,i,0.0,Groin injury - Expected back 16 Jan
 265,Sander Berge,Berge,Fulham,MID,a,,
 266,Tom Cairney,Cairney,Fulham,MID,a,100.0,
-268,Josh King,King,Fulham,MID,a,100.0,
-269,Ryan Sessegnon,Sessegnon,Fulham,DEF,a,100.0,
+268,Josh King,King,Fulham,MID,d,75.0,Ankle injury - 75% chance of playing
+269,Ryan Sessegnon,Sessegnon,Fulham,DEF,d,75.0,Thigh injury - 75% chance of playing
 270,Harrison Reed,Reed,Fulham,MID,a,,
 271,Rodrigo Muniz Carvalho,Muniz,Fulham,FWD,a,,
 272,Jonah Kusi-Asare,Kusi-Asare,Fulham,FWD,a,,
@@ -320,7 +320,7 @@ element,name,web,team,position,status,chance,news
 580,Shea Charles,Charles,Fulham,MID,a,,
 610,Luc De Fougerolles,De Fougerolles,Fulham,DEF,u,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.
 626,Macaulay Zepa,Zepa,Fulham,MID,a,,
-635,Hugo Larsson,Larsson,Fulham,MID,a,100.0,
+635,Hugo Larsson,Larsson,Fulham,MID,d,75.0,Unspecified injury - 75% chance of playing
 636,Manuel Ángel Morán Ibáñez,Ángel,Fulham,MID,a,,
 650,David Affengruber,Affengruber,Fulham,DEF,a,100.0,
 674,Dino Kaiser,Kaiser,Fulham,GKP,a,,
@@ -528,7 +528,7 @@ element,name,web,team,position,status,chance,news
 429,Marcus Rashford,Rashford,Man Utd,MID,i,0.0,Hip injury - Unknown return date
 430,Mason Mount,Mount,Man Utd,MID,a,100.0,
 431,Amad Diallo,Amad,Man Utd,MID,a,100.0,
-432,Kobbie Mainoo,Mainoo,Man Utd,MID,a,100.0,
+432,Kobbie Mainoo,Mainoo,Man Utd,MID,d,75.0,Illness - 75% chance of playing
 433,Manuel Ugarte Ribeiro,Ugarte,Man Utd,MID,i,0.0,Knee injury - Unknown return date
 434,Jack Fletcher,J.Fletcher,Man Utd,MID,a,,
 435,Shea Lacey,Lacey,Man Utd,MID,a,,
@@ -547,7 +547,7 @@ element,name,web,team,position,status,chance,news
 447,Sven Botman,Botman,Newcastle,DEF,a,,
 448,Dan Burn,Burn,Newcastle,DEF,a,100.0,
 449,Lewis Hall,Hall,Newcastle,DEF,a,100.0,
-450,Tino Livramento,Livramento,Newcastle,DEF,a,100.0,
+450,Tino Livramento,Livramento,Newcastle,DEF,d,75.0,Hamstring injury - 75% chance of playing
 451,Alex Murphy,A.Murphy,Newcastle,DEF,u,0.0,Has joined FC Kaiserslautern on loan for the rest of the season
 453,Harvey Barnes,Barnes,Newcastle,MID,a,,
 454,Anthony Elanga,Elanga,Newcastle,MID,a,100.0,
@@ -564,7 +564,7 @@ element,name,web,team,position,status,chance,news
 466,Sean Neave,Neave,Newcastle,FWD,u,0.0,Has joined Wolves on loan for the rest of the season
 559,Aladji Bamba,Bamba,Newcastle,MID,a,,
 567,Lukás Hornícek,Horníček,Newcastle,GKP,a,,
-593,Amar Dedic,Dedić,Newcastle,DEF,a,100.0,
+593,Amar Dedic,Dedić,Newcastle,DEF,s,0.0,Suspended until 19 Dec
 609,Leo Shahar,Shahar,Newcastle,DEF,u,0.0,has joined Arouca on loan for the rest of the seaon.
 634,Matias Fernandez-Pardo,Fernandez-Pardo,Newcastle,FWD,a,100.0,
 659,Mason Miley,Miley,Newcastle,MID,a,,
@@ -626,7 +626,7 @@ element,name,web,team,position,status,chance,news
 511,João Victor de Souza Menezes,Souza,Spurs,DEF,u,0.0,Has joined FC Porto on loan for the rest of the season
 512,Mohammed Kudus,Kudus,Spurs,MID,a,100.0,
 513,Xavi Simons,Xavi,Spurs,MID,i,0.0,Knee injury - Unknown return date
-514,Mathys Tel,Tel,Spurs,MID,i,0.0,Ankle injury - Expected back 6 Dec
+514,Mathys Tel,Tel,Spurs,MID,i,0.0,Ankle injury - Unknown return date
 515,James Maddison,Maddison,Spurs,MID,a,100.0,
 516,Rodrigo Bentancur,Bentancur,Spurs,MID,a,100.0,
 517,Wilson Odobert,Odobert,Spurs,MID,i,0.0,Knee injury - Unknown return date
