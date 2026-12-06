@@ -31,7 +31,7 @@ element,name,web,team,position,status,chance,news
 29,Marco Bizot,M.Bizot,Aston Villa,GKP,a,100.0,
 30,Lucas Digne,Digne,Aston Villa,DEF,u,0.0,Has joined Paris Saint-Germain permanently
 32,Matty Cash,Cash,Aston Villa,DEF,a,100.0,
-33,Tyrone Mings,Mings,Aston Villa,DEF,a,,
+33,Tyrone Mings,Mings,Aston Villa,DEF,d,75.0,Hamstring injury - 75% chance of playing
 34,Pau Torres,Pau,Aston Villa,DEF,a,100.0,
 35,Lamare Bogarde,Bogarde,Aston Villa,MID,a,,
 36,Ian Maatsen,Maatsen,Aston Villa,DEF,a,100.0,
@@ -96,13 +96,13 @@ element,name,web,team,position,status,chance,news
 615,Michele Di Gregorio,Di Gregorio,Bournemouth,GKP,a,,
 82,Caoimhín Kelleher,Kelleher,Brentford,GKP,a,,
 83,Hákon Rafn Valdimarsson,Valdimarsson,Brentford,GKP,a,,
-84,Nathan Collins,Collins,Brentford,DEF,i,0.0,Knee injury - Expected back 5 Dec
+84,Nathan Collins,Collins,Brentford,DEF,i,0.0,Knee injury - Expected back 12 Dec
 85,Sepp van den Berg,Van den Berg,Brentford,DEF,a,100.0,
 86,Keane Lewis-Potter,Lewis-Potter,Brentford,MID,a,,
 87,Kristoffer Ajer,Ajer,Brentford,DEF,a,,
 88,Michael Kayode,Kayode,Brentford,DEF,a,,
 89,Rico Henry,Henry,Brentford,DEF,i,0.0,Hip injury - Unknown return date
-90,Aaron Hickey,Hickey,Brentford,DEF,i,0.0,Hamstring injury - Expected back 5 Dec
+90,Aaron Hickey,Hickey,Brentford,DEF,i,0.0,Hamstring injury - Expected back 12 Dec
 92,Kim Ji-soo,Ji-soo,Brentford,DEF,a,,
 93,Jannik Schuster,Schuster,Brentford,DEF,a,100.0,
 94,Kevin Schade,Schade,Brentford,MID,a,100.0,
@@ -110,14 +110,14 @@ element,name,web,team,position,status,chance,news
 96,Mikkel Damsgaard,Damsgaard,Brentford,MID,a,100.0,
 97,Mathias Jensen,Jensen,Brentford,MID,a,100.0,
 98,Vitaly Janelt,Janelt,Brentford,MID,a,100.0,
-99,Antoni Milambo,Milambo,Brentford,MID,i,0.0,Lack of match fitness - Expected back 5 Dec
+99,Antoni Milambo,Milambo,Brentford,MID,i,0.0,Lack of match fitness - Expected back 12 Dec
 100,Fábio Freitas Gouveia Carvalho,Carvalho,Brentford,MID,a,100.0,
 102,Yehor Yarmoliuk,Yarmoliuk,Brentford,MID,a,100.0,
 103,Josh Dasilva,Dasilva,Brentford,MID,a,100.0,
 105,Jaidon Anthony,Anthony,Brentford,MID,a,,
 106,Igor Thiago Nascimento Rodrigues,Thiago,Brentford,FWD,a,100.0,
 107,Kaye Furo,Furo,Brentford,FWD,i,0.0,Unspecified injury - Unknown return date
-108,Callum Wilson,Wilson,Brentford,FWD,i,0.0,Ankle injury - Expected back 5 Dec
+108,Callum Wilson,Wilson,Brentford,FWD,i,0.0,Ankle injury - Expected back 12 Dec
 565,Mamadou Sangaré,M.Sangaré,Brentford,MID,a,,
 620,El Hadji Malick Diouf,Diouf,Brentford,DEF,a,,
 657,Gustavo Nunes Fernandes Gomes,Nunes,Brentford,MID,a,,
@@ -243,7 +243,7 @@ element,name,web,team,position,status,chance,news
 205,Borna Sosa,Sosa,Crystal Palace,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season
 206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,i,0.0,Knee injury - Unknown return date
 207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,a,100.0,
-208,Ismaïla Sarr,Sarr,Crystal Palace,MID,i,0.0,Groin injury - Expected back 5 Dec
+208,Ismaïla Sarr,Sarr,Crystal Palace,MID,i,0.0,Groin injury - Expected back 13 Dec
 210,Adam Wharton,Wharton,Crystal Palace,MID,a,100.0,
 211,Yéremy Pino Santos,Yeremy,Crystal Palace,MID,a,100.0,
 212,Will Hughes,Hughes,Crystal Palace,MID,a,,
@@ -451,7 +451,7 @@ element,name,web,team,position,status,chance,news
 364,Kostas Tsimikas,Tsimikas,Liverpool,DEF,a,,
 365,Calvin Ramsay,Ramsay,Liverpool,DEF,u,0.0,Has joined St Mirren on loan for the rest of the season
 366,Florian Wirtz,Wirtz,Liverpool,MID,a,100.0,
-367,Cody Gakpo,Gakpo,Liverpool,MID,i,0.0,Calf injury - Expected back 5 Dec
+367,Cody Gakpo,Gakpo,Liverpool,MID,i,0.0,Calf injury - Expected back 12 Dec
 368,Dominik Szoboszlai,Szoboszlai,Liverpool,MID,a,100.0,
 369,Rio Ngumoha,Ngumoha,Liverpool,MID,a,,
 370,Federico Chiesa,Chiesa,Liverpool,MID,a,100.0,
@@ -553,7 +553,7 @@ element,name,web,team,position,status,chance,news
 454,Anthony Elanga,Elanga,Newcastle,MID,a,100.0,
 456,Jacob Ramsey,J.Ramsey,Newcastle,MID,a,100.0,
 457,Jacob Murphy,J.Murphy,Newcastle,MID,a,,
-458,Joelinton Cássio Apolinário de Lira,Joelinton,Newcastle,MID,d,50.0,Unspecified injury - 50% chance of playing
+458,Joelinton Cássio Apolinário de Lira,Joelinton,Newcastle,MID,a,100.0,
 459,Lewis Miley,L.Miley,Newcastle,MID,a,100.0,
 460,Joe Willock,Willock,Newcastle,MID,a,,
 461,Bazoumana Touré,Touré,Newcastle,MID,a,100.0,
@@ -566,7 +566,7 @@ element,name,web,team,position,status,chance,news
 567,Lukás Hornícek,Horníček,Newcastle,GKP,a,,
 593,Amar Dedic,Dedić,Newcastle,DEF,a,100.0,
 609,Leo Shahar,Shahar,Newcastle,DEF,u,0.0,has joined Arouca on loan for the rest of the seaon.
-634,Matias Fernandez-Pardo,Fernandez-Pardo,Newcastle,FWD,d,75.0,Foot injury - 75% chance of playing
+634,Matias Fernandez-Pardo,Fernandez-Pardo,Newcastle,FWD,a,100.0,
 659,Mason Miley,Miley,Newcastle,MID,a,,
 663,Miodrag Pivas,Pivas,Newcastle,DEF,a,,
 664,Vakhtang Salia,Salia,Newcastle,FWD,a,,
@@ -649,7 +649,7 @@ element,name,web,team,position,status,chance,news
 530,Anthony Patterson,Patterson,Sunderland,GKP,u,0.0,Has joined Wrexham permanently
 531,Melker Ellborg,Ellborg,Sunderland,GKP,a,,
 532,Daniel Ballard,Ballard,Sunderland,DEF,i,0.0,Hamstring injury - Unknown return date
-533,Nordi Mukiele,Mukiele,Sunderland,DEF,d,75.0,Leg injury - 75% chance of playing
+533,Nordi Mukiele,Mukiele,Sunderland,DEF,a,100.0,
 534,Trai Hume,Hume,Sunderland,DEF,a,,
 535,Omar Alderete,Alderete,Sunderland,DEF,d,75.0,Illness - 75% chance of playing
 536,Reinildo Mandava,Reinildo,Sunderland,DEF,a,100.0,

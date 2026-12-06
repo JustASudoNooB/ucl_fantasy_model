@@ -103,6 +103,26 @@ es.1|2026-12-06|Deportivo Alavés|RCD Espanyol de Barcelona,es.1,2026-12-04,Depo
 es.1|2026-12-06|Deportivo Alavés|RCD Espanyol de Barcelona,es.1,2026-12-04,Deportivo Alavés,RCD Espanyol de Barcelona,trees,2-2,D,H,0.0,0.2734,0.14415298000000001,1.296819354692288,0.81625352,miss,0.0,0.0,0.0
 es.1|2026-12-06|Deportivo Alavés|RCD Espanyol de Barcelona,es.1,2026-12-04,Deportivo Alavés,RCD Espanyol de Barcelona,combined,2-2,D,H,0.0,0.272,0.15107368999999998,1.3019532126861397,0.83213138,miss,0.0,0.0,0.0
 es.1|2026-12-06|Deportivo Alavés|RCD Espanyol de Barcelona,es.1,2026-12-04,Deportivo Alavés,RCD Espanyol de Barcelona,market,2-2,D,H,0.0,0.2777,0.146116885,1.2812138846693832,0.81395106,miss,,,
+es.1|2026-12-06|Real Racing Club de Santander|RC Deportivo La Coruña,es.1,2026-12-05,Real Racing Club de Santander,RC Deportivo La Coruña,model,1-2,A,H,0.0,0.2977,0.35781592500000003,1.2116690109604062,0.7688543399999999,miss,1.0,1.0,0.0
+es.1|2026-12-06|Real Racing Club de Santander|RC Deportivo La Coruña,es.1,2026-12-05,Real Racing Club de Santander,RC Deportivo La Coruña,trees,1-2,A,H,0.0,0.2609,0.39333144999999997,1.3436180868394543,0.8485643399999999,miss,1.0,1.0,0.0
+es.1|2026-12-06|Real Racing Club de Santander|RC Deportivo La Coruña,es.1,2026-12-05,Real Racing Club de Santander,RC Deportivo La Coruña,combined,1-2,A,H,0.0,0.3388,0.30464689,1.0823453162042378,0.66997309,close,1.0,1.0,0.0
+es.1|2026-12-06|Real Racing Club de Santander|RC Deportivo La Coruña,es.1,2026-12-05,Real Racing Club de Santander,RC Deportivo La Coruña,market,1-2,A,H,0.0,0.3389,0.30179941,1.0820502003691315,0.6676078200000001,close,,,
+es.1|2026-12-06|FC Barcelona|RC Celta de Vigo,es.1,2026-12-05,FC Barcelona,RC Celta de Vigo,model,4-1,H,H,1.0,0.7728,0.02906616499999999,0.25773499608382877,0.07961072999999998,hit,1.0,0.0,0.0
+es.1|2026-12-06|FC Barcelona|RC Celta de Vigo,es.1,2026-12-05,FC Barcelona,RC Celta de Vigo,trees,4-1,H,H,1.0,0.8041,0.02149360999999999,0.21803163942803364,0.059357649999999984,hit,1.0,1.0,0.0
+es.1|2026-12-06|FC Barcelona|RC Celta de Vigo,es.1,2026-12-05,FC Barcelona,RC Celta de Vigo,combined,4-1,H,H,1.0,0.8447,0.013799544999999996,0.16877374424868608,0.036860989999999996,hit,1.0,0.0,0.0
+es.1|2026-12-06|FC Barcelona|RC Celta de Vigo,es.1,2026-12-05,FC Barcelona,RC Celta de Vigo,market,4-1,H,H,1.0,0.8182,0.019024864999999995,0.2006484734868388,0.05039293999999999,hit,,,
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,Villarreal CF,Real Sociedad de Fútbol,model,3-1,H,H,1.0,0.6022,0.09649490000000002,0.5071656629345037,0.23764249000000004,hit,1.0,1.0,0.0
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,Villarreal CF,Real Sociedad de Fútbol,trees,3-1,H,H,1.0,0.5523,0.12497076999999998,0.5936639020749952,0.30070109,hit,1.0,1.0,0.0
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,Villarreal CF,Real Sociedad de Fútbol,combined,3-1,H,H,1.0,0.548,0.13016544499999996,0.6014799920341214,0.30668497999999994,hit,1.0,1.0,0.0
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,Villarreal CF,Real Sociedad de Fútbol,market,3-1,H,H,1.0,0.5303,0.14034605,0.6343123948390528,0.33113726,hit,,,
+es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD,es.1,2026-12-05,Rayo Vallecano de Madrid,Levante UD,model,2-1,H,H,1.0,0.5354,0.13203866,0.624741147895885,0.32410232,hit,1.0,1.0,0.0
+es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD,es.1,2026-12-05,Rayo Vallecano de Madrid,Levante UD,trees,2-1,H,H,1.0,0.5121,0.14612112500000002,0.6692353605136324,0.35736483,hit,1.0,1.0,0.0
+es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD,es.1,2026-12-05,Rayo Vallecano de Madrid,Levante UD,combined,2-1,H,H,1.0,0.5481,0.12436730499999997,0.6012975269300662,0.30672522999999996,hit,0.0,1.0,0.0
+es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD,es.1,2026-12-05,Rayo Vallecano de Madrid,Levante UD,market,2-1,H,H,1.0,0.5305,0.13450320500000001,0.6339353209280992,0.33105722000000004,hit,,,
+it.1|2026-12-06|Genoa CFC|Torino FC,it.1,2026-12-06,Genoa CFC,Torino FC,model,2-2,D,H,0.0,0.2728,0.13558057,1.29901635301283,0.7999809800000002,miss,0.0,0.0,0.0
+it.1|2026-12-06|Genoa CFC|Torino FC,it.1,2026-12-06,Genoa CFC,Torino FC,trees,2-2,D,H,0.0,0.268,0.14290516,1.3167682984712803,0.8216343199999999,miss,0.0,1.0,0.0
+it.1|2026-12-06|Genoa CFC|Torino FC,it.1,2026-12-06,Genoa CFC,Torino FC,combined,2-2,D,H,0.0,0.2994,0.12903034,1.205974806996609,0.74890104,miss,0.0,0.0,0.0
+it.1|2026-12-06|Genoa CFC|Torino FC,it.1,2026-12-06,Genoa CFC,Torino FC,market,2-2,D,H,0.0,0.3024,0.12699044,1.1960046346767592,0.74062664,close,,,
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,Frosinone Calcio,FC Internazionale Milano,model,4-4,D,A,0.0,0.194,0.20451603999999998,1.6398971199188088,1.0586680800000001,upset,1.0,1.0,0.0
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,Frosinone Calcio,FC Internazionale Milano,trees,4-4,D,A,0.0,0.1892,0.22262312,1.664950622364359,1.10264288,upset,1.0,1.0,0.0
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,Frosinone Calcio,FC Internazionale Milano,combined,4-4,D,A,0.0,0.1743,0.22946982499999996,1.7469773264561617,1.14072014,upset,1.0,1.0,0.0

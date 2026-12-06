@@ -1,101 +1,101 @@
 player,team_fd,tla,position,goals,assists,penalties,played,read_at,team
-Patrik Schick,Bayer 04 Leverkusen,B04,Offence,13,2,2,12,2026-12-06T05:02:56+00:00,Bayer 04 Leverkusen
-Niclas Füllkrug,SV Werder Bremen,SVW,Offence,11,1,3,12,2026-12-06T05:02:56+00:00,SV Werder Bremen
-Phillip Tietz,1. FSV Mainz 05,M05,Offence,8,0,0,12,2026-12-06T05:02:56+00:00,1. FSV Mainz 05
-Michael Olise,FC Bayern München,FCB,Offence,7,3,0,11,2026-12-06T05:02:56+00:00,FC Bayern München
-Younes Ebnoutalib,Eintracht Frankfurt,SGE,Offence,7,2,0,12,2026-12-06T05:02:56+00:00,Eintracht Frankfurt
-Michael Gregoritsch,FC Augsburg,FCA,Offence,7,0,1,12,2026-12-06T05:02:56+00:00,FC Augsburg
-Igor Matanovic,SC Freiburg,SCF,Offence,6,1,0,12,2026-12-06T05:02:56+00:00,SC Freiburg
-Jonathan Burkardt,Eintracht Frankfurt,SGE,Offence,6,2,0,12,2026-12-06T05:02:56+00:00,Eintracht Frankfurt
-Felix Kalu Nmecha,Borussia Dortmund,BVB,Midfield,6,0,0,11,2026-12-06T05:02:56+00:00,Borussia Dortmund
-Christopher Nkunku,RB Leipzig,RBL,Offence,6,3,1,11,2026-12-06T05:02:56+00:00,RB Leipzig
-Romulo Cruz,RB Leipzig,RBL,Offence,6,0,0,10,2026-12-06T05:02:56+00:00,RB Leipzig
-Antonio Nusa,RB Leipzig,RBL,Offence,5,7,2,12,2026-12-06T05:02:56+00:00,RB Leipzig
-Said El Mala,1. FC Köln,KOE,Offence,5,2,0,11,2026-12-06T05:02:56+00:00,1. FC Köln
-Yuito Suzuki,SC Freiburg,SCF,Offence,5,0,0,11,2026-12-06T05:02:56+00:00,SC Freiburg
-Ermedin Demirovic,VfB Stuttgart,VFB,Offence,5,1,0,11,2026-12-06T05:02:56+00:00,VfB Stuttgart
-Stefano Marino,SC Paderborn 07,SCP,Offence,5,0,0,12,2026-12-06T05:02:56+00:00,SC Paderborn 07
-Luis Díaz,FC Bayern München,FCB,Offence,4,1,0,8,2026-12-06T05:02:56+00:00,FC Bayern München
-Eren Dinkci,SV Werder Bremen,SVW,Offence,4,1,0,12,2026-12-06T05:02:56+00:00,SV Werder Bremen
-Joseph Scally,Borussia Mönchengladbach,BMG,Defence,4,1,0,12,2026-12-06T05:02:56+00:00,Borussia Mönchengladbach
-Maurice Krattenmacher,SV 07 Elversberg,ELV,Offence,4,1,0,11,2026-12-06T05:02:56+00:00,SV 07 Elversberg
-Maximilian Eggestein,SC Freiburg,SCF,Midfield,4,0,1,12,2026-12-06T05:02:56+00:00,SC Freiburg
-Harry Kane,FC Bayern München,FCB,Offence,4,7,1,10,2026-12-06T05:02:56+00:00,FC Bayern München
-Anthony Caci,1. FSV Mainz 05,M05,Defence,4,3,0,12,2026-12-06T05:02:56+00:00,1. FSV Mainz 05
-Dayot Upamecano,FC Bayern München,FCB,Defence,3,0,0,11,2026-12-06T05:02:56+00:00,FC Bayern München
-Ridle Baku,RB Leipzig,RBL,Defence,3,0,0,12,2026-12-06T05:02:56+00:00,RB Leipzig
-Rocco Reitz,RB Leipzig,RBL,Midfield,3,0,0,9,2026-12-06T05:02:56+00:00,RB Leipzig
-Adam Daghim,TSG 1899 Hoffenheim,TSG,Offence,3,2,0,12,2026-12-06T05:02:56+00:00,TSG 1899 Hoffenheim
-Sehrou Guirassy,Borussia Dortmund,BVB,Offence,3,2,0,9,2026-12-06T05:02:56+00:00,Borussia Dortmund
-Fábio Silva,Borussia Dortmund,BVB,Offence,3,2,0,11,2026-12-06T05:02:56+00:00,Borussia Dortmund
-Nicolás Ezequiel Fernández,Bayer 04 Leverkusen,B04,Defence,3,0,0,12,2026-12-06T05:02:56+00:00,Bayer 04 Leverkusen
-Ibrahim Maza,Bayer 04 Leverkusen,B04,Midfield,3,3,0,12,2026-12-06T05:02:56+00:00,Bayer 04 Leverkusen
-Robin Fellhauer,FC Augsburg,FCA,Midfield,3,0,0,12,2026-12-06T05:02:56+00:00,FC Augsburg
-Fabian Rieder,FC Augsburg,FCA,Midfield,3,6,1,12,2026-12-06T05:02:56+00:00,FC Augsburg
-Tidiam Gomis,RB Leipzig,RBL,Offence,3,4,0,12,2026-12-06T05:02:56+00:00,RB Leipzig
-Steffen Tigges,SC Paderborn 07,SCP,Offence,3,2,0,12,2026-12-06T05:02:56+00:00,SC Paderborn 07
-Miro Muheim,Hamburger SV,HSV,Defence,3,1,0,6,2026-12-06T05:02:56+00:00,Hamburger SV
-Wael Mohya,Borussia Mönchengladbach,BMG,Midfield,3,2,0,12,2026-12-06T05:02:56+00:00,Borussia Mönchengladbach
-Christoph Baumgartner,RB Leipzig,RBL,Midfield,3,0,0,6,2026-12-06T05:02:56+00:00,RB Leipzig
-Janik Haberer,1. FC Union Berlin,UNB,Midfield,3,0,0,12,2026-12-06T05:02:56+00:00,1. FC Union Berlin
-Marius Bülter,1. FC Köln,KOE,Offence,3,0,0,12,2026-12-06T05:02:56+00:00,1. FC Köln
-Josha Vagnoman,VfB Stuttgart,VFB,Defence,2,1,0,8,2026-12-06T05:02:56+00:00,VfB Stuttgart
-Aleksandar Pavlović,FC Bayern München,FCB,Midfield,2,1,0,11,2026-12-06T05:02:56+00:00,FC Bayern München
-Tim Skarke,1. FC Union Berlin,UNB,Offence,2,1,0,12,2026-12-06T05:02:56+00:00,1. FC Union Berlin
-Lukas Petkov,SV 07 Elversberg,ELV,Offence,2,2,0,11,2026-12-06T05:02:56+00:00,SV 07 Elversberg
-Cole Campbell,SV 07 Elversberg,ELV,Offence,2,0,0,10,2026-12-06T05:02:56+00:00,SV 07 Elversberg
-David Mokwa Ntusu,SV 07 Elversberg,ELV,Offence,2,1,0,11,2026-12-06T05:02:56+00:00,SV 07 Elversberg
-Christian Kofane,Bayer 04 Leverkusen,B04,Offence,2,0,0,7,2026-12-06T05:02:56+00:00,Bayer 04 Leverkusen
-Thijs Dallinga,1. FC Köln,KOE,Offence,2,0,0,3,2026-12-06T05:02:56+00:00,1. FC Köln
-Anton Kade,FC Augsburg,FCA,Midfield,2,1,0,9,2026-12-06T05:02:56+00:00,FC Augsburg
-Rodrigo Ribeiro,FC Augsburg,FCA,Offence,2,0,0,12,2026-12-06T05:02:56+00:00,FC Augsburg
-Bilal El Khannouss,VfB Stuttgart,VFB,Midfield,2,0,0,11,2026-12-06T05:02:56+00:00,VfB Stuttgart
-Grischa Prömel,VfB Stuttgart,VFB,Midfield,2,1,0,11,2026-12-06T05:02:56+00:00,VfB Stuttgart
-Marco Grüll,SV Werder Bremen,SVW,Offence,2,6,0,10,2026-12-06T05:02:56+00:00,SV Werder Bremen
-Tim Lemperle,TSG 1899 Hoffenheim,TSG,Offence,2,0,0,10,2026-12-06T05:02:56+00:00,TSG 1899 Hoffenheim
-Hugo Bolin,Borussia Mönchengladbach,BMG,Offence,2,0,0,8,2026-12-06T05:02:56+00:00,Borussia Mönchengladbach
-Felix Keidel,SV 07 Elversberg,ELV,Midfield,2,1,0,11,2026-12-06T05:02:56+00:00,SV 07 Elversberg
-Sheraldo Becker,1. FSV Mainz 05,M05,Offence,2,4,0,12,2026-12-06T05:02:56+00:00,1. FSV Mainz 05
-Ransford Königsdörffer,1. FSV Mainz 05,M05,Offence,2,0,0,12,2026-12-06T05:02:56+00:00,1. FSV Mainz 05
-Adil Aouchiche,FC Schalke 04,S04,Midfield,2,0,0,11,2026-12-06T05:02:56+00:00,FC Schalke 04
-Adam Hložek,TSG 1899 Hoffenheim,TSG,Offence,2,1,0,12,2026-12-06T05:02:56+00:00,TSG 1899 Hoffenheim
-Maximilian Mittelstädt,VfB Stuttgart,VFB,Defence,2,1,0,10,2026-12-06T05:02:56+00:00,VfB Stuttgart
-Can Uzun,Eintracht Frankfurt,SGE,Midfield,2,1,0,10,2026-12-06T05:02:56+00:00,Eintracht Frankfurt
-Yannik Engelhardt,SC Freiburg,SCF,Midfield,2,0,0,11,2026-12-06T05:02:56+00:00,SC Freiburg
-Lennart Karl,FC Bayern München,FCB,Midfield,2,1,0,12,2026-12-06T05:02:56+00:00,FC Bayern München
-Ismael Saibari,FC Bayern München,FCB,Midfield,2,3,0,8,2026-12-06T05:02:56+00:00,FC Bayern München
-Nicolás Capaldo,Hamburger SV,HSV,Defence,2,0,0,8,2026-12-06T05:02:56+00:00,Hamburger SV
-Yussuf Poulsen,Hamburger SV,HSV,Offence,2,0,0,8,2026-12-06T05:02:56+00:00,Hamburger SV
-Shuto Machino,Borussia Mönchengladbach,BMG,Offence,2,1,1,12,2026-12-06T05:02:56+00:00,Borussia Mönchengladbach
-Derry Scherhant,SC Freiburg,SCF,Offence,2,5,0,11,2026-12-06T05:02:56+00:00,SC Freiburg
-Maximilian Beier,Borussia Dortmund,BVB,Offence,2,2,0,11,2026-12-06T05:02:56+00:00,Borussia Dortmund
-Ludovit Reis,SV Werder Bremen,SVW,Midfield,2,1,0,12,2026-12-06T05:02:56+00:00,SV Werder Bremen
-Benedict Hollerbach,1. FSV Mainz 05,M05,Offence,2,1,0,11,2026-12-06T05:02:56+00:00,1. FSV Mainz 05
-Bambase Conte,TSG 1899 Hoffenheim,TSG,Midfield,2,2,0,10,2026-12-06T05:02:56+00:00,TSG 1899 Hoffenheim
-Terem Moffi,Hamburger SV,HSV,Offence,2,0,0,12,2026-12-06T05:02:56+00:00,Hamburger SV
-Nathaniel Brown,FC Bayern München,FCB,Defence,2,2,0,12,2026-12-06T05:02:56+00:00,FC Bayern München
-Ezechiel Banzuzi,RB Leipzig,RBL,Midfield,2,2,0,12,2026-12-06T05:02:56+00:00,RB Leipzig
-Mert Kömür,FC Augsburg,FCA,Midfield,2,0,0,12,2026-12-06T05:02:56+00:00,FC Augsburg
-Alexander Prass,TSG 1899 Hoffenheim,TSG,Midfield,2,1,0,7,2026-12-06T05:02:56+00:00,TSG 1899 Hoffenheim
-Jae-sung Lee,1. FSV Mainz 05,M05,Midfield,2,1,0,12,2026-12-06T05:02:56+00:00,1. FSV Mainz 05
-Afonso Moreira,Bayer 04 Leverkusen,B04,Offence,2,2,0,12,2026-12-06T05:02:56+00:00,Bayer 04 Leverkusen
-Abdulay Bah,FC Augsburg,FCA,Midfield,2,1,0,9,2026-12-06T05:02:56+00:00,FC Augsburg
-Justin Njinmah,SV Werder Bremen,SVW,Offence,2,0,0,4,2026-12-06T05:02:56+00:00,SV Werder Bremen
-Franck Honorat,Borussia Mönchengladbach,BMG,Offence,2,2,0,8,2026-12-06T05:02:56+00:00,Borussia Mönchengladbach
-Emmanuel Latte Lath,1. FC Union Berlin,UNB,Offence,1,1,0,10,2026-12-06T05:02:56+00:00,1. FC Union Berlin
-Leopold Querfeld,1. FC Union Berlin,UNB,Defence,1,1,0,12,2026-12-06T05:02:56+00:00,1. FC Union Berlin
-Ozan Kabak,TSG 1899 Hoffenheim,TSG,Defence,1,0,0,10,2026-12-06T05:02:56+00:00,TSG 1899 Hoffenheim
-Ioannis Konstantelias,Borussia Dortmund,BVB,Midfield,1,0,0,1,2026-12-06T05:02:56+00:00,Borussia Dortmund
-Dariusz Stalmach,SV Werder Bremen,SVW,Midfield,1,0,0,12,2026-12-06T05:02:56+00:00,SV Werder Bremen
-Leon Avdullahu,TSG 1899 Hoffenheim,TSG,Midfield,1,0,0,12,2026-12-06T05:02:56+00:00,TSG 1899 Hoffenheim
-Facundo Medina,Bayer 04 Leverkusen,B04,Defence,1,0,0,11,2026-12-06T05:02:56+00:00,Bayer 04 Leverkusen
-Philipp Mwene,1. FSV Mainz 05,M05,Defence,1,1,0,10,2026-12-06T05:02:56+00:00,1. FSV Mainz 05
-Arijon Ibrahimovic,FC Augsburg,FCA,Offence,1,1,0,12,2026-12-06T05:02:56+00:00,FC Augsburg
-Alexis Claude Maurice,FC Augsburg,FCA,Midfield,1,2,0,8,2026-12-06T05:02:56+00:00,FC Augsburg
-Robin Gosens,FC Schalke 04,S04,Defence,1,0,0,10,2026-12-06T05:02:56+00:00,FC Schalke 04
-Maximilian Wöber,FC Schalke 04,S04,Defence,1,0,0,6,2026-12-06T05:02:56+00:00,FC Schalke 04
-Linton Maina,1. FC Köln,KOE,Offence,1,2,0,12,2026-12-06T05:02:56+00:00,1. FC Köln
-Willi Orban,RB Leipzig,RBL,Defence,1,0,0,12,2026-12-06T05:02:56+00:00,RB Leipzig
-Jamal Musiala,FC Bayern München,FCB,Midfield,1,1,0,4,2026-12-06T05:02:56+00:00,FC Bayern München
-Ragnar Ache,1. FC Köln,KOE,Offence,1,0,0,7,2026-12-06T05:02:56+00:00,1. FC Köln
-Florian Neuhaus,Borussia Mönchengladbach,BMG,Midfield,1,1,0,10,2026-12-06T05:02:56+00:00,Borussia Mönchengladbach
+Patrik Schick,Bayer 04 Leverkusen,B04,Offence,13,2,2,12,2026-12-06T14:26:15+00:00,Bayer 04 Leverkusen
+Niclas Füllkrug,SV Werder Bremen,SVW,Offence,11,1,3,12,2026-12-06T14:26:15+00:00,SV Werder Bremen
+Phillip Tietz,1. FSV Mainz 05,M05,Offence,8,0,0,12,2026-12-06T14:26:15+00:00,1. FSV Mainz 05
+Michael Olise,FC Bayern München,FCB,Offence,7,3,0,11,2026-12-06T14:26:15+00:00,FC Bayern München
+Younes Ebnoutalib,Eintracht Frankfurt,SGE,Offence,7,2,0,12,2026-12-06T14:26:15+00:00,Eintracht Frankfurt
+Michael Gregoritsch,FC Augsburg,FCA,Offence,7,0,1,12,2026-12-06T14:26:15+00:00,FC Augsburg
+Igor Matanovic,SC Freiburg,SCF,Offence,6,1,0,12,2026-12-06T14:26:15+00:00,SC Freiburg
+Jonathan Burkardt,Eintracht Frankfurt,SGE,Offence,6,2,0,12,2026-12-06T14:26:15+00:00,Eintracht Frankfurt
+Felix Kalu Nmecha,Borussia Dortmund,BVB,Midfield,6,0,0,11,2026-12-06T14:26:15+00:00,Borussia Dortmund
+Christopher Nkunku,RB Leipzig,RBL,Offence,6,3,1,11,2026-12-06T14:26:15+00:00,RB Leipzig
+Romulo Cruz,RB Leipzig,RBL,Offence,6,0,0,10,2026-12-06T14:26:15+00:00,RB Leipzig
+Antonio Nusa,RB Leipzig,RBL,Offence,5,7,2,12,2026-12-06T14:26:15+00:00,RB Leipzig
+Said El Mala,1. FC Köln,KOE,Offence,5,2,0,11,2026-12-06T14:26:15+00:00,1. FC Köln
+Yuito Suzuki,SC Freiburg,SCF,Offence,5,0,0,11,2026-12-06T14:26:15+00:00,SC Freiburg
+Ermedin Demirovic,VfB Stuttgart,VFB,Offence,5,1,0,11,2026-12-06T14:26:15+00:00,VfB Stuttgart
+Stefano Marino,SC Paderborn 07,SCP,Offence,5,0,0,12,2026-12-06T14:26:15+00:00,SC Paderborn 07
+Luis Díaz,FC Bayern München,FCB,Offence,4,1,0,8,2026-12-06T14:26:15+00:00,FC Bayern München
+Eren Dinkci,SV Werder Bremen,SVW,Offence,4,1,0,12,2026-12-06T14:26:15+00:00,SV Werder Bremen
+Joseph Scally,Borussia Mönchengladbach,BMG,Defence,4,1,0,12,2026-12-06T14:26:15+00:00,Borussia Mönchengladbach
+Maurice Krattenmacher,SV 07 Elversberg,ELV,Offence,4,1,0,11,2026-12-06T14:26:15+00:00,SV 07 Elversberg
+Maximilian Eggestein,SC Freiburg,SCF,Midfield,4,0,1,12,2026-12-06T14:26:15+00:00,SC Freiburg
+Harry Kane,FC Bayern München,FCB,Offence,4,7,1,10,2026-12-06T14:26:15+00:00,FC Bayern München
+Anthony Caci,1. FSV Mainz 05,M05,Defence,4,3,0,12,2026-12-06T14:26:15+00:00,1. FSV Mainz 05
+Dayot Upamecano,FC Bayern München,FCB,Defence,3,0,0,11,2026-12-06T14:26:15+00:00,FC Bayern München
+Ridle Baku,RB Leipzig,RBL,Defence,3,0,0,12,2026-12-06T14:26:15+00:00,RB Leipzig
+Rocco Reitz,RB Leipzig,RBL,Midfield,3,0,0,9,2026-12-06T14:26:15+00:00,RB Leipzig
+Adam Daghim,TSG 1899 Hoffenheim,TSG,Offence,3,2,0,12,2026-12-06T14:26:15+00:00,TSG 1899 Hoffenheim
+Sehrou Guirassy,Borussia Dortmund,BVB,Offence,3,2,0,9,2026-12-06T14:26:15+00:00,Borussia Dortmund
+Fábio Silva,Borussia Dortmund,BVB,Offence,3,2,0,11,2026-12-06T14:26:15+00:00,Borussia Dortmund
+Nicolás Ezequiel Fernández,Bayer 04 Leverkusen,B04,Defence,3,0,0,12,2026-12-06T14:26:15+00:00,Bayer 04 Leverkusen
+Ibrahim Maza,Bayer 04 Leverkusen,B04,Midfield,3,3,0,12,2026-12-06T14:26:15+00:00,Bayer 04 Leverkusen
+Robin Fellhauer,FC Augsburg,FCA,Midfield,3,0,0,12,2026-12-06T14:26:15+00:00,FC Augsburg
+Fabian Rieder,FC Augsburg,FCA,Midfield,3,6,1,12,2026-12-06T14:26:15+00:00,FC Augsburg
+Tidiam Gomis,RB Leipzig,RBL,Offence,3,4,0,12,2026-12-06T14:26:15+00:00,RB Leipzig
+Steffen Tigges,SC Paderborn 07,SCP,Offence,3,2,0,12,2026-12-06T14:26:15+00:00,SC Paderborn 07
+Miro Muheim,Hamburger SV,HSV,Defence,3,1,0,6,2026-12-06T14:26:15+00:00,Hamburger SV
+Wael Mohya,Borussia Mönchengladbach,BMG,Midfield,3,2,0,12,2026-12-06T14:26:15+00:00,Borussia Mönchengladbach
+Christoph Baumgartner,RB Leipzig,RBL,Midfield,3,0,0,6,2026-12-06T14:26:15+00:00,RB Leipzig
+Janik Haberer,1. FC Union Berlin,UNB,Midfield,3,0,0,12,2026-12-06T14:26:15+00:00,1. FC Union Berlin
+Marius Bülter,1. FC Köln,KOE,Offence,3,0,0,12,2026-12-06T14:26:15+00:00,1. FC Köln
+Josha Vagnoman,VfB Stuttgart,VFB,Defence,2,1,0,8,2026-12-06T14:26:15+00:00,VfB Stuttgart
+Aleksandar Pavlović,FC Bayern München,FCB,Midfield,2,1,0,11,2026-12-06T14:26:15+00:00,FC Bayern München
+Tim Skarke,1. FC Union Berlin,UNB,Offence,2,1,0,12,2026-12-06T14:26:15+00:00,1. FC Union Berlin
+Lukas Petkov,SV 07 Elversberg,ELV,Offence,2,2,0,11,2026-12-06T14:26:15+00:00,SV 07 Elversberg
+Cole Campbell,SV 07 Elversberg,ELV,Offence,2,0,0,10,2026-12-06T14:26:15+00:00,SV 07 Elversberg
+David Mokwa Ntusu,SV 07 Elversberg,ELV,Offence,2,1,0,11,2026-12-06T14:26:15+00:00,SV 07 Elversberg
+Christian Kofane,Bayer 04 Leverkusen,B04,Offence,2,0,0,7,2026-12-06T14:26:15+00:00,Bayer 04 Leverkusen
+Thijs Dallinga,1. FC Köln,KOE,Offence,2,0,0,3,2026-12-06T14:26:15+00:00,1. FC Köln
+Anton Kade,FC Augsburg,FCA,Midfield,2,1,0,9,2026-12-06T14:26:15+00:00,FC Augsburg
+Rodrigo Ribeiro,FC Augsburg,FCA,Offence,2,0,0,12,2026-12-06T14:26:15+00:00,FC Augsburg
+Bilal El Khannouss,VfB Stuttgart,VFB,Midfield,2,0,0,11,2026-12-06T14:26:15+00:00,VfB Stuttgart
+Grischa Prömel,VfB Stuttgart,VFB,Midfield,2,1,0,11,2026-12-06T14:26:15+00:00,VfB Stuttgart
+Marco Grüll,SV Werder Bremen,SVW,Offence,2,6,0,10,2026-12-06T14:26:15+00:00,SV Werder Bremen
+Tim Lemperle,TSG 1899 Hoffenheim,TSG,Offence,2,0,0,10,2026-12-06T14:26:15+00:00,TSG 1899 Hoffenheim
+Hugo Bolin,Borussia Mönchengladbach,BMG,Offence,2,0,0,8,2026-12-06T14:26:15+00:00,Borussia Mönchengladbach
+Felix Keidel,SV 07 Elversberg,ELV,Midfield,2,1,0,11,2026-12-06T14:26:15+00:00,SV 07 Elversberg
+Sheraldo Becker,1. FSV Mainz 05,M05,Offence,2,4,0,12,2026-12-06T14:26:15+00:00,1. FSV Mainz 05
+Ransford Königsdörffer,1. FSV Mainz 05,M05,Offence,2,0,0,12,2026-12-06T14:26:15+00:00,1. FSV Mainz 05
+Adil Aouchiche,FC Schalke 04,S04,Midfield,2,0,0,11,2026-12-06T14:26:15+00:00,FC Schalke 04
+Adam Hložek,TSG 1899 Hoffenheim,TSG,Offence,2,1,0,12,2026-12-06T14:26:15+00:00,TSG 1899 Hoffenheim
+Maximilian Mittelstädt,VfB Stuttgart,VFB,Defence,2,1,0,10,2026-12-06T14:26:15+00:00,VfB Stuttgart
+Can Uzun,Eintracht Frankfurt,SGE,Midfield,2,1,0,10,2026-12-06T14:26:15+00:00,Eintracht Frankfurt
+Yannik Engelhardt,SC Freiburg,SCF,Midfield,2,0,0,11,2026-12-06T14:26:15+00:00,SC Freiburg
+Lennart Karl,FC Bayern München,FCB,Midfield,2,1,0,12,2026-12-06T14:26:15+00:00,FC Bayern München
+Ismael Saibari,FC Bayern München,FCB,Midfield,2,3,0,8,2026-12-06T14:26:15+00:00,FC Bayern München
+Nicolás Capaldo,Hamburger SV,HSV,Defence,2,0,0,8,2026-12-06T14:26:15+00:00,Hamburger SV
+Yussuf Poulsen,Hamburger SV,HSV,Offence,2,0,0,8,2026-12-06T14:26:15+00:00,Hamburger SV
+Shuto Machino,Borussia Mönchengladbach,BMG,Offence,2,1,1,12,2026-12-06T14:26:15+00:00,Borussia Mönchengladbach
+Derry Scherhant,SC Freiburg,SCF,Offence,2,5,0,11,2026-12-06T14:26:15+00:00,SC Freiburg
+Maximilian Beier,Borussia Dortmund,BVB,Offence,2,2,0,11,2026-12-06T14:26:15+00:00,Borussia Dortmund
+Ludovit Reis,SV Werder Bremen,SVW,Midfield,2,1,0,12,2026-12-06T14:26:15+00:00,SV Werder Bremen
+Benedict Hollerbach,1. FSV Mainz 05,M05,Offence,2,1,0,11,2026-12-06T14:26:15+00:00,1. FSV Mainz 05
+Bambase Conte,TSG 1899 Hoffenheim,TSG,Midfield,2,2,0,10,2026-12-06T14:26:15+00:00,TSG 1899 Hoffenheim
+Terem Moffi,Hamburger SV,HSV,Offence,2,0,0,12,2026-12-06T14:26:15+00:00,Hamburger SV
+Nathaniel Brown,FC Bayern München,FCB,Defence,2,2,0,12,2026-12-06T14:26:15+00:00,FC Bayern München
+Ezechiel Banzuzi,RB Leipzig,RBL,Midfield,2,2,0,12,2026-12-06T14:26:15+00:00,RB Leipzig
+Mert Kömür,FC Augsburg,FCA,Midfield,2,0,0,12,2026-12-06T14:26:15+00:00,FC Augsburg
+Alexander Prass,TSG 1899 Hoffenheim,TSG,Midfield,2,1,0,7,2026-12-06T14:26:15+00:00,TSG 1899 Hoffenheim
+Jae-sung Lee,1. FSV Mainz 05,M05,Midfield,2,1,0,12,2026-12-06T14:26:15+00:00,1. FSV Mainz 05
+Afonso Moreira,Bayer 04 Leverkusen,B04,Offence,2,2,0,12,2026-12-06T14:26:15+00:00,Bayer 04 Leverkusen
+Abdulay Bah,FC Augsburg,FCA,Midfield,2,1,0,9,2026-12-06T14:26:15+00:00,FC Augsburg
+Justin Njinmah,SV Werder Bremen,SVW,Offence,2,0,0,4,2026-12-06T14:26:15+00:00,SV Werder Bremen
+Franck Honorat,Borussia Mönchengladbach,BMG,Offence,2,2,0,8,2026-12-06T14:26:15+00:00,Borussia Mönchengladbach
+Emmanuel Latte Lath,1. FC Union Berlin,UNB,Offence,1,1,0,10,2026-12-06T14:26:15+00:00,1. FC Union Berlin
+Leopold Querfeld,1. FC Union Berlin,UNB,Defence,1,1,0,12,2026-12-06T14:26:15+00:00,1. FC Union Berlin
+Ozan Kabak,TSG 1899 Hoffenheim,TSG,Defence,1,0,0,10,2026-12-06T14:26:15+00:00,TSG 1899 Hoffenheim
+Ioannis Konstantelias,Borussia Dortmund,BVB,Midfield,1,0,0,1,2026-12-06T14:26:15+00:00,Borussia Dortmund
+Dariusz Stalmach,SV Werder Bremen,SVW,Midfield,1,0,0,12,2026-12-06T14:26:15+00:00,SV Werder Bremen
+Leon Avdullahu,TSG 1899 Hoffenheim,TSG,Midfield,1,0,0,12,2026-12-06T14:26:15+00:00,TSG 1899 Hoffenheim
+Facundo Medina,Bayer 04 Leverkusen,B04,Defence,1,0,0,11,2026-12-06T14:26:15+00:00,Bayer 04 Leverkusen
+Philipp Mwene,1. FSV Mainz 05,M05,Defence,1,1,0,10,2026-12-06T14:26:15+00:00,1. FSV Mainz 05
+Arijon Ibrahimovic,FC Augsburg,FCA,Offence,1,1,0,12,2026-12-06T14:26:15+00:00,FC Augsburg
+Alexis Claude Maurice,FC Augsburg,FCA,Midfield,1,2,0,8,2026-12-06T14:26:15+00:00,FC Augsburg
+Robin Gosens,FC Schalke 04,S04,Defence,1,0,0,10,2026-12-06T14:26:15+00:00,FC Schalke 04
+Maximilian Wöber,FC Schalke 04,S04,Defence,1,0,0,6,2026-12-06T14:26:15+00:00,FC Schalke 04
+Linton Maina,1. FC Köln,KOE,Offence,1,2,0,12,2026-12-06T14:26:15+00:00,1. FC Köln
+Willi Orban,RB Leipzig,RBL,Defence,1,0,0,12,2026-12-06T14:26:15+00:00,RB Leipzig
+Jamal Musiala,FC Bayern München,FCB,Midfield,1,1,0,4,2026-12-06T14:26:15+00:00,FC Bayern München
+Ragnar Ache,1. FC Köln,KOE,Offence,1,0,0,7,2026-12-06T14:26:15+00:00,1. FC Köln
+Florian Neuhaus,Borussia Mönchengladbach,BMG,Midfield,1,1,0,10,2026-12-06T14:26:15+00:00,Borussia Mönchengladbach
