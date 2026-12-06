@@ -233,7 +233,7 @@ element,name,web,team,position,status,chance,news
 623,Dan Bentley,Bentley,Coventry City,GKP,a,,
 655,Yann Gboho,Gboho,Coventry City,MID,a,,
 656,Stephen Mfuni,Mfuni,Coventry City,DEF,a,,
-42,Evann Guessand,Guessand,Crystal Palace,MID,n,0.0,Ineligible to face parent club - Expected back 13 Dec
+42,Evann Guessand,Guessand,Crystal Palace,MID,a,100.0,
 153,Axel Disasi,Disasi,Crystal Palace,DEF,a,100.0,
 198,Dean Henderson,Henderson,Crystal Palace,GKP,a,100.0,
 199,Walter Benítez,Benitez,Crystal Palace,GKP,a,,
@@ -470,6 +470,7 @@ element,name,web,team,position,status,chance,news
 383,Harvey Elliott,Elliott,Liverpool,MID,u,0.0,Has joined Valencia on loan for the rest of the season
 579,Ronald Araujo,Araujo,Liverpool,DEF,a,,
 627,Bradley Barcola,Barcola,Liverpool,MID,s,0.0,Suspended until 19 Dec
+678,Luke Chambers,Chambers,Liverpool,DEF,a,,
 155,Enzo Fernández,Enzo,Man City,MID,a,,
 237,Iliman Ndiaye,Ndiaye,Man City,MID,a,,
 384,Gianluigi Donnarumma,Donnarumma,Man City,GKP,a,,
@@ -513,12 +514,12 @@ element,name,web,team,position,status,chance,news
 415,Patrick Dorgu,Dorgu,Man Utd,MID,a,100.0,
 416,Matthijs de Ligt,De Ligt,Man Utd,DEF,a,100.0,
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
-418,Harry Maguire,Maguire,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
+418,Harry Maguire,Maguire,Man Utd,DEF,d,50.0,Unspecified injury - 50% chance of playing
 419,Lisandro Martínez,Martinez,Man Utd,DEF,a,100.0,
-420,Leny Yoro,Yoro,Man Utd,DEF,d,75.0,Hamstring injury - 75% chance of playing
+420,Leny Yoro,Yoro,Man Utd,DEF,d,50.0,Hamstring injury - 50% chance of playing
 421,Ayden Heaven,Heaven,Man Utd,DEF,a,100.0,
 422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,a,100.0,
-423,Luke Shaw,Shaw,Man Utd,DEF,a,100.0,
+423,Luke Shaw,Shaw,Man Utd,DEF,d,50.0,Unspecified injury - 50% chance of playing
 424,Harry Amass,Amass,Man Utd,DEF,a,,
 425,Tyler Fredricson,Fredricson,Man Utd,DEF,u,0.0,Has joined Lausanne-Sport permanently
 426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,a,100.0,
@@ -601,6 +602,7 @@ element,name,web,team,position,status,chance,news
 558,Xaver Schlager,Schlager,Nott'm Forest,MID,a,100.0,
 581,Ousmane Diomande,Diomande,Nott'm Forest,DEF,a,,
 590,Steven Benda,Benda,Nott'm Forest,GKP,a,,
+679,Grady McDonnell,McDonnell,Nott'm Forest,MID,a,,
 112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,a,100.0,
 147,Tosin Adarabioyo,Tosin,Spurs,DEF,a,100.0,
 401,Omar Marmoush,Marmoush,Spurs,FWD,a,100.0,
