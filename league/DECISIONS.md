@@ -227,3 +227,18 @@ Scores only; shots and odds still come from football-data.co.uk. Existing scores
   exactly one match further on than at kick-off (its most-used player's appearances equal the club's league
   matches from the results, before and after). Otherwise the club stays ungraded. Grades are recomputed on
   every run, so the wrong ones are already gone.
+
+**2026-12-06 · Improvement round after a bad weekend: nothing adopted.**
+Saturday's round went 8 of 25 for the statistical model, the combined model and the bookmakers alike (8 draws,
+six winners given 10-19%). Live record 14 of 35 against 19.4 expected (sd 2.9); the bookmakers 14 of 35 against
+19.9. Since 1 November the statistical favourite won 53.5% of 202 matches against 53.1% expected; draws forecast
+24.2%, actual 24.9%. Bad luck, not a broken model. Tested on the out-of-sample record (4,137 matches, including
+the weekend), weights or settings fitted on earlier seasons, judged on 2026-27 (RPS):
+- Trees, rolling monthly: current 0.2016; + draw rate, short-term form and league context 0.2020; bigger trees
+  0.2022; slower learning 0.2016; half-life 4: 0.2019, 8: 0.2015, 10: 0.2015 (2024-26 unchanged within 0.0003).
+- Combiner: current pool 0.1971; stacking model (9 log-probabilities plus intercepts, three penalties)
+  0.1979-0.1980; recency-weighted pool 0.1971; odds plus a draw adjustment 0.1970.
+- Statistical model, xi 0.0013-0.0026 by shrink 1.5-3: within 0.0005 of the current 0.0019 / 2.0, gains in one
+  season offset in another.
+All within noise or worse. The models already retrain after every matchday; what limits them is information
+(team news, line-ups, odds nearer kick-off), not settings.
