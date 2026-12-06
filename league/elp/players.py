@@ -43,6 +43,7 @@ MAX_PLAY = 0.95
 MIN_XG = 0.02                                   # players below this are left to "anyone else"
 CAP = 0.95                                      # listed players take at most 95% of a club's goals (own goals, others)
 SETTLE = timedelta(hours=3)                     # a match counts as finished this long after kick-off
+LATEST_KO = "21:00"                              # local: the latest usual kick-off, for fixtures without a time
 
 
 def pos_group(position) -> str:
@@ -194,6 +195,21 @@ def _reads(code: str) -> list[datetime]:
     return sorted(pd.to_datetime(r[r.code == code].read_at, utc=True).dt.to_pydatetime())
 
 
+def _club_count(club: pd.DataFrame, t: datetime) -> int:
+    """Appearances of the club's most-used listed player in the latest read up to t."""
+    d = club[club.t <= t]
+    if d.empty:
+        return -1
+    last = d[d.t == d.t.max()]
+    return int(last.played.max())
+
+
+def _club_matches(df: pd.DataFrame, lg: str, team: str, date: str) -> int:
+    """League matches the club has played this season up to and including date."""
+    d = df[(df.league == lg) & (df.season == SEASON) & df.hg.notna() & (df.date <= date)]
+    return int(((d.home == team) | (d.away == team)).sum())
+
+
 def _value(h: pd.DataFrame, player: str, team: str, t: datetime):
     d = h[(h.player == player) & (h.team == team) & (h.t <= t)]
     if d.empty:
@@ -222,7 +238,10 @@ def grade() -> pd.DataFrame:
         if rid is None:
             continue
         date = rid.split("|", 2)[1]                            # the day it was played, if the match moved
-        ko = kickoff_utc(lg, date, rs[0]["time"])
+        t0 = rs[0]["time"] if isinstance(rs[0]["time"], str) and ":" in rs[0]["time"] else None
+        # without a kick-off time, wait for the day's last slot: the lists add an appearance at kick-off and
+        # the goals later, so a read during the match would count him as played without his goals
+        ko = kickoff_utc(lg, date, t0 or LATEST_KO)
         if now < ko + SETTLE:
             continue
         if lg not in hist:
@@ -243,17 +262,13 @@ def grade() -> pd.DataFrame:
                                         played=v[0], goals=v[1] if v[0] else 0, scored=int(v[0] == 1 and v[1] > 0)))
                     continue
             club = h[h.team == team]
-            names = set(club.player)
-            after = None
-            for t in cands:                                    # first read that shows the match
-                moved = 0
-                for p in names:
-                    b, a = _value(club, p, team, ko), _value(club, p, team, t)
-                    if b and a and a[1] > b[1]:
-                        moved += 1
-                if moved:
-                    after = t
-                    break
+            # The list can lag a matchday. Grade only when it shows the club exactly one match further on
+            # than at kick-off, and that match is this one: the club's most-used player has as many
+            # appearances as the club has played league matches (from the results), before and after.
+            n_club = _club_matches(df, lg, team, date)
+            if _club_count(club, ko) != n_club - 1:
+                continue
+            after = next((t for t in cands if _club_count(club, t) == n_club), None)
             if after is None:
                 continue
             for r in (x for x in rs if x["team"] == team):

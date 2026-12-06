@@ -220,3 +220,10 @@ football-data.co.uk publishes results a day or more after the matches, so Saturd
 ungraded on Sunday morning. `sync` now also reads finished top-flight matches of the last ten days from the
 football-data.org API (free plan, the key already used for scorers) and fills in scores that are missing.
 Scores only; shots and odds still come from football-data.co.uk. Existing scores are never overwritten.
+- Scorer grading fix. football-data.org's scorer list adds a player's appearance at kick-off and his goals
+  later. Matches with no recorded kick-off time were assumed to start at noon, so a read during Saturday's
+  15:30 games counted players as having played without scoring (Bundesliga: 1 scorer in 82 rows). Now, without
+  a time, grading waits for 21:00 local plus three hours, and a club is graded only when the list shows it
+  exactly one match further on than at kick-off (its most-used player's appearances equal the club's league
+  matches from the results, before and after). Otherwise the club stays ungraded. Grades are recomputed on
+  every run, so the wrong ones are already gone.
