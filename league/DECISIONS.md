@@ -214,3 +214,9 @@ pick the model they see.
   out; doubtful ones scaled by FPL's percentage. Names follow football-data.org's spelling when they match.
   Premier League scorer forecasts are graded from FPL's per-match minutes and goals.
 - Other leagues keep the season-share formula: no free player-match data with terms that allow it.
+
+**2026-12-06 · v0.9.1 · Same-night results from football-data.org.**
+football-data.co.uk publishes results a day or more after the matches, so Saturday's forecasts were still
+ungraded on Sunday morning. `sync` now also reads finished top-flight matches of the last ten days from the
+football-data.org API (free plan, the key already used for scorers) and fills in scores that are missing.
+Scores only; shots and odds still come from football-data.co.uk. Existing scores are never overwritten.

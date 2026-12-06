@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import io
+from datetime import datetime, timedelta, timezone
 import json
 
 import httpx
@@ -76,7 +77,7 @@ def openfootball(season: str = SEASON) -> list[str]:
     return done
 
 
-def _merge(season: str, code: str, df: pd.DataFrame, nm: dict[str, str]) -> int:
+def _merge(season: str, code: str, df: pd.DataFrame, nm: dict[str, str], source: str = "football-data.co.uk") -> int:
     path = MATCHES / f"{season}_{code}.json"
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"name": f"{code} {season}", "matches": []}
     by = {}
@@ -91,10 +92,10 @@ def _merge(season: str, code: str, df: pd.DataFrame, nm: dict[str, str]) -> int:
             m = cand[0]
             sc = m.get("score")
             if not (sc if isinstance(sc, list) else (sc or {}).get("ft")):
-                m["date"], m["score"], m["source"] = r.date, {"ft": ft}, "football-data.co.uk"
+                m["date"], m["score"], m["source"] = r.date, {"ft": ft}, source
                 added += 1
             continue
-        m = dict(round="", date=r.date, team1=t1, team2=t2, score={"ft": ft}, source="football-data.co.uk")
+        m = dict(round="", date=r.date, team1=t1, team2=t2, score={"ft": ft}, source=source)
         data["matches"].append(m)
         by.setdefault((t1, t2), []).append(m)
         added += 1
@@ -190,9 +191,51 @@ def archive(seasons: list[str] = ARCHIVE_SEASONS) -> str:
     return f"archive: {n} files"
 
 
+def fd_results(days: int = 10, key: str | None = None) -> str:
+    """Finished top-flight matches of the last few days from the football-data.org API (free plan covers
+    the five leagues; key from the UFE_FOOTBALL_DATA_KEY secret, never stored). These usually arrive the same
+    night, before football-data.co.uk publishes its files, so forecasts are graded sooner. Scores only:
+    match statistics still come from football-data.co.uk. Existing scores are never overwritten."""
+    import os
+    import time
+    from .scorers import API, CODES
+    key = key or os.environ.get("UFE_FOOTBALL_DATA_KEY", "")
+    if not key:
+        return "football-data.org: no key"
+    today = datetime.now(timezone.utc).date()
+    out = []
+    for code, comp in CODES.items():
+        r = httpx.get(f"{API}/competitions/{comp}/matches",
+                      params={"status": "FINISHED", "dateFrom": str(today - timedelta(days=days)), "dateTo": str(today)},
+                      headers={"X-Auth-Token": key}, timeout=30)
+        time.sleep(6.5)                                  # free plan: 10 requests a minute
+        if r.status_code != 200:
+            out.append(f"{code}:{r.status_code}")
+            continue
+        rows = []
+        for m in r.json().get("matches", []):
+            ft = (m.get("score") or {}).get("fullTime") or {}
+            if ft.get("home") is None or ft.get("away") is None:
+                continue
+            rows.append(dict(HomeTeam=m["homeTeam"]["name"], AwayTeam=m["awayTeam"]["name"], FTHG=ft["home"],
+                             FTAG=ft["away"], date=m["utcDate"][:10]))
+        if not rows:
+            out.append(f"{code}:0")
+            continue
+        df = pd.DataFrame(rows)
+        own, other = _names(code)
+        nm = name_map(sorted(set(df.HomeTeam) | set(df.AwayTeam)), own, other)
+        out.append(f"{code}:+{_merge(SEASON, code, df, nm, 'football-data.org')}")
+    return "football-data.org: " + ", ".join(out)
+
+
 def run(history: bool = False) -> str:
     from . import scorers
     msgs = [f"openfootball: {', '.join(openfootball())}", f"results: {', '.join(results())}"]
+    try:
+        msgs.append(fd_results())
+    except Exception as e:  # noqa: BLE001
+        msgs.append(f"football-data.org results failed: {type(e).__name__}")
     try:
         msgs.append(scorers.sync())
     except Exception as e:  # noqa: BLE001
