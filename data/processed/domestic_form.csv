@@ -1,114 +1,115 @@
 team,player,comp,season,team_matches,m,minutes,starts,goals,assists,pk,xg,shots,sot,source,read_at
-ARS,David Raya Martín,Premier League,2026-27,13,13,1149,13,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Kepa Arrizabalaga Revuelta,Premier League,2026-27,13,1,20,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Gabriel dos Santos Magalhães,Premier League,2026-27,13,13,1170,13,1,0,0,2.01,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Jurriën Timber,Premier League,2026-27,13,10,544,5,1,0,0,0.56,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,William Saliba,Premier League,2026-27,13,1,90,1,0,0,0,0.26,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Myles Lewis-Skelly,Premier League,2026-27,13,6,491,6,0,0,0,0.22,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Riccardo Calafiori,Premier League,2026-27,13,11,902,11,1,2,0,1.26,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Piero Hincapié,Premier League,2026-27,13,6,202,1,0,0,0,0.02,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Benjamin White,Premier League,2026-27,13,8,592,8,0,3,0,0.18,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Cristhian Mosquera,Premier League,2026-27,13,2,168,2,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Bukayo Saka,Premier League,2026-27,13,7,596,7,3,0,0,3.63,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Declan Rice,Premier League,2026-27,13,11,941,11,0,5,0,0.59,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Eberechi Eze,Premier League,2026-27,13,7,421,4,2,1,0,1.59,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Martin Ødegaard,Premier League,2026-27,13,13,1060,13,3,1,0,2.56,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Noni Madueke,Premier League,2026-27,13,10,675,7,2,1,0,1.46,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Mikel Merino Zazón,Premier League,2026-27,13,6,338,3,0,1,0,1.5,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Martín Zubimendi Ibáñez,Premier League,2026-27,13,4,100,0,0,0,0,0.21,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Max Dowman,Premier League,2026-27,13,1,29,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Viktor Gyökeres,Premier League,2026-27,13,7,297,2,0,1,0,1.15,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Kai Havertz,Premier League,2026-27,13,11,916,11,4,1,0,3.45,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Ezri Konsa Ngoyo,Premier League,2026-27,13,12,911,10,1,0,0,0.64,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Bruno Guimarães Rodriguez Moura,Premier League,2026-27,13,7,605,7,2,0,0,0.86,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-ARS,Christos Tzolis,Premier League,2026-27,13,8,601,8,0,2,0,0.44,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Marco Bizot,Premier League,2026-27,13,1,90,1,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Matty Cash,Premier League,2026-27,13,12,768,8,0,1,0,0.21,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Tyrone Mings,Premier League,2026-27,13,8,441,4,0,0,0,0.2,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Pau Torres,Premier League,2026-27,13,9,740,9,0,1,0,0.82,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Lamare Bogarde,Premier League,2026-27,13,1,16,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Ian Maatsen,Premier League,2026-27,13,11,875,10,0,0,0,0.5,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Victor Lindelöf,Premier League,2026-27,13,13,1080,12,0,0,0,0.47,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Emiliano Buendía Stati,Premier League,2026-27,13,8,687,8,1,2,0,1.98,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,John McGinn,Premier League,2026-27,13,13,987,11,2,4,0,3.43,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Ross Barkley,Premier League,2026-27,13,7,413,4,0,0,0,0.66,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Boubacar Kamara,Premier League,2026-27,13,13,1106,13,0,1,0,0.45,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,George Hemmings,Premier League,2026-27,13,4,316,4,0,0,0,0.07,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Alysson Edward Franco da Rocha dos Santos,Premier League,2026-27,13,7,531,7,3,2,0,1.03,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Johan Manzambi,Premier League,2026-27,13,9,694,9,2,4,0,2.37,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Joao Gomes,Premier League,2026-27,13,7,552,7,2,1,0,0.43,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Tammy Abraham,Premier League,2026-27,13,3,71,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Alejandro Garnacho Ferreyra,Premier League,2026-27,13,1,34,0,0,0,0,0.09,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Nicolas Jackson,Premier League,2026-27,13,12,949,12,6,1,0,4.05,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Brian Madjo,Premier League,2026-27,13,2,52,0,1,0,0,0.75,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Matteo Ruggeri,Premier League,2026-27,13,2,158,2,0,0,0,0.03,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Zion Suzuki,Premier League,2026-27,13,13,1080,12,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Aaron Wan-Bissaka,Premier League,2026-27,13,5,363,4,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Leon Goretzka,Premier League,2026-27,13,4,268,3,1,0,0,0.65,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Taylor Harwood-Bellis,Premier League,2026-27,13,4,292,3,0,0,0,0.18,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-AVL,Ibrahim Mbaye,Premier League,2026-27,13,8,201,0,0,1,0,0.41,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Alisson Becker,Premier League,2026-27,13,13,1215,14,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Virgil van Dijk,Premier League,2026-27,13,13,1215,14,0,0,0,0.75,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Jeremie Frimpong,Premier League,2026-27,13,4,289,3,0,0,0,0.06,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Milos Kerkez,Premier League,2026-27,13,13,1074,12,0,0,0,0.19,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Joe Gomez,Premier League,2026-27,13,1,19,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Jeremy Jacquet,Premier League,2026-27,13,13,1177,14,0,0,0,0.89,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Kostas Tsimikas,Premier League,2026-27,13,2,137,2,0,0,0,0.04,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Florian Wirtz,Premier League,2026-27,13,13,1104,14,3,7,0,2.83,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Cody Gakpo,Premier League,2026-27,13,7,601,7,1,3,0,1.24,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Dominik Szoboszlai,Premier League,2026-27,13,11,886,11,3,1,0,2.34,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Rio Ngumoha,Premier League,2026-27,13,6,399,4,1,1,0,1.07,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Federico Chiesa,Premier League,2026-27,13,0,2,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Ryan Gravenberch,Premier League,2026-27,13,4,341,4,0,1,0,0.17,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Alexis Mac Allister,Premier League,2026-27,13,13,989,11,1,1,0,1.38,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Trey Nyoni,Premier League,2026-27,13,9,334,2,0,0,0,0.27,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Victor Munoz,Premier League,2026-27,13,8,611,7,3,2,0,1.71,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Alexander Isak,Premier League,2026-27,13,13,1056,13,7,1,0,7.5,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Lewis Koumas,Premier League,2026-27,13,4,148,1,0,0,0,0.53,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Ronald Araujo,Premier League,2026-27,13,11,892,11,0,0,0,1.16,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-LIV,Bradley Barcola,Premier League,2026-27,13,10,795,10,1,4,0,2.84,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Enzo Fernández,Premier League,2026-27,13,9,772,9,3,0,0,1.95,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Iliman Ndiaye,Premier League,2026-27,13,12,980,12,0,5,0,1.92,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Gianluigi Donnarumma,Premier League,2026-27,13,13,1170,13,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Nico O'Reilly,Premier League,2026-27,13,7,467,5,0,0,0,1.52,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Marc Guéhi,Premier League,2026-27,13,12,990,12,1,1,0,0.95,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Matheus Nunes,Premier League,2026-27,13,11,693,7,0,0,0,0.15,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Rúben dos Santos Gato Alves Dias,Premier League,2026-27,13,13,990,11,0,0,0,0.92,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Joško Gvardiol,Premier League,2026-27,13,12,892,10,1,5,0,0.99,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Abdukodir Khusanov,Premier League,2026-27,13,11,822,9,0,0,0,0.15,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Rico Lewis,Premier League,2026-27,13,2,101,1,0,0,0,0.17,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Vitor de Oliveira Nunes dos Reis,Premier League,2026-27,13,0,1,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Antoine Semenyo,Premier League,2026-27,13,9,581,6,2,3,0,0.39,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Phil Foden,Premier League,2026-27,13,6,453,5,1,2,0,2.39,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Rayan Cherki,Premier League,2026-27,13,7,582,7,5,2,0,1.97,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Jérémy Doku,Premier League,2026-27,13,8,632,7,1,3,0,1.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Mateo Kovačić,Premier League,2026-27,13,2,119,1,0,1,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Erling Haaland,Premier League,2026-27,13,13,1159,13,11,0,0,9.03,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Elliot Anderson,Premier League,2026-27,13,13,1040,12,1,1,0,0.58,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Ayyoub Bouaddi,Premier League,2026-27,13,6,440,5,0,1,0,0.1,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Ryan McAidoo,Premier League,2026-27,13,1,32,0,0,0,0,0.1,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Kaden Braithwaite,Premier League,2026-27,13,0,1,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MCI,Allan Andrade Elias,Premier League,2026-27,13,2,41,0,0,0,0,0.02,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Youri Tielemans,Premier League,2026-27,13,12,873,12,1,1,0,1.07,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Carlos Baleba,Premier League,2026-27,13,3,232,3,0,0,0,0.14,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Andrey Nascimento dos Santos,Premier League,2026-27,13,4,345,4,0,0,0,0.19,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Senne Lammens,Premier League,2026-27,13,13,1170,13,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Patrick Dorgu,Premier League,2026-27,13,5,373,5,1,2,0,1.8,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Matthijs de Ligt,Premier League,2026-27,13,2,170,2,0,0,0,0.07,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Diogo Dalot Teixeira,Premier League,2026-27,13,12,907,10,0,0,0,0.28,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Harry Maguire,Premier League,2026-27,13,13,1013,11,0,1,0,0.8,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Lisandro Martínez,Premier League,2026-27,13,10,791,10,0,0,0,0.29,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Leny Yoro,Premier League,2026-27,13,8,627,8,0,0,0,0.18,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Ayden Heaven,Premier League,2026-27,13,5,233,2,0,0,0,0.12,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Noussair Mazraoui,Premier League,2026-27,13,5,257,2,0,1,0,0.24,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Luke Shaw,Premier League,2026-27,13,8,560,6,1,1,0,0.63,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Bruno Borges Fernandes,Premier League,2026-27,13,13,1080,12,4,2,0,4.61,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Bryan Mbeumo,Premier League,2026-27,13,13,1003,11,4,2,0,5.19,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Matheus Santos Carneiro da Cunha,Premier League,2026-27,13,11,804,9,1,4,0,1.73,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Marcus Rashford,Premier League,2026-27,13,4,352,4,0,0,0,0.78,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Mason Mount,Premier League,2026-27,13,5,196,1,0,0,0,0.94,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Amad Diallo,Premier League,2026-27,13,7,471,7,0,0,0,1.48,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Kobbie Mainoo,Premier League,2026-27,13,12,832,9,0,1,0,0.51,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Shea Lacey,Premier League,2026-27,13,3,66,0,0,0,0,0.13,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Benjamin Sesko,Premier League,2026-27,13,3,76,0,1,0,0,0.39,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
-MUN,Joshua Zirkzee,Premier League,2026-27,13,7,286,2,1,0,0,0.91,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-05
+ARS,David Raya Martín,Premier League,2026-27,13,13,1149,13,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Kepa Arrizabalaga Revuelta,Premier League,2026-27,13,1,20,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Gabriel dos Santos Magalhães,Premier League,2026-27,13,13,1170,13,1,0,0,2.01,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Jurriën Timber,Premier League,2026-27,13,10,544,5,1,0,0,0.56,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,William Saliba,Premier League,2026-27,13,1,90,1,0,0,0,0.26,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Myles Lewis-Skelly,Premier League,2026-27,13,6,491,6,0,0,0,0.22,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Riccardo Calafiori,Premier League,2026-27,13,11,902,11,1,2,0,1.26,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Piero Hincapié,Premier League,2026-27,13,6,202,1,0,0,0,0.02,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Benjamin White,Premier League,2026-27,13,8,592,8,0,3,0,0.18,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Cristhian Mosquera,Premier League,2026-27,13,2,168,2,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Bukayo Saka,Premier League,2026-27,13,7,596,7,3,0,0,3.63,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Declan Rice,Premier League,2026-27,13,11,941,11,0,5,0,0.59,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Eberechi Eze,Premier League,2026-27,13,7,421,4,2,1,0,1.59,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Martin Ødegaard,Premier League,2026-27,13,13,1060,13,3,1,0,2.56,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Noni Madueke,Premier League,2026-27,13,10,675,7,2,1,0,1.46,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Mikel Merino Zazón,Premier League,2026-27,13,6,338,3,0,1,0,1.5,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Martín Zubimendi Ibáñez,Premier League,2026-27,13,4,100,0,0,0,0,0.21,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Max Dowman,Premier League,2026-27,13,1,29,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Viktor Gyökeres,Premier League,2026-27,13,7,297,2,0,1,0,1.15,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Kai Havertz,Premier League,2026-27,13,11,916,11,4,1,0,3.45,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Ezri Konsa Ngoyo,Premier League,2026-27,13,12,911,10,1,0,0,0.64,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Bruno Guimarães Rodriguez Moura,Premier League,2026-27,13,7,605,7,2,0,0,0.86,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+ARS,Christos Tzolis,Premier League,2026-27,13,8,601,8,0,2,0,0.44,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Marco Bizot,Premier League,2026-27,13,1,90,1,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Matty Cash,Premier League,2026-27,13,11,813,9,0,1,0,0.21,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Tyrone Mings,Premier League,2026-27,13,8,441,4,0,0,0,0.2,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Pau Torres,Premier League,2026-27,13,10,830,10,0,1,0,1.21,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Lamare Bogarde,Premier League,2026-27,13,1,16,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Ian Maatsen,Premier League,2026-27,13,12,965,11,0,0,0,0.54,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Victor Lindelöf,Premier League,2026-27,13,13,1170,13,0,0,0,0.6,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Emiliano Buendía Stati,Premier League,2026-27,13,9,777,9,1,3,0,2.15,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,John McGinn,Premier League,2026-27,13,13,1064,12,2,4,0,3.46,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Ross Barkley,Premier League,2026-27,13,7,425,4,0,0,0,0.66,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Boubacar Kamara,Premier League,2026-27,13,13,1106,13,0,1,0,0.45,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,George Hemmings,Premier League,2026-27,13,4,316,4,0,0,0,0.07,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Alysson Edward Franco da Rocha dos Santos,Premier League,2026-27,13,7,576,7,4,2,0,1.2,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Johan Manzambi,Premier League,2026-27,13,10,739,10,2,4,0,2.4,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Joao Gomes,Premier League,2026-27,13,8,611,8,2,1,0,0.54,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Tammy Abraham,Premier League,2026-27,13,3,71,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Alejandro Garnacho Ferreyra,Premier League,2026-27,13,1,34,0,0,0,0,0.09,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Nicolas Jackson,Premier League,2026-27,13,13,1008,13,6,1,0,4.22,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Brian Madjo,Premier League,2026-27,13,3,82,0,2,0,0,1.16,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Matteo Ruggeri,Premier League,2026-27,13,2,158,2,0,0,0,0.03,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Zion Suzuki,Premier League,2026-27,13,13,1170,13,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Aaron Wan-Bissaka,Premier League,2026-27,13,5,363,4,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Leon Goretzka,Premier League,2026-27,13,5,298,3,1,0,0,0.84,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Taylor Harwood-Bellis,Premier League,2026-27,13,6,382,4,0,0,0,0.19,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+AVL,Ibrahim Mbaye,Premier League,2026-27,13,10,246,0,1,2,0,0.51,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Alisson Becker,Premier League,2026-27,13,13,1260,14,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Virgil van Dijk,Premier League,2026-27,13,13,1260,14,0,0,0,0.75,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Jeremie Frimpong,Premier League,2026-27,13,4,289,3,0,0,0,0.06,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Milos Kerkez,Premier League,2026-27,13,13,1119,12,0,0,0,0.19,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Joe Gomez,Premier League,2026-27,13,1,26,0,0,0,0,0.1,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Jeremy Jacquet,Premier League,2026-27,13,13,1222,14,0,0,0,0.89,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Kostas Tsimikas,Premier League,2026-27,13,2,137,2,0,0,0,0.04,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Florian Wirtz,Premier League,2026-27,13,13,1141,14,3,7,0,2.83,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Cody Gakpo,Premier League,2026-27,13,7,601,7,1,3,0,1.24,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Dominik Szoboszlai,Premier League,2026-27,13,11,931,11,3,1,0,2.44,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Rio Ngumoha,Premier League,2026-27,13,7,406,4,1,1,0,1.07,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Federico Chiesa,Premier League,2026-27,13,0,2,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Ryan Gravenberch,Premier League,2026-27,13,4,341,4,0,1,0,0.17,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Alexis Mac Allister,Premier League,2026-27,13,13,1007,11,1,1,0,1.38,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Trey Nyoni,Premier League,2026-27,13,10,360,2,0,0,0,0.27,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Victor Munoz,Premier League,2026-27,13,9,656,7,3,2,0,1.71,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,James McConnell,Premier League,2026-27,13,0,1,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Alexander Isak,Premier League,2026-27,13,13,1074,13,7,1,0,7.5,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Lewis Koumas,Premier League,2026-27,13,5,174,1,0,0,0,0.53,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Ronald Araujo,Premier League,2026-27,13,11,929,11,0,0,0,1.16,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+LIV,Bradley Barcola,Premier League,2026-27,13,10,809,10,1,4,0,2.84,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Enzo Fernández,Premier League,2026-27,13,10,837,10,3,0,0,2.49,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Iliman Ndiaye,Premier League,2026-27,13,13,1034,13,0,5,0,2.08,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Gianluigi Donnarumma,Premier League,2026-27,13,13,1260,14,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Nico O'Reilly,Premier League,2026-27,13,7,543,6,0,1,0,1.56,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Marc Guéhi,Premier League,2026-27,13,13,1080,13,1,1,0,0.95,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Matheus Nunes,Premier League,2026-27,13,12,783,8,0,0,0,0.15,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Rúben dos Santos Gato Alves Dias,Premier League,2026-27,13,13,1080,12,0,0,0,0.92,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Joško Gvardiol,Premier League,2026-27,13,13,916,10,1,5,0,0.99,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Abdukodir Khusanov,Premier League,2026-27,13,11,822,9,0,0,0,0.15,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Rico Lewis,Premier League,2026-27,13,2,101,1,0,0,0,0.17,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Vitor de Oliveira Nunes dos Reis,Premier League,2026-27,13,0,1,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Antoine Semenyo,Premier League,2026-27,13,9,646,7,2,3,0,0.8,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Phil Foden,Premier League,2026-27,13,8,488,5,1,2,0,2.53,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Rayan Cherki,Premier League,2026-27,13,7,595,7,5,2,0,2.04,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Jérémy Doku,Premier League,2026-27,13,9,656,7,1,3,0,1.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Mateo Kovačić,Premier League,2026-27,13,2,173,2,0,1,0,0.24,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Erling Haaland,Premier League,2026-27,13,13,1249,14,12,0,0,9.82,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Elliot Anderson,Premier League,2026-27,13,13,1130,13,1,1,0,0.58,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Ayyoub Bouaddi,Premier League,2026-27,13,7,475,5,0,1,0,0.1,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Ryan McAidoo,Premier League,2026-27,13,1,32,0,0,0,0,0.1,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Kaden Braithwaite,Premier League,2026-27,13,0,1,0,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MCI,Allan Andrade Elias,Premier League,2026-27,13,2,41,0,0,0,0,0.02,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Youri Tielemans,Premier League,2026-27,13,13,963,13,1,1,0,1.07,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Carlos Baleba,Premier League,2026-27,13,3,232,3,0,0,0,0.14,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Andrey Nascimento dos Santos,Premier League,2026-27,13,5,435,5,0,0,0,0.24,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Senne Lammens,Premier League,2026-27,13,13,1260,14,0,0,0,0.0,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Patrick Dorgu,Premier League,2026-27,13,5,394,5,1,2,0,1.8,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Matthijs de Ligt,Premier League,2026-27,13,5,256,2,0,0,0,0.16,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Diogo Dalot Teixeira,Premier League,2026-27,13,13,997,11,0,1,0,0.37,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Harry Maguire,Premier League,2026-27,13,13,1089,12,0,1,0,0.86,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Lisandro Martínez,Premier League,2026-27,13,10,791,10,0,0,0,0.29,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Leny Yoro,Premier League,2026-27,13,9,630,9,0,0,0,0.18,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Ayden Heaven,Premier League,2026-27,13,6,278,2,0,0,0,0.12,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Noussair Mazraoui,Premier League,2026-27,13,6,271,2,0,1,0,0.24,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Luke Shaw,Premier League,2026-27,13,7,605,7,1,1,0,0.63,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Bruno Borges Fernandes,Premier League,2026-27,13,13,1170,13,5,4,0,4.93,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Bryan Mbeumo,Premier League,2026-27,13,13,1078,12,4,2,0,5.5,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Matheus Santos Carneiro da Cunha,Premier League,2026-27,13,11,872,10,3,4,0,2.45,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Marcus Rashford,Premier League,2026-27,13,4,352,4,0,0,0,0.78,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Mason Mount,Premier League,2026-27,13,7,286,2,0,0,0,1.32,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Amad Diallo,Premier League,2026-27,13,7,471,7,0,0,0,1.48,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Kobbie Mainoo,Premier League,2026-27,13,12,832,9,0,1,0,0.51,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Shea Lacey,Premier League,2026-27,13,3,66,0,0,0,0,0.13,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Benjamin Sesko,Premier League,2026-27,13,3,76,0,1,0,0,0.39,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
+MUN,Joshua Zirkzee,Premier League,2026-27,13,7,300,2,1,0,0,1.11,0,0,https://fantasy.premierleague.com/api/bootstrap-static/,2026-12-06
