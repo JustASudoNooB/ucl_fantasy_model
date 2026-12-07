@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:49:33+00:00",
+ "generated_at": "2026-12-07T16:53:30+00:00",
  "applied": false,
  "changes": {},
  "players": 761,
@@ -37,8 +37,8 @@
  "assists": {
   "DEF": {
    "actual": 60,
-   "expected": 56.8,
-   "ratio": 1.057,
+   "expected": 56.6,
+   "ratio": 1.059,
    "current": 0.92,
    "new": 0.92
   },
@@ -52,13 +52,13 @@
   "GK": {
    "actual": 1,
    "expected": 0.8,
-   "ratio": 1.189,
+   "ratio": 1.194,
    "current": 1.0
   },
   "MID": {
    "actual": 152,
-   "expected": 157.7,
-   "ratio": 0.964,
+   "expected": 157.8,
+   "ratio": 0.963,
    "current": 0.92,
    "new": 0.92
   }
@@ -66,10 +66,10 @@
  "slots": {
   "lineups": 144,
   "per_club": {
-   "DEF": 3.96,
    "MID": 4.73,
-   "FWD": 1.24,
-   "GK": 1.0
+   "GK": 1.0,
+   "DEF": 3.96,
+   "FWD": 1.24
   }
  },
  "availability": [
