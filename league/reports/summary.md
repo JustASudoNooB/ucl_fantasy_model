@@ -48,13 +48,13 @@ hit: the favourite won. close: lost, but the result had 30% or more. miss: 20-30
 
 ## Goalscorer forecasts
 
-280 player forecasts in 27 matches: 25 scored against 48.0 expected. Brier 0.0792 (season-rate baseline 0.0868).
+593 player forecasts in 42 matches: 60 scored against 82.2 expected. Brier 0.0882 (season-rate baseline 0.0913).
 
 | band    |   n |   predicted |   observed |
 |:--------|----:|------------:|-----------:|
-| 0-10%   |  68 |       0.071 |      0     |
-| 10-20%  | 130 |       0.148 |      0.077 |
-| 20-30%  |  56 |       0.244 |      0.089 |
-| 30-40%  |  16 |       0.347 |      0.375 |
-| 40-50%  |   8 |       0.448 |      0.25  |
+| 0-10%   | 262 |       0.058 |      0.053 |
+| 10-20%  | 198 |       0.148 |      0.091 |
+| 20-30%  |  95 |       0.242 |      0.158 |
+| 30-40%  |  25 |       0.35  |      0.28  |
+| 40-50%  |  11 |       0.446 |      0.364 |
 | 50-100% |   2 |       0.554 |      1     |

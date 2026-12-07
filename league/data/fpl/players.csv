@@ -515,11 +515,11 @@ element,name,web,team,position,status,chance,news
 416,Matthijs de Ligt,De Ligt,Man Utd,DEF,a,100.0,
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
 418,Harry Maguire,Maguire,Man Utd,DEF,d,50.0,Unspecified injury - 50% chance of playing
-419,Lisandro Martínez,Martinez,Man Utd,DEF,a,100.0,
-420,Leny Yoro,Yoro,Man Utd,DEF,d,50.0,Hamstring injury - 50% chance of playing
+419,Lisandro Martínez,Martinez,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
+420,Leny Yoro,Yoro,Man Utd,DEF,i,0.0,Hamstring injury - Unknown return date
 421,Ayden Heaven,Heaven,Man Utd,DEF,a,100.0,
 422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,a,100.0,
-423,Luke Shaw,Shaw,Man Utd,DEF,d,50.0,Unspecified injury - 50% chance of playing
+423,Luke Shaw,Shaw,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
 424,Harry Amass,Amass,Man Utd,DEF,a,,
 425,Tyler Fredricson,Fredricson,Man Utd,DEF,u,0.0,Has joined Lausanne-Sport permanently
 426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,a,100.0,
