@@ -1,0 +1,40 @@
+# MD6 predicted line-ups and team news: UEFA.com "Champions League predicted line-ups: Matchday 6 team news, injuries, suspensions" (8 Dec 2026).
+# Read 2026-12-08 19:35 IST. Journalists' predicted XIs, not team sheets. Upamecano and Olise statuses match Zero's app screenshots (17:13, 17:19 IST).
+# strength: 0.8
+# Format: TEAM | XI (GK first) | out | doubtful | suspended
+VIK | Østbø; Heggheim, Stensness, Daland, K. Haugen; Bjørdal, Moi, Askildsen; Christiansen, Botheim, Tripić | Bjørshol, D'Agostino, Roseth | Bjørdal | Falchener
+FEY | Kastenmeier; Read, Kraaijeveld, Mármol, López; Targhalline, Vanhoutte, Steijn; Diarra, Ferri, Valente | Bos, Hadj Moussa, Nieuwkoop, St. Juste, Wessels | Vanhoutte, Zechiël | 
+VIL | Luiz Júnior; Freeman, Mouriño, Logan Costa, Sergi Cardona; Carlos Macià, Gueye, Alberto Moleiro; Buchanan, Mikautadze, Oluwaseyi | Alassane, Renato Veiga | | 
+SAB | Pokatilov; Zedadka, Erivaldo Almeida, Solvet, Puchacz; Lepinjica, Rakhmonaliev, Du Queiroz; Simić, Nwachukwu; Mickels | | Isaev | McCarthy
+AEK | Strakosha; Rota, Moukoudi, Filipe Relvas, Pilios; Majer, Marin, Vitális, Kutesa; Gaćinović, Jović | Arriaga | Varga | Koita
+GAL | Uğurcan Çakır; Singo, Sánchez, Abdülkerim Bardakcı, Jakobs; Torreira, Lemina; Yunus Akgün, Batrakov, Sallai; Barış Alper Yılmaz | Osimhen, Rafael Leão | | 
+ROM | Svilar; Balerdi, N'Dicka, Hermoso; Lulli, Koné, Cristante, Molina; Rodrigo Mora, Soulé; Malen | Wesley França, Pellegrini, Rensch | | 
+SCP | Kaique Pereira; Fresneda, Ba, Gonçalo Inácio, Araújo; Andersen, Sergi Altimira, João Simões; Irankunda, Suárez, Luis Guilherme | Ioannidis, Nuno Santos | | 
+AVL | Suzuki; Cash, Lindelöf, Pau Torres, Maatsen; João Gomes, Kamara; McGinn, Manzambi, Alysson; Jackson | | Mings, Ruggeri | 
+PSG | Safonov; Hakimi, Zabarnyi, Pacho, Nuno Mendes; João Neves, Vitinha, Zaïre-Emery; Akliouche, Dembélé, Senny Mayulu | Doué, Fabián Ruiz, Kvaratskhelia, Longoni | | 
+BAR | Joan García; Koundé, Cubarsí, Eric García, Gerard Martín; Rodri, Gavi; Fermín López, Olmo, Gordon; Raphinha | De Jong, Espart, Pedri, Yamal | João Cancelo, Christensen | 
+MCI | Donnarumma; Matheus Nunes, Guéhi, Gvardiol, O'Reilly; Bouaddi, Anderson; Ndiaye, Fernández, Semenyo; Haaland | | Cherki, Kovačić | 
+BAY | Sven Ulreich; Stanišić, Tah, Minjae Kim, Nathaniel Brown; Kimmich, Pavlović; Olise, Lennart Karl, Luis Díaz; Codjo-Evora | Gnabry, Laimer, Kane, Musiala, Neuer, Saibari | Upamecano, Urbig | 
+SLA | Markovič; Holeš, Zima, N'Guessan; Vlček, Sadílek, Nowak, Jurásek; Ayaosi, Suleiman; Chytil | Chaloupek, Diakité, Moses, Ouanda, Provod, Šturm | | 
+MUN | Lammens; Dalot, De Ligt, Maguire, Mazraoui; Mount, Andrey Santos; Diallo, Bruno Fernandes, Mbeumo; Matheus Cunha | Baleba, Martínez, Šeško, Ugarte, Yoro | Mainoo, Maguire, Rashford, Shaw | Tielemans
+RBL | Vandevoordt; Baku, Orbán, Lukeba, Raum; El Aynaoui, Banzuzi; Gruda, Baumgartner, Nusa; Cardoso | Estève, Ouédraogo, Seiwald | | 
+NAP | Milinković-Savić; Di Lorenzo, Beukema, Rrahmani, Spinazzola; Anguissa, Gilmour, McTominay; Politano, Højlund, Lang | Lobotka, Meret, Neres, Alisson Santos, Vergara | De Bruyne | 
+CLB | Sommer; Sabbe, Spileers, Mechele, Seys; Vetlesen, Potts, Vanaken; Carlos Forbs, Tresoldi, Lemaréchal | Ordóñez | | 
+BET | Álvaro Valles; Ángel Ortiz, Diego Llorente, Natan, Fran García; Dani Ceballos, Bernal; Antony, Isco, Abde Ezzalzouli; Parrott | Lo Celso, Bellerín | | 
+COM | Butez; Yan Couto, Ramón, Kempf, Valle; Da Cunha, Perrone; Diao, Nico Paz, Baturina; Douvikas | Kean, Milla | | 
+SLO | Takáč; Blackman, Bajrić, Marković, Sandro Cruz; Martínez, Pokorný, Ibrahim; Barseghyan, Šporar, Marcelli | | Wimmer | 
+SHA | Riznyk; Vinícius Tobías, Bondar, Matviyenko, Pedro Henrique; Ocheretko, Nazaryna, Marlon Gomes; Alisson Santana, Traoré, Newertton | Kauã Elias | | 
+ARS | Raya; Timber, Konsa, Gabriel, Calafiori; Lewis-Skelly, Rice; Madueke, Ødegaard, Eze; Havertz | Saka, Zubimendi | | 
+RMA | Courtois; Valverde, Rüdiger, Huijsen, Cucurella; Tchouaméni, Camavinga; Arda Güler, Bellingham, Vinícius Júnior; Mbappé | Raúl Asencio, Rodrygo | Konaté, Mbappé | 
+BVB | Kobel; Gadou, Anton, Schlotterbeck; Ryerson, Veerman, Nmecha, Svensson; Bellingham, Sabitzer; Guirassy | Inácio, Kaba, Reggiani | Anton, Karetsas, Ryerson, Svensson | 
+INT | J. Martínez; Bisseck, Akanji, Stones; Sučić; Spence, Barella, Zieliński, Dimarco; L. Martínez, Esposito | Carlos Augusto, Bastoni, Hakan Çalhanoğlu | | 
+LAS | Jungwirth; Mbuyamba, Tornich, Freckleton; Jorgensen, Bogarde, Ljubičić, Horvath, Dibango; Kalajdzic, Adeniran | Andrade | Jungwirth | 
+FEN | Ederson; Nélson Semedo, Škriniar, Oppong, Brown; İsmail Yüksek, Kanté; Oğuz Aydın, Greenwood, Kerem Aktürkoğlu; Muriqi | Asensio | | 
+LIV | Alisson Becker; Araújo, Jacquet, Van Dijk, Kerkez; Mac Allister, Szoboszlai; Muñoz, Wirtz, Ngumoha; Isak | Bradley, Ekitiké, Gravenberch, Leoni | Frimpong, Gakpo | 
+POR | Diogo Costa; Alberto Costa, Kiwior, Bednarek, Sanusi; Froholdt, Rosario, Gabriel Veiga; Pepê, André Silva, Sainz | | Giménez | 
+PSV | Kovář; Dest, Geertruida, Obispo, Kostić; Sano, Til, Wanner; Perišić, Pepi, Van Bommel | Mauro Júnior, Mijnans, Ouaissa | | 
+ATM | Oblak; Llorente, Le Normand, Háncko, Grimaldo; Simeone, Barrios, Koke, Cardoso, Álex Baena; Alvarez | Lookman, Romero, Sørloth | | 
+RCL | Risser; Ganiou, Baidoo, Todibo; Abdulhamid, Haidara, Cuisance, Udol; Mesloub Soares, Sima; Thauvin | Édouard | | 
+BOD | Haikin; Sjøvold, Gundersen, Bjørtuft, Bjørkan; Auklend, Berg, Brunstad Fet; Blomberg, Helmersen, Hauge | Evjen, Mikkelsen | Kitolano | 
+VFB | Seimen; Vagnoman, Jaquez, Hendriks, Assignon; Prömel, Stiller; Leweling, El Khannouss, Führich; Demirović | Chabot, Spalt | Jeltsch, Mittelstädt | 
+LIL | Berke Özer; Goffi, Ngoy, Alexsandro, Verdonk; Mukau, Bentaleb, André; Mbappé, Ueda, Haraldsson | Nianzou, Tiago Santos | | 

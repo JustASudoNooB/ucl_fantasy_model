@@ -121,6 +121,27 @@ def _initial_surname(a: str, b: str) -> float:
     return 90.0 if x[0][0] == y[0][0] else 0.0
 
 
+STATUS_OVERRIDES = SEED / "status_overrides.csv"
+
+
+def _live_overrides() -> pd.DataFrame:
+    if not STATUS_OVERRIDES.exists():
+        return pd.DataFrame(columns=["id", "status", "source", "as_of", "until"])
+    o = pd.read_csv(STATUS_OVERRIDES, dtype=str).fillna("")
+    return o[o.until >= pd.Timestamp.now(tz="Asia/Kolkata").strftime("%Y-%m-%d")]
+
+
+def _status_overrides(pool: pd.DataFrame) -> pd.DataFrame:
+    """Flags read from the Fantasy app itself (screenshots), for when the public feed lags it.
+    On 8 Dec 2026 the feed still showed Olise "Unlikely to start" and Upamecano unflagged while
+    the app showed the reverse. Each row holds until its `until` date (inclusive)."""
+    if not STATUS_OVERRIDES.exists():
+        return pool
+    for r in _live_overrides().itertuples():
+        pool.loc[pool.id == r.id, "status"] = r.status
+    return pool
+
+
 def _overlay_feed(pool: pd.DataFrame) -> pd.DataFrame:
     """Official feed prices, positions, ownership and status laid over the pool by club + name,
     keeping the pool's player ids (every model, news file and manager file keys on them).
@@ -146,6 +167,7 @@ def _overlay_feed(pool: pd.DataFrame) -> pd.DataFrame:
         if "trained" in hit:
             st = st.where(~(hit.trained.fillna("").astype(str).str.startswith("Unlikely") & (st == "Available")), "Unlikely to start")
         pool.loc[on, "status"] = pool.loc[on, "id"].map(st).values
+    pool = _status_overrides(pool)
     new = f[f.id.isna() & ~f.index.isin(near)].copy()
     if len(new):
         new["id"] = [f"{t}-{slug(n)}" for t, n in zip(new.team, new.name)]
@@ -461,7 +483,15 @@ class Engine:
         f = f[f.team.notna() & f.name.notna()]
         ids, _ = _feed_ids(self.pool, f)
         f = f.assign(id=[ids.get(i) for i in f.index])
-        return f.dropna(subset=["id"]).drop_duplicates("id").set_index("id")
+        f = f.dropna(subset=["id"]).drop_duplicates("id").set_index("id")
+        if not frozen_mode():                             # app flags read by hand beat a lagging feed
+            code = {v: k for k, v in STATUS_WORD.items()} | {"Available": ""}
+            for r in _live_overrides().itertuples():
+                if r.id in f.index:
+                    f.loc[r.id, "status"] = code.get(r.status, r.status)
+                    if "trained" in f:
+                        f.loc[r.id, "trained"] = r.source.removeprefix("app: ")
+        return f
 
     def ucl_obs(self) -> pd.DataFrame | None:
         """This season's UCL minutes, goals, assists and recoveries per player from the feed
