@@ -109,7 +109,8 @@ def cmd_sync(args):
     if args.all or args.feed:
         def _feed():
             from .ingest import ucl_fantasy
-            p = ucl_fantasy.sync(args.md or 1)
+            from .report.managers import next_md
+            p = ucl_fantasy.sync(args.md or next_md())     # gamedayId=1 serves stale prices and flags
             return f"feed -> {p}" if p else "feed: not found (set players_url in config/sources.yaml)"
         step("feed", _feed)
     if args.all or args.understat:
