@@ -1,101 +1,101 @@
 player,team_fd,tla,position,goals,assists,penalties,played,read_at,team
-Esteban Lepaul,Stade Rennais FC 1901,REN,Offence,11,1,5,10,2026-12-07T17:00:31+00:00,Stade Rennais FC 1901
-Amine Gouiri,Olympique de Marseille,MAR,Offence,9,4,1,13,2026-12-07T17:00:31+00:00,Olympique de Marseille
-Lassine Sinayoko,Paris FC,PFC,Offence,9,5,3,13,2026-12-07T17:00:31+00:00,Paris FC
-Sepe Elye Wahi,OGC Nice,NIC,Offence,9,2,2,12,2026-12-07T17:00:31+00:00,OGC Nice
-Cameron Archer,AJ Auxerre,AJA,Offence,7,0,0,11,2026-12-07T17:00:31+00:00,AJ Auxerre
-Louis Mafouta,Le Mans FC,LMF,Offence,6,0,1,13,2026-12-07T17:00:31+00:00,Le Mans FC
-Ferrán Torres,Paris Saint-Germain FC,PSG,Offence,6,1,0,13,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Ludovic Ajorque,Stade Brestois 29,BRE,Offence,6,2,1,13,2026-12-07T17:00:31+00:00,Stade Brestois 29
-Casper Tengstedt,Toulouse FC,TOU,Offence,6,2,3,11,2026-12-07T17:00:31+00:00,Toulouse FC
-Abdallah Sima,Racing Club de Lens,RCL,Offence,6,1,0,8,2026-12-07T17:00:31+00:00,Racing Club de Lens
-Boulaye Dia,Stade Rennais FC 1901,REN,Offence,6,0,1,11,2026-12-07T17:00:31+00:00,Stade Rennais FC 1901
-Florian Thauvin,Racing Club de Lens,RCL,Offence,5,9,3,13,2026-12-07T17:00:31+00:00,Racing Club de Lens
-Amine El Ouazzani,Angers SCO,ANG,Offence,5,1,1,11,2026-12-07T17:00:31+00:00,Angers SCO
-Josh Maja,Le Havre AC,HAC,Offence,5,0,1,13,2026-12-07T17:00:31+00:00,Le Havre AC
-Kamory Doumbia,Stade Brestois 29,BRE,Midfield,4,3,1,12,2026-12-07T17:00:31+00:00,Stade Brestois 29
-Sebastian Szymański,Stade Rennais FC 1901,REN,Midfield,4,2,0,13,2026-12-07T17:00:31+00:00,Stade Rennais FC 1901
-Gessime Yassine,RC Strasbourg Alsace,RC ,Offence,4,4,0,13,2026-12-07T17:00:31+00:00,RC Strasbourg Alsace
-Paris Brunner,AS Monaco FC,ASM,Offence,4,0,0,9,2026-12-07T17:00:31+00:00,AS Monaco FC
-Ayase Ueda,Lille OSC,LIL,Offence,4,0,1,7,2026-12-07T17:00:31+00:00,Lille OSC
-Ernest Nuamah,Olympique Lyonnais,LYO,Offence,4,1,0,13,2026-12-07T17:00:31+00:00,Olympique Lyonnais
-Thomas Jørgensen,Toulouse FC,TOU,Midfield,4,1,0,13,2026-12-07T17:00:31+00:00,Toulouse FC
-Matthis Abline,AS Monaco FC,ASM,Offence,4,1,0,12,2026-12-07T17:00:31+00:00,AS Monaco FC
-Igor Paixão,Olympique de Marseille,MAR,Offence,4,1,1,13,2026-12-07T17:00:31+00:00,Olympique de Marseille
-Senny Mayulu,Paris Saint-Germain FC,PSG,Midfield,4,2,1,9,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Daniel Namaso,AJ Auxerre,AJA,Offence,3,2,1,10,2026-12-07T17:00:31+00:00,AJ Auxerre
-Olivier Giroud,Lille OSC,LIL,Offence,3,2,1,13,2026-12-07T17:00:31+00:00,Lille OSC
-Marquinhos,Paris Saint-Germain FC,PSG,Defence,3,0,0,9,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Jacen Russell-Rowe,Toulouse FC,TOU,Offence,3,0,0,13,2026-12-07T17:00:31+00:00,Toulouse FC
-Mamadou Koné,FC Lorient,FCL,Offence,3,1,0,12,2026-12-07T17:00:31+00:00,FC Lorient
-Adil Bourabaa,Le Mans FC,LMF,Midfield,3,2,0,5,2026-12-07T17:00:31+00:00,Le Mans FC
-Antoine Mille,ES Troyes AC,ETR,Midfield,3,1,0,13,2026-12-07T17:00:31+00:00,ES Troyes AC
-Gio Reyna,RC Strasbourg Alsace,RC ,Midfield,3,0,0,12,2026-12-07T17:00:31+00:00,RC Strasbourg Alsace
-Conrad Harder,RC Strasbourg Alsace,RC ,Offence,3,1,1,11,2026-12-07T17:00:31+00:00,RC Strasbourg Alsace
-Mohammed Amoura,OGC Nice,NIC,Offence,3,3,0,11,2026-12-07T17:00:31+00:00,OGC Nice
-Edan Diop,AS Monaco FC,ASM,Midfield,3,1,0,10,2026-12-07T17:00:31+00:00,AS Monaco FC
-Jonathan Clauss,OGC Nice,NIC,Defence,3,4,0,13,2026-12-07T17:00:31+00:00,OGC Nice
-Amine Harit,Olympique de Marseille,MAR,Offence,3,2,0,13,2026-12-07T17:00:31+00:00,Olympique de Marseille
-Himad Abdelli,Olympique de Marseille,MAR,Midfield,3,0,1,13,2026-12-07T17:00:31+00:00,Olympique de Marseille
-Maxime López,Paris FC,PFC,Midfield,3,2,0,13,2026-12-07T17:00:31+00:00,Paris FC
-Achraf Hakimi,Paris Saint-Germain FC,PSG,Defence,3,3,0,11,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Noah Edjouma,Stade Brestois 29,BRE,Offence,3,0,0,9,2026-12-07T17:00:31+00:00,Stade Brestois 29
-Keyliane Abdallah,Olympique de Marseille,MAR,Offence,2,0,0,12,2026-12-07T17:00:31+00:00,Olympique de Marseille
-Pierre Emile Højbjerg,Olympique de Marseille,MAR,Midfield,2,0,0,10,2026-12-07T17:00:31+00:00,Olympique de Marseille
-Franjo Ivanovic,Racing Club de Lens,RCL,Offence,2,0,0,11,2026-12-07T17:00:31+00:00,Racing Club de Lens
-Tiago Santos,Lille OSC,LIL,Defence,2,0,0,6,2026-12-07T17:00:31+00:00,Lille OSC
-Dilane Bakwa,Lille OSC,LIL,Offence,2,1,0,12,2026-12-07T17:00:31+00:00,Lille OSC
-Renaud Ripart,ES Troyes AC,ETR,Offence,2,0,2,13,2026-12-07T17:00:31+00:00,ES Troyes AC
-Lucas Maronnier,ES Troyes AC,ETR,Defence,2,0,0,13,2026-12-07T17:00:31+00:00,ES Troyes AC
-Jean-Victor Makengo,FC Lorient,FCL,Midfield,2,1,0,13,2026-12-07T17:00:31+00:00,FC Lorient
-Mbwana Samatta,Le Havre AC,HAC,Offence,2,0,0,12,2026-12-07T17:00:31+00:00,Le Havre AC
-Zachary Athekame,Olympique Lyonnais,LYO,Defence,2,3,0,13,2026-12-07T17:00:31+00:00,Olympique Lyonnais
-Rayan Fofana,Le Havre AC,HAC,Offence,2,1,1,12,2026-12-07T17:00:31+00:00,Le Havre AC
-Samuel Amo-Ameyaw,RC Strasbourg Alsace,RC ,Offence,2,1,0,12,2026-12-07T17:00:31+00:00,RC Strasbourg Alsace
-Adrien Thomasson,Stade Rennais FC 1901,REN,Midfield,2,3,0,12,2026-12-07T17:00:31+00:00,Stade Rennais FC 1901
-Ethan Mbappé,Lille OSC,LIL,Offence,2,0,0,12,2026-12-07T17:00:31+00:00,Lille OSC
-Matthieu Udol,Racing Club de Lens,RCL,Defence,2,1,0,12,2026-12-07T17:00:31+00:00,Racing Club de Lens
-Pablo Pagis,Paris FC,PFC,Offence,2,3,0,13,2026-12-07T17:00:31+00:00,Paris FC
-Prosper Peter,Angers SCO,ANG,Offence,2,0,0,13,2026-12-07T17:00:31+00:00,Angers SCO
-Corentin Tolisso,Olympique Lyonnais,LYO,Midfield,2,4,0,13,2026-12-07T17:00:31+00:00,Olympique Lyonnais
-Pathé Mboup,Stade Brestois 29,BRE,Offence,2,1,0,13,2026-12-07T17:00:31+00:00,Stade Brestois 29
-Mama Baldé,Stade Brestois 29,BRE,Offence,2,1,0,12,2026-12-07T17:00:31+00:00,Stade Brestois 29
-Sion Oppong,Toulouse FC,TOU,Offence,2,1,0,11,2026-12-07T17:00:31+00:00,Toulouse FC
-Dario Essugo,RC Strasbourg Alsace,RC ,Midfield,2,1,0,9,2026-12-07T17:00:31+00:00,RC Strasbourg Alsace
-Illia Zabarnyi,Paris Saint-Germain FC,PSG,Defence,2,0,0,12,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Ousmane Dembélé,Paris Saint-Germain FC,PSG,Offence,2,3,0,8,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Desire Doue,Paris Saint-Germain FC,PSG,Offence,2,1,0,11,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Romain Faivre,AJ Auxerre,AJA,Midfield,2,3,0,12,2026-12-07T17:00:31+00:00,AJ Auxerre
-Sofiane Diop,OGC Nice,NIC,Offence,2,3,0,12,2026-12-07T17:00:31+00:00,OGC Nice
-Luca Koleosho,Paris FC,PFC,Offence,2,1,0,11,2026-12-07T17:00:31+00:00,Paris FC
-Mika Godts,Paris Saint-Germain FC,PSG,Offence,2,2,0,13,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Mouhamed Diop,ES Troyes AC,ETR,Midfield,2,1,0,13,2026-12-07T17:00:31+00:00,ES Troyes AC
-Folarin Balogun,AS Monaco FC,ASM,Offence,2,0,0,10,2026-12-07T17:00:31+00:00,AS Monaco FC
-Erwan Colas,Le Mans FC,LMF,Offence,2,0,0,5,2026-12-07T17:00:31+00:00,Le Mans FC
-Saud Abdulhamid,Racing Club de Lens,RCL,Defence,1,1,0,9,2026-12-07T17:00:31+00:00,Racing Club de Lens
-Pierre Ganiou,Racing Club de Lens,RCL,Defence,1,0,0,8,2026-12-07T17:00:31+00:00,Racing Club de Lens
-Lamine Sy,AJ Auxerre,AJA,Defence,1,0,0,11,2026-12-07T17:00:31+00:00,AJ Auxerre
-Romain Del Castillo,Stade Brestois 29,BRE,Offence,1,0,0,2,2026-12-07T17:00:31+00:00,Stade Brestois 29
-Dame Guèye,Le Mans FC,LMF,Offence,1,0,0,13,2026-12-07T17:00:31+00:00,Le Mans FC
-Noah Nartey,Olympique Lyonnais,LYO,Midfield,1,0,0,13,2026-12-07T17:00:31+00:00,Olympique Lyonnais
-Malick Fofana,Olympique Lyonnais,LYO,Offence,1,0,0,2,2026-12-07T17:00:31+00:00,Olympique Lyonnais
-Eric Dier,AS Monaco FC,ASM,Defence,1,1,0,11,2026-12-07T17:00:31+00:00,AS Monaco FC
-Hákon Haraldsson,Lille OSC,LIL,Midfield,1,0,0,13,2026-12-07T17:00:31+00:00,Lille OSC
-Vitinha,Paris Saint-Germain FC,PSG,Midfield,1,1,0,13,2026-12-07T17:00:31+00:00,Paris Saint-Germain FC
-Loïs Openda,Olympique Lyonnais,LYO,Offence,1,1,0,6,2026-12-07T17:00:31+00:00,Olympique Lyonnais
-Branco van den Boomen,Angers SCO,ANG,Midfield,1,3,0,13,2026-12-07T17:00:31+00:00,Angers SCO
-Rémy Labeau Lascary,AJ Auxerre,AJA,Offence,1,0,0,9,2026-12-07T17:00:31+00:00,AJ Auxerre
-Harouna Djibirin,Angers SCO,ANG,Offence,1,0,0,12,2026-12-07T17:00:31+00:00,Angers SCO
-Christ Tapé,Toulouse FC,TOU,,1,0,0,13,2026-12-07T17:00:31+00:00,Toulouse FC
-Samir Chergui,Paris FC,PFC,Defence,1,0,0,10,2026-12-07T17:00:31+00:00,Paris FC
-Vincent Marchetti,Paris FC,PFC,Midfield,1,0,0,10,2026-12-07T17:00:31+00:00,Paris FC
-Valentin Rongier,Stade Rennais FC 1901,REN,Midfield,1,1,0,13,2026-12-07T17:00:31+00:00,Stade Rennais FC 1901
-Felix Bacher,Olympique Lyonnais,LYO,Defence,1,0,0,13,2026-12-07T17:00:31+00:00,Olympique Lyonnais
-Flávio Nazinho,AS Monaco FC,ASM,Defence,1,2,0,13,2026-12-07T17:00:31+00:00,AS Monaco FC
-Stanis Idumbo-Muzambo,AS Monaco FC,ASM,Midfield,1,1,0,6,2026-12-07T17:00:31+00:00,AS Monaco FC
-Jacobo Ortega,RC Strasbourg Alsace,RC ,Offence,1,1,0,13,2026-12-07T17:00:31+00:00,RC Strasbourg Alsace
-Diogo Lobão,RC Strasbourg Alsace,RC ,Midfield,1,1,0,13,2026-12-07T17:00:31+00:00,RC Strasbourg Alsace
-Jérémy Le Douaron,ES Troyes AC,ETR,Offence,1,0,0,10,2026-12-07T17:00:31+00:00,ES Troyes AC
-Przemysław Frankowski,Stade Rennais FC 1901,REN,Defence,1,2,0,12,2026-12-07T17:00:31+00:00,Stade Rennais FC 1901
-Carlens Arcus,Angers SCO,ANG,Defence,1,0,0,13,2026-12-07T17:00:31+00:00,Angers SCO
-Ibrahima Baldé,FC Lorient,FCL,Offence,1,0,0,9,2026-12-07T17:00:31+00:00,FC Lorient
+Esteban Lepaul,Stade Rennais FC 1901,REN,Offence,11,1,5,10,2026-12-08T16:44:09+00:00,Stade Rennais FC 1901
+Amine Gouiri,Olympique de Marseille,MAR,Offence,9,4,1,13,2026-12-08T16:44:09+00:00,Olympique de Marseille
+Lassine Sinayoko,Paris FC,PFC,Offence,9,5,3,13,2026-12-08T16:44:09+00:00,Paris FC
+Sepe Elye Wahi,OGC Nice,NIC,Offence,9,2,2,12,2026-12-08T16:44:09+00:00,OGC Nice
+Cameron Archer,AJ Auxerre,AJA,Offence,7,0,0,11,2026-12-08T16:44:09+00:00,AJ Auxerre
+Louis Mafouta,Le Mans FC,LMF,Offence,6,0,1,13,2026-12-08T16:44:09+00:00,Le Mans FC
+Ferrán Torres,Paris Saint-Germain FC,PSG,Offence,6,1,0,13,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Ludovic Ajorque,Stade Brestois 29,BRE,Offence,6,2,1,13,2026-12-08T16:44:09+00:00,Stade Brestois 29
+Casper Tengstedt,Toulouse FC,TOU,Offence,6,2,3,11,2026-12-08T16:44:09+00:00,Toulouse FC
+Abdallah Sima,Racing Club de Lens,RCL,Offence,6,1,0,8,2026-12-08T16:44:09+00:00,Racing Club de Lens
+Boulaye Dia,Stade Rennais FC 1901,REN,Offence,6,0,1,11,2026-12-08T16:44:09+00:00,Stade Rennais FC 1901
+Florian Thauvin,Racing Club de Lens,RCL,Offence,5,9,3,13,2026-12-08T16:44:09+00:00,Racing Club de Lens
+Amine El Ouazzani,Angers SCO,ANG,Offence,5,1,1,11,2026-12-08T16:44:09+00:00,Angers SCO
+Josh Maja,Le Havre AC,HAC,Offence,5,0,1,13,2026-12-08T16:44:09+00:00,Le Havre AC
+Kamory Doumbia,Stade Brestois 29,BRE,Midfield,4,3,1,12,2026-12-08T16:44:09+00:00,Stade Brestois 29
+Sebastian Szymański,Stade Rennais FC 1901,REN,Midfield,4,2,0,13,2026-12-08T16:44:09+00:00,Stade Rennais FC 1901
+Gessime Yassine,RC Strasbourg Alsace,RC ,Offence,4,4,0,13,2026-12-08T16:44:09+00:00,RC Strasbourg Alsace
+Paris Brunner,AS Monaco FC,ASM,Offence,4,0,0,9,2026-12-08T16:44:09+00:00,AS Monaco FC
+Ayase Ueda,Lille OSC,LIL,Offence,4,0,1,7,2026-12-08T16:44:09+00:00,Lille OSC
+Ernest Nuamah,Olympique Lyonnais,LYO,Offence,4,1,0,13,2026-12-08T16:44:09+00:00,Olympique Lyonnais
+Thomas Jørgensen,Toulouse FC,TOU,Midfield,4,1,0,13,2026-12-08T16:44:09+00:00,Toulouse FC
+Matthis Abline,AS Monaco FC,ASM,Offence,4,1,0,12,2026-12-08T16:44:09+00:00,AS Monaco FC
+Igor Paixão,Olympique de Marseille,MAR,Offence,4,1,1,13,2026-12-08T16:44:09+00:00,Olympique de Marseille
+Senny Mayulu,Paris Saint-Germain FC,PSG,Midfield,4,2,1,9,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Daniel Namaso,AJ Auxerre,AJA,Offence,3,2,1,10,2026-12-08T16:44:09+00:00,AJ Auxerre
+Olivier Giroud,Lille OSC,LIL,Offence,3,2,1,13,2026-12-08T16:44:09+00:00,Lille OSC
+Marquinhos,Paris Saint-Germain FC,PSG,Defence,3,0,0,9,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Jacen Russell-Rowe,Toulouse FC,TOU,Offence,3,0,0,13,2026-12-08T16:44:09+00:00,Toulouse FC
+Mamadou Koné,FC Lorient,FCL,Offence,3,1,0,12,2026-12-08T16:44:09+00:00,FC Lorient
+Adil Bourabaa,Le Mans FC,LMF,Midfield,3,2,0,5,2026-12-08T16:44:09+00:00,Le Mans FC
+Antoine Mille,ES Troyes AC,ETR,Midfield,3,1,0,13,2026-12-08T16:44:09+00:00,ES Troyes AC
+Gio Reyna,RC Strasbourg Alsace,RC ,Midfield,3,0,0,12,2026-12-08T16:44:09+00:00,RC Strasbourg Alsace
+Conrad Harder,RC Strasbourg Alsace,RC ,Offence,3,1,1,11,2026-12-08T16:44:09+00:00,RC Strasbourg Alsace
+Mohammed Amoura,OGC Nice,NIC,Offence,3,3,0,11,2026-12-08T16:44:09+00:00,OGC Nice
+Edan Diop,AS Monaco FC,ASM,Midfield,3,1,0,10,2026-12-08T16:44:09+00:00,AS Monaco FC
+Jonathan Clauss,OGC Nice,NIC,Defence,3,4,0,13,2026-12-08T16:44:09+00:00,OGC Nice
+Amine Harit,Olympique de Marseille,MAR,Offence,3,2,0,13,2026-12-08T16:44:09+00:00,Olympique de Marseille
+Himad Abdelli,Olympique de Marseille,MAR,Midfield,3,0,1,13,2026-12-08T16:44:09+00:00,Olympique de Marseille
+Maxime López,Paris FC,PFC,Midfield,3,2,0,13,2026-12-08T16:44:09+00:00,Paris FC
+Achraf Hakimi,Paris Saint-Germain FC,PSG,Defence,3,3,0,11,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Noah Edjouma,Stade Brestois 29,BRE,Offence,3,0,0,9,2026-12-08T16:44:09+00:00,Stade Brestois 29
+Keyliane Abdallah,Olympique de Marseille,MAR,Offence,2,0,0,12,2026-12-08T16:44:09+00:00,Olympique de Marseille
+Pierre Emile Højbjerg,Olympique de Marseille,MAR,Midfield,2,0,0,10,2026-12-08T16:44:09+00:00,Olympique de Marseille
+Franjo Ivanovic,Racing Club de Lens,RCL,Offence,2,0,0,11,2026-12-08T16:44:09+00:00,Racing Club de Lens
+Tiago Santos,Lille OSC,LIL,Defence,2,0,0,6,2026-12-08T16:44:09+00:00,Lille OSC
+Dilane Bakwa,Lille OSC,LIL,Offence,2,1,0,12,2026-12-08T16:44:09+00:00,Lille OSC
+Renaud Ripart,ES Troyes AC,ETR,Offence,2,0,2,13,2026-12-08T16:44:09+00:00,ES Troyes AC
+Lucas Maronnier,ES Troyes AC,ETR,Defence,2,0,0,13,2026-12-08T16:44:09+00:00,ES Troyes AC
+Jean-Victor Makengo,FC Lorient,FCL,Midfield,2,1,0,13,2026-12-08T16:44:09+00:00,FC Lorient
+Mbwana Samatta,Le Havre AC,HAC,Offence,2,0,0,12,2026-12-08T16:44:09+00:00,Le Havre AC
+Zachary Athekame,Olympique Lyonnais,LYO,Defence,2,3,0,13,2026-12-08T16:44:09+00:00,Olympique Lyonnais
+Rayan Fofana,Le Havre AC,HAC,Offence,2,1,1,12,2026-12-08T16:44:09+00:00,Le Havre AC
+Samuel Amo-Ameyaw,RC Strasbourg Alsace,RC ,Offence,2,1,0,12,2026-12-08T16:44:09+00:00,RC Strasbourg Alsace
+Adrien Thomasson,Stade Rennais FC 1901,REN,Midfield,2,3,0,12,2026-12-08T16:44:09+00:00,Stade Rennais FC 1901
+Ethan Mbappé,Lille OSC,LIL,Offence,2,0,0,12,2026-12-08T16:44:09+00:00,Lille OSC
+Matthieu Udol,Racing Club de Lens,RCL,Defence,2,1,0,12,2026-12-08T16:44:09+00:00,Racing Club de Lens
+Pablo Pagis,Paris FC,PFC,Offence,2,3,0,13,2026-12-08T16:44:09+00:00,Paris FC
+Prosper Peter,Angers SCO,ANG,Offence,2,0,0,13,2026-12-08T16:44:09+00:00,Angers SCO
+Corentin Tolisso,Olympique Lyonnais,LYO,Midfield,2,4,0,13,2026-12-08T16:44:09+00:00,Olympique Lyonnais
+Pathé Mboup,Stade Brestois 29,BRE,Offence,2,1,0,13,2026-12-08T16:44:09+00:00,Stade Brestois 29
+Mama Baldé,Stade Brestois 29,BRE,Offence,2,1,0,12,2026-12-08T16:44:09+00:00,Stade Brestois 29
+Sion Oppong,Toulouse FC,TOU,Offence,2,1,0,11,2026-12-08T16:44:09+00:00,Toulouse FC
+Dario Essugo,RC Strasbourg Alsace,RC ,Midfield,2,1,0,9,2026-12-08T16:44:09+00:00,RC Strasbourg Alsace
+Illia Zabarnyi,Paris Saint-Germain FC,PSG,Defence,2,0,0,12,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Ousmane Dembélé,Paris Saint-Germain FC,PSG,Offence,2,3,0,8,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Desire Doue,Paris Saint-Germain FC,PSG,Offence,2,1,0,11,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Romain Faivre,AJ Auxerre,AJA,Midfield,2,3,0,12,2026-12-08T16:44:09+00:00,AJ Auxerre
+Sofiane Diop,OGC Nice,NIC,Offence,2,3,0,12,2026-12-08T16:44:09+00:00,OGC Nice
+Luca Koleosho,Paris FC,PFC,Offence,2,1,0,11,2026-12-08T16:44:09+00:00,Paris FC
+Mika Godts,Paris Saint-Germain FC,PSG,Offence,2,2,0,13,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Mouhamed Diop,ES Troyes AC,ETR,Midfield,2,1,0,13,2026-12-08T16:44:09+00:00,ES Troyes AC
+Folarin Balogun,AS Monaco FC,ASM,Offence,2,0,0,10,2026-12-08T16:44:09+00:00,AS Monaco FC
+Erwan Colas,Le Mans FC,LMF,Offence,2,0,0,5,2026-12-08T16:44:09+00:00,Le Mans FC
+Saud Abdulhamid,Racing Club de Lens,RCL,Defence,1,1,0,9,2026-12-08T16:44:09+00:00,Racing Club de Lens
+Pierre Ganiou,Racing Club de Lens,RCL,Defence,1,0,0,8,2026-12-08T16:44:09+00:00,Racing Club de Lens
+Lamine Sy,AJ Auxerre,AJA,Defence,1,0,0,11,2026-12-08T16:44:09+00:00,AJ Auxerre
+Romain Del Castillo,Stade Brestois 29,BRE,Offence,1,0,0,2,2026-12-08T16:44:09+00:00,Stade Brestois 29
+Dame Guèye,Le Mans FC,LMF,Offence,1,0,0,13,2026-12-08T16:44:09+00:00,Le Mans FC
+Noah Nartey,Olympique Lyonnais,LYO,Midfield,1,0,0,13,2026-12-08T16:44:09+00:00,Olympique Lyonnais
+Malick Fofana,Olympique Lyonnais,LYO,Offence,1,0,0,2,2026-12-08T16:44:09+00:00,Olympique Lyonnais
+Eric Dier,AS Monaco FC,ASM,Defence,1,1,0,11,2026-12-08T16:44:09+00:00,AS Monaco FC
+Hákon Haraldsson,Lille OSC,LIL,Midfield,1,0,0,13,2026-12-08T16:44:09+00:00,Lille OSC
+Vitinha,Paris Saint-Germain FC,PSG,Midfield,1,1,0,13,2026-12-08T16:44:09+00:00,Paris Saint-Germain FC
+Loïs Openda,Olympique Lyonnais,LYO,Offence,1,1,0,6,2026-12-08T16:44:09+00:00,Olympique Lyonnais
+Branco van den Boomen,Angers SCO,ANG,Midfield,1,3,0,13,2026-12-08T16:44:09+00:00,Angers SCO
+Rémy Labeau Lascary,AJ Auxerre,AJA,Offence,1,0,0,9,2026-12-08T16:44:09+00:00,AJ Auxerre
+Harouna Djibirin,Angers SCO,ANG,Offence,1,0,0,12,2026-12-08T16:44:09+00:00,Angers SCO
+Christ Tapé,Toulouse FC,TOU,,1,0,0,13,2026-12-08T16:44:09+00:00,Toulouse FC
+Samir Chergui,Paris FC,PFC,Defence,1,0,0,10,2026-12-08T16:44:09+00:00,Paris FC
+Vincent Marchetti,Paris FC,PFC,Midfield,1,0,0,10,2026-12-08T16:44:09+00:00,Paris FC
+Valentin Rongier,Stade Rennais FC 1901,REN,Midfield,1,1,0,13,2026-12-08T16:44:09+00:00,Stade Rennais FC 1901
+Felix Bacher,Olympique Lyonnais,LYO,Defence,1,0,0,13,2026-12-08T16:44:09+00:00,Olympique Lyonnais
+Flávio Nazinho,AS Monaco FC,ASM,Defence,1,2,0,13,2026-12-08T16:44:09+00:00,AS Monaco FC
+Stanis Idumbo-Muzambo,AS Monaco FC,ASM,Midfield,1,1,0,6,2026-12-08T16:44:09+00:00,AS Monaco FC
+Jacobo Ortega,RC Strasbourg Alsace,RC ,Offence,1,1,0,13,2026-12-08T16:44:09+00:00,RC Strasbourg Alsace
+Diogo Lobão,RC Strasbourg Alsace,RC ,Midfield,1,1,0,13,2026-12-08T16:44:09+00:00,RC Strasbourg Alsace
+Jérémy Le Douaron,ES Troyes AC,ETR,Offence,1,0,0,10,2026-12-08T16:44:09+00:00,ES Troyes AC
+Przemysław Frankowski,Stade Rennais FC 1901,REN,Defence,1,2,0,12,2026-12-08T16:44:09+00:00,Stade Rennais FC 1901
+Carlens Arcus,Angers SCO,ANG,Defence,1,0,0,13,2026-12-08T16:44:09+00:00,Angers SCO
+Ibrahima Baldé,FC Lorient,FCL,Offence,1,0,0,9,2026-12-08T16:44:09+00:00,FC Lorient

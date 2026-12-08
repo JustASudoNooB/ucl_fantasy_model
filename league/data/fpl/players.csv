@@ -451,7 +451,7 @@ element,name,web,team,position,status,chance,news
 364,Kostas Tsimikas,Tsimikas,Liverpool,DEF,a,,
 365,Calvin Ramsay,Ramsay,Liverpool,DEF,u,0.0,Has joined St Mirren on loan for the rest of the season
 366,Florian Wirtz,Wirtz,Liverpool,MID,a,100.0,
-367,Cody Gakpo,Gakpo,Liverpool,MID,i,0.0,Calf injury - Expected back 12 Dec
+367,Cody Gakpo,Gakpo,Liverpool,MID,d,50.0,Calf injury - 50% chance of playing
 368,Dominik Szoboszlai,Szoboszlai,Liverpool,MID,a,100.0,
 369,Rio Ngumoha,Ngumoha,Liverpool,MID,a,,
 370,Federico Chiesa,Chiesa,Liverpool,MID,a,100.0,
@@ -525,7 +525,7 @@ element,name,web,team,position,status,chance,news
 426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,a,100.0,
 427,Bryan Mbeumo,Mbeumo,Man Utd,MID,a,,
 428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,a,,
-429,Marcus Rashford,Rashford,Man Utd,MID,i,0.0,Hip injury - Unknown return date
+429,Marcus Rashford,Rashford,Man Utd,MID,d,75.0,Hip injury - 75% chance of playing
 430,Mason Mount,Mount,Man Utd,MID,a,100.0,
 431,Amad Diallo,Amad,Man Utd,MID,a,100.0,
 432,Kobbie Mainoo,Mainoo,Man Utd,MID,d,75.0,Illness - 75% chance of playing
