@@ -31,7 +31,7 @@ element,name,web,team,position,status,chance,news
 29,Marco Bizot,M.Bizot,Aston Villa,GKP,a,100.0,
 30,Lucas Digne,Digne,Aston Villa,DEF,u,0.0,Has joined Paris Saint-Germain permanently
 32,Matty Cash,Cash,Aston Villa,DEF,a,100.0,
-33,Tyrone Mings,Mings,Aston Villa,DEF,d,75.0,Hamstring injury - 75% chance of playing
+33,Tyrone Mings,Mings,Aston Villa,DEF,a,100.0,
 34,Pau Torres,Pau,Aston Villa,DEF,a,100.0,
 35,Lamare Bogarde,Bogarde,Aston Villa,MID,a,,
 36,Ian Maatsen,Maatsen,Aston Villa,DEF,a,100.0,
@@ -514,12 +514,12 @@ element,name,web,team,position,status,chance,news
 415,Patrick Dorgu,Dorgu,Man Utd,MID,a,100.0,
 416,Matthijs de Ligt,De Ligt,Man Utd,DEF,a,100.0,
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
-418,Harry Maguire,Maguire,Man Utd,DEF,d,50.0,Unspecified injury - 50% chance of playing
+418,Harry Maguire,Maguire,Man Utd,DEF,a,100.0,
 419,Lisandro Martínez,Martinez,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
 420,Leny Yoro,Yoro,Man Utd,DEF,i,0.0,Hamstring injury - Unknown return date
 421,Ayden Heaven,Heaven,Man Utd,DEF,a,100.0,
 422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,a,100.0,
-423,Luke Shaw,Shaw,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
+423,Luke Shaw,Shaw,Man Utd,DEF,a,100.0,
 424,Harry Amass,Amass,Man Utd,DEF,a,,
 425,Tyler Fredricson,Fredricson,Man Utd,DEF,u,0.0,Has joined Lausanne-Sport permanently
 426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,a,100.0,
