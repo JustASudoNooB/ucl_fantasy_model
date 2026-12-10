@@ -1,0 +1,288 @@
+{
+ "md": 6,
+ "manager": "Zero",
+ "team_name": "ONETEAMONEDREAM",
+ "forecast_made": "2026-12-07T20:22:15+00:00",
+ "model_version": "0.20.2+e317ae0",
+ "points": 54.0,
+ "reported_points": null,
+ "hits": 0,
+ "expected_deadline_xi": 53.7,
+ "deadline_xi_points": 49.0,
+ "subs": {
+  "out": [
+   "Uğurcan Çakır",
+   "Sergi Cardona",
+   "Donyell Malen",
+   "Tah"
+  ],
+  "into": [
+   "Alisson Becker",
+   "Nico Paz",
+   "Dominik Szoboszlai",
+   "Jeremy Jacquet"
+  ],
+  "gain": 5.0
+ },
+ "captain": {
+  "name": "Michael Olise",
+  "points": 16.0,
+  "best_in_final_xi": "Grimaldo",
+  "best_points": 20.0
+ },
+ "transfers": {
+  "out": [],
+  "into": [],
+  "points_in": 0,
+  "points_out": 0,
+  "expected_gain": 0,
+  "net": 0
+ },
+ "bench_points_left": 3.0,
+ "players": [
+  {
+   "id": "GAL-ugurcan-cakir",
+   "name": "Uğurcan Çakır",
+   "pos": "GK",
+   "role": "subbed out",
+   "captain": false,
+   "p_start": 0.88,
+   "expected": 2.8,
+   "minutes": 90.0,
+   "points": 1.0,
+   "diff": -1.8,
+   "cause": "about as expected"
+  },
+  {
+   "id": "VIL-sergi-cardona",
+   "name": "Sergi Cardona",
+   "pos": "DEF",
+   "role": "subbed out",
+   "captain": false,
+   "p_start": 0.45,
+   "expected": 3.0,
+   "minutes": 45.0,
+   "points": 1.0,
+   "diff": -2.0,
+   "cause": "about as expected"
+  },
+  {
+   "id": "BAY-tah",
+   "name": "Tah",
+   "pos": "DEF",
+   "role": "subbed out",
+   "captain": false,
+   "p_start": 0.84,
+   "expected": 5.4,
+   "minutes": 0.0,
+   "points": 0.0,
+   "diff": -5.4,
+   "cause": "expected to start, did not play"
+  },
+  {
+   "id": "PSG-achraf-hakimi",
+   "name": "Achraf Hakimi",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 4.1,
+   "minutes": 90.0,
+   "points": 3.0,
+   "diff": -1.1,
+   "cause": "about as expected"
+  },
+  {
+   "id": "ATM-grimaldo",
+   "name": "Grimaldo",
+   "pos": "DEF",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 4.7,
+   "minutes": 90.0,
+   "points": 10.0,
+   "diff": 5.3,
+   "cause": "big return"
+  },
+  {
+   "id": "BAR-raphinha",
+   "name": "Raphinha",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.71,
+   "expected": 5.5,
+   "minutes": 90.0,
+   "points": 7.0,
+   "diff": 1.5,
+   "cause": "about as expected"
+  },
+  {
+   "id": "BAY-michael-olise",
+   "name": "Michael Olise",
+   "pos": "MID",
+   "role": "XI",
+   "captain": true,
+   "p_start": 0.47,
+   "expected": 5.7,
+   "minutes": 90.0,
+   "points": 8.0,
+   "diff": 2.3,
+   "cause": "about as expected"
+  },
+  {
+   "id": "MUN-bruno-fernandes",
+   "name": "Bruno Fernandes",
+   "pos": "MID",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.8,
+   "expected": 5.9,
+   "minutes": 90.0,
+   "points": 2.0,
+   "diff": -3.9,
+   "cause": "played, low return"
+  },
+  {
+   "id": "PSG-ousmane-dembele",
+   "name": "Ousmane Dembélé",
+   "pos": "FWD",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.5,
+   "expected": 3.1,
+   "minutes": 74.0,
+   "points": 2.0,
+   "diff": -1.1,
+   "cause": "about as expected"
+  },
+  {
+   "id": "ROM-donyell-malen",
+   "name": "Donyell Malen",
+   "pos": "FWD",
+   "role": "subbed out",
+   "captain": false,
+   "p_start": 0.78,
+   "expected": 4.4,
+   "minutes": 90.0,
+   "points": 1.0,
+   "diff": -3.4,
+   "cause": "played, low return"
+  },
+  {
+   "id": "MCI-erling-haaland",
+   "name": "Erling Haaland",
+   "pos": "FWD",
+   "role": "XI",
+   "captain": false,
+   "p_start": 0.54,
+   "expected": 3.3,
+   "minutes": 90.0,
+   "points": 6.0,
+   "diff": 2.7,
+   "cause": "about as expected"
+  },
+  {
+   "id": "LIV-alisson-becker",
+   "name": "Alisson Becker",
+   "pos": "GK",
+   "role": "subbed in",
+   "captain": false,
+   "p_start": 0.89,
+   "expected": 3.2,
+   "minutes": 90.0,
+   "points": 0.0,
+   "diff": -3.2,
+   "cause": "played, low return"
+  },
+  {
+   "id": "LIV-jeremy-jacquet",
+   "name": "Jeremy Jacquet",
+   "pos": "DEF",
+   "role": "subbed in",
+   "captain": false,
+   "p_start": 0.85,
+   "expected": 4.3,
+   "minutes": 90.0,
+   "points": 1.0,
+   "diff": -3.3,
+   "cause": "played, low return"
+  },
+  {
+   "id": "LIV-dominik-szoboszlai",
+   "name": "Dominik Szoboszlai",
+   "pos": "MID",
+   "role": "subbed in",
+   "captain": false,
+   "p_start": 0.57,
+   "expected": 4.0,
+   "minutes": 6.0,
+   "points": 1.0,
+   "diff": -3.0,
+   "cause": "came on or went off early"
+  },
+  {
+   "id": "COM-nico-paz",
+   "name": "Nico Paz",
+   "pos": "MID",
+   "role": "subbed in",
+   "captain": false,
+   "p_start": 0.75,
+   "expected": 4.3,
+   "minutes": 90.0,
+   "points": 6.0,
+   "diff": 1.7,
+   "cause": "about as expected"
+  }
+ ],
+ "game": {
+  "players_with_points": 527,
+  "mae_expected_points": 2.07,
+  "correlation": 0.237,
+  "start_calibration": [
+   {
+    "band": "0-10%",
+    "players": 433,
+    "predicted": 0.052,
+    "played_60": 0.03
+   },
+   {
+    "band": "10-30%",
+    "players": 217,
+    "predicted": 0.179,
+    "played_60": 0.184
+   },
+   {
+    "band": "30-50%",
+    "players": 137,
+    "predicted": 0.396,
+    "played_60": 0.394
+   },
+   {
+    "band": "50-70%",
+    "players": 136,
+    "predicted": 0.613,
+    "played_60": 0.647
+   },
+   {
+    "band": "70-80%",
+    "players": 116,
+    "predicted": 0.753,
+    "played_60": 0.681
+   },
+   {
+    "band": "80-90%",
+    "players": 117,
+    "predicted": 0.838,
+    "played_60": 0.821
+   },
+   {
+    "band": "90-100%",
+    "players": 1,
+    "predicted": 0.902,
+    "played_60": 1.0
+   }
+  ]
+ }
+}
