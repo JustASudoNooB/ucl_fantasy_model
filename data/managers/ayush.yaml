@@ -1,37 +1,39 @@
 name: Ayush
 team_name: ASCA
-updated: '2026-11-03'
-league_points: 251
-note: Squad as shown in the app on 3 Nov (their MD3 team; MD4 changes are hidden until
-  the deadline).
+updated: '2026-12-10'
+league_points: null   # total not in Zero's 10 Dec screenshots
+note: MD6 team from Zero's screenshot, 10 Dec (78 pts, Olise captain). Chip use unknown;
+  if this was a Limitless team it reverts for MD7.
+md6_points: 78
+md5_points: 82
 squad:
-- name: Harry Kane
-  team: BAY
-- name: Kylian Mbappé
-  team: RMA
-- name: Lamine Yamal
-  team: BAR
-- name: Bruno Fernandes
-  team: MUN
-- name: Baku
+- name: Jan Oblak
+  team: ATM
+- name: Nikita Haikin
+  team: BOD
+- name: Achraf Hakimi
+  team: PSG
+- name: David Raum
   team: RBL
-- name: Federico Dimarco
-  team: INT
-- name: Sergi Altimira
-  team: SCP
-- name: Marquinhos
-  team: PSG
-- name: Hakimi
-  team: PSG
-- name: Brown
+- name: Jacobo Ramón
+  team: COM
+- name: Grimaldo
+  team: ATM
+- name: Nathaniel Brown
   team: BAY
-- name: Zion Suzuki
-  team: AVL
-- name: Bredlow
-  team: VFB
-- name: Undav
-  team: VFB
-- name: Zalazar
-  team: SCP
 - name: Raphinha
   team: BAR
+- name: Assan Nusa
+  team: RBL
+- name: Michael Olise
+  team: BAY
+- name: Aleksandr Batrakov
+  team: GAL
+- name: Luis Díaz
+  team: BAY
+- name: Erling Haaland
+  team: MCI
+- name: Kylian Mbappé
+  team: RMA
+- name: Donyell Malen
+  team: ROM

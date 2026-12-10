@@ -2,12 +2,12 @@
 # bank: leave blank to compute it (budget minus squad cost at current prices).
 name: Zero
 team_name: ONETEAMONEDREAM
-updated: 2026-11-25
-free_transfers: 1          # MD5: three transfers, one -4 hit (Yamal, Doué, Cherki out; Raphinha, Nico Paz, Fabián Ruiz in), Zero's choice 24 Nov 23:08 IST
+updated: 2026-12-10
+free_transfers: 3          # MD7: 2 + 1 carried (MD6 transfers were made under Limitless, which cancels them); confirm in the app
 bank: 2.7                  # after the MD5 transfers (0.2 + 25.5 - 23.0); confirm in the app
-chips_used: [wildcard]     # MD3
+chips_used: [wildcard, limitless]     # wildcard MD3, Limitless MD6
 me: true                   # this is your file (mini-league mode compares it with the rivals' files)
-league_points: 320        # mini-league table after MD3 (3rd: Prateek 267, Addi 261)
+league_points: 463        # Class table after MD6: 4th (KylobenFC 473, Addi 464)
 md2:
   captain: Harry Kane
   xi: [Senne Lammens, Gerard Martín, Ezri Konsa, Marquinhos, Luis Díaz, Michael Olise, Lamine Yamal,
@@ -39,6 +39,16 @@ md3:
   chip: wildcard
   captain: Kylian Mbappé   # switched to him after day 1
   points_day1: 29          # app; Isco subbed in for Gvardiol before day 2
+md6:
+  chip: limitless          # squad below is the pre-MD6 one, which returns for MD7
+  captain: Michael Olise
+  xi: [Uğurcan Çakır, Sergi Cardona, Jonathan Tah, Achraf Hakimi, Grimaldo, Raphinha, Michael Olise,
+       Bruno Fernandes, Ousmane Dembélé, Donyell Malen, Erling Haaland]
+  bench: [Alisson Becker, Jeremy Jacquet, Dominik Szoboszlai, Nicolás Paz]
+  subs_out: [Uğurcan Çakır, Sergi Cardona, Donyell Malen, Jonathan Tah]
+  subs_in: [Alisson Becker, Nicolás Paz, Dominik Szoboszlai, Jeremy Jacquet]
+  expected_final: 81.3     # engine at the deadline (Cardona confirmed); Bayern lost 3-5 to Slavia
+  points: 54               # final (app, 10 Dec)
 squad:
   - {name: Zion Suzuki, team: AVL}
   - {name: Yann Sommer, team: CLB}
