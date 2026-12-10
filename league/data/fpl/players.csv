@@ -239,7 +239,7 @@ element,name,web,team,position,status,chance,news
 199,Walter Benítez,Benitez,Crystal Palace,GKP,a,,
 202,Chris Richards,Richards,Crystal Palace,DEF,a,,
 203,Jaydee Canvot,Canvot,Crystal Palace,DEF,a,,
-204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,d,75.0,Unspecified injury - 75% chance of playing
+204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,d,75.0,Knee injury - 75% chance of playing
 205,Borna Sosa,Sosa,Crystal Palace,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season
 206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,i,0.0,Knee injury - Unknown return date
 207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,a,100.0,
@@ -262,11 +262,11 @@ element,name,web,team,position,status,chance,news
 225,Christantus Uche,Uche,Crystal Palace,FWD,u,0.0,has returned to Getafe CF
 241,Dwight McNeil,McNeil,Crystal Palace,MID,a,,
 555,Remi Matthews,Matthews,Crystal Palace,GKP,a,,
-577,Takehiro Tomiyasu,Tomiyasu,Crystal Palace,DEF,d,50.0,Calf injury - 50% chance of playing
+577,Takehiro Tomiyasu,Tomiyasu,Crystal Palace,DEF,a,100.0,
 588,Anan Khalaili,Khalaili,Crystal Palace,DEF,a,100.0,
 595,Zavier Gozo,Gozo,Crystal Palace,MID,a,,
 633,Honest Ahanor,Ahanor,Crystal Palace,DEF,a,,
-643,Ben Chilwell,Chilwell,Crystal Palace,DEF,a,100.0,
+643,Ben Chilwell,Chilwell,Crystal Palace,DEF,d,75.0,Illness - 75% chance of playing
 644,Quinten Timber,Timber,Crystal Palace,MID,a,100.0,
 647,Darío Osorio,Osorio,Crystal Palace,MID,a,,
 21,Christian Nørgaard,Nørgaard,Everton,MID,i,0.0,Achilles injury - Unknown return date
@@ -352,12 +352,12 @@ element,name,web,team,position,status,chance,news
 297,Darko Gyabi,Gyabi,Hull City,MID,d,75.0,Thigh injury - 75% chance of playing
 298,Enis Destan,Destan,Hull City,FWD,u,0.0,Has joined Konyaspor permanently
 299,Mason Burstow,Burstow,Hull City,FWD,u,0.0,Has joined Sheffield Wednesday on loan for the rest of the season
-340,Joe Gelhardt,Gelhardt,Hull City,MID,i,0.0,Thigh injury - Expected back 14 Dec
+340,Joe Gelhardt,Gelhardt,Hull City,MID,d,50.0,Thigh injury - 50% chance of playing
 556,Matt Targett,Targett,Hull City,DEF,i,0.0,Ankle injury - Unknown return date
 563,Hidemasa Morita,Morita,Hull City,MID,i,0.0,Groin injury - Unknown return date
 572,Konstantinos Tzolakis,Tzolakis,Hull City,GKP,a,,
 574,Jens Hjertø-Dahl,Hjertø-Dahl,Hull City,MID,a,,
-576,Elliot Stroud,Stroud,Hull City,MID,d,25.0,Calf injury - 25% chance of playing
+576,Elliot Stroud,Stroud,Hull City,MID,i,0.0,Calf injury - Unknown return date
 585,Lucas Herrington,Herrington,Hull City,DEF,a,,
 586,Nobel Mendy,Mendy,Hull City,DEF,a,100.0,
 589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,a,100.0,
@@ -440,8 +440,8 @@ element,name,web,team,position,status,chance,news
 353,Armin Pecsi,Pecsi,Liverpool,GKP,u,0.0,Has joined TSV Hartberg on loan for the rest of the season
 354,Vitezslav Jaros,Jaros,Liverpool,GKP,i,0.0,Knee injury - Unknown return date
 355,Harvey Davies,Davies,Liverpool,GKP,a,,
-356,Virgil van Dijk,Virgil,Liverpool,DEF,a,100.0,
-357,Jeremie Frimpong,Frimpong,Liverpool,DEF,d,75.0,Illness - 75% chance of playing
+356,Virgil van Dijk,Virgil,Liverpool,DEF,d,75.0,Knee injury - 75% chance of playing
+357,Jeremie Frimpong,Frimpong,Liverpool,DEF,a,100.0,
 358,Milos Kerkez,Kerkez,Liverpool,DEF,a,,
 359,Joe Gomez,Gomez,Liverpool,DEF,a,100.0,
 360,Conor Bradley,Bradley,Liverpool,DEF,i,0.0,Knee injury - Expected back 12 Dec
@@ -451,7 +451,7 @@ element,name,web,team,position,status,chance,news
 364,Kostas Tsimikas,Tsimikas,Liverpool,DEF,a,,
 365,Calvin Ramsay,Ramsay,Liverpool,DEF,u,0.0,Has joined St Mirren on loan for the rest of the season
 366,Florian Wirtz,Wirtz,Liverpool,MID,a,100.0,
-367,Cody Gakpo,Gakpo,Liverpool,MID,d,50.0,Calf injury - 50% chance of playing
+367,Cody Gakpo,Gakpo,Liverpool,MID,a,100.0,
 368,Dominik Szoboszlai,Szoboszlai,Liverpool,MID,a,100.0,
 369,Rio Ngumoha,Ngumoha,Liverpool,MID,a,,
 370,Federico Chiesa,Chiesa,Liverpool,MID,a,100.0,
@@ -547,7 +547,7 @@ element,name,web,team,position,status,chance,news
 447,Sven Botman,Botman,Newcastle,DEF,a,,
 448,Dan Burn,Burn,Newcastle,DEF,a,100.0,
 449,Lewis Hall,Hall,Newcastle,DEF,a,100.0,
-450,Tino Livramento,Livramento,Newcastle,DEF,d,75.0,Hamstring injury - 75% chance of playing
+450,Tino Livramento,Livramento,Newcastle,DEF,i,0.0,Hamstring injury - Unknown return date
 451,Alex Murphy,A.Murphy,Newcastle,DEF,u,0.0,Has joined FC Kaiserslautern on loan for the rest of the season
 453,Harvey Barnes,Barnes,Newcastle,MID,a,,
 454,Anthony Elanga,Elanga,Newcastle,MID,a,100.0,
@@ -626,7 +626,7 @@ element,name,web,team,position,status,chance,news
 511,João Victor de Souza Menezes,Souza,Spurs,DEF,u,0.0,Has joined FC Porto on loan for the rest of the season
 512,Mohammed Kudus,Kudus,Spurs,MID,a,100.0,
 513,Xavi Simons,Xavi,Spurs,MID,i,0.0,Knee injury - Unknown return date
-514,Mathys Tel,Tel,Spurs,MID,i,0.0,Ankle injury - Unknown return date
+514,Mathys Tel,Tel,Spurs,MID,a,100.0,
 515,James Maddison,Maddison,Spurs,MID,a,100.0,
 516,Rodrigo Bentancur,Bentancur,Spurs,MID,a,100.0,
 517,Wilson Odobert,Odobert,Spurs,MID,i,0.0,Knee injury - Unknown return date

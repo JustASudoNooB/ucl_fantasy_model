@@ -3,17 +3,17 @@
   "weights": {
    "stat": 0.0,
    "trees": 0.0,
-   "market": 1.0787
+   "market": 1.0788
   },
-  "n": 4160,
+  "n": 4161,
   "logloss": 0.9693
  },
  "without_market": {
   "weights": {
-   "stat": 0.1282,
-   "trees": 0.9036
+   "stat": 0.1266,
+   "trees": 0.9053
   },
-  "n": 4160,
+  "n": 4162,
   "logloss": 0.9801
  }
 }
