@@ -211,3 +211,43 @@ it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,SSC Napoli,US Lecce,model,0-
 it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,SSC Napoli,US Lecce,trees,0-1,A,H,0.0,0.1328,0.5884395400000001,2.0189110419398038,1.22327624,upset,0.0,1.0,0.0
 it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,SSC Napoli,US Lecce,combined,0-1,A,H,0.0,0.1031,0.671005925,2.272055887959223,1.36880954,upset,1.0,1.0,0.0
 it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,SSC Napoli,US Lecce,market,0-1,A,H,0.0,0.1162,0.6397692199999999,2.152442434564326,1.31115128,upset,,,
+de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,SC Paderborn 07,SV 07 Elversberg,model,1-4,A,H,0.0,0.308,0.34088624999999995,1.1776554960085626,0.7401013299999999,close,1.0,1.0,0.0
+de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,SC Paderborn 07,SV 07 Elversberg,trees,1-4,A,H,0.0,0.2747,0.38978616999999993,1.2920756858809088,0.8287675800000001,miss,1.0,1.0,0.0
+de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,SC Paderborn 07,SV 07 Elversberg,combined,1-4,A,H,0.0,0.3361,0.306909605,1.0903465442510771,0.6752736199999999,close,1.0,1.0,0.0
+de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,SC Paderborn 07,SV 07 Elversberg,market,1-4,A,H,0.0,0.3364,0.304191485,1.089454350883344,0.6727466599999999,close,,,
+de.1|2026-12-12|VfB Stuttgart|1. FC Union Berlin,de.1,2026-12-12,VfB Stuttgart,1. FC Union Berlin,model,2-1,H,H,1.0,0.6942,0.054644499999999985,0.3649951755544511,0.14176103999999998,hit,1.0,1.0,0.0
+de.1|2026-12-12|VfB Stuttgart|1. FC Union Berlin,de.1,2026-12-12,VfB Stuttgart,1. FC Union Berlin,trees,2-1,H,H,1.0,0.6916,0.05613578000000001,0.36874752517300163,0.14374232,hit,1.0,1.0,1.0
+de.1|2026-12-12|VfB Stuttgart|1. FC Union Berlin,de.1,2026-12-12,VfB Stuttgart,1. FC Union Berlin,combined,2-1,H,H,1.0,0.7022,0.05274049999999998,0.3535370152478051,0.13377223999999996,hit,1.0,1.0,0.0
+de.1|2026-12-12|VfB Stuttgart|1. FC Union Berlin,de.1,2026-12-12,VfB Stuttgart,1. FC Union Berlin,market,2-1,H,H,1.0,0.6781,0.06183508499999998,0.38846050929234055,0.15617825999999996,hit,,,
+de.1|2026-12-12|Borussia Dortmund|FC Augsburg,de.1,2026-12-12,Borussia Dortmund,FC Augsburg,model,4-2,H,H,1.0,0.654,0.07058912499999999,0.4246479275249383,0.18100781,hit,1.0,1.0,0.0
+de.1|2026-12-12|Borussia Dortmund|FC Augsburg,de.1,2026-12-12,Borussia Dortmund,FC Augsburg,trees,4-2,H,H,1.0,0.6447,0.07577544999999997,0.43897018666556253,0.19004533999999998,hit,1.0,1.0,0.0
+de.1|2026-12-12|Borussia Dortmund|FC Augsburg,de.1,2026-12-12,Borussia Dortmund,FC Augsburg,combined,4-2,H,H,1.0,0.6349,0.08204913,0.4542877728057328,0.20004642,hit,1.0,1.0,0.0
+de.1|2026-12-12|Borussia Dortmund|FC Augsburg,de.1,2026-12-12,Borussia Dortmund,FC Augsburg,market,4-2,H,H,1.0,0.6136,0.09198769999999998,0.4884120289290906,0.22409268999999998,hit,,,
+de.1|2026-12-12|1. FC Köln|RB Leipzig,de.1,2026-12-12,1. FC Köln,RB Leipzig,model,4-1,H,A,0.0,0.3035,0.34923192999999997,1.192373668482584,0.75340865,close,1.0,1.0,0.0
+de.1|2026-12-12|1. FC Köln|RB Leipzig,de.1,2026-12-12,1. FC Köln,RB Leipzig,trees,4-1,H,A,0.0,0.2104,0.479760125,1.5587447981185822,1.0035782599999998,miss,1.0,1.0,0.0
+de.1|2026-12-12|1. FC Köln|RB Leipzig,de.1,2026-12-12,1. FC Köln,RB Leipzig,combined,4-1,H,A,0.0,0.2584,0.408888405,1.35324650707369,0.86799762,miss,1.0,1.0,0.0
+de.1|2026-12-12|1. FC Köln|RB Leipzig,de.1,2026-12-12,1. FC Köln,RB Leipzig,market,4-1,H,A,0.0,0.2646,0.3972130600000001,1.3295360273012817,0.8481573600000002,miss,,,
+de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,Borussia Mönchengladbach,Eintracht Frankfurt,model,2-2,D,A,0.0,0.2339,0.14697536500000002,1.4528616053920038,0.8809397099999999,miss,1.0,1.0,0.0
+de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,Borussia Mönchengladbach,Eintracht Frankfurt,trees,2-2,D,A,0.0,0.2191,0.16742072500000005,1.5182270323807163,0.9446462600000002,miss,1.0,1.0,0.0
+de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,Borussia Mönchengladbach,Eintracht Frankfurt,combined,2-2,D,A,0.0,0.2378,0.14846344999999997,1.4363252947254554,0.87787574,miss,1.0,1.0,0.0
+de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,Borussia Mönchengladbach,Eintracht Frankfurt,market,2-2,D,A,0.0,0.2442,0.1455437,1.4097677173055327,0.86232104,miss,,,
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,Paris Saint-Germain FC,Paris FC,model,2-0,H,H,1.0,0.6497,0.07251522499999997,0.4312445610956517,0.18539125999999997,hit,0.0,0.0,1.0
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,Paris Saint-Germain FC,Paris FC,trees,2-0,H,H,1.0,0.6861,0.056587104999999985,0.37673188928529183,0.15038461999999997,hit,0.0,0.0,1.0
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,Paris Saint-Germain FC,Paris FC,combined,2-0,H,H,1.0,0.683,0.05964270499999998,0.3812604194113469,0.15164941999999998,hit,0.0,0.0,1.0
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,Paris Saint-Germain FC,Paris FC,market,2-0,H,H,1.0,0.6596,0.06902168500000003,0.41612168829669327,0.17471562000000004,hit,,,
+en.1|2026-12-12|Ipswich Town FC|Newcastle United FC,en.1,2026-12-12,Ipswich Town FC,Newcastle United FC,model,0-3,A,A,1.0,0.5262,0.138716225,0.6420739103759447,0.33682214,hit,1.0,0.0,0.0
+en.1|2026-12-12|Ipswich Town FC|Newcastle United FC,en.1,2026-12-12,Ipswich Town FC,Newcastle United FC,trees,0-3,A,A,1.0,0.5162,0.14445604,0.6612609916976235,0.35121224,hit,1.0,0.0,0.0
+en.1|2026-12-12|Ipswich Town FC|Newcastle United FC,en.1,2026-12-12,Ipswich Town FC,Newcastle United FC,combined,0-3,A,A,1.0,0.4807,0.16915824499999998,0.732511904082222,0.40451978,hit,1.0,0.0,0.0
+en.1|2026-12-12|Ipswich Town FC|Newcastle United FC,en.1,2026-12-12,Ipswich Town FC,Newcastle United FC,market,0-3,A,A,1.0,0.4695,0.17649325,0.7560869803338195,0.4221555,hit,,,
+en.1|2026-12-12|Manchester City FC|Chelsea FC,en.1,2026-12-12,Manchester City FC,Chelsea FC,model,3-3,D,H,0.0,0.2216,0.19578689,1.5068813241090084,0.9974446100000001,miss,1.0,1.0,0.0
+en.1|2026-12-12|Manchester City FC|Chelsea FC,en.1,2026-12-12,Manchester City FC,Chelsea FC,trees,3-3,D,H,0.0,0.2068,0.21331845,1.5760031363478628,1.0557711699999999,miss,1.0,1.0,0.0
+en.1|2026-12-12|Manchester City FC|Chelsea FC,en.1,2026-12-12,Manchester City FC,Chelsea FC,combined,3-3,D,H,0.0,0.2023,0.20408894499999997,1.5980035348084372,1.04454053,miss,1.0,1.0,0.0
+en.1|2026-12-12|Manchester City FC|Chelsea FC,en.1,2026-12-12,Manchester City FC,Chelsea FC,market,3-3,D,H,0.0,0.2121,0.19398590500000001,1.5506974174115002,1.00875822,miss,,,
+en.1|2026-12-12|Liverpool FC|Leeds United FC,en.1,2026-12-12,Liverpool FC,Leeds United FC,model,0-0,D,H,0.0,0.2548,0.16398472,1.3672763552841287,0.88324969,miss,0.0,0.0,0.0
+en.1|2026-12-12|Liverpool FC|Leeds United FC,en.1,2026-12-12,Liverpool FC,Leeds United FC,trees,0-0,D,H,0.0,0.2331,0.18003062500000003,1.4562877329404256,0.9481968600000001,miss,0.0,0.0,0.0
+en.1|2026-12-12|Liverpool FC|Leeds United FC,en.1,2026-12-12,Liverpool FC,Leeds United FC,combined,0-0,D,H,0.0,0.2454,0.16443725,1.404865746705326,0.8982956599999999,miss,0.0,0.0,0.0
+en.1|2026-12-12|Liverpool FC|Leeds United FC,en.1,2026-12-12,Liverpool FC,Leeds United FC,market,0-0,D,H,0.0,0.2523,0.15868382499999997,1.3771364233351249,0.8764229400000001,miss,,,
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,Fulham FC,Brentford FC,model,0-2,A,H,0.0,0.3466,0.2838533,1.0595839017006312,0.6451018399999999,close,0.0,0.0,0.0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,Fulham FC,Brentford FC,trees,0-2,A,A,1.0,0.3697,0.26147416999999995,0.9950634130395509,0.5990139800000001,hit,1.0,0.0,0.0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,Fulham FC,Brentford FC,combined,0-2,A,A,1.0,0.4246,0.21365459999999992,0.8566077297129814,0.49764024,hit,0.0,0.0,0.0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,Fulham FC,Brentford FC,market,0-2,A,A,1.0,0.4177,0.21827106500000001,0.8729918074790074,0.50949614,hit,,,
