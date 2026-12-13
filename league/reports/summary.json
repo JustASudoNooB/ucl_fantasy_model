@@ -2,47 +2,47 @@
  "by_source": [
   {
    "source": "combined",
-   "n": 58,
-   "hit": 0.448,
-   "rps": 0.219,
-   "logloss": 1.057,
-   "brier": 0.634,
-   "over_hit": 0.586,
-   "btts_hit": 0.586,
-   "score_hit": 0.069
+   "n": 78,
+   "hit": 0.423,
+   "rps": 0.231,
+   "logloss": 1.078,
+   "brier": 0.651,
+   "over_hit": 0.603,
+   "btts_hit": 0.577,
+   "score_hit": 0.064
   },
   {
    "source": "market",
-   "n": 68,
-   "hit": 0.471,
-   "rps": 0.21,
-   "logloss": 1.039,
-   "brier": 0.623,
+   "n": 88,
+   "hit": 0.443,
+   "rps": 0.221,
+   "logloss": 1.06,
+   "brier": 0.639,
    "over_hit": NaN,
    "btts_hit": NaN,
    "score_hit": NaN
   },
   {
    "source": "model",
-   "n": 68,
-   "hit": 0.441,
-   "rps": 0.205,
-   "logloss": 1.025,
-   "brier": 0.611,
-   "over_hit": 0.544,
-   "btts_hit": 0.603,
-   "score_hit": 0.132
+   "n": 88,
+   "hit": 0.443,
+   "rps": 0.218,
+   "logloss": 1.048,
+   "brier": 0.63,
+   "over_hit": 0.58,
+   "btts_hit": 0.591,
+   "score_hit": 0.114
   },
   {
    "source": "trees",
-   "n": 58,
-   "hit": 0.448,
-   "rps": 0.224,
-   "logloss": 1.07,
-   "brier": 0.646,
-   "over_hit": 0.603,
-   "btts_hit": 0.586,
-   "score_hit": 0.103
+   "n": 78,
+   "hit": 0.449,
+   "rps": 0.233,
+   "logloss": 1.086,
+   "brier": 0.658,
+   "over_hit": 0.615,
+   "btts_hit": 0.603,
+   "score_hit": 0.09
   }
  ]
 }

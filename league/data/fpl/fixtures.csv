@@ -143,11 +143,11 @@ fixture,gw,kickoff_time,home,away,finished,hg,ag
 147,15,2026-12-12T15:00:00Z,Ipswich Town,Newcastle,False,0.0,3.0
 148,15,2026-12-12T15:00:00Z,Liverpool,Leeds,False,0.0,0.0
 149,15,2026-12-12T17:30:00Z,Man City,Chelsea,False,3.0,3.0
-141,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth,False,,
-142,15,2026-12-13T14:00:00Z,Brighton,Everton,False,,
-150,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,False,,
-143,15,2026-12-13T16:30:00Z,Coventry City,Aston Villa,False,,
-144,15,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,False,,
+141,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth,False,4.0,1.0
+142,15,2026-12-13T14:00:00Z,Brighton,Everton,False,2.0,1.0
+150,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,False,2.0,2.0
+143,15,2026-12-13T16:30:00Z,Coventry City,Aston Villa,False,0.0,6.0
+144,15,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,False,1.0,0.0
 146,15,2026-12-14T20:00:00Z,Hull City,Spurs,False,,
 153,16,2026-12-19T12:30:00Z,Brentford,Newcastle,False,,
 152,16,2026-12-19T15:00:00Z,Bournemouth,Coventry City,False,,
