@@ -237,9 +237,9 @@
   }
  ],
  "game": {
-  "players_with_points": 527,
-  "mae_expected_points": 2.07,
-  "correlation": 0.237,
+  "players_with_points": 528,
+  "mae_expected_points": 2.08,
+  "correlation": 0.23,
   "start_calibration": [
    {
     "band": "0-10%",
