@@ -5,15 +5,15 @@
    "trees": 0.0,
    "market": 1.0739
   },
-  "n": 4181,
+  "n": 4184,
   "logloss": 0.9703
  },
  "without_market": {
   "weights": {
-   "stat": 0.139,
-   "trees": 0.8882
+   "stat": 0.1418,
+   "trees": 0.8825
   },
-  "n": 4199,
-  "logloss": 0.9811
+  "n": 4209,
+  "logloss": 0.9816
  }
 }

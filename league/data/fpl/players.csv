@@ -242,7 +242,7 @@ element,name,web,team,position,status,chance,news
 204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,d,75.0,Knee injury - 75% chance of playing
 205,Borna Sosa,Sosa,Crystal Palace,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season
 206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,i,0.0,Knee injury - Unknown return date
-207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,a,100.0,
+207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,d,75.0,Unspecified injury - 75% chance of playing
 208,Ismaïla Sarr,Sarr,Crystal Palace,MID,i,0.0,Groin injury - Expected back 13 Dec
 210,Adam Wharton,Wharton,Crystal Palace,MID,a,100.0,
 211,Yéremy Pino Santos,Yeremy,Crystal Palace,MID,a,100.0,
@@ -348,12 +348,12 @@ element,name,web,team,position,status,chance,news
 292,Abdülkadir Ömür,Ömür,Hull City,MID,a,,
 293,Abu Kamara,Kamara,Hull City,MID,u,0.0,Has joined Portsmouth permanently
 294,Óscar Zambrano,Zambrano,Hull City,MID,a,100.0,
-295,Oli McBurnie,McBurnie,Hull City,FWD,a,100.0,
+295,Oli McBurnie,McBurnie,Hull City,FWD,d,75.0,Unspecified injury - 75% chance of playing
 296,David Akintola,Akintola,Hull City,MID,u,0.0,Has joined Omonoia FC permanently
 297,Darko Gyabi,Gyabi,Hull City,MID,d,75.0,Thigh injury - 75% chance of playing
 298,Enis Destan,Destan,Hull City,FWD,u,0.0,Has joined Konyaspor permanently
 299,Mason Burstow,Burstow,Hull City,FWD,u,0.0,Has joined Sheffield Wednesday on loan for the rest of the season
-340,Joe Gelhardt,Gelhardt,Hull City,MID,d,50.0,Thigh injury - 50% chance of playing
+340,Joe Gelhardt,Gelhardt,Hull City,MID,a,100.0,
 556,Matt Targett,Targett,Hull City,DEF,i,0.0,Ankle injury - Unknown return date
 563,Hidemasa Morita,Morita,Hull City,MID,i,0.0,Groin injury - Unknown return date
 572,Konstantinos Tzolakis,Tzolakis,Hull City,GKP,a,,
@@ -540,6 +540,7 @@ element,name,web,team,position,status,chance,news
 439,Benjamin Sesko,Šeško,Man Utd,FWD,i,0.0,Shin injury - Unknown return date
 440,Joshua Zirkzee,Zirkzee,Man Utd,FWD,a,,
 441,Chido Obi,Obi,Man Utd,FWD,u,0.0,Has joined Willem II on loan for the rest of the season
+683,Daniel Armer,Armer,Man Utd,DEF,a,,
 405,Nico González Iglesias,N.Gonzalez,Newcastle,MID,a,100.0,
 442,Nick Pope,Pope,Newcastle,GKP,a,,
 443,Mark Gillespie,Gillespie,Newcastle,GKP,a,,
@@ -606,11 +607,11 @@ element,name,web,team,position,status,chance,news
 581,Ousmane Diomande,Diomande,Nott'm Forest,DEF,a,,
 590,Steven Benda,Benda,Nott'm Forest,GKP,a,,
 679,Grady McDonnell,McDonnell,Nott'm Forest,MID,a,,
-112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,a,100.0,
-147,Tosin Adarabioyo,Tosin,Spurs,DEF,a,100.0,
+112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,d,75.0,Illness - 75% chance of playing
+147,Tosin Adarabioyo,Tosin,Spurs,DEF,d,75.0,Unspecified injury - 75% chance of playing
 401,Omar Marmoush,Marmoush,Spurs,FWD,a,100.0,
 403,Sávio Moreira de Oliveira,Sávio,Spurs,MID,i,0.0,Hamstring injury - Unknown return date
-455,Sandro Tonali,Tonali,Spurs,MID,a,100.0,
+455,Sandro Tonali,Tonali,Spurs,MID,d,75.0,Unspecified injury - 75% chance of playing
 494,Guglielmo Vicario,Vicario,Spurs,GKP,u,0.0,Has joined Juventus on loan for the rest of the season
 495,Brandon Austin,Austin,Spurs,GKP,a,,
 496,Antonín Kinský,Kinsky,Spurs,GKP,a,,
@@ -668,7 +669,7 @@ element,name,web,team,position,status,chance,news
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
 547,Romaine Mundle,Mundle,Sunderland,MID,i,0.0,Knee injury - Unknown return date
 548,Chris Rigg,Rigg,Sunderland,MID,a,,
-549,Chemsdine Talbi,Talbi,Sunderland,MID,d,75.0,Thigh injury - 75% chance of playing
+549,Chemsdine Talbi,Talbi,Sunderland,MID,d,75.0,Hamstring injury - 75% chance of playing
 550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,a,,
 551,Nilson Angulo,N.Angulo,Sunderland,MID,a,,
 552,Brian Brobbey,Brobbey,Sunderland,FWD,a,100.0,
