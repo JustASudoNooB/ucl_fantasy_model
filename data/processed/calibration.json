@@ -1,64 +1,64 @@
 {
- "generated_at": "2026-12-07T16:53:30+00:00",
+ "generated_at": "2026-12-14T22:21:48+00:00",
  "applied": false,
  "changes": {},
- "players": 761,
- "minutes": 176417,
+ "players": 773,
+ "minutes": 211725,
  "recoveries": {
   "DEF": {
-   "minutes": 64616,
-   "recoveries": 3751,
-   "fitted": 1.409,
+   "minutes": 77778,
+   "recoveries": 4498,
+   "fitted": 1.403,
    "current": 1.4,
    "new": 1.4
   },
   "FWD": {
-   "minutes": 20587,
-   "recoveries": 310,
-   "fitted": 0.644,
+   "minutes": 24695,
+   "recoveries": 366,
+   "fitted": 0.633,
    "current": 0.64,
    "new": 0.64
   },
   "GK": {
-   "minutes": 16201,
+   "minutes": 19441,
    "recoveries": 0,
    "fitted": 0.0,
    "current": 0.0,
    "new": 0.0
   },
   "MID": {
-   "minutes": 75013,
-   "recoveries": 2915,
-   "fitted": 0.779,
+   "minutes": 89811,
+   "recoveries": 3505,
+   "fitted": 0.782,
    "current": 0.78,
    "new": 0.78
   }
  },
  "assists": {
   "DEF": {
-   "actual": 60,
-   "expected": 56.6,
-   "ratio": 1.059,
+   "actual": 69,
+   "expected": 67.6,
+   "ratio": 1.021,
    "current": 0.92,
    "new": 0.92
   },
   "FWD": {
-   "actual": 55,
-   "expected": 52.7,
-   "ratio": 1.044,
+   "actual": 63,
+   "expected": 62.3,
+   "ratio": 1.012,
    "current": 1.808,
    "new": 1.808
   },
   "GK": {
    "actual": 1,
-   "expected": 0.8,
-   "ratio": 1.194,
+   "expected": 1.0,
+   "ratio": 1.006,
    "current": 1.0
   },
   "MID": {
-   "actual": 152,
-   "expected": 157.8,
-   "ratio": 0.963,
+   "actual": 182,
+   "expected": 184.2,
+   "ratio": 0.988,
    "current": 0.92,
    "new": 0.92
   }
@@ -66,9 +66,9 @@
  "slots": {
   "lineups": 144,
   "per_club": {
+   "DEF": 3.96,
    "MID": 4.73,
    "GK": 1.0,
-   "DEF": 3.96,
    "FWD": 1.24
   }
  },
