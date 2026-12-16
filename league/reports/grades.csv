@@ -279,6 +279,10 @@ en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,Crystal P
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,Crystal Palace FC,Manchester United FC,trees,2-1,H,A,0.0,0.2252,0.44633576499999994,1.4907663827166018,0.9474743399999999,miss,1.0,1.0,0.0
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,Crystal Palace FC,Manchester United FC,combined,2-1,H,A,0.0,0.3017,0.34668792499999995,1.1983221328171216,0.7533446699999998,close,1.0,1.0,0.0
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,Crystal Palace FC,Manchester United FC,market,2-1,H,A,0.0,0.3046,0.34062516,1.1887558385210757,0.74415096,close,,,
+en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,Hull City AFC,Tottenham Hotspur FC,model,2-0,H,H,1.0,0.3899,0.23882604999999998,0.9418649829935853,0.55904033,hit,1.0,0.0,0.0
+en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,Hull City AFC,Tottenham Hotspur FC,trees,2-0,H,A,0.0,0.3132,0.3112355650000001,1.160913314865489,0.7114957300000001,close,1.0,1.0,0.0
+en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,Hull City AFC,Tottenham Hotspur FC,combined,2-0,H,A,0.0,0.1986,0.4750225,1.6164625273710649,1.01085656,upset,1.0,0.0,0.0
+en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,Hull City AFC,Tottenham Hotspur FC,market,2-0,H,A,0.0,0.2077,0.45880692500000003,1.5716605481000705,0.9820790600000001,miss,,,
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,Brighton & Hove Albion FC,Everton FC,model,2-1,H,H,1.0,0.5528,0.11813904500000004,0.592759006528677,0.30217298000000004,hit,1.0,1.0,0.0
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,Brighton & Hove Albion FC,Everton FC,trees,2-1,H,H,1.0,0.6076,0.09022452499999997,0.4982385082605192,0.23317860999999995,hit,1.0,0.0,0.0
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,Brighton & Hove Albion FC,Everton FC,combined,2-1,H,H,1.0,0.5737,0.109839365,0.5556486673743117,0.27327098,hit,0.0,1.0,0.0

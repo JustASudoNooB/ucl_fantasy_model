@@ -348,7 +348,7 @@ element,name,web,team,position,status,chance,news
 292,Abdülkadir Ömür,Ömür,Hull City,MID,a,,
 293,Abu Kamara,Kamara,Hull City,MID,u,0.0,Has joined Portsmouth permanently
 294,Óscar Zambrano,Zambrano,Hull City,MID,a,100.0,
-295,Oli McBurnie,McBurnie,Hull City,FWD,d,75.0,Unspecified injury - 75% chance of playing
+295,Oli McBurnie,McBurnie,Hull City,FWD,d,75.0,Thigh injury - 75% chance of playing
 296,David Akintola,Akintola,Hull City,MID,u,0.0,Has joined Omonoia FC permanently
 297,Darko Gyabi,Gyabi,Hull City,MID,d,75.0,Thigh injury - 75% chance of playing
 298,Enis Destan,Destan,Hull City,FWD,u,0.0,Has joined Konyaspor permanently
@@ -448,7 +448,7 @@ element,name,web,team,position,status,chance,news
 360,Conor Bradley,Bradley,Liverpool,DEF,i,0.0,Knee injury - Unknown return date
 361,Wellity Lucky,Lucky,Liverpool,DEF,a,,
 362,Jeremy Jacquet,Jacquet,Liverpool,DEF,a,100.0,
-363,Giovanni Leoni,Leoni,Liverpool,DEF,i,0.0,Knee injury - Unknown return date
+363,Giovanni Leoni,Leoni,Liverpool,DEF,i,0.0,Knee injury - Expected back 30 Dec
 364,Kostas Tsimikas,Tsimikas,Liverpool,DEF,a,,
 365,Calvin Ramsay,Ramsay,Liverpool,DEF,u,0.0,Has joined St Mirren on loan for the rest of the season
 366,Florian Wirtz,Wirtz,Liverpool,MID,a,100.0,
@@ -459,7 +459,7 @@ element,name,web,team,position,status,chance,news
 371,Ryan Gravenberch,Gravenberch,Liverpool,MID,i,0.0,Foot injury - Unknown return date
 372,Alexis Mac Allister,Mac Allister,Liverpool,MID,a,100.0,
 373,Curtis Jones,C.Jones,Liverpool,MID,u,0.0,Has joined Internazionale permanently
-374,Endo Wataru,Endo,Liverpool,MID,a,100.0,
+374,Endo Wataru,Endo,Liverpool,MID,i,0.0,Muscular injury - Expected back 30 Jan
 375,Trey Nyoni,Nyoni,Liverpool,MID,a,,
 376,Stefan Bajčetić Maquieira,Bajcetic,Liverpool,MID,u,0.0,Has joined Celta Vigo permanently
 377,Victor Munoz,Munoz,Liverpool,MID,a,100.0,
@@ -608,7 +608,7 @@ element,name,web,team,position,status,chance,news
 590,Steven Benda,Benda,Nott'm Forest,GKP,a,,
 679,Grady McDonnell,McDonnell,Nott'm Forest,MID,a,,
 112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,d,75.0,Illness - 75% chance of playing
-147,Tosin Adarabioyo,Tosin,Spurs,DEF,d,75.0,Unspecified injury - 75% chance of playing
+147,Tosin Adarabioyo,Tosin,Spurs,DEF,d,75.0,Calf injury - 75% chance of playing
 401,Omar Marmoush,Marmoush,Spurs,FWD,a,100.0,
 403,Sávio Moreira de Oliveira,Sávio,Spurs,MID,i,0.0,Hamstring injury - Unknown return date
 455,Sandro Tonali,Tonali,Spurs,MID,d,75.0,Unspecified injury - 75% chance of playing
@@ -652,7 +652,7 @@ element,name,web,team,position,status,chance,news
 529,Robin Roefs,Roefs,Sunderland,GKP,a,,
 530,Anthony Patterson,Patterson,Sunderland,GKP,u,0.0,Has joined Wrexham permanently
 531,Melker Ellborg,Ellborg,Sunderland,GKP,a,,
-532,Daniel Ballard,Ballard,Sunderland,DEF,i,0.0,Hamstring injury - Unknown return date
+532,Daniel Ballard,Ballard,Sunderland,DEF,i,0.0,Hamstring injury - Expected back 2 Jan
 533,Nordi Mukiele,Mukiele,Sunderland,DEF,a,100.0,
 534,Trai Hume,Hume,Sunderland,DEF,a,,
 535,Omar Alderete,Alderete,Sunderland,DEF,d,75.0,Illness - 75% chance of playing
@@ -667,7 +667,7 @@ element,name,web,team,position,status,chance,news
 544,Granit Xhaka,Xhaka,Sunderland,MID,i,0.0,Calf injury - Unknown return date
 545,Noah Sadiki,Sadiki,Sunderland,MID,d,75.0,Calf injury - 75% chance of playing
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
-547,Romaine Mundle,Mundle,Sunderland,MID,i,0.0,Knee injury - Unknown return date
+547,Romaine Mundle,Mundle,Sunderland,MID,i,0.0,Knee injury - Expected back 2 Jan
 548,Chris Rigg,Rigg,Sunderland,MID,a,,
 549,Chemsdine Talbi,Talbi,Sunderland,MID,d,75.0,Hamstring injury - 75% chance of playing
 550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,a,,
@@ -679,6 +679,6 @@ element,name,web,team,position,status,chance,news
 646,Malick Fofana,Fofana,Sunderland,MID,a,,
 651,Juan Angulo,J.Angulo,Sunderland,FWD,a,,
 668,Tymur Tutierov,Tutierov,Sunderland,MID,a,,
-673,Alan Browne,Browne,Sunderland,MID,a,,
+673,Alan Browne,Browne,Sunderland,MID,i,0.0,Ankle injury - Unknown return date
 675,Tom Proctor,Proctor,Sunderland,MID,a,,
 677,Jenson Jones,Jones,Sunderland,DEF,a,,

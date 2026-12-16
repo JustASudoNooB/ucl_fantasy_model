@@ -139,16 +139,16 @@ fixture,gw,kickoff_time,home,away,finished,hg,ag
 135,14,2026-12-06T14:00:00Z,Everton,Fulham,True,2.0,2.0
 138,14,2026-12-06T14:00:00Z,Newcastle,Sunderland,True,0.0,1.0
 140,14,2026-12-06T16:30:00Z,Spurs,Arsenal,True,1.0,1.0
-145,15,2026-12-12T15:00:00Z,Fulham,Brentford,False,0.0,2.0
-147,15,2026-12-12T15:00:00Z,Ipswich Town,Newcastle,False,0.0,3.0
-148,15,2026-12-12T15:00:00Z,Liverpool,Leeds,False,0.0,0.0
-149,15,2026-12-12T17:30:00Z,Man City,Chelsea,False,3.0,3.0
-141,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth,False,4.0,1.0
-142,15,2026-12-13T14:00:00Z,Brighton,Everton,False,2.0,1.0
-150,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,False,2.0,2.0
-143,15,2026-12-13T16:30:00Z,Coventry City,Aston Villa,False,0.0,6.0
-144,15,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,False,2.0,1.0
-146,15,2026-12-14T20:00:00Z,Hull City,Spurs,False,2.0,0.0
+145,15,2026-12-12T15:00:00Z,Fulham,Brentford,True,0.0,2.0
+147,15,2026-12-12T15:00:00Z,Ipswich Town,Newcastle,True,0.0,3.0
+148,15,2026-12-12T15:00:00Z,Liverpool,Leeds,True,0.0,0.0
+149,15,2026-12-12T17:30:00Z,Man City,Chelsea,True,3.0,3.0
+141,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth,True,4.0,1.0
+142,15,2026-12-13T14:00:00Z,Brighton,Everton,True,2.0,1.0
+150,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,True,2.0,2.0
+143,15,2026-12-13T16:30:00Z,Coventry City,Aston Villa,True,0.0,6.0
+144,15,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,True,2.0,1.0
+146,15,2026-12-14T20:00:00Z,Hull City,Spurs,True,2.0,0.0
 153,16,2026-12-19T12:30:00Z,Brentford,Newcastle,False,,
 152,16,2026-12-19T15:00:00Z,Bournemouth,Coventry City,False,,
 156,16,2026-12-19T15:00:00Z,Leeds,Fulham,False,,
