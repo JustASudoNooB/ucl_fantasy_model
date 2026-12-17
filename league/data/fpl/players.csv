@@ -242,7 +242,7 @@ element,name,web,team,position,status,chance,news
 204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,d,75.0,Knee injury - 75% chance of playing
 205,Borna Sosa,Sosa,Crystal Palace,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season
 206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,i,0.0,Knee injury - Unknown return date
-207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,d,75.0,Unspecified injury - 75% chance of playing
+207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,a,100.0,
 208,Ismaïla Sarr,Sarr,Crystal Palace,MID,i,0.0,Groin injury - Expected back 13 Dec
 210,Adam Wharton,Wharton,Crystal Palace,MID,a,100.0,
 211,Yéremy Pino Santos,Yeremy,Crystal Palace,MID,a,100.0,
@@ -305,7 +305,7 @@ element,name,web,team,position,status,chance,news
 257,Calvin Bassey,Bassey,Fulham,DEF,a,100.0,
 258,Timothy Castagne,Castagne,Fulham,DEF,a,,
 261,Alex Iwobi,Iwobi,Fulham,MID,a,,
-262,Emile Smith Rowe,Smith Rowe,Fulham,MID,i,0.0,Hip injury - Unknown return date
+262,Emile Smith Rowe,Smith Rowe,Fulham,MID,i,0.0,Hip injury - Expected back 26 Dec
 263,Kevin Santos Lopes de Macedo,Kevin,Fulham,MID,a,,
 264,Oscar Bobb,Bobb,Fulham,MID,i,0.0,Groin injury - Expected back 16 Jan
 265,Sander Berge,Berge,Fulham,MID,a,,
@@ -668,12 +668,12 @@ element,name,web,team,position,status,chance,news
 545,Noah Sadiki,Sadiki,Sunderland,MID,d,75.0,Calf injury - 75% chance of playing
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
 547,Romaine Mundle,Mundle,Sunderland,MID,i,0.0,Knee injury - Expected back 2 Jan
-548,Chris Rigg,Rigg,Sunderland,MID,a,,
-549,Chemsdine Talbi,Talbi,Sunderland,MID,d,75.0,Hamstring injury - 75% chance of playing
+548,Chris Rigg,Rigg,Sunderland,MID,d,75.0,Unspecified injury - 75% chance of playing
+549,Chemsdine Talbi,Talbi,Sunderland,MID,i,0.0,Hamstring injury - Expected back 16 Jan
 550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,a,,
 551,Nilson Angulo,N.Angulo,Sunderland,MID,a,,
 552,Brian Brobbey,Brobbey,Sunderland,FWD,a,100.0,
-553,Wilson Isidor,Isidor,Sunderland,FWD,d,75.0,Hamstring injury - 75% chance of playing
+553,Wilson Isidor,Isidor,Sunderland,FWD,d,50.0,Hamstring injury - 50% chance of playing
 612,Dayann Méthalie,Methalie,Sunderland,DEF,a,100.0,
 613,Jules Ahoka,Ahoka,Sunderland,MID,a,,
 646,Malick Fofana,Fofana,Sunderland,MID,a,,
