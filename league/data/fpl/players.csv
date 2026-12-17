@@ -180,14 +180,14 @@ element,name,web,team,position,status,chance,news
 156,Pedro Lomba Neto,Neto,Chelsea,MID,a,,
 157,Estêvão Almeida de Oliveira Gonçalves,Estêvão,Chelsea,MID,a,,
 158,Jamie Bynoe-Gittens,Gittens,Chelsea,MID,a,100.0,
-159,Moisés Caicedo Corozo,Caicedo,Chelsea,MID,d,75.0,Back injury - 75% chance of playing
+159,Moisés Caicedo Corozo,Caicedo,Chelsea,MID,a,100.0,
 161,Roméo Lavia,Lavia,Chelsea,MID,a,,
 163,Dário Luís Essugo,D.Essugo,Chelsea,MID,u,0.0,Has joined RC Strasbourg on loan for the rest of the season
 164,Geovany Quenda,Quenda,Chelsea,MID,a,100.0,
-165,João Pedro Junqueira de Jesus,João Pedro,Chelsea,FWD,i,0.0,Thigh injury - Unknown return date
+165,João Pedro Junqueira de Jesus,João Pedro,Chelsea,FWD,d,75.0,Thigh injury - 75% chance of playing
 168,Marc Guiu Paz,Marc Guiu,Chelsea,FWD,u,0.0,Has joined RB Leipzig permanently
 169,Shumaira Mheuka,Mheuka,Chelsea,FWD,a,,
-170,Emmanuel Emegha,Emegha,Chelsea,FWD,d,50.0,Hamstring injury - 50% chance of playing
+170,Emmanuel Emegha,Emegha,Chelsea,FWD,i,0.0,Hamstring injury - Unknown return date
 200,Maxence Lacroix,Lacroix,Chelsea,DEF,a,100.0,
 560,Mike Penders,Penders,Chelsea,GKP,a,,
 561,Aaron Anselmino,Anselmino,Chelsea,DEF,i,0.0,Thigh injury - Unknown return date
@@ -305,7 +305,7 @@ element,name,web,team,position,status,chance,news
 257,Calvin Bassey,Bassey,Fulham,DEF,a,100.0,
 258,Timothy Castagne,Castagne,Fulham,DEF,a,,
 261,Alex Iwobi,Iwobi,Fulham,MID,a,,
-262,Emile Smith Rowe,Smith Rowe,Fulham,MID,i,0.0,Hip injury - Expected back 26 Dec
+262,Emile Smith Rowe,Smith Rowe,Fulham,MID,d,75.0,Hip injury - 75% chance of playing
 263,Kevin Santos Lopes de Macedo,Kevin,Fulham,MID,a,,
 264,Oscar Bobb,Bobb,Fulham,MID,i,0.0,Groin injury - Expected back 16 Jan
 265,Sander Berge,Berge,Fulham,MID,a,,
@@ -320,7 +320,7 @@ element,name,web,team,position,status,chance,news
 580,Shea Charles,Charles,Fulham,MID,a,,
 610,Luc De Fougerolles,De Fougerolles,Fulham,DEF,u,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.
 626,Macaulay Zepa,Zepa,Fulham,MID,a,,
-635,Hugo Larsson,Larsson,Fulham,MID,i,0.0,Muscular injury - Expected back 26 Dec
+635,Hugo Larsson,Larsson,Fulham,MID,d,75.0,Muscular injury - 75% chance of playing
 636,Manuel Ángel Morán Ibáñez,Ángel,Fulham,MID,a,,
 650,David Affengruber,Affengruber,Fulham,DEF,a,100.0,
 674,Dino Kaiser,Kaiser,Fulham,GKP,a,,
@@ -348,7 +348,7 @@ element,name,web,team,position,status,chance,news
 292,Abdülkadir Ömür,Ömür,Hull City,MID,a,,
 293,Abu Kamara,Kamara,Hull City,MID,u,0.0,Has joined Portsmouth permanently
 294,Óscar Zambrano,Zambrano,Hull City,MID,a,100.0,
-295,Oli McBurnie,McBurnie,Hull City,FWD,d,75.0,Thigh injury - 75% chance of playing
+295,Oli McBurnie,McBurnie,Hull City,FWD,i,0.0,Thigh injury - Unknown return date
 296,David Akintola,Akintola,Hull City,MID,u,0.0,Has joined Omonoia FC permanently
 297,Darko Gyabi,Gyabi,Hull City,MID,d,75.0,Thigh injury - 75% chance of playing
 298,Enis Destan,Destan,Hull City,FWD,u,0.0,Has joined Konyaspor permanently
@@ -409,8 +409,8 @@ element,name,web,team,position,status,chance,news
 327,Jaka Bijol,Bijol,Leeds,DEF,a,,
 329,Joe Rodon,Rodon,Leeds,DEF,a,100.0,
 330,Jayden Bogle,Bogle,Leeds,DEF,a,100.0,
-331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,a,100.0,
-332,James Justin,Justin,Leeds,DEF,a,,
+331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,d,75.0,Knock - 75% chance of playing
+332,James Justin,Justin,Leeds,DEF,d,75.0,Knock - 75% chance of playing
 333,Sebastiaan Bornauw,Bornauw,Leeds,DEF,u,0.0,Has joined Hamburg SV on loan for the rest of the season
 334,Tarik Muharemović,Muharemović,Leeds,DEF,a,,
 335,Anton Stach,Stach,Leeds,MID,a,100.0,
@@ -423,7 +423,7 @@ element,name,web,team,position,status,chance,news
 343,Daniel James,James,Leeds,MID,a,100.0,
 344,Ilia Gruev,Gruev,Leeds,MID,a,100.0,
 345,Tanaka Ao,Tanaka,Leeds,MID,a,,
-346,Dominic Calvert-Lewin,Calvert-Lewin,Leeds,FWD,a,100.0,
+346,Dominic Calvert-Lewin,Calvert-Lewin,Leeds,FWD,d,75.0,Knock - 75% chance of playing
 347,Lukas Nmecha,Nmecha,Leeds,FWD,a,100.0,
 348,Joël Piroe,Piroe,Leeds,FWD,u,0.0,Has joined West Ham United on loan for the rest of the season
 349,Mateo Joseph Fernández-Regatillo,Mateo Joseph,Leeds,FWD,i,0.0,Knee injury - Unknown return date
@@ -673,7 +673,7 @@ element,name,web,team,position,status,chance,news
 550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,a,,
 551,Nilson Angulo,N.Angulo,Sunderland,MID,a,,
 552,Brian Brobbey,Brobbey,Sunderland,FWD,a,100.0,
-553,Wilson Isidor,Isidor,Sunderland,FWD,d,50.0,Hamstring injury - 50% chance of playing
+553,Wilson Isidor,Isidor,Sunderland,FWD,d,75.0,Hamstring injury - 75% chance of playing
 612,Dayann Méthalie,Methalie,Sunderland,DEF,a,100.0,
 613,Jules Ahoka,Ahoka,Sunderland,MID,a,,
 646,Malick Fofana,Fofana,Sunderland,MID,a,,
