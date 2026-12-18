@@ -335,7 +335,7 @@ element,name,web,team,position,status,chance,news
 279,Semi Ajayi,Ajayi,Hull City,DEF,a,100.0,
 280,Lewie Coyle,Coyle,Hull City,DEF,a,100.0,
 281,Cody Drameh,Drameh,Hull City,DEF,u,0.0,Has joined Genoa permanently
-282,Ryan Giles,Giles,Hull City,DEF,a,100.0,
+282,Ryan Giles,Giles,Hull City,DEF,i,0.0,Calf injury - Expected back 26 Dec
 283,Matty Jacob,Jacob,Hull City,DEF,u,0.0,Has joined Newport County on loan until January
 284,Cathal McCarthy,McCarthy,Hull City,DEF,a,,
 285,Paddy McNair,McNair,Hull City,DEF,a,100.0,
@@ -662,7 +662,7 @@ element,name,web,team,position,status,chance,news
 539,Luke O'Nien,O'Nien,Sunderland,DEF,a,,
 540,Arthur Masuaku,Masuaku,Sunderland,DEF,u,0.0,Has joined Konyaspor permanently
 541,Thomas Meunier,Meunier,Sunderland,DEF,a,100.0,
-542,Enzo Le Fée,E.Le Fée,Sunderland,MID,i,0.0,Knee injury - Unknown return date
+542,Enzo Le Fée,E.Le Fée,Sunderland,MID,d,50.0,Knee injury - 50% chance of playing
 543,Habib Diarra,Diarra,Sunderland,MID,a,100.0,
 544,Granit Xhaka,Xhaka,Sunderland,MID,i,0.0,Calf injury - Unknown return date
 545,Noah Sadiki,Sadiki,Sunderland,MID,d,75.0,Calf injury - 75% chance of playing
