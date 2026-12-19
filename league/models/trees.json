@@ -8,10 +8,10 @@
   "es.2": 6666,
   "fr.1": 5123,
   "fr.2": 5205,
-  "it.1": 5471,
+  "it.1": 5472,
   "it.2": 5952
  },
- "matches": 56185,
+ "matches": 56186,
  "features": [
   "h_elo",
   "h_gf",
@@ -61,11 +61,11 @@
   },
   "without_market": {
    "weights": {
-    "stat": 0.1432,
-    "trees": 0.8814
+    "stat": 0.1431,
+    "trees": 0.882
    },
-   "n": 4211,
-   "logloss": 0.9816
+   "n": 4212,
+   "logloss": 0.9814
   }
  }
 }

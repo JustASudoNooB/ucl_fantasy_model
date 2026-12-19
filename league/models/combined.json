@@ -10,10 +10,10 @@
  },
  "without_market": {
   "weights": {
-   "stat": 0.1432,
-   "trees": 0.8814
+   "stat": 0.1431,
+   "trees": 0.882
   },
-  "n": 4211,
-  "logloss": 0.9816
+  "n": 4212,
+  "logloss": 0.9814
  }
 }
