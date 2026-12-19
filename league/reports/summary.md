@@ -1,26 +1,26 @@
 # Graded predictions
 
-99 model forecasts graded, last result 2026-12-14.
+112 model forecasts graded, last result 2026-12-19.
 Lower is better for RPS, log loss and Brier; hit columns are shares (0-1).
 
 ## By source
 
 | source   |   n |   hit |   rps |   logloss |   brier |   over_hit |   btts_hit |   score_hit |
 |:---------|----:|------:|------:|----------:|--------:|-----------:|-----------:|------------:|
-| combined |  89 | 0.404 | 0.233 |     1.093 |   0.661 |      0.618 |      0.573 |       0.079 |
-| market   |  99 | 0.424 | 0.224 |     1.073 |   0.648 |    nan     |    nan     |     nan     |
-| model    |  99 | 0.434 | 0.219 |     1.06  |   0.638 |      0.606 |      0.586 |       0.121 |
-| trees    |  89 | 0.427 | 0.235 |     1.101 |   0.667 |      0.652 |      0.607 |       0.101 |
+| combined | 102 | 0.422 | 0.224 |     1.07  |   0.646 |      0.618 |      0.588 |       0.078 |
+| market   | 112 | 0.438 | 0.217 |     1.054 |   0.635 |    nan     |    nan     |     nan     |
+| model    | 112 | 0.446 | 0.214 |     1.048 |   0.63  |      0.607 |      0.607 |       0.116 |
+| trees    | 102 | 0.441 | 0.226 |     1.078 |   0.652 |      0.647 |      0.637 |       0.108 |
 
 ## Model by league
 
 | league         |   hit |   rps |   logloss |   brier |   over_hit |   btts_hit |   score_hit |
 |:---------------|------:|------:|----------:|--------:|-----------:|-----------:|------------:|
-| Bundesliga     | 0.471 | 0.232 |     0.966 |   0.572 |      0.765 |      0.882 |       0.059 |
-| Premier League | 0.433 | 0.179 |     1.019 |   0.611 |      0.567 |      0.5   |       0.167 |
-| La Liga        | 0.412 | 0.182 |     1.041 |   0.633 |      0.588 |      0.647 |       0.176 |
+| Bundesliga     | 0.5   | 0.205 |     0.939 |   0.554 |      0.727 |      0.864 |       0.045 |
+| Premier League | 0.441 | 0.184 |     1.023 |   0.617 |      0.559 |      0.529 |       0.147 |
+| La Liga        | 0.421 | 0.187 |     1.028 |   0.622 |      0.632 |      0.632 |       0.158 |
 | Ligue 1        | 0.529 | 0.258 |     1.052 |   0.633 |      0.412 |      0.353 |       0.059 |
-| Serie A        | 0.333 | 0.273 |     1.244 |   0.752 |      0.722 |      0.611 |       0.111 |
+| Serie A        | 0.35  | 0.263 |     1.227 |   0.741 |      0.7   |      0.65  |       0.15  |
 
 ## Model verdicts
 
@@ -28,10 +28,10 @@ hit: the favourite won. close: lost, but the result had 30% or more. miss: 20-30
 
 | verdict   |   matches |
 |:----------|----------:|
-| hit       |        43 |
+| hit       |        50 |
 | close     |        13 |
-| miss      |        31 |
-| upset     |        12 |
+| miss      |        36 |
+| upset     |        13 |
 
 ## Biggest upsets (lowest probability given to what happened)
 
@@ -44,17 +44,17 @@ hit: the favourite won. close: lost, but the result had 30% or more. miss: 20-30
 - 2026-12-05 RB Leipzig 1-3 1. FSV Mainz 05: result rated 16%
 - 2026-12-12 Real Betis Balompié 1-1 Real Racing Club de Santander: result rated 17%
 - 2026-12-12 Stade Brestois 29 0-1 ES Troyes AC: result rated 18%
-- 2026-12-05 AFC Bournemouth 0-2 Hull City AFC: result rated 19%
+- 2026-12-19 AFC Bournemouth 1-1 Coventry City FC: result rated 19%
 
 ## Goalscorer forecasts
 
-1066 player forecasts in 73 matches: 117 scored against 143.5 expected. Brier 0.091 (season-rate baseline 0.0937).
+1102 player forecasts in 77 matches: 123 scored against 148.9 expected. Brier 0.0922 (season-rate baseline 0.0944).
 
 | band    |   n |   predicted |   observed |
 |:--------|----:|------------:|-----------:|
-| 0-10%   | 491 |       0.056 |      0.043 |
-| 10-20%  | 342 |       0.147 |      0.12  |
-| 20-30%  | 167 |       0.242 |      0.174 |
-| 30-40%  |  49 |       0.349 |      0.367 |
-| 40-50%  |  14 |       0.441 |      0.357 |
-| 50-100% |   3 |       0.569 |      1     |
+| 0-10%   | 506 |       0.056 |      0.043 |
+| 10-20%  | 355 |       0.147 |      0.124 |
+| 20-30%  | 172 |       0.242 |      0.174 |
+| 30-40%  |  50 |       0.35  |      0.36  |
+| 40-50%  |  15 |       0.44  |      0.333 |
+| 50-100% |   4 |       0.578 |      1     |

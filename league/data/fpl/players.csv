@@ -77,7 +77,7 @@ element,name,web,team,position,status,chance,news
 66,Julio Soler Barreto,Soler,Bournemouth,DEF,a,100.0,
 67,Rayan Vitor Simplício Rocha,Rayan,Bournemouth,MID,a,,
 68,Marcus Tavernier,Tavernier,Bournemouth,MID,a,,
-69,Alex Scott,Scott,Bournemouth,MID,a,100.0,
+69,Alex Scott,Scott,Bournemouth,MID,d,75.0,Head injury - 75% chance of playing
 70,Justin Kluivert,Kluivert,Bournemouth,MID,a,100.0,
 71,Lewis Cook,Cook,Bournemouth,MID,a,,
 72,Ben Gannon-Doak,Gannon-Doak,Bournemouth,MID,a,100.0,
@@ -94,7 +94,7 @@ element,name,web,team,position,status,chance,news
 573,Juanlu Sánchez,Sanchez,Bournemouth,DEF,i,0.0,Ankle injury - Unknown return date
 608,Daniel Jebbison,Jebbison,Bournemouth,FWD,a,,
 615,Michele Di Gregorio,Di Gregorio,Bournemouth,GKP,a,,
-82,Caoimhín Kelleher,Kelleher,Brentford,GKP,a,,
+82,Caoimhín Kelleher,Kelleher,Brentford,GKP,s,0.0,Suspended until 30 Dec
 83,Hákon Rafn Valdimarsson,Valdimarsson,Brentford,GKP,a,,
 84,Nathan Collins,Collins,Brentford,DEF,i,0.0,Knee injury - Expected back 26 Dec
 85,Sepp van den Berg,Van den Berg,Brentford,DEF,a,100.0,
@@ -102,9 +102,9 @@ element,name,web,team,position,status,chance,news
 87,Kristoffer Ajer,Ajer,Brentford,DEF,a,100.0,
 88,Michael Kayode,Kayode,Brentford,DEF,a,,
 89,Rico Henry,Henry,Brentford,DEF,i,0.0,Hip injury - Unknown return date
-90,Aaron Hickey,Hickey,Brentford,DEF,i,0.0,Hamstring injury - Expected back 19 Dec
+90,Aaron Hickey,Hickey,Brentford,DEF,i,0.0,Hamstring injury - Unknown return date
 92,Kim Ji-soo,Ji-soo,Brentford,DEF,a,,
-93,Jannik Schuster,Schuster,Brentford,DEF,i,0.0,Knock - Unknown return date
+93,Jannik Schuster,Schuster,Brentford,DEF,i,0.0,Ankle injury - Unknown return date
 94,Kevin Schade,Schade,Brentford,MID,a,100.0,
 95,Dango Ouattara,O.Dango,Brentford,MID,a,,
 96,Mikkel Damsgaard,Damsgaard,Brentford,MID,a,100.0,
@@ -117,7 +117,7 @@ element,name,web,team,position,status,chance,news
 105,Jaidon Anthony,Anthony,Brentford,MID,a,,
 106,Igor Thiago Nascimento Rodrigues,Thiago,Brentford,FWD,a,100.0,
 107,Kaye Furo,Furo,Brentford,FWD,i,0.0,Foot injury - Expected back 26 Dec
-108,Callum Wilson,Wilson,Brentford,FWD,i,0.0,Ankle injury - Expected back 19 Dec
+108,Callum Wilson,Wilson,Brentford,FWD,i,0.0,Hamstring injury - Unknown return date
 565,Mamadou Sangaré,M.Sangaré,Brentford,MID,a,,
 620,El Hadji Malick Diouf,Diouf,Brentford,DEF,a,,
 657,Gustavo Nunes Fernandes Gomes,Nunes,Brentford,MID,a,,
@@ -299,7 +299,7 @@ element,name,web,team,position,status,chance,news
 251,Benjamin Lecomte,Lecomte,Fulham,GKP,i,0.0,Achilles injury - Unknown return date
 252,Alfie McNally,McNally,Fulham,GKP,u,0.0,Has joined York City on loan for the rest of the season
 253,Joachim Andersen,Andersen,Fulham,DEF,a,100.0,
-254,Antonee Robinson,Robinson,Fulham,DEF,a,100.0,
+254,Antonee Robinson,Robinson,Fulham,DEF,s,0.0,Suspended until 30 Dec
 255,Jorge Cuenca Barreno,J.Cuenca,Fulham,DEF,a,,
 256,Kenny Tete,Tete,Fulham,DEF,a,100.0,
 257,Calvin Bassey,Bassey,Fulham,DEF,a,100.0,
@@ -317,7 +317,7 @@ element,name,web,team,position,status,chance,news
 272,Jonah Kusi-Asare,Kusi-Asare,Fulham,FWD,a,,
 569,Gonzalo García,Gonzalo,Fulham,FWD,a,,
 570,César Palacios,Palacios,Fulham,MID,a,,
-580,Shea Charles,Charles,Fulham,MID,a,,
+580,Shea Charles,Charles,Fulham,MID,s,0.0,Suspended until 30 Dec
 610,Luc De Fougerolles,De Fougerolles,Fulham,DEF,u,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.
 626,Macaulay Zepa,Zepa,Fulham,MID,a,,
 635,Hugo Larsson,Larsson,Fulham,MID,d,75.0,Muscular injury - 75% chance of playing
@@ -409,21 +409,21 @@ element,name,web,team,position,status,chance,news
 327,Jaka Bijol,Bijol,Leeds,DEF,a,,
 329,Joe Rodon,Rodon,Leeds,DEF,a,100.0,
 330,Jayden Bogle,Bogle,Leeds,DEF,a,100.0,
-331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,d,75.0,Knock - 75% chance of playing
-332,James Justin,Justin,Leeds,DEF,d,75.0,Knock - 75% chance of playing
+331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,a,100.0,
+332,James Justin,Justin,Leeds,DEF,a,100.0,
 333,Sebastiaan Bornauw,Bornauw,Leeds,DEF,u,0.0,Has joined Hamburg SV on loan for the rest of the season
 334,Tarik Muharemović,Muharemović,Leeds,DEF,a,,
 335,Anton Stach,Stach,Leeds,MID,a,100.0,
 336,Noah Okafor,Okafor,Leeds,MID,i,0.0,Thigh injury - Expected back 1 Jan
 337,Brenden Aaronson,Aaronson,Leeds,MID,i,0.0,Foot injury - Unknown return date
-338,Ethan Ampadu,Ampadu,Leeds,MID,a,,
+338,Ethan Ampadu,Ampadu,Leeds,MID,s,0.0,Suspended until 29 Dec
 339,Sean Longstaff,Longstaff,Leeds,MID,a,,
 341,Wilfried Gnonto,Gnonto,Leeds,MID,u,0.0,Has joined ACF Fiorentina on loan for the rest of the season
 342,Jack Harrison,Harrison,Leeds,MID,u,0.0,Has joined New England Revolution permanently
 343,Daniel James,James,Leeds,MID,a,100.0,
 344,Ilia Gruev,Gruev,Leeds,MID,a,100.0,
 345,Tanaka Ao,Tanaka,Leeds,MID,a,,
-346,Dominic Calvert-Lewin,Calvert-Lewin,Leeds,FWD,d,75.0,Knock - 75% chance of playing
+346,Dominic Calvert-Lewin,Calvert-Lewin,Leeds,FWD,a,100.0,
 347,Lukas Nmecha,Nmecha,Leeds,FWD,a,100.0,
 348,Joël Piroe,Piroe,Leeds,FWD,u,0.0,Has joined West Ham United on loan for the rest of the season
 349,Mateo Joseph Fernández-Regatillo,Mateo Joseph,Leeds,FWD,i,0.0,Knee injury - Unknown return date
@@ -547,22 +547,22 @@ element,name,web,team,position,status,chance,news
 444,Ewen Jaouen,Jaouen,Newcastle,GKP,i,0.0,Hamstring injury - Unknown return date
 445,Malick Thiaw,Thiaw,Newcastle,DEF,a,,
 446,Fabian Schär,Schär,Newcastle,DEF,a,100.0,
-447,Sven Botman,Botman,Newcastle,DEF,a,,
-448,Dan Burn,Burn,Newcastle,DEF,a,100.0,
+447,Sven Botman,Botman,Newcastle,DEF,d,75.0,Back injury - 75% chance of playing
+448,Dan Burn,Burn,Newcastle,DEF,d,75.0,Ankle injury - 75% chance of playing
 449,Lewis Hall,Hall,Newcastle,DEF,a,100.0,
 450,Tino Livramento,Livramento,Newcastle,DEF,i,0.0,Hamstring injury - Unknown return date
 451,Alex Murphy,A.Murphy,Newcastle,DEF,u,0.0,Has joined FC Kaiserslautern on loan for the rest of the season
 453,Harvey Barnes,Barnes,Newcastle,MID,a,,
-454,Anthony Elanga,Elanga,Newcastle,MID,d,75.0,Illness - 75% chance of playing
+454,Anthony Elanga,Elanga,Newcastle,MID,a,100.0,
 456,Jacob Ramsey,J.Ramsey,Newcastle,MID,a,100.0,
 457,Jacob Murphy,J.Murphy,Newcastle,MID,a,,
 458,Joelinton Cássio Apolinário de Lira,Joelinton,Newcastle,MID,a,100.0,
 459,Lewis Miley,L.Miley,Newcastle,MID,a,100.0,
-460,Joe Willock,Willock,Newcastle,MID,d,75.0,Illness - 75% chance of playing
+460,Joe Willock,Willock,Newcastle,MID,a,100.0,
 461,Bazoumana Touré,Touré,Newcastle,MID,a,100.0,
 462,Sean Steur,Steur,Newcastle,MID,a,100.0,
 463,Nick Woltemade,Woltemade,Newcastle,FWD,u,0.0,Has joined Juventus on loan for the rest of the season
-464,Yoane Wissa,Wissa,Newcastle,FWD,a,,
+464,Yoane Wissa,Wissa,Newcastle,FWD,s,0.0,Suspended until 30 Dec
 465,William Osula,Osula,Newcastle,FWD,a,100.0,
 466,Sean Neave,Neave,Newcastle,FWD,u,0.0,Has joined Wolves on loan for the rest of the season
 559,Aladji Bamba,Bamba,Newcastle,MID,a,,
