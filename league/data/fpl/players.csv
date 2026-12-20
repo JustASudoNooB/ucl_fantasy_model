@@ -469,7 +469,7 @@ element,name,web,team,position,status,chance,news
 381,Lewis Koumas,Koumas,Liverpool,MID,a,,
 382,Jayden Danns,Danns,Liverpool,FWD,a,100.0,
 383,Harvey Elliott,Elliott,Liverpool,MID,u,0.0,Has joined Valencia on loan for the rest of the season
-579,Ronald Araujo,Araujo,Liverpool,DEF,a,,
+579,Ronald Araujo,Araujo,Liverpool,DEF,s,0.0,Suspended until 30 Dec
 627,Bradley Barcola,Barcola,Liverpool,MID,a,100.0,
 678,Luke Chambers,Chambers,Liverpool,DEF,a,,
 682,Talla Ndiaye,Ndiaye,Liverpool,DEF,a,,
@@ -567,7 +567,7 @@ element,name,web,team,position,status,chance,news
 466,Sean Neave,Neave,Newcastle,FWD,u,0.0,Has joined Wolves on loan for the rest of the season
 559,Aladji Bamba,Bamba,Newcastle,MID,a,,
 567,Lukás Hornícek,Horníček,Newcastle,GKP,a,,
-593,Amar Dedic,Dedić,Newcastle,DEF,a,100.0,
+593,Amar Dedic,Dedić,Newcastle,DEF,d,75.0,Hamstring injury - 75% chance of playing
 609,Leo Shahar,Shahar,Newcastle,DEF,u,0.0,has joined Arouca on loan for the rest of the seaon.
 634,Matias Fernandez-Pardo,Fernandez-Pardo,Newcastle,FWD,a,100.0,
 659,Mason Miley,Miley,Newcastle,MID,a,,

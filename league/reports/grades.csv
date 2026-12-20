@@ -384,6 +384,9 @@ de.1|2026-12-19|SV 07 Elversberg|Hamburger SV,de.1,2026-12-19,SV 07 Elversberg,H
 de.1|2026-12-19|Bayer 04 Leverkusen|Eintracht Frankfurt,de.1,2026-12-19,Bayer 04 Leverkusen,Eintracht Frankfurt,model,4-1,H,H,1.0,0.6417,0.07841928999999997,0.4436343742256673,0.19278673999999996,hit,1.0,1.0,0.0
 de.1|2026-12-19|Bayer 04 Leverkusen|Eintracht Frankfurt,de.1,2026-12-19,Bayer 04 Leverkusen,Eintracht Frankfurt,trees,4-1,H,H,1.0,0.6317,0.08486102499999998,0.45934068107748227,0.20346773999999995,hit,1.0,1.0,0.0
 de.1|2026-12-19|Bayer 04 Leverkusen|Eintracht Frankfurt,de.1,2026-12-19,Bayer 04 Leverkusen,Eintracht Frankfurt,combined,4-1,H,H,1.0,0.6401,0.080748725,0.44613086483417935,0.19429466,hit,1.0,1.0,0.0
+de.1|2026-12-19|RB Leipzig|Borussia Dortmund,de.1,2026-12-19,RB Leipzig,Borussia Dortmund,model,2-0,H,H,1.0,0.4036,0.24057530000000002,0.9073309905026832,0.5397406100000001,hit,0.0,0.0,0.0
+de.1|2026-12-19|RB Leipzig|Borussia Dortmund,de.1,2026-12-19,RB Leipzig,Borussia Dortmund,trees,2-0,H,H,1.0,0.4407,0.208121525,0.8193909071341958,0.47274434,hit,0.0,0.0,0.0
+de.1|2026-12-19|RB Leipzig|Borussia Dortmund,de.1,2026-12-19,RB Leipzig,Borussia Dortmund,combined,2-0,H,H,1.0,0.4379,0.21105102500000003,0.8257647051747844,0.47793974000000006,hit,0.0,0.0,0.0
 de.1|2026-12-19|1. FSV Mainz 05|1. FC Köln,de.1,2026-12-19,1. FSV Mainz 05,1. FC Köln,model,2-2,D,H,0.0,0.2385,0.15540518499999997,1.4333859686537411,0.8906926200000002,miss,1.0,1.0,0.0
 de.1|2026-12-19|1. FSV Mainz 05|1. FC Köln,de.1,2026-12-19,1. FSV Mainz 05,1. FC Köln,trees,2-2,D,H,0.0,0.2309,0.164687825,1.4657705626216875,0.92094145,miss,1.0,1.0,0.0
 de.1|2026-12-19|1. FSV Mainz 05|1. FC Köln,de.1,2026-12-19,1. FSV Mainz 05,1. FC Köln,combined,2-2,D,H,0.0,0.2296,0.16502003999999998,1.4714166145367258,0.92360749,miss,1.0,1.0,0.0
@@ -402,19 +405,32 @@ en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,Manchester City
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,AFC Bournemouth,Coventry City FC,model,1-1,D,H,0.0,0.1878,0.25217837,1.6723777122079746,1.1640255800000001,upset,0.0,1.0,0.0
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,AFC Bournemouth,Coventry City FC,trees,1-1,D,H,0.0,0.1997,0.232400345,1.6109390385603677,1.10525453,upset,0.0,1.0,0.0
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,AFC Bournemouth,Coventry City FC,combined,1-1,D,H,0.0,0.1944,0.2397544,1.6378373869557985,1.12850016,upset,0.0,1.0,0.0
+en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,Liverpool FC,Tottenham Hotspur FC,model,2-1,H,H,1.0,0.5738,0.10845764000000001,0.5554743754348727,0.27374984,hit,1.0,1.0,0.0
+en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,Liverpool FC,Tottenham Hotspur FC,trees,2-1,H,H,1.0,0.5164,0.14445306000000002,0.6608736200096497,0.35090712,hit,1.0,1.0,0.0
+en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,Liverpool FC,Tottenham Hotspur FC,combined,2-1,H,H,1.0,0.5295,0.13599762500000004,0.635822113940676,0.3322655,hit,1.0,1.0,0.0
 de.1|2026-12-19|FC Bayern München|SV Werder Bremen,de.1,2026-12-18,FC Bayern München,SV Werder Bremen,market,2-0,H,H,1.0,0.7108,0.05011304000000001,0.3413641827016408,0.12598001,hit,,,
 de.1|2026-12-19|SV 07 Elversberg|Hamburger SV,de.1,2026-12-19,SV 07 Elversberg,Hamburger SV,market,1-1,D,H,0.0,0.2334,0.17026673,1.4550015591296814,0.9282090199999999,miss,,,
 de.1|2026-12-19|Bayer 04 Leverkusen|Eintracht Frankfurt,de.1,2026-12-19,Bayer 04 Leverkusen,Eintracht Frankfurt,market,4-1,H,H,1.0,0.6448,0.07864199999999999,0.43881508778971845,0.18925343999999997,hit,,,
+de.1|2026-12-19|RB Leipzig|Borussia Dortmund,de.1,2026-12-19,RB Leipzig,Borussia Dortmund,market,2-0,H,H,1.0,0.474,0.18282944500000003,0.7465479572870606,0.41750618000000006,hit,,,
 de.1|2026-12-19|1. FSV Mainz 05|1. FC Köln,de.1,2026-12-19,1. FSV Mainz 05,1. FC Köln,market,2-2,D,H,0.0,0.2498,0.15078017,1.3870946812906597,0.8643603799999999,miss,,,
 de.1|2026-12-19|FC Augsburg|SC Paderborn 07,de.1,2026-12-19,FC Augsburg,SC Paderborn 07,market,3-2,H,H,1.0,0.5795,0.11006292999999998,0.5455896162023306,0.26523962,hit,,,
 en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,Leeds United FC,Fulham FC,market,3-0,H,H,1.0,0.5225,0.13707264500000002,0.649130295143171,0.34311363,hit,,,
 en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,Brentford FC,Newcastle United FC,market,1-4,A,H,0.0,0.2651,0.38711861000000003,1.3276481656871573,0.83723822,miss,,,
 en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,Manchester City FC,Hull City AFC,market,2-1,H,H,1.0,0.7567,0.03442888999999998,0.2787884052816611,0.08988277999999998,hit,,,
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,AFC Bournemouth,Coventry City FC,market,1-1,D,H,0.0,0.1888,0.24129577,1.6670670252707367,1.14063698,upset,,,
+en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,Liverpool FC,Tottenham Hotspur FC,market,2-1,H,H,1.0,0.5109,0.14867401,0.6715814026453847,0.35880380999999995,hit,,,
 es.1|2026-12-20|Valencia CF|RCD Espanyol de Barcelona,es.1,2026-12-19,Valencia CF,RCD Espanyol de Barcelona,model,0-2,A,H,0.0,0.2737,0.36359892499999996,1.2957226629355036,0.8052846699999998,miss,1.0,1.0,0.0
 es.1|2026-12-20|Valencia CF|RCD Espanyol de Barcelona,es.1,2026-12-19,Valencia CF,RCD Espanyol de Barcelona,trees,0-2,A,H,0.0,0.3174,0.3115775050000001,1.1475924708898284,0.70500822,close,1.0,1.0,0.0
 es.1|2026-12-20|Valencia CF|RCD Espanyol de Barcelona,es.1,2026-12-19,Valencia CF,RCD Espanyol de Barcelona,combined,0-2,A,H,0.0,0.2741,0.36194462499999996,1.2942622756733968,0.80346966,miss,1.0,1.0,0.0
 es.1|2026-12-20|Valencia CF|RCD Espanyol de Barcelona,es.1,2026-12-19,Valencia CF,RCD Espanyol de Barcelona,market,0-2,A,H,0.0,0.2782,0.35554562,1.2794149994927946,0.79277288,miss,,,
+es.1|2026-12-20|CA Osasuna|Villarreal CF,es.1,2026-12-19,CA Osasuna,Villarreal CF,model,1-3,A,A,1.0,0.4733,0.17566956499999997,0.7480258420699347,0.41630978999999996,hit,1.0,1.0,0.0
+es.1|2026-12-20|CA Osasuna|Villarreal CF,es.1,2026-12-19,CA Osasuna,Villarreal CF,trees,1-3,A,A,1.0,0.5117,0.14785069,0.6700167631710908,0.35770238,hit,1.0,1.0,0.0
+es.1|2026-12-20|CA Osasuna|Villarreal CF,es.1,2026-12-19,CA Osasuna,Villarreal CF,combined,1-3,A,A,1.0,0.4374,0.20352978500000002,0.8269071707394695,0.47554646,hit,1.0,1.0,0.0
+es.1|2026-12-20|CA Osasuna|Villarreal CF,es.1,2026-12-19,CA Osasuna,Villarreal CF,market,1-3,A,A,1.0,0.4301,0.20844913000000004,0.8437375391924464,0.48786722000000005,hit,,,
+es.1|2026-12-20|FC Barcelona|Real Sociedad de Fútbol,es.1,2026-12-19,FC Barcelona,Real Sociedad de Fútbol,model,3-0,H,H,1.0,0.823,0.017500680000000008,0.1947990783050673,0.048550320000000015,hit,1.0,0.0,1.0
+es.1|2026-12-20|FC Barcelona|Real Sociedad de Fútbol,es.1,2026-12-19,FC Barcelona,Real Sociedad de Fútbol,trees,3-0,H,H,1.0,0.7868,0.026246724999999988,0.23978119246723298,0.06921193999999997,hit,1.0,0.0,1.0
+es.1|2026-12-20|FC Barcelona|Real Sociedad de Fútbol,es.1,2026-12-19,FC Barcelona,Real Sociedad de Fútbol,combined,3-0,H,H,1.0,0.8615,0.011136804999999993,0.1490802230141527,0.029146019999999988,hit,1.0,0.0,1.0
+es.1|2026-12-20|FC Barcelona|Real Sociedad de Fútbol,es.1,2026-12-19,FC Barcelona,Real Sociedad de Fútbol,market,3-0,H,H,1.0,0.8401,0.014909525000000009,0.17423434661133563,0.03880019000000001,hit,,,
 es.1|2026-12-20|Sevilla FC|Real Racing Club de Santander,es.1,2026-12-19,Sevilla FC,Real Racing Club de Santander,model,4-0,H,H,1.0,0.5857,0.10606296500000001,0.5349475658864005,0.25753754,hit,1.0,0.0,0.0
 es.1|2026-12-20|Sevilla FC|Real Racing Club de Santander,es.1,2026-12-19,Sevilla FC,Real Racing Club de Santander,trees,4-0,H,H,1.0,0.5639,0.11645405000000005,0.5728783481690007,0.28553246000000004,hit,1.0,0.0,0.0
 es.1|2026-12-20|Sevilla FC|Real Racing Club de Santander,es.1,2026-12-19,Sevilla FC,Real Racing Club de Santander,combined,4-0,H,H,1.0,0.6328,0.08181696499999999,0.45760086252869286,0.20264017999999998,hit,1.0,0.0,0.0
@@ -427,3 +443,7 @@ it.1|2026-12-20|US Sassuolo Calcio|Parma Calcio 1913,it.1,2026-12-19,US Sassuolo
 it.1|2026-12-20|US Sassuolo Calcio|Parma Calcio 1913,it.1,2026-12-19,US Sassuolo Calcio,Parma Calcio 1913,trees,4-1,H,H,1.0,0.4237,0.212147325,0.8587296213496235,0.49865994,hit,0.0,1.0,0.0
 it.1|2026-12-20|US Sassuolo Calcio|Parma Calcio 1913,it.1,2026-12-19,US Sassuolo Calcio,Parma Calcio 1913,combined,4-1,H,H,1.0,0.5102,0.1470034,0.6729524732744261,0.36020517,hit,0.0,0.0,0.0
 it.1|2026-12-20|US Sassuolo Calcio|Parma Calcio 1913,it.1,2026-12-19,US Sassuolo Calcio,Parma Calcio 1913,market,4-1,H,H,1.0,0.4978,0.1547586,0.6975568890486454,0.37858104,hit,,,
+it.1|2026-12-20|AS Roma|Juventus FC,it.1,2026-12-19,AS Roma,Juventus FC,model,0-3,A,H,0.0,0.307,0.33615248500000006,1.18090753139494,0.7372138100000001,close,0.0,0.0,0.0
+it.1|2026-12-20|AS Roma|Juventus FC,it.1,2026-12-19,AS Roma,Juventus FC,trees,0-3,A,H,0.0,0.2203,0.45090225000000006,1.5127650251738396,0.9582582600000001,miss,1.0,0.0,0.0
+it.1|2026-12-20|AS Roma|Juventus FC,it.1,2026-12-19,AS Roma,Juventus FC,combined,0-3,A,H,0.0,0.2387,0.4151390900000001,1.4325477456373528,0.89819054,miss,0.0,0.0,0.0
+it.1|2026-12-20|AS Roma|Juventus FC,it.1,2026-12-19,AS Roma,Juventus FC,market,0-3,A,H,0.0,0.2451,0.40437312500000006,1.40608898844807,0.8796000300000001,miss,,,
