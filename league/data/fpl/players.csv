@@ -17,7 +17,7 @@ element,name,web,team,position,status,chance,news
 16,Noni Madueke,Madueke,Arsenal,MID,a,100.0,
 17,Mikel Merino Zazón,Merino,Arsenal,MID,a,,
 18,Gabriel Martinelli Silva,Martinelli,Arsenal,MID,u,0.0,Has joined Al Hilal permanently
-19,Martín Zubimendi Ibáñez,Zubimendi,Arsenal,MID,d,75.0,Hamstring injury - 75% chance of playing
+19,Martín Zubimendi Ibáñez,Zubimendi,Arsenal,MID,a,100.0,
 20,Max Dowman,Dowman,Arsenal,MID,a,100.0,
 22,Ethan Nwaneri,Nwaneri,Arsenal,MID,u,0.0,Has joined Borussia Dortmund on loan for the rest of the season
 23,Fábio Ferreira Vieira,Fábio Vieira,Arsenal,MID,u,0.0,Has joined Hamburger SV permanently
@@ -150,7 +150,7 @@ element,name,web,team,position,status,chance,news
 137,Stefanos Tzimas,Tzimas,Brighton,FWD,d,50.0,Lack of match fitness - 50% chance of playing
 138,Charalampos Kostoulas,Kostoulas,Brighton,FWD,a,,
 139,Evan Ferguson,Ferguson,Brighton,FWD,i,0.0,Ankle injury - Unknown return date
-328,Pascal Struijk,Struijk,Brighton,DEF,d,75.0,Unspecified injury - 75% chance of playing
+328,Pascal Struijk,Struijk,Brighton,DEF,a,100.0,
 504,Luka Vušković,Vuskovic,Brighton,DEF,a,100.0,
 594,Promise David,David,Brighton,FWD,a,,
 600,Ibrahim Osman,Osman,Brighton,MID,a,,
@@ -257,7 +257,7 @@ element,name,web,team,position,status,chance,news
 220,Rio Cardines,Cardines,Crystal Palace,DEF,u,0.0,Has joined Bristol City on loan for the rest of the season
 221,Joél Drakes-Thomas,Drakes-Thomas,Crystal Palace,MID,a,,
 222,Jørgen Strand Larsen,Strand Larsen,Crystal Palace,FWD,a,100.0,
-223,Jean-Philippe Mateta,Mateta,Crystal Palace,FWD,a,100.0,
+223,Jean-Philippe Mateta,Mateta,Crystal Palace,FWD,d,75.0,Thigh injury - 75% chance of playing
 224,Eddie Nketiah,Nketiah,Crystal Palace,FWD,a,100.0,
 225,Christantus Uche,Uche,Crystal Palace,FWD,u,0.0,has returned to Getafe CF
 241,Dwight McNeil,McNeil,Crystal Palace,MID,a,,
@@ -266,7 +266,7 @@ element,name,web,team,position,status,chance,news
 588,Anan Khalaili,Khalaili,Crystal Palace,DEF,a,100.0,
 595,Zavier Gozo,Gozo,Crystal Palace,MID,a,,
 633,Honest Ahanor,Ahanor,Crystal Palace,DEF,i,0.0,Hamstring injury - Expected back 6 Jan
-643,Ben Chilwell,Chilwell,Crystal Palace,DEF,a,100.0,
+643,Ben Chilwell,Chilwell,Crystal Palace,DEF,d,75.0,Leg injury - 75% chance of playing
 644,Quinten Timber,Timber,Crystal Palace,MID,i,0.0,Ankle injury - Expected back 2 Jan
 647,Darío Osorio,Osorio,Crystal Palace,MID,a,,
 21,Christian Nørgaard,Nørgaard,Everton,MID,i,0.0,Achilles injury - Unknown return date
@@ -283,13 +283,13 @@ element,name,web,team,position,status,chance,news
 235,Adam Aznou,Aznou,Everton,DEF,u,0.0,Has joined Malaga on loan for the rest of the season
 236,Kiernan Dewsbury-Hall,Dewsbury-Hall,Everton,MID,a,,
 238,Jack Grealish,Grealish,Everton,MID,a,100.0,
-239,James Garner,Garner,Everton,MID,a,100.0,
+239,James Garner,Garner,Everton,MID,s,0.0,Suspended until 29 Dec
 242,Tyrique George,George,Everton,MID,a,,
 243,Carlos Alcaraz Durán,Alcaraz,Everton,MID,a,,
 244,Harrison Armstrong,Armstrong,Everton,MID,a,100.0,
 245,Tyler Dibling,Dibling,Everton,MID,a,,
 246,Merlin Röhl,Röhl,Everton,MID,a,100.0,
-247,Hayden Hackney,Hackney,Everton,MID,d,75.0,Knock - 75% chance of playing
+247,Hayden Hackney,Hackney,Everton,MID,a,100.0,
 248,Norberto Bercique Gomes Betuncal,Beto,Everton,FWD,u,0.0,Has joined Fiorentina permanently
 249,Thierno Barry,Barry,Everton,FWD,a,,
 649,Ainsley Maitland-Niles,Maitland-Niles,Everton,DEF,a,,
@@ -375,7 +375,7 @@ element,name,web,team,position,status,chance,news
 302,David Button,Button,Ipswich Town,GKP,a,,
 303,Cédric Kipré,Kipré,Ipswich Town,DEF,a,,
 304,Dara O'Shea,O'Shea,Ipswich Town,DEF,a,,
-305,Leif Davis,Davis,Ipswich Town,DEF,a,100.0,
+305,Leif Davis,Davis,Ipswich Town,DEF,d,75.0,Unspecified injury - 75% chance of playing
 306,Jacob Greaves,Greaves,Ipswich Town,DEF,a,,
 307,Ben Johnson,Johnson,Ipswich Town,DEF,u,0.0,Has joined Stoke City on loan for the rest of the season
 308,Darnell Furlong,Furlong,Ipswich Town,DEF,i,0.0,Knee injury - Unknown return date
@@ -526,7 +526,7 @@ element,name,web,team,position,status,chance,news
 425,Tyler Fredricson,Fredricson,Man Utd,DEF,u,0.0,Has joined Lausanne-Sport permanently
 426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,a,100.0,
 427,Bryan Mbeumo,Mbeumo,Man Utd,MID,a,,
-428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,d,75.0,Unspecified injury - 75% chance of playing
+428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,a,100.0,
 429,Marcus Rashford,Rashford,Man Utd,MID,a,100.0,
 430,Mason Mount,Mount,Man Utd,MID,a,100.0,
 431,Amad Diallo,Amad,Man Utd,MID,a,100.0,
@@ -583,7 +583,7 @@ element,name,web,team,position,status,chance,news
 469,Neco Williams,N.Williams,Nott'm Forest,DEF,a,100.0,
 470,Felipe Rodrigues da Silva,Morato,Nott'm Forest,DEF,u,0.0,Has joined West Ham on loan for the rest of the season
 471,Nikola Milenković,Milenković,Nott'm Forest,DEF,a,100.0,
-472,Murillo Costa dos Santos,Murillo,Nott'm Forest,DEF,s,0.0,Suspended until 27 Dec
+472,Murillo Costa dos Santos,Murillo,Nott'm Forest,DEF,a,100.0,
 473,Ola Aina,Aina,Nott'm Forest,DEF,a,,
 474,Jair Paula da Cunha Filho,Jair Cunha,Nott'm Forest,DEF,a,100.0,
 475,Nicolò Savona,Savona,Nott'm Forest,DEF,i,0.0,Knee injury - Unknown return date
@@ -665,14 +665,14 @@ element,name,web,team,position,status,chance,news
 542,Enzo Le Fée,E.Le Fée,Sunderland,MID,d,50.0,Knee injury - 50% chance of playing
 543,Habib Diarra,Diarra,Sunderland,MID,a,100.0,
 544,Granit Xhaka,Xhaka,Sunderland,MID,i,0.0,Calf injury - Unknown return date
-545,Noah Sadiki,Sadiki,Sunderland,MID,d,75.0,Calf injury - 75% chance of playing
+545,Noah Sadiki,Sadiki,Sunderland,MID,a,100.0,
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
 547,Romaine Mundle,Mundle,Sunderland,MID,i,0.0,Knee injury - Expected back 2 Jan
 548,Chris Rigg,Rigg,Sunderland,MID,d,75.0,Unspecified injury - 75% chance of playing
 549,Chemsdine Talbi,Talbi,Sunderland,MID,i,0.0,Hamstring injury - Expected back 16 Jan
 550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,a,,
 551,Nilson Angulo,N.Angulo,Sunderland,MID,a,,
-552,Brian Brobbey,Brobbey,Sunderland,FWD,a,100.0,
+552,Brian Brobbey,Brobbey,Sunderland,FWD,d,75.0,Hamstring injury - 75% chance of playing
 553,Wilson Isidor,Isidor,Sunderland,FWD,d,75.0,Hamstring injury - 75% chance of playing
 612,Dayann Méthalie,Methalie,Sunderland,DEF,a,100.0,
 613,Jules Ahoka,Ahoka,Sunderland,MID,a,,
