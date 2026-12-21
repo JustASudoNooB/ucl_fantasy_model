@@ -238,7 +238,7 @@ element,name,web,team,position,status,chance,news
 198,Dean Henderson,Henderson,Crystal Palace,GKP,a,100.0,
 199,Walter Benítez,Benitez,Crystal Palace,GKP,a,,
 202,Chris Richards,Richards,Crystal Palace,DEF,a,,
-203,Jaydee Canvot,Canvot,Crystal Palace,DEF,a,,
+203,Jaydee Canvot,Canvot,Crystal Palace,DEF,d,75.0,Illness - 75% chance of playing
 204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,d,25.0,Knee injury - 25% chance of playing
 205,Borna Sosa,Sosa,Crystal Palace,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season
 206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,i,0.0,Knee injury - Unknown return date
@@ -269,6 +269,7 @@ element,name,web,team,position,status,chance,news
 643,Ben Chilwell,Chilwell,Crystal Palace,DEF,d,75.0,Leg injury - 75% chance of playing
 644,Quinten Timber,Timber,Crystal Palace,MID,i,0.0,Ankle injury - Expected back 2 Jan
 647,Darío Osorio,Osorio,Crystal Palace,MID,a,,
+686,Lucca Benetton,Benetton,Crystal Palace,GKP,a,,
 21,Christian Nørgaard,Nørgaard,Everton,MID,i,0.0,Achilles injury - Unknown return date
 209,Brennan Johnson,Johnson,Everton,MID,a,,
 226,Jordan Pickford,Pickford,Everton,GKP,a,,
@@ -375,7 +376,7 @@ element,name,web,team,position,status,chance,news
 302,David Button,Button,Ipswich Town,GKP,a,,
 303,Cédric Kipré,Kipré,Ipswich Town,DEF,a,,
 304,Dara O'Shea,O'Shea,Ipswich Town,DEF,a,,
-305,Leif Davis,Davis,Ipswich Town,DEF,d,75.0,Unspecified injury - 75% chance of playing
+305,Leif Davis,Davis,Ipswich Town,DEF,d,75.0,Illness - 75% chance of playing
 306,Jacob Greaves,Greaves,Ipswich Town,DEF,a,,
 307,Ben Johnson,Johnson,Ipswich Town,DEF,u,0.0,Has joined Stoke City on loan for the rest of the season
 308,Darnell Furlong,Furlong,Ipswich Town,DEF,i,0.0,Knee injury - Unknown return date
@@ -388,7 +389,7 @@ element,name,web,team,position,status,chance,news
 315,Abdul Fatawu,Fatawu,Ipswich Town,MID,a,100.0,
 316,Emersonn Correia da Silva,Emersonn,Ipswich Town,FWD,a,100.0,
 317,George Hirst,Hirst,Ipswich Town,FWD,u,0.0,Has joined Stoke City permanently
-318,Jaden Philogene,Philogene,Ipswich Town,MID,a,100.0,
+318,Jaden Philogene,Philogene,Ipswich Town,MID,d,75.0,Illness - 75% chance of playing
 319,Sam Szmodics,Szmodics,Ipswich Town,MID,u,0.0,Has joined Derby County on loan for the rest of the season
 320,Chuba Akpom,Akpom,Ipswich Town,FWD,a,,
 321,Sindre Walle Egeli,Walle Egeli,Ipswich Town,FWD,a,,
@@ -541,6 +542,7 @@ element,name,web,team,position,status,chance,news
 440,Joshua Zirkzee,Zirkzee,Man Utd,FWD,a,,
 441,Chido Obi,Obi,Man Utd,FWD,u,0.0,Has joined Willem II on loan for the rest of the season
 683,Daniel Armer,Armer,Man Utd,DEF,a,,
+684,Reece Munro,Munro,Man Utd,DEF,a,,
 405,Nico González Iglesias,N.Gonzalez,Newcastle,MID,a,100.0,
 442,Nick Pope,Pope,Newcastle,GKP,a,,
 443,Mark Gillespie,Gillespie,Newcastle,GKP,a,,
@@ -682,3 +684,4 @@ element,name,web,team,position,status,chance,news
 673,Alan Browne,Browne,Sunderland,MID,i,0.0,Ankle injury - Unknown return date
 675,Tom Proctor,Proctor,Sunderland,MID,a,,
 677,Jenson Jones,Jones,Sunderland,DEF,a,,
+685,Jack Whittaker,Whittaker,Sunderland,MID,a,,
