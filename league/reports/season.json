@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-21",
- "made_at": "2026-12-21T13:00:33+00:00",
+ "made_at": "2026-12-21T22:40:41+00:00",
  "version": "0.9.1",
  "sims": 10000,
  "leagues": [
@@ -680,21 +680,28 @@
      "team": "Manchester City FC",
      "goals": 15,
      "exp_goals": 30.6,
-     "top_scorer": 0.9872
+     "top_scorer": 0.9844
+    },
+    {
+     "player": "Nicolas Jackson",
+     "team": "Aston Villa FC",
+     "goals": 9,
+     "exp_goals": 18.2,
+     "top_scorer": 0.0057
     },
     {
      "player": "Dominic Calvert-Lewin",
      "team": "Leeds United FC",
      "goals": 9,
      "exp_goals": 18.1,
-     "top_scorer": 0.0059
+     "top_scorer": 0.0057
     },
     {
-     "player": "Nicolas Jackson",
+     "player": "Alysson",
      "team": "Aston Villa FC",
-     "goals": 9,
-     "exp_goals": 17.6,
-     "top_scorer": 0.0036
+     "goals": 8,
+     "exp_goals": 16.3,
+     "top_scorer": 0.001
     },
     {
      "player": "Harvey Barnes",
@@ -715,7 +722,7 @@
      "team": "Manchester United FC",
      "goals": 7,
      "exp_goals": 15.6,
-     "top_scorer": 0.001
+     "top_scorer": 0.0009
     },
     {
      "player": "Thierno Barry",
@@ -760,13 +767,6 @@
      "top_scorer": 0.0001
     },
     {
-     "player": "Alysson",
-     "team": "Aston Villa FC",
-     "goals": 6,
-     "exp_goals": 12.0,
-     "top_scorer": 0.0
-    },
-    {
      "player": "Pascal Groß",
      "team": "Brighton & Hove Albion FC",
      "goals": 6,
@@ -805,7 +805,7 @@
      "player": "Keane Lewis-Potter",
      "team": "Brentford FC",
      "goals": 5,
-     "exp_goals": 10.3,
+     "exp_goals": 10.2,
      "top_scorer": 0.0
     },
     {
@@ -1492,22 +1492,22 @@
      "player": "Raphinha",
      "team": "FC Barcelona",
      "goals": 24,
-     "exp_goals": 39.8,
-     "top_scorer": 0.9218
+     "exp_goals": 39.9,
+     "top_scorer": 0.9221
     },
     {
      "player": "Kylian Mbappé",
      "team": "Real Madrid CF",
      "goals": 17,
      "exp_goals": 31.9,
-     "top_scorer": 0.0779
+     "top_scorer": 0.0778
     },
     {
      "player": "Yassir Zabiri",
      "team": "Real Racing Club de Santander",
      "goals": 13,
-     "exp_goals": 23.1,
-     "top_scorer": 0.0002
+     "exp_goals": 23.2,
+     "top_scorer": 0.0001
     },
     {
      "player": "Ante Budimir",
@@ -1573,16 +1573,16 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Álex Baena",
-     "team": "Club Atlético de Madrid",
-     "goals": 7,
+     "player": "Fer Niño",
+     "team": "Elche CF",
+     "goals": 6,
      "exp_goals": 12.8,
      "top_scorer": 0.0
     },
     {
-     "player": "Fer Niño",
-     "team": "Elche CF",
-     "goals": 6,
+     "player": "Álex Baena",
+     "team": "Club Atlético de Madrid",
+     "goals": 7,
      "exp_goals": 12.8,
      "top_scorer": 0.0
     },
@@ -3871,42 +3871,42 @@
    "player": "Raphinha",
    "team": "FC Barcelona",
    "league": "La Liga",
-   "exp_goals": 39.8,
-   "win": 0.8809
+   "exp_goals": 39.9,
+   "win": 0.88
   },
   {
    "player": "Kylian Mbappé",
    "team": "Real Madrid CF",
    "league": "La Liga",
    "exp_goals": 31.9,
-   "win": 0.0703
+   "win": 0.0707
   },
   {
    "player": "Erling Haaland",
    "team": "Manchester City FC",
    "league": "Premier League",
    "exp_goals": 30.6,
-   "win": 0.0398
+   "win": 0.0418
   },
   {
    "player": "Patrik Schick",
    "team": "Bayer 04 Leverkusen",
    "league": "Bundesliga",
    "exp_goals": 27.6,
-   "win": 0.0079
+   "win": 0.0067
   },
   {
    "player": "Donyell Malen",
    "team": "AS Roma",
    "league": "Serie A",
    "exp_goals": 24.8,
-   "win": 0.0007
+   "win": 0.0004
   },
   {
    "player": "Yassir Zabiri",
    "team": "Real Racing Club de Santander",
    "league": "La Liga",
-   "exp_goals": 23.1,
+   "exp_goals": 23.2,
    "win": 0.0001
   },
   {
@@ -3914,7 +3914,7 @@
    "team": "AC Monza",
    "league": "Serie A",
    "exp_goals": 22.2,
-   "win": 0.0001
+   "win": 0.0
   },
   {
    "player": "Amine Gouiri",
@@ -3928,7 +3928,7 @@
    "team": "Atalanta BC",
    "league": "Serie A",
    "exp_goals": 21.4,
-   "win": 0.0
+   "win": 0.0001
   },
   {
    "player": "Niclas Füllkrug",

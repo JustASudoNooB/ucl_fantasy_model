@@ -429,6 +429,9 @@ en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,Arsenal FC,Manch
 en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,Liverpool FC,Tottenham Hotspur FC,model,2-1,H,H,1.0,0.5738,0.10845764000000001,0.5554743754348727,0.27374984,hit,1.0,1.0,0.0
 en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,Liverpool FC,Tottenham Hotspur FC,trees,2-1,H,H,1.0,0.5164,0.14445306000000002,0.6608736200096497,0.35090712,hit,1.0,1.0,0.0
 en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,Liverpool FC,Tottenham Hotspur FC,combined,2-1,H,H,1.0,0.5295,0.13599762500000004,0.635822113940676,0.3322655,hit,1.0,1.0,0.0
+en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,Chelsea FC,Aston Villa FC,model,0-2,A,H,0.0,0.2801,0.371276485,1.272608596716074,0.80321666,miss,0.0,0.0,0.0
+en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,Chelsea FC,Aston Villa FC,trees,0-2,A,H,0.0,0.3102,0.33701353999999994,1.1705380282396987,0.7338562399999999,close,0.0,0.0,0.0
+en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,Chelsea FC,Aston Villa FC,combined,0-2,A,H,0.0,0.305,0.34382442500000004,1.1874435023747254,0.74651025,close,0.0,0.0,0.0
 de.1|2026-12-19|FC Schalke 04|Borussia Mönchengladbach,de.1,2026-12-20,FC Schalke 04,Borussia Mönchengladbach,market,2-1,H,H,1.0,0.4416,0.20272328,0.8173507840192515,0.46915232,hit,,,
 de.1|2026-12-19|FC Bayern München|SV Werder Bremen,de.1,2026-12-18,FC Bayern München,SV Werder Bremen,market,2-0,H,H,1.0,0.7108,0.05011304000000001,0.3413641827016408,0.12598001,hit,,,
 de.1|2026-12-19|SV 07 Elversberg|Hamburger SV,de.1,2026-12-19,SV 07 Elversberg,Hamburger SV,market,1-1,D,H,0.0,0.2334,0.17026673,1.4550015591296814,0.9282090199999999,miss,,,
@@ -447,6 +450,11 @@ en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,Sunderland AFC,
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,AFC Bournemouth,Coventry City FC,market,1-1,D,H,0.0,0.1888,0.24129577,1.6670670252707367,1.14063698,upset,,,
 en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,Arsenal FC,Manchester United FC,market,3-2,H,H,1.0,0.6899,0.05684588500000002,0.3712086194300741,0.14524259000000003,hit,,,
 en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,Liverpool FC,Tottenham Hotspur FC,market,2-1,H,H,1.0,0.5109,0.14867401,0.6715814026453847,0.35880380999999995,hit,,,
+en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,Chelsea FC,Aston Villa FC,market,0-2,A,H,0.0,0.2758,0.375568425,1.2880793136229356,0.81269046,miss,,,
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,Athletic Club,Real Betis Balompié,model,2-1,H,H,1.0,0.4765,0.17374662500000004,0.7412875558878803,0.41130371000000004,hit,1.0,1.0,0.0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,Athletic Club,Real Betis Balompié,trees,2-1,H,H,1.0,0.448,0.194779845,0.8029620465671519,0.45758245000000003,hit,1.0,1.0,0.0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,Athletic Club,Real Betis Balompié,combined,2-1,H,H,1.0,0.5029,0.15507980999999998,0.687363935804218,0.37067562,hit,1.0,1.0,0.0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,Athletic Club,Real Betis Balompié,market,2-1,H,H,1.0,0.491,0.16253930500000002,0.7113111511876165,0.38863302,hit,,,
 es.1|2026-12-20|Getafe CF|Levante UD,es.1,2026-12-20,Getafe CF,Levante UD,model,1-0,H,H,1.0,0.3848,0.24201552499999998,0.9550315601905857,0.56830514,hit,1.0,1.0,0.0
 es.1|2026-12-20|Getafe CF|Levante UD,es.1,2026-12-20,Getafe CF,Levante UD,trees,1-0,H,H,1.0,0.3901,0.23968265,0.9413521624695262,0.5590021399999999,hit,1.0,0.0,0.0
 es.1|2026-12-20|Getafe CF|Levante UD,es.1,2026-12-20,Getafe CF,Levante UD,combined,1-0,H,H,1.0,0.3981,0.22768480999999996,0.9210520489758656,0.54345986,hit,1.0,1.0,0.0
