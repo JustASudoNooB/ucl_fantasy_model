@@ -1,19 +1,19 @@
 id,league,date,week,team,player,p_score,p_base,xg,played,goals,scored
+en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Tottenham Hotspur FC,Dominic Solanke,0.2116,0.1535,0.2377,1,0,0
+en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Tottenham Hotspur FC,James Maddison,0.197,0.2212,0.2194,0,0,0
+en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Tottenham Hotspur FC,Jan Paul van Hecke,0.1304,0.1535,0.1397,1,0,0
 en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Fulham FC,Rodrigo Muniz,0.2277,0.2212,0.2584,1,1,1
 en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Fulham FC,Gonzalo García,0.1436,0.08,0.155,1,0,0
 en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Fulham FC,Joshua King,0.1347,0.1535,0.1447,1,0,0
 en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Fulham FC,César Palacios,0.0888,0.08,0.093,1,0,0
-en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Tottenham Hotspur FC,Dominic Solanke,0.2116,0.1535,0.2377,1,0,0
-en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Tottenham Hotspur FC,James Maddison,0.197,0.2212,0.2194,0,0,0
-en.1|2026-12-02|Tottenham Hotspur FC|Fulham FC,en.1,2026-12-03,2026-12-01,Tottenham Hotspur FC,Jan Paul van Hecke,0.1304,0.1535,0.1397,1,0,0
-en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Liverpool FC,Alexander Isak,0.453,0.442,0.6033,1,0,0
-en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Liverpool FC,Dominik Szoboszlai,0.2179,0.2212,0.2457,1,0,0
-en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Liverpool FC,Cody Gakpo,0.1697,0.08,0.186,0,0,0
-en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Liverpool FC,Florian Wirtz,0.168,0.1535,0.1839,1,1,1
 en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Sunderland AFC,Brian Brobbey,0.1598,0.2212,0.1741,0,0,0
 en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Sunderland AFC,Enzo Le Fée,0.1484,0.2212,0.1606,0,0,0
 en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Sunderland AFC,Nilson Angulo,0.1191,0.08,0.1268,1,0,0
 en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Sunderland AFC,Wilson Isidor,0.1132,0.08,0.1202,1,1,1
+en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Liverpool FC,Alexander Isak,0.453,0.442,0.6033,1,0,0
+en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Liverpool FC,Dominik Szoboszlai,0.2179,0.2212,0.2457,1,0,0
+en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Liverpool FC,Cody Gakpo,0.1697,0.08,0.186,0,0,0
+en.1|2026-12-02|Liverpool FC|Sunderland AFC,en.1,2026-12-02,2026-12-01,Liverpool FC,Florian Wirtz,0.168,0.1535,0.1839,1,1,1
 en.1|2026-12-02|Hull City AFC|Nottingham Forest FC,en.1,2026-12-02,2026-12-01,Nottingham Forest FC,Liam Delap,0.2434,0.2212,0.279,1,0,0
 en.1|2026-12-02|Hull City AFC|Nottingham Forest FC,en.1,2026-12-02,2026-12-01,Nottingham Forest FC,Dan Ndoye,0.1981,0.1535,0.2208,0,0,0
 en.1|2026-12-02|Hull City AFC|Nottingham Forest FC,en.1,2026-12-02,2026-12-01,Nottingham Forest FC,Morgan Gibbs-White,0.191,0.2212,0.212,1,0,0
@@ -64,17 +64,17 @@ en.1|2026-12-02|Coventry City FC|Ipswich Town FC,en.1,2026-12-01,2026-12-01,Ipsw
 en.1|2026-12-02|Coventry City FC|Ipswich Town FC,en.1,2026-12-01,2026-12-01,Coventry City FC,Tatsuhiro Sakamoto,0.2409,0.1535,0.2756,1,0,0
 en.1|2026-12-02|Coventry City FC|Ipswich Town FC,en.1,2026-12-01,2026-12-01,Coventry City FC,Taiwo Awoniyi,0.233,0.1535,0.2653,0,0,0
 en.1|2026-12-02|Coventry City FC|Ipswich Town FC,en.1,2026-12-01,2026-12-01,Coventry City FC,Jack Rudoni,0.2303,0.2212,0.2618,1,0,0
-en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Dominic Calvert-Lewin,0.2058,0.3408,0.2305,1,0,0
-en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Noah Okafor,0.1822,0.2835,0.2012,1,0,0
-en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Sean Longstaff,0.0881,0.1535,0.0922,1,0,0
-en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Jayden Bogle,0.0745,0.1535,0.0774,0,0,0
-en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Anton Stach,0.0586,0.08,0.0603,1,0,0
 en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Manchester City FC,Erling Haaland,0.479,0.5654,0.652,1,1,1
 en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Manchester City FC,Rayan Cherki,0.2761,0.3408,0.3231,0,0,0
 en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Manchester City FC,Antoine Semenyo,0.1723,0.1535,0.1891,1,0,0
 en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Manchester City FC,Enzo Fernández,0.1444,0.1535,0.156,1,1,1
 en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Manchester City FC,Marc Guéhi,0.0707,0.08,0.0734,1,0,0
 en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Manchester City FC,Joško Gvardiol,0.0707,0.08,0.0734,1,0,0
+en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Dominic Calvert-Lewin,0.2058,0.3408,0.2305,1,0,0
+en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Noah Okafor,0.1822,0.2835,0.2012,1,0,0
+en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Sean Longstaff,0.0881,0.1535,0.0922,1,0,0
+en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Jayden Bogle,0.0745,0.1535,0.0774,0,0,0
+en.1|2026-12-02|Manchester City FC|Leeds United FC,en.1,2026-12-02,2026-12-01,Leeds United FC,Anton Stach,0.0586,0.08,0.0603,1,0,0
 en.1|2026-12-02|Newcastle United FC|Manchester United FC,en.1,2026-12-02,2026-12-01,Manchester United FC,Bryan Mbeumo,0.2951,0.2835,0.3496,1,0,0
 en.1|2026-12-02|Newcastle United FC|Manchester United FC,en.1,2026-12-02,2026-12-01,Manchester United FC,Bruno Fernandes,0.244,0.2835,0.2797,1,0,0
 en.1|2026-12-02|Newcastle United FC|Manchester United FC,en.1,2026-12-02,2026-12-01,Manchester United FC,Benjamin Šeško,0.0955,0.08,0.1004,0,0,0
@@ -103,25 +103,25 @@ de.1|2026-12-05|FC Schalke 04|Borussia Dortmund,de.1,2026-12-06,2026-12-01,Borus
 de.1|2026-12-05|FC Schalke 04|Borussia Dortmund,de.1,2026-12-06,2026-12-01,FC Schalke 04,Adil Aouchiche,0.1121,0.1662,0.1189,1,0,0
 de.1|2026-12-05|FC Schalke 04|Borussia Dortmund,de.1,2026-12-06,2026-12-01,FC Schalke 04,Robin Gosens,0.0552,0.0869,0.0568,1,0,0
 de.1|2026-12-05|FC Schalke 04|Borussia Dortmund,de.1,2026-12-06,2026-12-01,FC Schalke 04,Maximilian Wöber,0.0389,0.0869,0.0397,0,0,0
-de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,Eintracht Frankfurt,Younes Ebnoutalib,0.4637,0.4708,0.6231,1,0,0
-de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,Eintracht Frankfurt,Jonathan Burkardt,0.4253,0.4204,0.5539,1,0,0
-de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,Eintracht Frankfurt,Can Uzun,0.1723,0.1662,0.1891,1,0,0
 de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,SV Werder Bremen,Niclas Füllkrug,0.4003,0.6321,0.5113,1,0,0
 de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,SV Werder Bremen,Eren Dinkci,0.2102,0.3049,0.236,1,0,0
 de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,SV Werder Bremen,Marco Grüll,0.144,0.1662,0.1555,1,0,0
 de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,SV Werder Bremen,Ludovit Reis,0.1043,0.1662,0.1101,1,0,0
 de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,SV Werder Bremen,Justin Njinmah,0.1036,0.1662,0.1093,0,0,0
 de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,SV Werder Bremen,Dariusz Stalmach,0.0684,0.0869,0.0708,1,0,0
-de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Ermedin Demirovic,0.3913,0.3653,0.4965,1,0,0
-de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Bilal El Khannouss,0.1801,0.1662,0.1986,1,0,0
-de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Grischa Prömel,0.1801,0.1662,0.1986,1,0,0
-de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Maximilian Mittelstädt,0.1556,0.1662,0.1692,0,0,0
-de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Josha Vagnoman,0.1428,0.1662,0.154,1,0,0
+de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,Eintracht Frankfurt,Younes Ebnoutalib,0.4637,0.4708,0.6231,1,0,0
+de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,Eintracht Frankfurt,Jonathan Burkardt,0.4253,0.4204,0.5539,1,0,0
+de.1|2026-12-05|Eintracht Frankfurt|SV Werder Bremen,de.1,2026-12-05,2026-12-01,Eintracht Frankfurt,Can Uzun,0.1723,0.1662,0.1891,1,0,0
 de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,SV 07 Elversberg,Maurice Krattenmacher,0.2705,0.3049,0.3154,1,1,1
 de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,SV 07 Elversberg,Cole Campbell,0.1922,0.1662,0.2134,0,0,0
 de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,SV 07 Elversberg,Lukas Petkov,0.1896,0.1662,0.2103,1,0,0
 de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,SV 07 Elversberg,David Mokwa Ntusu,0.1896,0.1662,0.2103,1,0,0
 de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,SV 07 Elversberg,Felix Keidel,0.1369,0.1662,0.1472,1,0,0
+de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Ermedin Demirovic,0.3913,0.3653,0.4965,1,0,0
+de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Bilal El Khannouss,0.1801,0.1662,0.1986,1,0,0
+de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Grischa Prömel,0.1801,0.1662,0.1986,1,0,0
+de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Maximilian Mittelstädt,0.1556,0.1662,0.1692,0,0,0
+de.1|2026-12-05|SV 07 Elversberg|VfB Stuttgart,de.1,2026-12-06,2026-12-01,VfB Stuttgart,Josha Vagnoman,0.1428,0.1662,0.154,1,0,0
 de.1|2026-12-05|FC Bayern München|SC Paderborn 07,de.1,2026-12-04,2026-12-01,FC Bayern München,Michael Olise,0.476,0.4204,0.6463,1,1,1
 de.1|2026-12-05|FC Bayern München|SC Paderborn 07,de.1,2026-12-04,2026-12-01,FC Bayern München,Harry Kane,0.3841,0.3049,0.4847,0,0,0
 de.1|2026-12-05|FC Bayern München|SC Paderborn 07,de.1,2026-12-04,2026-12-01,FC Bayern München,Luis Díaz,0.3526,0.3049,0.4347,1,0,0
@@ -133,6 +133,11 @@ de.1|2026-12-05|FC Bayern München|SC Paderborn 07,de.1,2026-12-04,2026-12-01,FC
 de.1|2026-12-05|FC Bayern München|SC Paderborn 07,de.1,2026-12-04,2026-12-01,FC Bayern München,Jamal Musiala,0.0985,0.0869,0.1037,0,0,0
 de.1|2026-12-05|FC Bayern München|SC Paderborn 07,de.1,2026-12-04,2026-12-01,SC Paderborn 07,Stefano Marino,0.1594,0.3653,0.1736,1,0,0
 de.1|2026-12-05|FC Bayern München|SC Paderborn 07,de.1,2026-12-04,2026-12-01,SC Paderborn 07,Steffen Tigges,0.1166,0.2387,0.124,1,0,0
+fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Amine El Ouazzani,0.1758,0.2835,0.1933,1,1,1
+fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Prosper Peter,0.1255,0.1535,0.1341,1,0,0
+fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Harouna Djibirin,0.0965,0.08,0.1015,1,0,0
+fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Branco van den Boomen,0.0586,0.08,0.0603,1,0,0
+fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Carlens Arcus,0.0443,0.08,0.0453,1,0,0
 fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,AS Monaco FC,Paris Brunner,0.3691,0.2835,0.4605,0,0,0
 fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,AS Monaco FC,Matthis Abline,0.2837,0.1535,0.3337,1,2,1
 fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,AS Monaco FC,Folarin Balogun,0.2644,0.1535,0.307,1,0,0
@@ -140,11 +145,6 @@ fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,AS Monaco FC,
 fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,AS Monaco FC,Flávio Nazinho,0.1047,0.08,0.1106,1,0,0
 fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,AS Monaco FC,Eric Dier,0.1027,0.08,0.1084,1,0,0
 fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,AS Monaco FC,Stanis Idumbo-Muzambo,0.0972,0.08,0.1022,1,0,0
-fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Amine El Ouazzani,0.1758,0.2835,0.1933,1,1,1
-fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Prosper Peter,0.1255,0.1535,0.1341,1,0,0
-fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Harouna Djibirin,0.0965,0.08,0.1015,1,0,0
-fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Branco van den Boomen,0.0586,0.08,0.0603,1,0,0
-fr.1|2026-12-05|AS Monaco FC|Angers SCO,fr.1,2026-12-05,2026-12-01,Angers SCO,Carlens Arcus,0.0443,0.08,0.0453,1,0,0
 fr.1|2026-12-05|Racing Club de Lens|Le Havre AC,fr.1,2026-12-05,2026-12-01,Le Havre AC,Josh Maja,0.2301,0.3408,0.2614,1,0,0
 fr.1|2026-12-05|Racing Club de Lens|Le Havre AC,fr.1,2026-12-05,2026-12-01,Le Havre AC,Mbwana Samatta,0.1388,0.1535,0.1494,0,0,0
 fr.1|2026-12-05|Racing Club de Lens|Le Havre AC,fr.1,2026-12-05,2026-12-01,Le Havre AC,Rayan Fofana,0.1388,0.1535,0.1494,0,0,0
@@ -170,23 +170,18 @@ fr.1|2026-12-05|Olympique de Marseille|OGC Nice,fr.1,2026-12-06,2026-12-01,OGC N
 fr.1|2026-12-05|Olympique de Marseille|OGC Nice,fr.1,2026-12-06,2026-12-01,OGC Nice,Mohammed Amoura,0.1667,0.2212,0.1823,1,0,0
 fr.1|2026-12-05|Olympique de Marseille|OGC Nice,fr.1,2026-12-06,2026-12-01,OGC Nice,Sofiane Diop,0.1371,0.1535,0.1475,0,0,0
 fr.1|2026-12-05|Olympique de Marseille|OGC Nice,fr.1,2026-12-06,2026-12-01,OGC Nice,Jonathan Clauss,0.1162,0.2212,0.1235,1,0,0
-fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Esteban Lepaul,0.4229,0.5276,0.5498,1,2,1
-fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Boulaye Dia,0.3394,0.3935,0.4147,1,0,0
-fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Sebastian Szymański,0.2214,0.2835,0.2503,1,0,0
-fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Adrien Thomasson,0.139,0.1535,0.1497,1,0,0
-fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Valentin Rongier,0.0896,0.08,0.0938,1,0,0
-fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Przemysław Frankowski,0.0696,0.08,0.0722,1,0,0
 fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Brestois 29,Ludovic Ajorque,0.2563,0.3408,0.2961,1,1,1
 fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Brestois 29,Kamory Doumbia,0.1873,0.2835,0.2074,1,0,0
 fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Brestois 29,Noah Edjouma,0.1737,0.2212,0.1908,1,0,0
 fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Brestois 29,Mama Baldé,0.1587,0.1535,0.1729,1,0,0
 fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Brestois 29,Pathé Mboup,0.1557,0.1535,0.1692,1,0,0
 fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Brestois 29,Romain Del Castillo,0.0489,0.08,0.0501,0,0,0
-fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Casper Tengstedt,0.2467,0.3935,0.2834,1,0,0
-fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Jacen Russell-Rowe,0.1646,0.2212,0.1798,1,0,0
-fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Thomas Jørgensen,0.1586,0.2835,0.1727,1,0,0
-fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Sion Oppong,0.1321,0.1535,0.1417,1,0,0
-fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Christ Tapé,0.0627,0.08,0.0647,1,0,0
+fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Esteban Lepaul,0.4229,0.5276,0.5498,1,2,1
+fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Boulaye Dia,0.3394,0.3935,0.4147,1,0,0
+fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Sebastian Szymański,0.2214,0.2835,0.2503,1,0,0
+fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Adrien Thomasson,0.139,0.1535,0.1497,1,0,0
+fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Valentin Rongier,0.0896,0.08,0.0938,1,0,0
+fr.1|2026-12-05|Stade Rennais FC 1901|Stade Brestois 29,fr.1,2026-12-06,2026-12-01,Stade Rennais FC 1901,Przemysław Frankowski,0.0696,0.08,0.0722,1,0,0
 fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Paris Saint-Germain FC,Ferrán Torres,0.2938,0.3408,0.3478,1,1,1
 fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Paris Saint-Germain FC,Senny Mayulu,0.1984,0.2835,0.2212,1,0,0
 fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Paris Saint-Germain FC,Desire Doue,0.1847,0.1535,0.2042,0,0,0
@@ -196,6 +191,11 @@ fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Pa
 fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Paris Saint-Germain FC,Marquinhos,0.143,0.2212,0.1544,1,0,0
 fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Paris Saint-Germain FC,Illia Zabarnyi,0.1131,0.1535,0.12,1,0,0
 fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Paris Saint-Germain FC,Vitinha,0.0856,0.08,0.0894,1,0,0
+fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Casper Tengstedt,0.2467,0.3935,0.2834,1,0,0
+fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Jacen Russell-Rowe,0.1646,0.2212,0.1798,1,0,0
+fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Thomas Jørgensen,0.1586,0.2835,0.1727,1,0,0
+fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Sion Oppong,0.1321,0.1535,0.1417,1,0,0
+fr.1|2026-12-05|Toulouse FC|Paris Saint-Germain FC,fr.1,2026-12-04,2026-12-01,Toulouse FC,Christ Tapé,0.0627,0.08,0.0647,1,0,0
 fr.1|2026-12-05|RC Strasbourg Alsace|FC Lorient,fr.1,2026-12-05,2026-12-01,FC Lorient,Mamadou Koné,0.1502,0.08,0.1628,1,2,1
 fr.1|2026-12-05|RC Strasbourg Alsace|FC Lorient,fr.1,2026-12-05,2026-12-01,FC Lorient,Jean-Victor Makengo,0.1401,0.1535,0.1509,1,0,0
 fr.1|2026-12-05|RC Strasbourg Alsace|FC Lorient,fr.1,2026-12-05,2026-12-01,FC Lorient,Ibrahima Baldé,0.1357,0.08,0.1459,0,0,0
@@ -216,15 +216,15 @@ fr.1|2026-12-05|Paris FC|Le Mans FC,fr.1,2026-12-05,2026-12-01,Paris FC,Luca Kol
 fr.1|2026-12-05|Paris FC|Le Mans FC,fr.1,2026-12-05,2026-12-01,Paris FC,Maxime López,0.2039,0.2212,0.2281,1,0,0
 fr.1|2026-12-05|Paris FC|Le Mans FC,fr.1,2026-12-05,2026-12-01,Paris FC,Vincent Marchetti,0.0976,0.08,0.1027,1,0,0
 fr.1|2026-12-05|Paris FC|Le Mans FC,fr.1,2026-12-05,2026-12-01,Paris FC,Samir Chergui,0.0741,0.08,0.077,1,0,0
-en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Tottenham Hotspur FC,Dominic Solanke,0.1287,0.1426,0.1377,1,0,0
-en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Tottenham Hotspur FC,James Maddison,0.1157,0.2061,0.123,1,0,0
-en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Tottenham Hotspur FC,Jan Paul van Hecke,0.0777,0.1426,0.0809,1,0,0
 en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Arsenal FC,Kai Havertz,0.2761,0.2649,0.3232,1,0,0
 en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Arsenal FC,Bukayo Saka,0.1979,0.2061,0.2205,0,0,0
 en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Arsenal FC,Noni Madueke,0.1938,0.1426,0.2154,1,0,0
 en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Arsenal FC,Martin Ødegaard,0.1851,0.2061,0.2047,1,0,0
 en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Arsenal FC,Bruno Guimarães,0.1431,0.1426,0.1545,1,0,0
 en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Arsenal FC,Eberechi Eze,0.14,0.1426,0.1508,1,0,0
+en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Tottenham Hotspur FC,Dominic Solanke,0.1287,0.1426,0.1377,1,0,0
+en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Tottenham Hotspur FC,James Maddison,0.1157,0.2061,0.123,1,0,0
+en.1|2026-12-05|Tottenham Hotspur FC|Arsenal FC,en.1,2026-12-06,2026-12-01,Tottenham Hotspur FC,Jan Paul van Hecke,0.0777,0.1426,0.0809,1,0,0
 en.1|2026-12-05|Manchester United FC|Coventry City FC,en.1,2026-12-05,2026-12-01,Manchester United FC,Joshua Zirkzee,0.2535,0.074,0.2924,1,0,0
 en.1|2026-12-05|Manchester United FC|Coventry City FC,en.1,2026-12-05,2026-12-01,Manchester United FC,Bruno Fernandes,0.2492,0.2649,0.2866,1,1,1
 en.1|2026-12-05|Manchester United FC|Coventry City FC,en.1,2026-12-05,2026-12-01,Manchester United FC,Amad,0.1957,0.0,0.2177,0,0,0
@@ -256,6 +256,21 @@ en.1|2026-12-05|Manchester United FC|Coventry City FC,en.1,2026-12-05,2026-12-01
 en.1|2026-12-05|Manchester United FC|Coventry City FC,en.1,2026-12-05,2026-12-01,Coventry City FC,Ethan Pinnock,0.0296,0.0,0.03,1,0,0
 en.1|2026-12-05|Manchester United FC|Coventry City FC,en.1,2026-12-05,2026-12-01,Coventry City FC,Matt Grimes,0.0253,0.0,0.0256,1,0,0
 en.1|2026-12-05|Manchester United FC|Coventry City FC,en.1,2026-12-05,2026-12-01,Coventry City FC,Ellis Simms,0.024,0.074,0.0243,0,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Emersonn,0.11,0.2061,0.1165,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Saša Lukić,0.0714,0.0,0.0741,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Julio Enciso,0.0568,0.1426,0.0585,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Zian Flemming,0.0527,0.1426,0.0542,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Abdul Fatawu,0.0504,0.0,0.0517,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Jack Clarke,0.0434,0.1426,0.0444,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Daizen Maeda,0.0373,0.074,0.038,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Jaden Philogene,0.0361,0.0,0.0368,0,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Florentino,0.0345,0.074,0.0351,1,1,1
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Christian Walton,0.0333,0.0,0.0339,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Leif Davis,0.0247,0.2061,0.025,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Exequiel Palacios,0.0235,0.0,0.0238,0,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Abdoul Ouattara,0.0224,0.074,0.0226,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Issa Diop,0.0214,0.0,0.0217,1,0,0
+en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Dara O'Shea,0.0203,0.074,0.0206,1,0,0
 en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Leeds United FC,Dominic Calvert-Lewin,0.393,0.3193,0.4993,1,2,1
 en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Leeds United FC,Tanaka,0.2212,0.0,0.25,1,0,0
 en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Leeds United FC,Ethan Ampadu,0.2055,0.0,0.2301,1,0,0
@@ -272,34 +287,6 @@ en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Leeds
 en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Leeds United FC,Jayden Bogle,0.0445,0.1426,0.0455,1,0,0
 en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Leeds United FC,Melvin Bard,0.0401,0.0,0.041,0,0,0
 en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Leeds United FC,Joe Rodon,0.0214,0.0,0.0216,0,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Emersonn,0.11,0.2061,0.1165,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Saša Lukić,0.0714,0.0,0.0741,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Julio Enciso,0.0568,0.1426,0.0585,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Zian Flemming,0.0527,0.1426,0.0542,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Abdul Fatawu,0.0504,0.0,0.0517,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Jack Clarke,0.0434,0.1426,0.0444,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Daizen Maeda,0.0373,0.074,0.038,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Jaden Philogene,0.0361,0.0,0.0368,0,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Florentino,0.0345,0.074,0.0351,1,1,1
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Christian Walton,0.0333,0.0,0.0339,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Leif Davis,0.0247,0.2061,0.025,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Exequiel Palacios,0.0235,0.0,0.0238,0,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Abdoul Ouattara,0.0224,0.074,0.0226,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Issa Diop,0.0214,0.0,0.0217,1,0,0
-en.1|2026-12-05|Leeds United FC|Ipswich Town FC,en.1,2026-12-05,2026-12-01,Ipswich Town FC,Dara O'Shea,0.0203,0.074,0.0206,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Wilson Isidor,0.18,0.1426,0.1984,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Chris Rigg,0.0938,0.0,0.0985,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Jules Ahoka,0.0879,0.0,0.092,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Chemsdine Talbi,0.0635,0.0,0.0656,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Brian Brobbey,0.0517,0.2061,0.0531,0,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Noah Sadiki,0.0394,0.0,0.0402,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Kevin Danso,0.0356,0.0,0.0362,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Trai Hume,0.0354,0.0,0.036,1,1,1
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Nilson Angulo,0.0318,0.074,0.0323,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Alan Browne,0.0259,0.0,0.0263,0,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Luke O'Nien,0.0254,0.0,0.0257,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Robin Roefs,0.0254,0.0,0.0257,1,0,0
-en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Nordi Mukiele,0.025,0.0,0.0253,1,0,0
 en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Newcastle United FC,Harvey Barnes,0.3877,0.3697,0.4905,1,0,0
 en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Newcastle United FC,William Osula,0.2279,0.074,0.2587,1,0,0
 en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Newcastle United FC,Joe Willock,0.2128,0.1426,0.2392,1,0,0
@@ -316,6 +303,19 @@ en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Ne
 en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Newcastle United FC,Nico Gonzalez,0.0341,0.0,0.0347,1,0,0
 en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Newcastle United FC,Kyran Thompson,0.0245,0.0,0.0248,0,0,0
 en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Newcastle United FC,Sean Steur,0.0222,0.0,0.0224,0,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Wilson Isidor,0.18,0.1426,0.1984,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Chris Rigg,0.0938,0.0,0.0985,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Jules Ahoka,0.0879,0.0,0.092,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Chemsdine Talbi,0.0635,0.0,0.0656,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Brian Brobbey,0.0517,0.2061,0.0531,0,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Noah Sadiki,0.0394,0.0,0.0402,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Kevin Danso,0.0356,0.0,0.0362,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Trai Hume,0.0354,0.0,0.036,1,1,1
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Nilson Angulo,0.0318,0.074,0.0323,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Alan Browne,0.0259,0.0,0.0263,0,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Luke O'Nien,0.0254,0.0,0.0257,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Robin Roefs,0.0254,0.0,0.0257,1,0,0
+en.1|2026-12-05|Newcastle United FC|Sunderland AFC,en.1,2026-12-06,2026-12-01,Sunderland AFC,Nordi Mukiele,0.025,0.0,0.0253,1,0,0
 en.1|2026-12-05|Chelsea FC|Liverpool FC,en.1,2026-12-05,2026-12-01,Chelsea FC,Morgan Rogers,0.1824,0.3193,0.2014,1,0,0
 en.1|2026-12-05|Chelsea FC|Liverpool FC,en.1,2026-12-05,2026-12-01,Chelsea FC,Emanuel Emegha,0.1442,0.2061,0.1557,1,1,1
 en.1|2026-12-05|Chelsea FC|Liverpool FC,en.1,2026-12-05,2026-12-01,Chelsea FC,Cole Palmer,0.1364,0.2061,0.1466,1,0,0
@@ -433,6 +433,18 @@ en.1|2026-12-05|Aston Villa FC|Crystal Palace FC,en.1,2026-12-05,2026-12-01,Crys
 en.1|2026-12-05|Aston Villa FC|Crystal Palace FC,en.1,2026-12-05,2026-12-01,Crystal Palace FC,Chris Richards,0.0275,0.0,0.0279,1,0,0
 en.1|2026-12-05|Aston Villa FC|Crystal Palace FC,en.1,2026-12-05,2026-12-01,Crystal Palace FC,Quinten Timber,0.0235,0.0,0.0238,1,0,0
 en.1|2026-12-05|Aston Villa FC|Crystal Palace FC,en.1,2026-12-05,2026-12-01,Crystal Palace FC,Tyrick Mitchell,0.0222,0.1426,0.0225,0,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Charalampos Kostoulas,0.2158,0.2061,0.2431,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Jack Hinshelwood,0.1986,0.2061,0.2214,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Diego Gómez,0.1735,0.1426,0.1905,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Pascal Groß,0.1613,0.2649,0.1759,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Yasin Ayari,0.1052,0.2061,0.1111,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Georginio,0.0971,0.0,0.1021,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,José Andrés,0.0874,0.074,0.0914,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Bart Verbruggen,0.055,0.0,0.0566,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Ferdi Kadıoğlu,0.0548,0.0,0.0563,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Maxim De Cuyper,0.0537,0.1426,0.0552,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,João Costinha,0.0348,0.0,0.0354,1,0,0
+en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Pascal Struijk,0.0224,0.0,0.0227,1,0,0
 en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Nottingham Forest FC,Morgan Gibbs-White,0.1712,0.2061,0.1878,1,0,0
 en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Nottingham Forest FC,Igor Jesus,0.1173,0.1426,0.1247,1,0,0
 en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Nottingham Forest FC,Dan Ndoye,0.0743,0.1426,0.0772,1,0,0
@@ -447,32 +459,6 @@ en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2
 en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Nottingham Forest FC,Arnaud Kalimuendo,0.0302,0.0,0.0306,0,0,0
 en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Nottingham Forest FC,Neco Williams,0.0285,0.074,0.0289,1,0,0
 en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Nottingham Forest FC,Ousmane Diomande,0.0239,0.0,0.0242,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Charalampos Kostoulas,0.2158,0.2061,0.2431,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Jack Hinshelwood,0.1986,0.2061,0.2214,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Diego Gómez,0.1735,0.1426,0.1905,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Pascal Groß,0.1613,0.2649,0.1759,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Yasin Ayari,0.1052,0.2061,0.1111,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Georginio,0.0971,0.0,0.1021,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,José Andrés,0.0874,0.074,0.0914,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Bart Verbruggen,0.055,0.0,0.0566,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Ferdi Kadıoğlu,0.0548,0.0,0.0563,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Maxim De Cuyper,0.0537,0.1426,0.0552,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,João Costinha,0.0348,0.0,0.0354,1,0,0
-en.1|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC,en.1,2026-12-05,2026-12-01,Brighton & Hove Albion FC,Pascal Struijk,0.0224,0.0,0.0227,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Thierno Barry,0.4445,0.3697,0.588,1,1,1
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Kiernan Dewsbury Hall,0.209,0.2061,0.2345,1,1,1
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Jack Grealish,0.1034,0.0,0.1091,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Jordan Pickford,0.1017,0.0,0.1072,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Merlin Röhl,0.0967,0.0,0.1017,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,James Garner,0.096,0.0,0.1009,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Hayden Hackney,0.075,0.0,0.0779,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Tyrique George,0.0645,0.074,0.0667,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Harrison Armstrong,0.0636,0.0,0.0657,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Jarrad Branthwaite,0.0462,0.0,0.0473,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Vitalii Mykolenko,0.0406,0.0,0.0414,1,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Brennan Johnson,0.039,0.0,0.0398,0,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Jake O'Brien,0.0345,0.074,0.0351,0,0,0
-en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,George Pickford,0.0336,0.0,0.0342,0,0,0
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Fulham FC,Rodrigo Muniz,0.2209,0.2649,0.2497,1,0,0
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Fulham FC,Joshua King,0.1291,0.1426,0.1382,1,0,0
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Fulham FC,Alex Iwobi,0.1,0.074,0.1053,1,0,0
@@ -487,6 +473,23 @@ en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Fulham FC,Hugo L
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Fulham FC,Calvin Bassey,0.031,0.0,0.0314,1,0,0
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Fulham FC,Kenny Tete,0.0291,0.0,0.0295,1,1,1
 en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Fulham FC,Ryan Sessegnon,0.026,0.074,0.0263,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Thierno Barry,0.4445,0.3697,0.588,1,1,1
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Kiernan Dewsbury Hall,0.209,0.2061,0.2345,1,1,1
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Jack Grealish,0.1034,0.0,0.1091,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Jordan Pickford,0.1017,0.0,0.1072,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Merlin Röhl,0.0967,0.0,0.1017,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,James Garner,0.096,0.0,0.1009,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Hayden Hackney,0.075,0.0,0.0779,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Tyrique George,0.0645,0.074,0.0667,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Harrison Armstrong,0.0636,0.0,0.0657,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Jarrad Branthwaite,0.0462,0.0,0.0473,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Vitalii Mykolenko,0.0406,0.0,0.0414,1,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Brennan Johnson,0.039,0.0,0.0398,0,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,Jake O'Brien,0.0345,0.074,0.0351,0,0,0
+en.1|2026-12-05|Everton FC|Fulham FC,en.1,2026-12-06,2026-12-01,Everton FC,George Pickford,0.0336,0.0,0.0342,0,0,0
+es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Málaga CF,Adrián,0.244,0.3935,0.2797,1,0,0
+es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Málaga CF,Chupete,0.0994,0.0689,0.1047,1,0,0
+es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Málaga CF,Carlos Dotor,0.0946,0.1331,0.0993,0,0,0
 es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Sevilla FC,Isaac,0.3151,0.2485,0.3785,1,1,1
 es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Sevilla FC,Félix Correia,0.2574,0.1929,0.2976,1,0,0
 es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Sevilla FC,Miguel Ángel Sierra,0.1889,0.1331,0.2093,0,0,0
@@ -496,9 +499,6 @@ es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Sevilla FC,Yous
 es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Sevilla FC,Kike Salas,0.1344,0.1331,0.1443,1,0,0
 es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Sevilla FC,Jon Guridi,0.1073,0.0689,0.1135,0,0,0
 es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Sevilla FC,Oso,0.0652,0.0689,0.0674,0,0,0
-es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Málaga CF,Adrián,0.244,0.3935,0.2797,1,0,0
-es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Málaga CF,Chupete,0.0994,0.0689,0.1047,1,0,0
-es.1|2026-12-06|Sevilla FC|Málaga CF,es.1,2026-12-07,2026-12-01,Málaga CF,Carlos Dotor,0.0946,0.1331,0.0993,0,0,0
 es.1|2026-12-06|Deportivo Alavés|RCD Espanyol de Barcelona,es.1,2026-12-04,2026-12-01,RCD Espanyol de Barcelona,Roberto Fernández,0.3046,0.4353,0.3633,1,1,1
 es.1|2026-12-06|Deportivo Alavés|RCD Espanyol de Barcelona,es.1,2026-12-04,2026-12-01,RCD Espanyol de Barcelona,Tyrhys Dolan,0.1033,0.0689,0.109,1,0,0
 es.1|2026-12-06|Deportivo Alavés|RCD Espanyol de Barcelona,es.1,2026-12-04,2026-12-01,RCD Espanyol de Barcelona,Álex Calatrava,0.0624,0.0689,0.0644,0,0,0
@@ -536,31 +536,38 @@ es.1|2026-12-06|FC Barcelona|RC Celta de Vigo,es.1,2026-12-05,2026-12-01,RC Celt
 es.1|2026-12-06|FC Barcelona|RC Celta de Vigo,es.1,2026-12-05,2026-12-01,RC Celta de Vigo,Iago Aspas,0.094,0.0689,0.0987,1,0,0
 es.1|2026-12-06|Getafe CF|Valencia CF,es.1,2026-12-06,2026-12-01,Getafe CF,Martin Satriano,0.2596,0.1929,0.3005,1,0,0
 es.1|2026-12-06|Getafe CF|Valencia CF,es.1,2026-12-06,2026-12-01,Getafe CF,Enes Ünal,0.2155,0.1331,0.2427,1,0,0
-es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Orri Oskarsson,0.1627,0.2341,0.1775,1,0,0
-es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Luka Sučić,0.1565,0.2835,0.1702,1,1,1
-es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Gonçalo Guedes,0.1405,0.1813,0.1514,1,0,0
-es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Mikel Oyarzabal,0.1405,0.1813,0.1514,1,0,0
-es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Ander Barrenetxea,0.1089,0.1248,0.1153,0,0,0
 es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Villarreal CF,Georges Mikautadze,0.361,0.3003,0.4478,1,1,1
 es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Villarreal CF,Alberto Moleiro,0.2258,0.1331,0.2559,1,0,0
 es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Villarreal CF,Gerard Moreno,0.2256,0.1331,0.2556,1,0,0
 es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Villarreal CF,Tajon Buchanan,0.2256,0.1331,0.2556,1,0,0
 es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Villarreal CF,Pape Gueye,0.221,0.1929,0.2497,1,0,0
 es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Villarreal CF,Nicolas Pépé,0.2193,0.1331,0.2476,1,0,0
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Orri Oskarsson,0.1627,0.2341,0.1775,1,0,0
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Luka Sučić,0.1565,0.2835,0.1702,1,1,1
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Gonçalo Guedes,0.1405,0.1813,0.1514,1,0,0
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Mikel Oyarzabal,0.1405,0.1813,0.1514,1,0,0
+es.1|2026-12-06|Villarreal CF|Real Sociedad de Fútbol,es.1,2026-12-05,2026-12-01,Real Sociedad de Fútbol,Ander Barrenetxea,0.1089,0.1248,0.1153,0,0,0
 es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD,es.1,2026-12-05,2026-12-01,Rayo Vallecano de Madrid,Sergio Camello,0.4169,0.4164,0.5394,1,0,0
 es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD,es.1,2026-12-05,2026-12-01,Rayo Vallecano de Madrid,Jorge de Frutos,0.2694,0.2061,0.3139,1,1,1
 es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD,es.1,2026-12-05,2026-12-01,Rayo Vallecano de Madrid,Álvaro García,0.2589,0.2061,0.2997,1,1,1
 es.1|2026-12-06|Rayo Vallecano de Madrid|Levante UD,es.1,2026-12-05,2026-12-01,Rayo Vallecano de Madrid,Andrei Rațiu,0.0828,0.074,0.0864,0,0,0
+it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Udinese Calcio,Jurgen Ekkelenkamp,0.1114,0.2061,0.1181,1,0,0
+it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Udinese Calcio,Nicolò Zaniolo,0.0986,0.1426,0.1038,1,0,0
+it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Udinese Calcio,Hassane Kamara,0.0704,0.1426,0.073,1,0,0
+it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Udinese Calcio,Jakub Piotrowski,0.0485,0.074,0.0497,0,0,0
 it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Juventus FC,Edon Zhegrova,0.227,0.1426,0.2575,1,0,0
 it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Juventus FC,Randal Kolo Muani,0.2225,0.1426,0.2517,0,0,0
 it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Juventus FC,Nick Woltemade,0.2206,0.1426,0.2493,1,1,1
 it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Juventus FC,Bremer,0.19,0.2061,0.2108,1,0,0
 it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Juventus FC,Teun Koopmeiners,0.1615,0.1426,0.1762,1,0,0
 it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Juventus FC,Nicolás González,0.1422,0.074,0.1533,0,0,0
-it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Udinese Calcio,Jurgen Ekkelenkamp,0.1114,0.2061,0.1181,1,0,0
-it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Udinese Calcio,Nicolò Zaniolo,0.0986,0.1426,0.1038,1,0,0
-it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Udinese Calcio,Hassane Kamara,0.0704,0.1426,0.073,1,0,0
-it.1|2026-12-06|Juventus FC|Udinese Calcio,it.1,2026-12-06,2026-12-01,Udinese Calcio,Jakub Piotrowski,0.0485,0.074,0.0497,0,0,0
+it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Antonio Raimondo,0.2726,0.4596,0.3183,1,0,0
+it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Giacomo Calò,0.1679,0.3193,0.1838,1,0,0
+it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Tomáš Bobček,0.1472,0.2061,0.1592,1,1,1
+it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Giorgi Kvernadze,0.1465,0.2061,0.1584,0,0,0
+it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Daniel Birligea,0.1163,0.1426,0.1237,0,0,0
+it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Romano Schmid,0.0849,0.1426,0.0887,1,0,0
+it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Gabriele Bracaglia,0.0431,0.074,0.0441,0,0,0
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,FC Internazionale Milano,Marcus Thuram-Ulien,0.3805,0.4596,0.4788,1,1,1
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,FC Internazionale Milano,Francesco Esposito,0.3182,0.3697,0.383,1,2,1
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,FC Internazionale Milano,Lautaro Martínez,0.267,0.3193,0.3106,1,0,0
@@ -570,13 +577,6 @@ it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-1
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,FC Internazionale Milano,Piotr Zieliński,0.1294,0.1426,0.1386,1,0,0
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,FC Internazionale Milano,Carlos Augusto Lobaton,0.1064,0.1426,0.1125,1,0,0
 it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,FC Internazionale Milano,Yann Aurel Bisseck,0.0626,0.074,0.0646,1,0,0
-it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Antonio Raimondo,0.2726,0.4596,0.3183,1,0,0
-it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Giacomo Calò,0.1679,0.3193,0.1838,1,0,0
-it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Tomáš Bobček,0.1472,0.2061,0.1592,1,1,1
-it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Giorgi Kvernadze,0.1465,0.2061,0.1584,0,0,0
-it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Daniel Birligea,0.1163,0.1426,0.1237,0,0,0
-it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Romano Schmid,0.0849,0.1426,0.0887,1,0,0
-it.1|2026-12-06|Frosinone Calcio|FC Internazionale Milano,it.1,2026-12-05,2026-12-01,Frosinone Calcio,Gabriele Bracaglia,0.0431,0.074,0.0441,0,0,0
 it.1|2026-12-06|Bologna FC 1909|AS Roma,it.1,2026-12-04,2026-12-01,AS Roma,Donyell Malen,0.3492,0.6321,0.4295,1,0,0
 it.1|2026-12-06|Bologna FC 1909|AS Roma,it.1,2026-12-04,2026-12-01,AS Roma,Matias Soule,0.1721,0.3193,0.1888,1,0,0
 it.1|2026-12-06|Bologna FC 1909|AS Roma,it.1,2026-12-04,2026-12-01,AS Roma,Rodrigo Mora,0.1448,0.3193,0.1565,1,0,0
@@ -597,24 +597,22 @@ it.1|2026-12-06|ACF Fiorentina|Cagliari Calcio,it.1,2026-12-07,2026-12-01,ACF Fi
 it.1|2026-12-06|ACF Fiorentina|Cagliari Calcio,it.1,2026-12-07,2026-12-01,ACF Fiorentina,Franco Mastantuono,0.2793,0.2649,0.3275,1,0,0
 it.1|2026-12-06|ACF Fiorentina|Cagliari Calcio,it.1,2026-12-07,2026-12-01,ACF Fiorentina,Alieu Njie,0.2388,0.2061,0.2729,1,0,0
 it.1|2026-12-06|ACF Fiorentina|Cagliari Calcio,it.1,2026-12-07,2026-12-01,ACF Fiorentina,Álex Jiménez,0.1204,0.1426,0.1283,1,0,0
-it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,Parma Calcio 1913,Simone Lontani,0.1578,0.2061,0.1717,1,0,0
-it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,Parma Calcio 1913,José Romero,0.1241,0.1426,0.1326,1,0,0
 it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,AC Milan,Christian Pulisic,0.282,0.3193,0.3313,1,0,0
 it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,AC Milan,Adrien Rabiot,0.2765,0.3697,0.3237,1,0,0
 it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,AC Milan,Alphadjo Cisse,0.2752,0.3697,0.3219,1,0,0
 it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,AC Milan,Gonçalo Ramos,0.2107,0.2061,0.2367,1,0,0
 it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,AC Milan,Diego Moreira,0.2043,0.2649,0.2285,1,0,0
+it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,Parma Calcio 1913,Simone Lontani,0.1578,0.2061,0.1717,1,0,0
+it.1|2026-12-06|AC Milan|Parma Calcio 1913,it.1,2026-12-06,2026-12-01,Parma Calcio 1913,José Romero,0.1241,0.1426,0.1326,1,0,0
+it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,US Lecce,Konan N'Dri,0.0951,0.1426,0.0999,1,0,0
+it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,US Lecce,Lassana Coulibaly,0.0631,0.1426,0.0651,1,0,0
+it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,US Lecce,Tiago Gabriel,0.0557,0.1426,0.0573,0,0,0
+it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,US Lecce,Olaf Gorter,0.044,0.074,0.045,1,0,0
 it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,SSC Napoli,Rasmus Højlund,0.28,0.2061,0.3285,1,0,0
 it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,SSC Napoli,Kevin De Bruyne,0.2705,0.2649,0.3154,0,0,0
 it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,SSC Napoli,Matteo Politano,0.2265,0.1426,0.2569,1,0,0
 it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,SSC Napoli,Scott McTominay,0.2077,0.2061,0.2328,1,0,0
 it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,SSC Napoli,Antonio Vergara,0.1044,0.074,0.1103,0,0,0
-it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,US Lecce,Konan N'Dri,0.0951,0.1426,0.0999,1,0,0
-it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,US Lecce,Lassana Coulibaly,0.0631,0.1426,0.0651,1,0,0
-it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,US Lecce,Tiago Gabriel,0.0557,0.1426,0.0573,0,0,0
-it.1|2026-12-06|SSC Napoli|US Lecce,it.1,2026-12-05,2026-12-01,US Lecce,Olaf Gorter,0.044,0.074,0.045,1,0,0
-de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SC Paderborn 07,Stefano Marino,0.367,0.3408,0.4572,1,0,0
-de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SC Paderborn 07,Steffen Tigges,0.2786,0.2212,0.3266,1,0,0
 de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SV 07 Elversberg,Maurice Krattenmacher,0.2604,0.3408,0.3016,1,0,0
 de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SV 07 Elversberg,Noel Futkeu,0.1938,0.2212,0.2154,1,1,1
 de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SV 07 Elversberg,Lukas Petkov,0.1583,0.1535,0.1724,1,1,1
@@ -623,6 +621,8 @@ de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SV 0
 de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SV 07 Elversberg,Felix Keidel,0.1137,0.1535,0.1206,1,0,0
 de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SV 07 Elversberg,Francis Onyeka,0.1127,0.1535,0.1195,1,2,1
 de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SV 07 Elversberg,Lasse Günther,0.0963,0.1535,0.1013,1,0,0
+de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SC Paderborn 07,Stefano Marino,0.367,0.3408,0.4572,1,0,0
+de.1|2026-12-12|SC Paderborn 07|SV 07 Elversberg,de.1,2026-12-12,2026-12-08,SC Paderborn 07,Steffen Tigges,0.2786,0.2212,0.3266,1,0,0
 de.1|2026-12-12|VfB Stuttgart|1. FC Union Berlin,de.1,2026-12-12,2026-12-08,VfB Stuttgart,Ermedin Demirovic,0.4299,0.3408,0.562,1,0,0
 de.1|2026-12-12|VfB Stuttgart|1. FC Union Berlin,de.1,2026-12-12,2026-12-08,VfB Stuttgart,Bilal El Khannouss,0.2013,0.1535,0.2248,1,1,1
 de.1|2026-12-12|VfB Stuttgart|1. FC Union Berlin,de.1,2026-12-12,2026-12-08,VfB Stuttgart,Grischa Prömel,0.2013,0.1535,0.2248,1,0,0
@@ -650,30 +650,24 @@ de.1|2026-12-12|1. FC Köln|RB Leipzig,de.1,2026-12-12,2026-12-08,1. FC Köln,Sa
 de.1|2026-12-12|1. FC Köln|RB Leipzig,de.1,2026-12-12,2026-12-08,1. FC Köln,Marius Bülter,0.2399,0.2212,0.2743,1,0,0
 de.1|2026-12-12|1. FC Köln|RB Leipzig,de.1,2026-12-12,2026-12-08,1. FC Köln,Linton Maina,0.1517,0.08,0.1646,0,0,0
 de.1|2026-12-12|1. FC Köln|RB Leipzig,de.1,2026-12-12,2026-12-08,1. FC Köln,Thijs Dallinga,0.1017,0.1535,0.1072,0,0,0
+de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Eintracht Frankfurt,Younes Ebnoutalib,0.3994,0.442,0.5099,1,1,1
+de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Eintracht Frankfurt,Jonathan Burkardt,0.3644,0.3935,0.4532,1,0,0
+de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Eintracht Frankfurt,Can Uzun,0.1449,0.1535,0.1565,1,0,0
 de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Borussia Mönchengladbach,Joseph Scally,0.2382,0.2835,0.2721,1,0,0
 de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Borussia Mönchengladbach,Shuto Machino,0.2214,0.1535,0.2502,1,0,0
 de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Borussia Mönchengladbach,Wael Mohya,0.2116,0.2212,0.2377,1,1,1
 de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Borussia Mönchengladbach,Hugo Bolin,0.1982,0.1535,0.2209,1,0,0
 de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Borussia Mönchengladbach,Franck Honorat,0.1982,0.1535,0.2209,1,0,0
-de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Eintracht Frankfurt,Younes Ebnoutalib,0.3994,0.442,0.5099,1,1,1
-de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Eintracht Frankfurt,Jonathan Burkardt,0.3644,0.3935,0.4532,1,0,0
-de.1|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt,de.1,2026-12-12,2026-12-08,Eintracht Frankfurt,Can Uzun,0.1449,0.1535,0.1565,1,0,0
+fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,OGC Nice,Sepe Elye Wahi,0.3812,0.4996,0.4799,1,0,0
+fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,OGC Nice,Mohammed Amoura,0.1907,0.2061,0.2116,1,0,0
+fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,OGC Nice,Sofiane Diop,0.1601,0.1426,0.1745,0,0,0
+fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,OGC Nice,Jonathan Clauss,0.1329,0.2061,0.1426,1,1,1
 fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,Racing Club de Lens,Abdallah Sima,0.282,0.3697,0.3312,1,0,0
 fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,Racing Club de Lens,Florian Thauvin,0.2793,0.3193,0.3275,1,0,0
 fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,Racing Club de Lens,Franjo Ivanovic,0.1703,0.1426,0.1867,1,0,0
 fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,Racing Club de Lens,Matthieu Udol,0.1067,0.1426,0.1129,1,0,0
 fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,Racing Club de Lens,Saud Abdulhamid,0.0569,0.074,0.0586,1,0,0
 fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,Racing Club de Lens,Pierre Ganiou,0.0544,0.074,0.0559,1,0,0
-fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,OGC Nice,Sepe Elye Wahi,0.3812,0.4996,0.4799,1,0,0
-fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,OGC Nice,Mohammed Amoura,0.1907,0.2061,0.2116,1,0,0
-fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,OGC Nice,Sofiane Diop,0.1601,0.1426,0.1745,0,0,0
-fr.1|2026-12-12|OGC Nice|Racing Club de Lens,fr.1,2026-12-12,2026-12-08,OGC Nice,Jonathan Clauss,0.1329,0.2061,0.1426,1,1,1
-fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Lassine Sinayoko,0.2635,0.4996,0.3058,1,0,0
-fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Pablo Pagis,0.1052,0.1426,0.1112,0,0,0
-fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Luca Koleosho,0.1047,0.1426,0.1106,1,0,0
-fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Maxime López,0.1002,0.2061,0.1056,1,0,0
-fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Vincent Marchetti,0.0469,0.074,0.048,1,0,0
-fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Samir Chergui,0.0354,0.074,0.036,0,0,0
 fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris Saint-Germain FC,Ferrán Torres,0.3376,0.3697,0.412,1,0,0
 fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris Saint-Germain FC,Senny Mayulu,0.2083,0.2649,0.2336,0,0,0
 fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris Saint-Germain FC,Desire Doue,0.1871,0.1426,0.2072,0,0,0
@@ -683,6 +677,12 @@ fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris
 fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris Saint-Germain FC,Marquinhos,0.1504,0.2061,0.163,1,0,0
 fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris Saint-Germain FC,Illia Zabarnyi,0.1173,0.1426,0.1247,1,0,0
 fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris Saint-Germain FC,Vitinha,0.0885,0.074,0.0927,1,1,1
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Lassine Sinayoko,0.2635,0.4996,0.3058,1,0,0
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Pablo Pagis,0.1052,0.1426,0.1112,0,0,0
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Luca Koleosho,0.1047,0.1426,0.1106,1,0,0
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Maxime López,0.1002,0.2061,0.1056,1,0,0
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Vincent Marchetti,0.0469,0.074,0.048,1,0,0
+fr.1|2026-12-12|Paris Saint-Germain FC|Paris FC,fr.1,2026-12-12,2026-12-08,Paris FC,Samir Chergui,0.0354,0.074,0.036,0,0,0
 fr.1|2026-12-12|Angers SCO|RC Strasbourg Alsace,fr.1,2026-12-12,2026-12-08,Angers SCO,Amine El Ouazzani,0.2765,0.3193,0.3236,1,1,1
 fr.1|2026-12-12|Angers SCO|RC Strasbourg Alsace,fr.1,2026-12-12,2026-12-08,Angers SCO,Prosper Peter,0.1732,0.1426,0.1902,1,0,0
 fr.1|2026-12-12|Angers SCO|RC Strasbourg Alsace,fr.1,2026-12-12,2026-12-08,Angers SCO,Harouna Djibirin,0.1347,0.074,0.1447,1,0,0
@@ -706,13 +706,26 @@ fr.1|2026-12-12|Stade Brestois 29|ES Troyes AC,fr.1,2026-12-12,2026-12-08,ES Tro
 fr.1|2026-12-12|Stade Brestois 29|ES Troyes AC,fr.1,2026-12-12,2026-12-08,ES Troyes AC,Mouhamed Diop,0.1065,0.1426,0.1127,1,0,0
 fr.1|2026-12-12|Stade Brestois 29|ES Troyes AC,fr.1,2026-12-12,2026-12-08,ES Troyes AC,Jérémy Le Douaron,0.1058,0.074,0.1118,0,0,0
 fr.1|2026-12-12|Stade Brestois 29|ES Troyes AC,fr.1,2026-12-12,2026-12-08,ES Troyes AC,Lucas Maronnier,0.0902,0.1426,0.0945,1,0,0
+fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Havre AC,Josh Maja,0.3493,0.3193,0.4297,1,1,1
+fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Havre AC,Mbwana Samatta,0.2205,0.1426,0.2491,0,0,0
+fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Havre AC,Rayan Fofana,0.2205,0.1426,0.2491,0,0,0
 fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Mans FC,Louis Mafouta,0.3178,0.3697,0.3824,1,0,0
 fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Mans FC,Dame Guèye,0.1336,0.074,0.1434,1,0,0
 fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Mans FC,Erwan Colas,0.1187,0.1426,0.1264,1,0,0
 fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Mans FC,Adil Bourabaa,0.1131,0.2061,0.1201,0,0,0
-fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Havre AC,Josh Maja,0.3493,0.3193,0.4297,1,1,1
-fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Havre AC,Mbwana Samatta,0.2205,0.1426,0.2491,0,0,0
-fr.1|2026-12-12|Le Havre AC|Le Mans FC,fr.1,2026-12-12,2026-12-08,Le Havre AC,Rayan Fofana,0.2205,0.1426,0.2491,0,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Wilson Isidor,0.1861,0.1331,0.2059,1,1,1
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Jules Ahoka,0.1327,0.0,0.1423,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Chris Rigg,0.0994,0.0,0.1047,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Chemsdine Talbi,0.094,0.0,0.0987,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Trai Hume,0.0623,0.0689,0.0643,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Brian Brobbey,0.0593,0.1929,0.0611,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Nordi Mukiele,0.0472,0.0,0.0484,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Noah Sadiki,0.0435,0.0,0.0445,0,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Nilson Angulo,0.0423,0.0689,0.0432,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Robin Roefs,0.0422,0.0,0.0431,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Alan Browne,0.0345,0.0,0.0351,0,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Kevin Danso,0.0343,0.0,0.0349,1,0,0
+en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Luke O'Nien,0.032,0.0,0.0325,1,1,1
 en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Nottingham Forest FC,Morgan Gibbs-White,0.1936,0.1929,0.2151,1,0,0
 en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Nottingham Forest FC,Igor Jesus,0.1335,0.1331,0.1433,0,0,0
 en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Nottingham Forest FC,Dan Ndoye,0.1242,0.1331,0.1326,1,1,1
@@ -729,35 +742,6 @@ en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,N
 en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Nottingham Forest FC,Arnaud Kalimuendo,0.0295,0.0,0.0299,0,0,0
 en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Nottingham Forest FC,Ibrahim Sangaré,0.0274,0.0,0.0277,1,0,0
 en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Nottingham Forest FC,Neco Williams,0.0255,0.0689,0.0258,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Wilson Isidor,0.1861,0.1331,0.2059,1,1,1
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Jules Ahoka,0.1327,0.0,0.1423,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Chris Rigg,0.0994,0.0,0.1047,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Chemsdine Talbi,0.094,0.0,0.0987,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Trai Hume,0.0623,0.0689,0.0643,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Brian Brobbey,0.0593,0.1929,0.0611,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Nordi Mukiele,0.0472,0.0,0.0484,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Noah Sadiki,0.0435,0.0,0.0445,0,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Nilson Angulo,0.0423,0.0689,0.0432,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Robin Roefs,0.0422,0.0,0.0431,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Alan Browne,0.0345,0.0,0.0351,0,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Kevin Danso,0.0343,0.0,0.0349,1,0,0
-en.1|2026-12-12|Sunderland AFC|Nottingham Forest FC,en.1,2026-12-13,2026-12-08,Sunderland AFC,Luke O'Nien,0.032,0.0,0.0325,1,1,1
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Bruno Fernandes,0.2749,0.3003,0.3215,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Matheus Cunha,0.2194,0.1929,0.2477,0,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Bryan Mbeumo,0.2126,0.2485,0.2391,1,1,1
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Joshua Zirkzee,0.1437,0.0689,0.1551,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Mason Mount,0.1341,0.0,0.144,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Youri Tielemans,0.1136,0.0689,0.1206,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Andrey Santos,0.0816,0.0,0.0851,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Patrick Dorgu,0.0746,0.0689,0.0776,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Amad,0.0745,0.0,0.0774,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Senne Lammens,0.0649,0.0,0.0671,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Shea Lacey,0.0601,0.0,0.062,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Diogo Dalot,0.0596,0.0,0.0614,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Harry Maguire,0.0425,0.0,0.0434,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Kobbie Mainoo,0.0417,0.0,0.0426,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Marcus Rashford,0.0299,0.0,0.0303,1,0,0
-en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Luke Shaw,0.0275,0.0689,0.0279,1,0,0
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Crystal Palace FC,Jean-Philippe Mateta,0.1566,0.1929,0.1703,1,2,1
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Crystal Palace FC,Yéremy Yeremy,0.1398,0.1929,0.1506,1,0,0
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Crystal Palace FC,Jørgen Strand Larsen,0.1255,0.1929,0.1342,0,0,0
@@ -774,6 +758,22 @@ en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-0
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Crystal Palace FC,Dwight McNeil,0.0234,0.0,0.0236,1,0,0
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Crystal Palace FC,Jaydee Canvot,0.0225,0.0,0.0228,1,0,0
 en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Crystal Palace FC,Quinten Timber,0.0216,0.0,0.0218,0,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Bruno Fernandes,0.2749,0.3003,0.3215,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Matheus Cunha,0.2194,0.1929,0.2477,0,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Bryan Mbeumo,0.2126,0.2485,0.2391,1,1,1
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Joshua Zirkzee,0.1437,0.0689,0.1551,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Mason Mount,0.1341,0.0,0.144,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Youri Tielemans,0.1136,0.0689,0.1206,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Andrey Santos,0.0816,0.0,0.0851,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Patrick Dorgu,0.0746,0.0689,0.0776,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Amad,0.0745,0.0,0.0774,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Senne Lammens,0.0649,0.0,0.0671,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Shea Lacey,0.0601,0.0,0.062,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Diogo Dalot,0.0596,0.0,0.0614,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Harry Maguire,0.0425,0.0,0.0434,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Kobbie Mainoo,0.0417,0.0,0.0426,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Marcus Rashford,0.0299,0.0,0.0303,1,0,0
+en.1|2026-12-12|Crystal Palace FC|Manchester United FC,en.1,2026-12-13,2026-12-08,Manchester United FC,Luke Shaw,0.0275,0.0689,0.0279,1,0,0
 en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,2026-12-08,Tottenham Hotspur FC,Dominic Solanke,0.1666,0.1331,0.1822,1,0,0
 en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,2026-12-08,Tottenham Hotspur FC,James Maddison,0.152,0.1929,0.1649,1,0,0
 en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,2026-12-08,Tottenham Hotspur FC,Jan Paul van Hecke,0.1015,0.1331,0.1071,0,0,0
@@ -782,6 +782,19 @@ en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,2026-12-08,Hu
 en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,2026-12-08,Hull City AFC,Semi Ajayi,0.0595,0.0689,0.0613,1,0,0
 en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,2026-12-08,Hull City AFC,Nobel Mendy,0.0573,0.0689,0.059,1,0,0
 en.1|2026-12-12|Hull City AFC|Tottenham Hotspur FC,en.1,2026-12-14,2026-12-08,Hull City AFC,Liam Millar,0.0457,0.0689,0.0468,0,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Diego Gómez,0.246,0.1331,0.2823,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Yasin Ayari,0.2244,0.1929,0.2541,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Georginio,0.2167,0.0,0.2443,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Pascal Groß,0.2099,0.2485,0.2356,1,1,1
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Charalampos Kostoulas,0.1771,0.1929,0.195,1,1,1
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Jack Hinshelwood,0.0883,0.1929,0.0924,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Luka Vuskovic,0.0672,0.0689,0.0695,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Maxim De Cuyper,0.0645,0.1331,0.0666,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Ferdi Kadıoğlu,0.063,0.0,0.065,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Bart Verbruggen,0.0583,0.0,0.0601,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,João Costinha,0.0484,0.0,0.0496,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Pascal Struijk,0.0326,0.0,0.0331,1,0,0
+en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Yankuba Minteh,0.0264,0.0,0.0268,0,0,0
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Everton FC,Thierno Barry,0.2182,0.3935,0.2462,1,0,0
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Everton FC,Kiernan Dewsbury Hall,0.1162,0.2485,0.1236,1,0,0
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Everton FC,Jack Grealish,0.0573,0.0,0.0591,1,0,0
@@ -797,19 +810,6 @@ en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Everton FC,Michael Keane,0.0237,0.0,0.024,0,0,0
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Everton FC,Jarrad Branthwaite,0.0219,0.0,0.0222,1,0,0
 en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Everton FC,George Pickford,0.0202,0.0,0.0204,0,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Diego Gómez,0.246,0.1331,0.2823,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Yasin Ayari,0.2244,0.1929,0.2541,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Georginio,0.2167,0.0,0.2443,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Pascal Groß,0.2099,0.2485,0.2356,1,1,1
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Charalampos Kostoulas,0.1771,0.1929,0.195,1,1,1
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Jack Hinshelwood,0.0883,0.1929,0.0924,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Luka Vuskovic,0.0672,0.0689,0.0695,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Maxim De Cuyper,0.0645,0.1331,0.0666,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Ferdi Kadıoğlu,0.063,0.0,0.065,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Bart Verbruggen,0.0583,0.0,0.0601,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,João Costinha,0.0484,0.0,0.0496,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Pascal Struijk,0.0326,0.0,0.0331,1,0,0
-en.1|2026-12-12|Brighton & Hove Albion FC|Everton FC,en.1,2026-12-13,2026-12-08,Brighton & Hove Albion FC,Yankuba Minteh,0.0264,0.0,0.0268,0,0,0
 en.1|2026-12-12|Ipswich Town FC|Newcastle United FC,en.1,2026-12-12,2026-12-08,Newcastle United FC,Harvey Barnes,0.3456,0.3486,0.424,1,0,0
 en.1|2026-12-12|Ipswich Town FC|Newcastle United FC,en.1,2026-12-12,2026-12-08,Newcastle United FC,William Osula,0.2545,0.0689,0.2937,1,0,0
 en.1|2026-12-12|Ipswich Town FC|Newcastle United FC,en.1,2026-12-12,2026-12-08,Newcastle United FC,Anthony Elanga,0.2178,0.1331,0.2456,0,0,0
@@ -873,18 +873,6 @@ en.1|2026-12-12|Coventry City FC|Aston Villa FC,en.1,2026-12-13,2026-12-08,Coven
 en.1|2026-12-12|Coventry City FC|Aston Villa FC,en.1,2026-12-13,2026-12-08,Coventry City FC,Ephron Mason-Clark,0.0259,0.0,0.0262,1,0,0
 en.1|2026-12-12|Coventry City FC|Aston Villa FC,en.1,2026-12-13,2026-12-08,Coventry City FC,van Ewijk,0.0226,0.0,0.0229,1,0,0
 en.1|2026-12-12|Coventry City FC|Aston Villa FC,en.1,2026-12-13,2026-12-08,Coventry City FC,Frank Onyeka,0.0201,0.0,0.0203,0,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Evanilson,0.1574,0.3486,0.1712,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Marcus Tavernier,0.1134,0.3486,0.1204,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Justin Kluivert,0.0921,0.1929,0.0967,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Rayan,0.0732,0.0689,0.076,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Alex Scott,0.0527,0.0689,0.0541,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Ryan Christie,0.0387,0.0,0.0395,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Lewis Cook,0.0379,0.0,0.0387,0,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Junior Kroupi.Jr,0.0337,0.0,0.0343,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,António Silva,0.0328,0.0,0.0333,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Đorđe Petrović,0.0265,0.0,0.0269,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Adam Smith,0.0223,0.0,0.0226,1,0,0
-en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Amine Adli,0.0218,0.0689,0.0221,1,0,0
 en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,Arsenal FC,Kai Havertz,0.3865,0.2485,0.4886,1,1,1
 en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,Arsenal FC,Noni Madueke,0.2779,0.1331,0.3256,1,0,0
 en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,Arsenal FC,Eberechi Eze,0.2202,0.1331,0.2487,1,0,0
@@ -900,6 +888,18 @@ en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,Arsenal FC
 en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,Arsenal FC,Gabriel Magalhães,0.0515,0.1331,0.0529,1,0,0
 en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,Arsenal FC,Christos Tzolis,0.05,0.0,0.0513,1,0,0
 en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,Arsenal FC,Myles Lewis-Skelly,0.0421,0.0,0.043,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Evanilson,0.1574,0.3486,0.1712,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Marcus Tavernier,0.1134,0.3486,0.1204,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Justin Kluivert,0.0921,0.1929,0.0967,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Rayan,0.0732,0.0689,0.076,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Alex Scott,0.0527,0.0689,0.0541,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Ryan Christie,0.0387,0.0,0.0395,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Lewis Cook,0.0379,0.0,0.0387,0,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Junior Kroupi.Jr,0.0337,0.0,0.0343,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,António Silva,0.0328,0.0,0.0333,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Đorđe Petrović,0.0265,0.0,0.0269,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Adam Smith,0.0223,0.0,0.0226,1,0,0
+en.1|2026-12-12|Arsenal FC|AFC Bournemouth,en.1,2026-12-13,2026-12-08,AFC Bournemouth,Amine Adli,0.0218,0.0689,0.0221,1,0,0
 en.1|2026-12-12|Manchester City FC|Chelsea FC,en.1,2026-12-12,2026-12-08,Chelsea FC,Cole Palmer,0.1632,0.1929,0.1782,1,1,1
 en.1|2026-12-12|Manchester City FC|Chelsea FC,en.1,2026-12-12,2026-12-08,Chelsea FC,Morgan Rogers,0.1484,0.3003,0.1607,1,1,1
 en.1|2026-12-12|Manchester City FC|Chelsea FC,en.1,2026-12-12,2026-12-08,Chelsea FC,Danny Welbeck,0.138,0.0,0.1485,1,0,0
@@ -956,18 +956,6 @@ en.1|2026-12-12|Liverpool FC|Leeds United FC,en.1,2026-12-12,2026-12-08,Leeds Un
 en.1|2026-12-12|Liverpool FC|Leeds United FC,en.1,2026-12-12,2026-12-08,Leeds United FC,Tarik Muharemović,0.0293,0.0,0.0297,1,0,0
 en.1|2026-12-12|Liverpool FC|Leeds United FC,en.1,2026-12-12,2026-12-08,Leeds United FC,Gabriel Gudmundsson,0.0288,0.0,0.0292,1,0,0
 en.1|2026-12-12|Liverpool FC|Leeds United FC,en.1,2026-12-12,2026-12-08,Leeds United FC,Lukas Nmecha,0.0254,0.0,0.0258,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Rodrigo Muniz,0.2431,0.2485,0.2786,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Bernd Leno,0.1136,0.0,0.1206,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Shea Charles,0.102,0.0,0.1076,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Sander Berge,0.0865,0.0,0.0905,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Gonzalo García,0.0863,0.0689,0.0903,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Alex Iwobi,0.0813,0.0689,0.0848,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,César Palacios,0.0696,0.0689,0.0721,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,David Affengruber,0.0424,0.0,0.0434,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Antonee Robinson,0.0393,0.0,0.0401,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Timothy Castagne,0.0335,0.0,0.034,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Kevin,0.0323,0.0,0.0328,1,0,0
-en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Tom Cairney,0.0261,0.0,0.0265,1,0,0
 en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Brentford FC,Thiago,0.2666,0.1929,0.3101,1,0,0
 en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Brentford FC,Keane Lewis-Potter,0.1646,0.2485,0.1798,1,1,1
 en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Brentford FC,Dango Ouattara,0.1578,0.1331,0.1718,1,0,0
@@ -982,16 +970,24 @@ en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Brentford FC,K
 en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Brentford FC,Michael Kayode,0.0319,0.0689,0.0324,1,0,0
 en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Brentford FC,Van den Berg,0.0304,0.0,0.0309,1,0,0
 en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Brentford FC,Yehor Yarmoliuk,0.0268,0.0689,0.0271,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Rodrigo Muniz,0.2431,0.2485,0.2786,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Bernd Leno,0.1136,0.0,0.1206,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Shea Charles,0.102,0.0,0.1076,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Sander Berge,0.0865,0.0,0.0905,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Gonzalo García,0.0863,0.0689,0.0903,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Alex Iwobi,0.0813,0.0689,0.0848,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,César Palacios,0.0696,0.0689,0.0721,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,David Affengruber,0.0424,0.0,0.0434,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Antonee Robinson,0.0393,0.0,0.0401,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Timothy Castagne,0.0335,0.0,0.034,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Kevin,0.0323,0.0,0.0328,1,0,0
+en.1|2026-12-12|Fulham FC|Brentford FC,en.1,2026-12-12,2026-12-08,Fulham FC,Tom Cairney,0.0261,0.0,0.0265,1,0,0
 es.1|2026-12-13|RCD Espanyol de Barcelona|RC Celta de Vigo,es.1,2026-12-14,2026-12-08,RCD Espanyol de Barcelona,Roberto Fernández,0.3669,0.4134,0.4572,1,0,0
 es.1|2026-12-13|RCD Espanyol de Barcelona|RC Celta de Vigo,es.1,2026-12-14,2026-12-08,RCD Espanyol de Barcelona,Tyrhys Dolan,0.1282,0.0645,0.1372,1,0,0
 es.1|2026-12-13|RCD Espanyol de Barcelona|RC Celta de Vigo,es.1,2026-12-14,2026-12-08,RCD Espanyol de Barcelona,Álex Calatrava,0.0732,0.0645,0.076,0,0,0
 es.1|2026-12-13|RCD Espanyol de Barcelona|RC Celta de Vigo,es.1,2026-12-14,2026-12-08,RC Celta de Vigo,Pablo Duran,0.2317,0.1813,0.2636,1,0,0
 es.1|2026-12-13|RCD Espanyol de Barcelona|RC Celta de Vigo,es.1,2026-12-14,2026-12-08,RC Celta de Vigo,Ferran Jutglà,0.2276,0.1813,0.2582,1,0,0
 es.1|2026-12-13|RCD Espanyol de Barcelona|RC Celta de Vigo,es.1,2026-12-14,2026-12-08,RC Celta de Vigo,Iago Aspas,0.1463,0.0645,0.1582,0,0,0
-es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Elche CF,Fer Niño,0.3316,0.3297,0.4028,1,0,0
-es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Elche CF,Germán Valera,0.1824,0.1248,0.2014,1,0,0
-es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Elche CF,Buba,0.1188,0.1248,0.1264,1,0,0
-es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Elche CF,Marc Aguado,0.087,0.0645,0.091,1,0,0
 es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Sevilla FC,Isaac,0.2054,0.2835,0.2299,1,0,0
 es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Sevilla FC,Félix Correia,0.1531,0.1813,0.1661,1,0,0
 es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Sevilla FC,Ruben Vargas,0.1417,0.1813,0.1528,1,0,0
@@ -1002,17 +998,21 @@ es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Sevilla FC,Chider
 es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Sevilla FC,Kike Salas,0.0767,0.1248,0.0797,1,0,0
 es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Sevilla FC,Jon Guridi,0.0593,0.0645,0.0611,1,0,0
 es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Sevilla FC,Oso,0.0375,0.0645,0.0383,0,0,0
-es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Yassir Zabiri,0.3562,0.5796,0.4404,1,1,1
-es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Pablo García,0.1732,0.2341,0.1902,0,0,0
-es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Canales,0.1056,0.1813,0.1116,1,0,0
-es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Andrés Martín,0.0651,0.0645,0.0674,0,0,0
-es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Sergio Martínez,0.0317,0.0645,0.0322,0,0,0
+es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Elche CF,Fer Niño,0.3316,0.3297,0.4028,1,0,0
+es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Elche CF,Germán Valera,0.1824,0.1248,0.2014,1,0,0
+es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Elche CF,Buba,0.1188,0.1248,0.1264,1,0,0
+es.1|2026-12-13|Elche CF|Sevilla FC,es.1,2026-12-11,2026-12-08,Elche CF,Marc Aguado,0.087,0.0645,0.091,1,0,0
 es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Betis Balompié,Abdessamad Ezzalzouli,0.3771,0.2835,0.4733,1,0,0
 es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Betis Balompié,Cucho Hernández,0.2869,0.1813,0.3381,1,0,0
 es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Betis Balompié,Rodrigo Riquelme,0.2731,0.1813,0.319,1,0,0
 es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Betis Balompié,Troy Parrott,0.2348,0.1248,0.2676,1,0,0
 es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Betis Balompié,Isco,0.2153,0.1813,0.2425,1,1,1
 es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Betis Balompié,Bartra,0.1925,0.1813,0.2138,1,0,0
+es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Yassir Zabiri,0.3562,0.5796,0.4404,1,1,1
+es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Pablo García,0.1732,0.2341,0.1902,0,0,0
+es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Canales,0.1056,0.1813,0.1116,1,0,0
+es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Andrés Martín,0.0651,0.0645,0.0674,0,0,0
+es.1|2026-12-13|Real Betis Balompié|Real Racing Club de Santander,es.1,2026-12-12,2026-12-08,Real Racing Club de Santander,Sergio Martínez,0.0317,0.0645,0.0322,0,0,0
 it.1|2026-12-13|Como 1907|Bologna FC 1909,it.1,2026-12-12,2026-12-08,Bologna FC 1909,Samuel Mbangula,0.1441,0.1929,0.1556,1,0,0
 it.1|2026-12-13|Como 1907|Bologna FC 1909,it.1,2026-12-12,2026-12-08,Bologna FC 1909,Federico Bernardeschi,0.139,0.1929,0.1497,1,0,0
 it.1|2026-12-13|Como 1907|Bologna FC 1909,it.1,2026-12-12,2026-12-08,Bologna FC 1909,Riccardo Orsolini,0.109,0.1331,0.1154,1,0,0
@@ -1023,10 +1023,6 @@ it.1|2026-12-13|Como 1907|Bologna FC 1909,it.1,2026-12-12,2026-12-08,Como 1907,M
 it.1|2026-12-13|Como 1907|Bologna FC 1909,it.1,2026-12-12,2026-12-08,Como 1907,Assane Diao,0.1504,0.1331,0.163,1,0,0
 it.1|2026-12-13|Como 1907|Bologna FC 1909,it.1,2026-12-12,2026-12-08,Como 1907,Jacobo Ramón,0.1344,0.1929,0.1443,1,1,1
 it.1|2026-12-13|Como 1907|Bologna FC 1909,it.1,2026-12-12,2026-12-08,Como 1907,Lucas Da Cunha,0.1136,0.1331,0.1206,1,0,0
-it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Udinese Calcio,Nicolò Zaniolo,0.2373,0.1929,0.2709,1,1,1
-it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Udinese Calcio,Jurgen Ekkelenkamp,0.1967,0.1929,0.219,1,0,0
-it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Udinese Calcio,Hassane Kamara,0.1267,0.1331,0.1355,1,0,0
-it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Udinese Calcio,James Abankwah,0.1267,0.1331,0.1355,0,0,0
 it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Frosinone Calcio,Antonio Raimondo,0.3414,0.4353,0.4176,1,0,0
 it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Frosinone Calcio,Tomáš Bobček,0.2216,0.2485,0.2506,1,0,0
 it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Frosinone Calcio,Giacomo Calò,0.1993,0.3003,0.2222,1,0,0
@@ -1034,6 +1030,10 @@ it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Frosi
 it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Frosinone Calcio,Giorgi Kvernadze,0.1829,0.1929,0.202,1,0,0
 it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Frosinone Calcio,Daniel Birligea,0.1439,0.1331,0.1553,0,0,0
 it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Frosinone Calcio,Romano Schmid,0.1355,0.1929,0.1456,1,1,1
+it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Udinese Calcio,Nicolò Zaniolo,0.2373,0.1929,0.2709,1,1,1
+it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Udinese Calcio,Jurgen Ekkelenkamp,0.1967,0.1929,0.219,1,0,0
+it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Udinese Calcio,Hassane Kamara,0.1267,0.1331,0.1355,1,0,0
+it.1|2026-12-13|Udinese Calcio|Frosinone Calcio,it.1,2026-12-11,2026-12-08,Udinese Calcio,James Abankwah,0.1267,0.1331,0.1355,0,0,0
 it.1|2026-12-13|Juventus FC|AC Monza,it.1,2026-12-14,2026-12-08,Juventus FC,Nick Woltemade,0.2826,0.1929,0.3321,1,1,1
 it.1|2026-12-13|Juventus FC|AC Monza,it.1,2026-12-14,2026-12-08,Juventus FC,Edon Zhegrova,0.2387,0.1331,0.2727,1,0,0
 it.1|2026-12-13|Juventus FC|AC Monza,it.1,2026-12-14,2026-12-08,Juventus FC,Randal Kolo Muani,0.2387,0.1331,0.2727,0,0,0
@@ -1044,20 +1044,14 @@ it.1|2026-12-13|Juventus FC|AC Monza,it.1,2026-12-14,2026-12-08,Juventus FC,Teun
 it.1|2026-12-13|Juventus FC|AC Monza,it.1,2026-12-14,2026-12-08,AC Monza,Gustavo Varela,0.2646,0.5756,0.3073,1,0,0
 it.1|2026-12-13|Juventus FC|AC Monza,it.1,2026-12-14,2026-12-08,AC Monza,Jay Robinson,0.1013,0.1929,0.1068,1,0,0
 it.1|2026-12-13|Juventus FC|AC Monza,it.1,2026-12-14,2026-12-08,AC Monza,Ricardo Mangas,0.049,0.1331,0.0502,1,0,0
-it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Genoa CFC,Milutin Osmajić,0.2582,0.3486,0.2986,1,0,0
-it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Genoa CFC,Junior Messias,0.167,0.1929,0.1828,1,0,0
-it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Genoa CFC,Mikael Egill Ellertsson,0.0973,0.1331,0.1023,1,0,0
 it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Atalanta BC,Nikola Krstović,0.4151,0.4742,0.5364,1,1,1
 it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Atalanta BC,Eljif Elmas,0.1737,0.1929,0.1908,1,1,1
 it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Atalanta BC,Charles De Ketelaere,0.1691,0.1929,0.1853,1,0,0
 it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Atalanta BC,Franck Kessié,0.1484,0.1929,0.1606,1,0,0
 it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Atalanta BC,Éderson,0.1276,0.1331,0.1365,1,0,0
-fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Amine Gouiri,0.3412,0.4996,0.4174,1,2,1
-fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Igor Paixão,0.2036,0.2649,0.2277,1,0,0
-fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Amine Harit,0.1728,0.2061,0.1897,1,0,0
-fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Keyliane Abdallah,0.1447,0.1426,0.1563,1,0,0
-fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Himad Abdelli,0.1343,0.2061,0.1442,1,0,0
-fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Pierre Emile Højbjerg,0.0983,0.1426,0.1035,1,0,0
+it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Genoa CFC,Milutin Osmajić,0.2582,0.3486,0.2986,1,0,0
+it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Genoa CFC,Junior Messias,0.167,0.1929,0.1828,1,0,0
+it.1|2026-12-13|Atalanta BC|Genoa CFC,it.1,2026-12-14,2026-12-08,Genoa CFC,Mikael Egill Ellertsson,0.0973,0.1331,0.1023,1,0,0
 fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique Lyonnais,Ernest Nuamah,0.2809,0.2649,0.3298,1,0,0
 fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique Lyonnais,Corentin Tolisso,0.1426,0.1426,0.1539,1,0,0
 fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique Lyonnais,Zachary Athekame,0.1212,0.1426,0.1292,1,1,1
@@ -1065,19 +1059,12 @@ fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-1
 fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique Lyonnais,Noah Nartey,0.0942,0.074,0.0989,1,0,0
 fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique Lyonnais,Felix Bacher,0.0715,0.074,0.0742,1,0,0
 fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique Lyonnais,Malick Fofana,0.0582,0.074,0.0599,0,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Dominic Calvert-Lewin,0.2433,0.3729,0.2788,1,2,1
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Tanaka,0.1471,0.0,0.1591,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Ethan Ampadu,0.1311,0.0,0.1405,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Sean Longstaff,0.1198,0.1248,0.1276,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Harry Wilson,0.1044,0.0,0.1103,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,James Trafford,0.0791,0.0,0.0824,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Lukas Nmecha,0.0538,0.0,0.0553,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Jayden Bogle,0.052,0.1248,0.0534,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Anton Stach,0.0519,0.0645,0.0533,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Tarik Muharemović,0.0437,0.0,0.0446,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Nico Elvedi,0.0369,0.0,0.0376,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Gabriel Gudmundsson,0.0341,0.0,0.0347,1,0,0
-en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,James Justin,0.0304,0.0645,0.0309,1,0,0
+fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Amine Gouiri,0.3412,0.4996,0.4174,1,2,1
+fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Igor Paixão,0.2036,0.2649,0.2277,1,0,0
+fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Amine Harit,0.1728,0.2061,0.1897,1,0,0
+fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Keyliane Abdallah,0.1447,0.1426,0.1563,1,0,0
+fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Himad Abdelli,0.1343,0.2061,0.1442,1,0,0
+fr.1|2026-12-13|Olympique Lyonnais|Olympique de Marseille,fr.1,2026-12-13,2026-12-08,Olympique de Marseille,Pierre Emile Højbjerg,0.0983,0.1426,0.1035,1,0,0
 en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Fulham FC,Rodrigo Muniz,0.1995,0.2341,0.2225,1,0,0
 en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Fulham FC,Gonzalo García,0.0993,0.0645,0.1046,1,0,0
 en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Fulham FC,Alex Iwobi,0.0681,0.0645,0.0705,1,0,0
@@ -1092,17 +1079,19 @@ en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Fulham FC,K
 en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Fulham FC,Dan Casey,0.0258,0.0,0.0261,0,0,0
 en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Fulham FC,Hugo Larsson,0.0254,0.0645,0.0257,0,0,0
 en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Fulham FC,Tom Cairney,0.0252,0.0,0.0255,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Emersonn,0.0809,0.1813,0.0843,0,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Saša Lukić,0.0633,0.0,0.0654,0,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Florentino,0.0624,0.1248,0.0644,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Zian Flemming,0.0497,0.1248,0.051,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Julio Enciso,0.0469,0.1248,0.048,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Abdul Fatawu,0.0456,0.0,0.0467,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Jack Clarke,0.0357,0.1248,0.0364,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Christian Walton,0.03,0.0,0.0305,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Daizen Maeda,0.0295,0.0645,0.0299,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Jacob Greaves,0.022,0.0,0.0223,1,0,0
-en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Abdoul Ouattara,0.0201,0.0645,0.0203,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Dominic Calvert-Lewin,0.2433,0.3729,0.2788,1,2,1
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Tanaka,0.1471,0.0,0.1591,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Ethan Ampadu,0.1311,0.0,0.1405,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Sean Longstaff,0.1198,0.1248,0.1276,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Harry Wilson,0.1044,0.0,0.1103,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,James Trafford,0.0791,0.0,0.0824,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Lukas Nmecha,0.0538,0.0,0.0553,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Jayden Bogle,0.052,0.1248,0.0534,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Anton Stach,0.0519,0.0645,0.0533,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Tarik Muharemović,0.0437,0.0,0.0446,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Nico Elvedi,0.0369,0.0,0.0376,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,Gabriel Gudmundsson,0.0341,0.0,0.0347,1,0,0
+en.1|2026-12-19|Leeds United FC|Fulham FC,en.1,2026-12-19,2026-12-15,Leeds United FC,James Justin,0.0304,0.0645,0.0309,1,0,0
 en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Brighton & Hove Albion FC,Charalampos Kostoulas,0.3229,0.2341,0.3899,1,0,0
 en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Brighton & Hove Albion FC,Pascal Groß,0.2873,0.2835,0.3388,1,1,1
 en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Brighton & Hove Albion FC,Jack Hinshelwood,0.2516,0.1813,0.2898,1,0,0
@@ -1119,21 +1108,17 @@ en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-1
 en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Brighton & Hove Albion FC,Olivier Boscagli,0.049,0.0,0.0503,1,0,0
 en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Brighton & Hove Albion FC,João Costinha,0.0304,0.0,0.0309,1,0,0
 en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Brighton & Hove Albion FC,Yankuba Minteh,0.0202,0.0,0.0204,1,1,1
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Liam Delap,0.3042,0.2341,0.3626,1,1,1
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Morgan Gibbs-White,0.2399,0.1813,0.2743,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Dan Ndoye,0.1457,0.1813,0.1574,1,1,1
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Ryan Yates,0.1016,0.0645,0.1072,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Igor Jesus,0.0753,0.1248,0.0783,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Xaver Schlager,0.0678,0.0,0.0702,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Chris Wood,0.0619,0.0,0.0639,0,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Matz Sels,0.0486,0.0,0.0498,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Ibrahim Sangaré,0.0476,0.0,0.0487,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Ousmane Diomande,0.0445,0.0,0.0455,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Neco Williams,0.0442,0.0645,0.0453,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Jair Cunha,0.0421,0.0645,0.043,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Daniel Muñoz,0.0414,0.0,0.0423,1,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Arnaud Kalimuendo,0.0358,0.0,0.0364,0,0,0
-en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Grady McDonnell,0.0321,0.0,0.0326,0,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Emersonn,0.0809,0.1813,0.0843,0,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Saša Lukić,0.0633,0.0,0.0654,0,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Florentino,0.0624,0.1248,0.0644,1,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Zian Flemming,0.0497,0.1248,0.051,1,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Julio Enciso,0.0469,0.1248,0.048,1,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Abdul Fatawu,0.0456,0.0,0.0467,1,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Jack Clarke,0.0357,0.1248,0.0364,1,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Christian Walton,0.03,0.0,0.0305,1,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Daizen Maeda,0.0295,0.0645,0.0299,1,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Jacob Greaves,0.022,0.0,0.0223,1,0,0
+en.1|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC,en.1,2026-12-20,2026-12-15,Ipswich Town FC,Abdoul Ouattara,0.0201,0.0645,0.0203,1,0,0
 en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Everton FC,Thierno Barry,0.2801,0.3729,0.3286,1,0,0
 en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Everton FC,Kiernan Dewsbury Hall,0.1772,0.2341,0.195,1,0,0
 en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Everton FC,Tyler Dibling,0.0774,0.0645,0.0805,1,0,0
@@ -1149,6 +1134,34 @@ en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Evert
 en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Everton FC,Brennan Johnson,0.022,0.0,0.0222,1,0,0
 en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Everton FC,George Pickford,0.0207,0.0,0.0209,0,0,0
 en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Everton FC,James Tarkowski,0.0199,0.0645,0.0201,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Liam Delap,0.3042,0.2341,0.3626,1,1,1
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Morgan Gibbs-White,0.2399,0.1813,0.2743,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Dan Ndoye,0.1457,0.1813,0.1574,1,1,1
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Ryan Yates,0.1016,0.0645,0.1072,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Igor Jesus,0.0753,0.1248,0.0783,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Xaver Schlager,0.0678,0.0,0.0702,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Chris Wood,0.0619,0.0,0.0639,0,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Matz Sels,0.0486,0.0,0.0498,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Ibrahim Sangaré,0.0476,0.0,0.0487,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Ousmane Diomande,0.0445,0.0,0.0455,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Neco Williams,0.0442,0.0645,0.0453,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Jair Cunha,0.0421,0.0645,0.043,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Daniel Muñoz,0.0414,0.0,0.0423,1,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Arnaud Kalimuendo,0.0358,0.0,0.0364,0,0,0
+en.1|2026-12-19|Nottingham Forest FC|Everton FC,en.1,2026-12-20,2026-12-15,Nottingham Forest FC,Grady McDonnell,0.0321,0.0,0.0326,0,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Thiago,0.3831,0.1813,0.483,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Keane Lewis-Potter,0.2244,0.2835,0.2541,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Jaidon Anthony,0.1999,0.1248,0.2231,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Dango Ouattara,0.1994,0.1248,0.2223,1,1,1
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Caoimhín Kelleher,0.1637,0.0,0.1787,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Vitaly Janelt,0.1585,0.1813,0.1726,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Kevin Schade,0.1221,0.2341,0.1302,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Mikkel Damsgaard,0.0803,0.0,0.0837,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Mamadou Sangaré,0.0663,0.0,0.0686,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Mathias Jensen,0.0437,0.0,0.0447,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Van den Berg,0.0431,0.0,0.0441,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Michael Kayode,0.0399,0.0645,0.0407,1,0,0
+en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Yehor Yarmoliuk,0.034,0.0645,0.0346,1,0,0
 en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Newcastle United FC,Harvey Barnes,0.1348,0.3297,0.1448,1,2,1
 en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Newcastle United FC,Matias Fernandez-Pardo,0.1077,0.1248,0.1139,1,1,1
 en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Newcastle United FC,Yoane Wissa,0.0931,0.0645,0.0977,1,0,0
@@ -1165,30 +1178,6 @@ en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Newc
 en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Newcastle United FC,Dan Burn,0.0324,0.0,0.033,1,0,0
 en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Newcastle United FC,Malick Thiaw,0.0302,0.0645,0.0307,1,0,0
 en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Newcastle United FC,Lukás Horníček,0.0292,0.0,0.0297,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Thiago,0.3831,0.1813,0.483,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Keane Lewis-Potter,0.2244,0.2835,0.2541,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Jaidon Anthony,0.1999,0.1248,0.2231,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Dango Ouattara,0.1994,0.1248,0.2223,1,1,1
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Caoimhín Kelleher,0.1637,0.0,0.1787,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Vitaly Janelt,0.1585,0.1813,0.1726,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Kevin Schade,0.1221,0.2341,0.1302,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Mikkel Damsgaard,0.0803,0.0,0.0837,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Mamadou Sangaré,0.0663,0.0,0.0686,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Mathias Jensen,0.0437,0.0,0.0447,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Van den Berg,0.0431,0.0,0.0441,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Michael Kayode,0.0399,0.0645,0.0407,1,0,0
-en.1|2026-12-19|Brentford FC|Newcastle United FC,en.1,2026-12-19,2026-12-15,Brentford FC,Yehor Yarmoliuk,0.034,0.0645,0.0346,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Mohamed Belloumi,0.0566,0.2341,0.0582,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Sorba Thomas,0.0451,0.0645,0.0462,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Lucas Gourna-Douath,0.044,0.0645,0.045,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Matt Crooks,0.0344,0.0,0.035,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Regan Slater,0.0329,0.0645,0.0335,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Mohamed-Ali Cho,0.0315,0.0645,0.032,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Nobel Mendy,0.0282,0.0645,0.0286,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Konstantinos Tzolakis,0.0232,0.0,0.0234,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Lewie Coyle,0.0224,0.0,0.0227,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Semi Ajayi,0.0215,0.0645,0.0217,1,0,0
-en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,John Egan,0.0212,0.0,0.0215,1,0,0
 en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Manchester City FC,Erling Haaland,0.6044,0.5796,0.9274,1,2,1
 en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Manchester City FC,Enzo Fernández,0.2551,0.1813,0.2945,1,0,0
 en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Manchester City FC,Iliman Ndiaye,0.206,0.0645,0.2307,1,0,0
@@ -1205,20 +1194,17 @@ en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Manc
 en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Manchester City FC,Abdukodir Khusanov,0.0547,0.0,0.0563,1,0,0
 en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Manchester City FC,Matheus N.,0.0359,0.0,0.0366,1,0,0
 en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Manchester City FC,Mateo Kovačić,0.021,0.0,0.0212,0,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Jules Ahoka,0.1682,0.0,0.1842,1,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Wilson Isidor,0.1409,0.1813,0.1518,0,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Chris Rigg,0.1002,0.0,0.1056,0,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Brian Brobbey,0.0802,0.1813,0.0836,0,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Nilson Angulo,0.0778,0.0645,0.081,1,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Luke O'Nien,0.0711,0.0645,0.0737,1,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Trai Hume,0.0607,0.0645,0.0626,1,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Enzo Le Fée,0.0491,0.1813,0.0504,0,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Robin Roefs,0.046,0.0,0.0471,1,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Nordi Mukiele,0.0449,0.0,0.046,1,1,1
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Kevin Danso,0.0345,0.0,0.0351,1,1,1
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Noah Sadiki,0.0335,0.0,0.0341,1,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Reinildo,0.0272,0.0,0.0276,1,0,0
-en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Malick Fofana,0.0245,0.0,0.0248,0,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Mohamed Belloumi,0.0566,0.2341,0.0582,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Sorba Thomas,0.0451,0.0645,0.0462,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Lucas Gourna-Douath,0.044,0.0645,0.045,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Matt Crooks,0.0344,0.0,0.035,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Regan Slater,0.0329,0.0645,0.0335,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Mohamed-Ali Cho,0.0315,0.0645,0.032,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Nobel Mendy,0.0282,0.0645,0.0286,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Konstantinos Tzolakis,0.0232,0.0,0.0234,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Lewie Coyle,0.0224,0.0,0.0227,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,Semi Ajayi,0.0215,0.0645,0.0217,1,0,0
+en.1|2026-12-19|Manchester City FC|Hull City AFC,en.1,2026-12-19,2026-12-15,Hull City AFC,John Egan,0.0212,0.0,0.0215,1,0,0
 en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Crystal Palace FC,Jean-Philippe Mateta,0.1911,0.2835,0.2121,1,0,0
 en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Crystal Palace FC,Yéremy Yeremy,0.1273,0.1813,0.1362,1,0,0
 en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Crystal Palace FC,Jørgen Strand Larsen,0.1061,0.1813,0.1122,0,0,0
@@ -1234,6 +1220,20 @@ en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Crys
 en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Crystal Palace FC,Jaydee Canvot,0.0221,0.0,0.0224,0,0,0
 en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Crystal Palace FC,Chris Richards,0.022,0.0,0.0223,1,0,0
 en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Crystal Palace FC,Quinten Timber,0.0212,0.0,0.0214,0,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Jules Ahoka,0.1682,0.0,0.1842,1,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Wilson Isidor,0.1409,0.1813,0.1518,0,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Chris Rigg,0.1002,0.0,0.1056,0,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Brian Brobbey,0.0802,0.1813,0.0836,0,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Nilson Angulo,0.0778,0.0645,0.081,1,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Luke O'Nien,0.0711,0.0645,0.0737,1,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Trai Hume,0.0607,0.0645,0.0626,1,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Enzo Le Fée,0.0491,0.1813,0.0504,0,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Robin Roefs,0.046,0.0,0.0471,1,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Nordi Mukiele,0.0449,0.0,0.046,1,1,1
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Kevin Danso,0.0345,0.0,0.0351,1,1,1
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Noah Sadiki,0.0335,0.0,0.0341,1,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Reinildo,0.0272,0.0,0.0276,1,0,0
+en.1|2026-12-19|Sunderland AFC|Crystal Palace FC,en.1,2026-12-20,2026-12-15,Sunderland AFC,Malick Fofana,0.0245,0.0,0.0248,0,0,0
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,2026-12-15,AFC Bournemouth,Evanilson,0.4218,0.3297,0.5479,1,0,0
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,2026-12-15,AFC Bournemouth,Marcus Tavernier,0.2809,0.3297,0.3297,1,0,0
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,2026-12-15,AFC Bournemouth,Justin Kluivert,0.2301,0.1813,0.2615,1,0,0
@@ -1263,18 +1263,6 @@ en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,2026-12-15,Cove
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,2026-12-15,Coventry City FC,Bobby Thomas,0.0211,0.0,0.0214,1,0,0
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,2026-12-15,Coventry City FC,Jay Dasilva,0.0209,0.0645,0.0211,0,0,0
 en.1|2026-12-19|AFC Bournemouth|Coventry City FC,en.1,2026-12-19,2026-12-15,Coventry City FC,Ethan Pinnock,0.0209,0.0,0.0211,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Bruno Fernandes,0.1064,0.2835,0.1125,1,2,1
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Bryan Mbeumo,0.0889,0.2835,0.0931,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Joshua Zirkzee,0.0635,0.0645,0.0656,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Mason Mount,0.0535,0.0,0.0549,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Andrey Santos,0.0381,0.0,0.0389,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Youri Tielemans,0.0343,0.0645,0.0349,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Patrick Dorgu,0.0342,0.0645,0.0348,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Matheus Cunha,0.0335,0.1813,0.0341,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Amad,0.0301,0.0,0.0306,0,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Harry Maguire,0.027,0.0,0.0274,1,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Ayden Heaven,0.0237,0.0,0.024,0,0,0
-en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Kobbie Mainoo,0.0216,0.0,0.0218,1,0,0
 en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Arsenal FC,Kai Havertz,0.4897,0.2835,0.6728,1,1,1
 en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Arsenal FC,Noni Madueke,0.2805,0.1248,0.3292,1,0,0
 en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Arsenal FC,Bruno Guimarães,0.2428,0.1813,0.2782,1,0,0
@@ -1293,13 +1281,25 @@ en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Arsen
 en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Arsenal FC,Jurriën Timber,0.0357,0.0645,0.0363,1,0,0
 en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Arsenal FC,Piero Hincapie,0.022,0.0,0.0222,1,1,1
 en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Arsenal FC,Ezri Konsa,0.02,0.0645,0.0202,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Bruno Fernandes,0.1064,0.2835,0.1125,1,2,1
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Bryan Mbeumo,0.0889,0.2835,0.0931,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Joshua Zirkzee,0.0635,0.0645,0.0656,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Mason Mount,0.0535,0.0,0.0549,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Andrey Santos,0.0381,0.0,0.0389,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Youri Tielemans,0.0343,0.0645,0.0349,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Patrick Dorgu,0.0342,0.0645,0.0348,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Matheus Cunha,0.0335,0.1813,0.0341,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Amad,0.0301,0.0,0.0306,0,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Harry Maguire,0.027,0.0,0.0274,1,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Ayden Heaven,0.0237,0.0,0.024,0,0,0
+en.1|2026-12-19|Arsenal FC|Manchester United FC,en.1,2026-12-20,2026-12-15,Manchester United FC,Kobbie Mainoo,0.0216,0.0,0.0218,1,0,0
+en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Tottenham Hotspur FC,Dominic Solanke,0.1413,0.1248,0.1524,1,0,0
+en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Tottenham Hotspur FC,James Maddison,0.1298,0.1813,0.139,1,1,1
+en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Tottenham Hotspur FC,Jan Paul van Hecke,0.0876,0.1248,0.0917,1,0,0
 en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Liverpool FC,Alexander Isak,0.4245,0.3729,0.5526,1,0,0
 en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Liverpool FC,Dominik Szoboszlai,0.2034,0.1813,0.2274,1,0,0
 en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Liverpool FC,Florian Wirtz,0.2029,0.1813,0.2267,1,0,0
 en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Liverpool FC,Cody Gakpo,0.1498,0.0645,0.1623,1,2,1
-en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Tottenham Hotspur FC,Dominic Solanke,0.1413,0.1248,0.1524,1,0,0
-en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Tottenham Hotspur FC,James Maddison,0.1298,0.1813,0.139,1,1,1
-en.1|2026-12-19|Liverpool FC|Tottenham Hotspur FC,en.1,2026-12-19,2026-12-15,Tottenham Hotspur FC,Jan Paul van Hecke,0.0876,0.1248,0.0917,1,0,0
 en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,2026-12-15,Chelsea FC,Cole Palmer,0.2369,0.2341,0.2703,1,0,0
 en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,2026-12-15,Chelsea FC,Morgan Rogers,0.2219,0.3297,0.2509,1,0,0
 en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,2026-12-15,Chelsea FC,Pedro Neto,0.1627,0.1813,0.1776,1,0,0
@@ -1329,6 +1329,12 @@ en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,2026-12-15,Aston Villa
 en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,2026-12-15,Aston Villa FC,Taylor Harwood-Bellis,0.0342,0.0,0.0348,1,0,0
 en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,2026-12-15,Aston Villa FC,Victor Lindelöf,0.0341,0.0,0.0347,0,0,0
 en.1|2026-12-19|Chelsea FC|Aston Villa FC,en.1,2026-12-21,2026-12-15,Aston Villa FC,Tyrone Mings,0.0329,0.0,0.0335,1,0,0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Abdessamad Ezzalzouli,0.1887,0.2684,0.2092,1,0,0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Rodrigo Riquelme,0.1398,0.171,0.1505,1,0,0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Cucho Hernández,0.1388,0.171,0.1494,1,0,0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Isco,0.1346,0.2212,0.1445,1,0,0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Troy Parrott,0.1171,0.1175,0.1246,1,0,0
+es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Bartra,0.0959,0.171,0.1009,1,0,0
 es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Athletic Club,Álex Berenguer,0.274,0.2974,0.3202,1,0,0
 es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Athletic Club,Iñaki Williams,0.1814,0.1618,0.2002,1,0,0
 es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Athletic Club,Nico Williams,0.1787,0.1618,0.1968,1,1,1
@@ -1336,9 +1342,3 @@ es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,At
 es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Athletic Club,Oihan Sancet,0.1338,0.1618,0.1437,1,0,0
 es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Athletic Club,Aitor Paredes Casamichana,0.0884,0.111,0.0925,1,0,0
 es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Athletic Club,Aymeric Laporte,0.0884,0.111,0.0925,1,0,0
-es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Abdessamad Ezzalzouli,0.1887,0.2684,0.2092,1,0,0
-es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Rodrigo Riquelme,0.1398,0.171,0.1505,1,0,0
-es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Cucho Hernández,0.1388,0.171,0.1494,1,0,0
-es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Isco,0.1346,0.2212,0.1445,1,0,0
-es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Troy Parrott,0.1171,0.1175,0.1246,1,0,0
-es.1|2026-12-20|Athletic Club|Real Betis Balompié,es.1,2026-12-21,2026-12-15,Real Betis Balompié,Bartra,0.0959,0.171,0.1009,1,0,0
