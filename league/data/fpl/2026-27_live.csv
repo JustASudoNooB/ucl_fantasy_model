@@ -3387,3 +3387,689 @@ element,name,position,team,fixture,kickoff_time,minutes,starts,goals_scored,expe
 681,Afner Bernardinho Cá,FWD,Newcastle,147,2026-12-12T15:00:00Z,0.0,0.0,0.0,0.0,,False,15,Ipswich Town
 682,Talla Ndiaye,DEF,Liverpool,148,2026-12-12T15:00:00Z,0.0,0.0,0.0,0.0,,True,15,Leeds
 683,Daniel Armer,DEF,Man Utd,144,2026-12-13T19:00:00Z,0.0,0.0,0.0,0.0,,False,15,Crystal Palace
+1,David Raya Martín,GKP,Arsenal,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.0,,True,16,Man Utd
+2,Kepa Arrizabalaga Revuelta,GKP,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+3,Illan Meslier,GKP,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+4,Gabriel dos Santos Magalhães,DEF,Arsenal,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.0,,True,16,Man Utd
+5,Jurriën Timber,DEF,Arsenal,151,2026-12-20T16:30:00Z,15.0,0.0,0.0,0.0,,True,16,Man Utd
+6,William Saliba,DEF,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+7,Myles Lewis-Skelly,MID,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+8,Riccardo Calafiori,DEF,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+9,Piero Hincapié,DEF,Arsenal,151,2026-12-20T16:30:00Z,90.0,1.0,1.0,0.14,,True,16,Man Utd
+10,Benjamin White,DEF,Arsenal,151,2026-12-20T16:30:00Z,74.0,1.0,0.0,0.0,,True,16,Man Utd
+11,Cristhian Mosquera,DEF,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+12,Bukayo Saka,MID,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+13,Declan Rice,MID,Arsenal,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.0,,True,16,Man Utd
+14,Eberechi Eze,MID,Arsenal,151,2026-12-20T16:30:00Z,15.0,0.0,0.0,0.0,,True,16,Man Utd
+15,Martin Ødegaard,MID,Arsenal,151,2026-12-20T16:30:00Z,82.0,1.0,0.0,0.0,,True,16,Man Utd
+16,Noni Madueke,MID,Arsenal,151,2026-12-20T16:30:00Z,74.0,1.0,0.0,0.36,,True,16,Man Utd
+17,Mikel Merino Zazón,MID,Arsenal,151,2026-12-20T16:30:00Z,7.0,0.0,0.0,0.0,,True,16,Man Utd
+18,Gabriel Martinelli Silva,MID,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+19,Martín Zubimendi Ibáñez,MID,Arsenal,151,2026-12-20T16:30:00Z,7.0,0.0,0.0,0.0,,True,16,Man Utd
+20,Max Dowman,MID,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+21,Christian Nørgaard,MID,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+22,Ethan Nwaneri,MID,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+23,Fábio Ferreira Vieira,MID,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+24,Reiss Nelson,MID,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+25,Viktor Gyökeres,FWD,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+26,Kai Havertz,FWD,Arsenal,151,2026-12-20T16:30:00Z,90.0,1.0,1.0,0.49,,True,16,Man Utd
+27,Gabriel Fernando de Jesus,FWD,Arsenal,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,True,16,Man Utd
+28,Emiliano Martínez Romero,GKP,Chelsea,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.0,,True,16,Aston Villa
+29,Marco Bizot,GKP,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+30,Lucas Digne,DEF,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+31,Ezri Konsa Ngoyo,DEF,Arsenal,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.01,,True,16,Man Utd
+32,Matty Cash,DEF,Aston Villa,155,2026-12-21T20:00:00Z,77.0,1.0,0.0,0.0,,False,16,Chelsea
+33,Tyrone Mings,DEF,Aston Villa,155,2026-12-21T20:00:00Z,12.0,0.0,0.0,0.0,,False,16,Chelsea
+34,Pau Torres,DEF,Aston Villa,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.0,,False,16,Chelsea
+35,Lamare Bogarde,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+36,Ian Maatsen,DEF,Aston Villa,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.29,,False,16,Chelsea
+37,Victor Lindelöf,DEF,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+38,Andrés García,DEF,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+39,Kosta Nedeljkovic,DEF,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+40,Morgan Rogers,MID,Chelsea,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.1,,True,16,Aston Villa
+41,Emiliano Buendía Stati,MID,Aston Villa,155,2026-12-21T20:00:00Z,12.0,0.0,0.0,0.0,,False,16,Chelsea
+42,Evann Guessand,MID,Crystal Palace,160,2026-12-20T14:00:00Z,10.0,0.0,0.0,0.0,,False,16,Sunderland
+43,Youri Tielemans,MID,Man Utd,151,2026-12-20T16:30:00Z,24.0,0.0,0.0,0.0,,False,16,Arsenal
+44,Leon Bailey,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+45,John McGinn,MID,Aston Villa,155,2026-12-21T20:00:00Z,87.0,1.0,0.0,0.08,,False,16,Chelsea
+46,Ross Barkley,MID,Aston Villa,155,2026-12-21T20:00:00Z,2.0,0.0,0.0,0.0,,False,16,Chelsea
+47,Boubacar Kamara,MID,Aston Villa,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.0,,False,16,Chelsea
+48,Amadou Onana,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+49,Samuel Iling-Junior,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+50,Bradley Burrowes,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+51,George Hemmings,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+52,Alysson Edward Franco da Rocha dos Santos,MID,Aston Villa,155,2026-12-21T20:00:00Z,72.0,1.0,2.0,0.88,,False,16,Chelsea
+53,Johan Manzambi,MID,Aston Villa,155,2026-12-21T20:00:00Z,77.0,1.0,0.0,0.02,,False,16,Chelsea
+54,Joao Gomes,MID,Aston Villa,155,2026-12-21T20:00:00Z,54.0,1.0,0.0,0.0,,False,16,Chelsea
+55,Ollie Watkins,FWD,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+56,Tammy Abraham,FWD,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+57,Đorđe Petrović,GKP,Bournemouth,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,True,16,Coventry City
+58,Fraser Forster,GKP,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+59,Will Dennis,GKP,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+60,James Hill,DEF,Bournemouth,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.02,,True,16,Coventry City
+61,Adrien Truffert,DEF,Bournemouth,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.02,,True,16,Coventry City
+62,Bafodé Diakité,DEF,Bournemouth,152,2026-12-19T15:00:00Z,24.0,0.0,0.0,0.0,,True,16,Coventry City
+63,Veljko Milosavljevic,DEF,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+64,Adam Smith,DEF,Bournemouth,152,2026-12-19T15:00:00Z,65.0,1.0,0.0,0.09,,True,16,Coventry City
+65,Julián Araujo Zúñiga,DEF,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+66,Julio Soler Barreto,DEF,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+67,Rayan Vitor Simplício Rocha,MID,Bournemouth,152,2026-12-19T15:00:00Z,25.0,0.0,0.0,0.0,,True,16,Coventry City
+68,Marcus Tavernier,MID,Bournemouth,152,2026-12-19T15:00:00Z,80.0,1.0,0.0,0.11,,True,16,Coventry City
+69,Alex Scott,MID,Bournemouth,152,2026-12-19T15:00:00Z,56.0,1.0,0.0,0.0,,True,16,Coventry City
+70,Justin Kluivert,MID,Bournemouth,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.03,,True,16,Coventry City
+71,Lewis Cook,MID,Bournemouth,152,2026-12-19T15:00:00Z,33.0,0.0,0.0,0.0,,True,16,Coventry City
+72,Ben Gannon-Doak,MID,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+73,Tyler Adams,MID,Bournemouth,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.02,,True,16,Coventry City
+74,David Brooks,MID,Bournemouth,152,2026-12-19T15:00:00Z,9.0,0.0,0.0,0.28,,True,16,Coventry City
+75,Ryan Christie,MID,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+76,Alex Tóth,MID,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+77,Amine Adli,MID,Bournemouth,152,2026-12-19T15:00:00Z,64.0,1.0,0.0,0.15,,True,16,Coventry City
+78,Junior Kroupi,MID,Bournemouth,152,2026-12-19T15:00:00Z,25.0,0.0,0.0,0.14,,True,16,Coventry City
+79,Francisco Evanilson de Lima Barbosa,FWD,Bournemouth,152,2026-12-19T15:00:00Z,64.0,1.0,0.0,0.04,,True,16,Coventry City
+80,Enes Ünal,FWD,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+81,Álvaro Rodríguez,FWD,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+82,Caoimhín Kelleher,GKP,Brentford,153,2026-12-19T12:30:00Z,30.0,1.0,0.0,0.0,,True,16,Newcastle
+83,Hákon Rafn Valdimarsson,GKP,Brentford,153,2026-12-19T12:30:00Z,57.0,0.0,0.0,0.0,,True,16,Newcastle
+84,Nathan Collins,DEF,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+85,Sepp van den Berg,DEF,Brentford,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.2,,True,16,Newcastle
+86,Keane Lewis-Potter,MID,Brentford,153,2026-12-19T12:30:00Z,62.0,1.0,0.0,0.13,,True,16,Newcastle
+87,Kristoffer Ajer,DEF,Brentford,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.17,,True,16,Newcastle
+88,Michael Kayode,DEF,Brentford,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.0,,True,16,Newcastle
+89,Rico Henry,DEF,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+90,Aaron Hickey,DEF,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+91,Ethan Pinnock,DEF,Coventry City,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Bournemouth
+92,Kim Ji-soo,DEF,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+93,Jannik Schuster,DEF,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+94,Kevin Schade,MID,Brentford,153,2026-12-19T12:30:00Z,27.0,0.0,0.0,0.04,,True,16,Newcastle
+95,Dango Ouattara,MID,Brentford,153,2026-12-19T12:30:00Z,62.0,1.0,1.0,0.39,,True,16,Newcastle
+96,Mikkel Damsgaard,MID,Brentford,153,2026-12-19T12:30:00Z,32.0,1.0,0.0,0.0,,True,16,Newcastle
+97,Mathias Jensen,MID,Brentford,153,2026-12-19T12:30:00Z,9.0,0.0,0.0,0.0,,True,16,Newcastle
+98,Vitaly Janelt,MID,Brentford,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.0,,True,16,Newcastle
+99,Antoni Milambo,MID,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+100,Fábio Freitas Gouveia Carvalho,MID,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+101,Jordan Henderson,MID,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+102,Yehor Yarmoliuk,MID,Brentford,153,2026-12-19T12:30:00Z,27.0,0.0,0.0,0.06,,True,16,Newcastle
+103,Josh Dasilva,MID,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+104,Frank Onyeka,MID,Coventry City,152,2026-12-19T15:00:00Z,45.0,0.0,0.0,0.0,,False,16,Bournemouth
+105,Jaidon Anthony,MID,Brentford,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.13,,True,16,Newcastle
+106,Igor Thiago Nascimento Rodrigues,FWD,Brentford,153,2026-12-19T12:30:00Z,80.0,1.0,0.0,0.37,,True,16,Newcastle
+107,Kaye Furo,FWD,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+108,Callum Wilson,FWD,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+109,Bart Verbruggen,GKP,Brighton,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,True,16,Ipswich Town
+110,Carl Rushworth,GKP,Coventry City,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Bournemouth
+111,Jason Steele,GKP,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+112,Jan Paul van Hecke,DEF,Spurs,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.16,,False,16,Liverpool
+113,Ferdi Kadıoğlu,DEF,Brighton,154,2026-12-20T14:00:00Z,86.0,1.0,0.0,0.0,,True,16,Ipswich Town
+114,Olivier Boscagli,DEF,Brighton,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.01,,True,16,Ipswich Town
+115,Maxim De Cuyper,DEF,Brighton,154,2026-12-20T14:00:00Z,86.0,1.0,0.0,0.55,,True,16,Ipswich Town
+116,Lewis Dunk,DEF,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+117,Diego Coppola,DEF,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+118,Igor Julio dos Santos de Paulo,DEF,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+119,João Pedro Loureiro da Costa,DEF,Brighton,154,2026-12-20T14:00:00Z,3.0,0.0,0.0,0.0,,True,16,Ipswich Town
+120,Michael Svoboda,DEF,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+121,Mitoma Kaoru,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+122,Yankuba Minteh,MID,Brighton,154,2026-12-20T14:00:00Z,10.0,0.0,1.0,0.81,,True,16,Ipswich Town
+123,Jack Hinshelwood,MID,Brighton,154,2026-12-20T14:00:00Z,73.0,1.0,0.0,0.65,,True,16,Ipswich Town
+124,Pascal Groß,MID,Brighton,154,2026-12-20T14:00:00Z,90.0,1.0,1.0,0.06,,True,16,Ipswich Town
+125,Georginio Rutter,FWD,Brighton,154,2026-12-20T14:00:00Z,10.0,0.0,0.0,0.02,,True,16,Ipswich Town
+126,Matt O'Riley,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+127,Diego Gómez Amarilla,MID,Brighton,154,2026-12-20T14:00:00Z,79.0,1.0,2.0,0.49,,True,16,Ipswich Town
+128,Facundo Buonanotte,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+129,Yasin Ayari,MID,Brighton,154,2026-12-20T14:00:00Z,16.0,0.0,0.0,0.09,,True,16,Ipswich Town
+130,Mats Wieffer,DEF,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+131,Carlos Baleba,MID,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+132,Harry Howell,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+133,Tom Watson,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+134,Nehemiah Oriola,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+135,Zadok Yohanna,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+136,Danny Welbeck,FWD,Chelsea,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.29,,True,16,Aston Villa
+137,Stefanos Tzimas,FWD,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+138,Charalampos Kostoulas,FWD,Brighton,154,2026-12-20T14:00:00Z,79.0,1.0,0.0,0.23,,True,16,Ipswich Town
+139,Evan Ferguson,FWD,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+140,Robert Lynch Sánchez,GKP,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+141,Filip Jörgensen,GKP,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+142,Reece James,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+143,Trevoh Chalobah,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+144,Malo Gusto,DEF,Chelsea,155,2026-12-21T20:00:00Z,61.0,1.0,0.0,0.03,,True,16,Aston Villa
+145,Wesley Fofana,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+146,Benoît Badiashile Mukinayi,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+147,Tosin Adarabioyo,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+148,Jorrel Hato,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+149,Levi Samuels Colwill,DEF,Chelsea,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.05,,True,16,Aston Villa
+150,Mamadou Sarr,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+151,Josh Acheampong,DEF,Chelsea,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.0,,True,16,Aston Villa
+152,Marco Palestra,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+153,Axel Disasi,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.12,,False,16,Sunderland
+154,Cole Palmer,MID,Chelsea,155,2026-12-21T20:00:00Z,28.0,0.0,0.0,0.17,,True,16,Aston Villa
+155,Enzo Fernández,MID,Man City,158,2026-12-19T15:00:00Z,77.0,1.0,0.0,0.12,,True,16,Hull City
+156,Pedro Lomba Neto,MID,Chelsea,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.25,,True,16,Aston Villa
+157,Estêvão Almeida de Oliveira Gonçalves,MID,Chelsea,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.19,,True,16,Aston Villa
+158,Jamie Bynoe-Gittens,MID,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+159,Moisés Caicedo Corozo,MID,Chelsea,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.0,,True,16,Aston Villa
+160,Alejandro Garnacho Ferreyra,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+161,Roméo Lavia,MID,Chelsea,155,2026-12-21T20:00:00Z,61.0,1.0,0.0,0.0,,True,16,Aston Villa
+162,Andrey Nascimento dos Santos,MID,Man Utd,151,2026-12-20T16:30:00Z,65.0,1.0,0.0,0.0,,False,16,Arsenal
+163,Dário Luís Essugo,MID,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+164,Geovany Quenda,MID,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+165,João Pedro Junqueira de Jesus,FWD,Chelsea,155,2026-12-21T20:00:00Z,28.0,0.0,0.0,0.03,,True,16,Aston Villa
+166,Nicolas Jackson,FWD,Aston Villa,155,2026-12-21T20:00:00Z,87.0,1.0,0.0,0.14,,False,16,Chelsea
+167,Liam Delap,FWD,Nott'm Forest,159,2026-12-20T14:00:00Z,67.0,1.0,1.0,0.66,,True,16,Everton
+168,Marc Guiu Paz,FWD,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+169,Shumaira Mheuka,FWD,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+170,Emmanuel Emegha,FWD,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+171,Oliver Dovin,GKP,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+172,Ben Wilson,GKP,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+173,Bobby Thomas,DEF,Coventry City,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Bournemouth
+174,Liam Kitching,DEF,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+175,Milan van Ewijk,DEF,Coventry City,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Bournemouth
+176,Jay Dasilva,DEF,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+177,Kaine Kesler-Hayden,DEF,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+178,Jake Bidwell,DEF,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+179,Joel Latibeaudiere,DEF,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+180,Luke Woolfenden,DEF,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+181,Miguel Brau,DEF,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+182,Aurèle Amenda,DEF,Coventry City,152,2026-12-19T15:00:00Z,64.0,1.0,0.0,0.0,,False,16,Bournemouth
+183,Jack Rudoni,MID,Coventry City,152,2026-12-19T15:00:00Z,63.0,1.0,0.0,0.0,,False,16,Bournemouth
+184,Matt Grimes,MID,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+185,Tatsuhiro Sakamoto,MID,Coventry City,152,2026-12-19T15:00:00Z,26.0,0.0,1.0,0.17,,False,16,Bournemouth
+186,Ephron Mason-Clark,MID,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+187,Josh Eccles,MID,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+188,Victor Torp,MID,Coventry City,152,2026-12-19T15:00:00Z,80.0,1.0,0.0,0.03,,False,16,Bournemouth
+189,George Shepherd,MID,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+190,Loum Tchaouna,MID,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+191,Raphael Borges Rodrigues,MID,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+192,Kai Andrews,MID,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+193,Haji Wright,FWD,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+194,Brandon Thomas-Asante,FWD,Coventry City,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.84,,False,16,Bournemouth
+195,Ellis Simms,FWD,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+196,Jahnoah Markelo,FWD,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+197,Norman Bassette,FWD,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+198,Dean Henderson,GKP,Crystal Palace,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Sunderland
+199,Walter Benítez,GKP,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+200,Maxence Lacroix,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+201,Daniel Muñoz Mejía,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,True,16,Everton
+202,Chris Richards,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Sunderland
+203,Jaydee Canvot,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+204,Tyrick Mitchell,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+205,Borna Sosa,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+206,Chadi Riad Dnanou,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+207,Oscar Mingueza,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Sunderland
+208,Ismaïla Sarr,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+209,Brennan Johnson,MID,Everton,159,2026-12-20T14:00:00Z,6.0,0.0,0.0,0.11,,False,16,Nott'm Forest
+210,Adam Wharton,MID,Crystal Palace,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Sunderland
+211,Yéremy Pino Santos,MID,Crystal Palace,160,2026-12-20T14:00:00Z,79.0,1.0,0.0,0.07,,False,16,Sunderland
+212,Will Hughes,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+213,Jefferson Lerma Solís,MID,Crystal Palace,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.02,,False,16,Sunderland
+214,Daichi Kamada,MID,Crystal Palace,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.1,,False,16,Sunderland
+215,Justin Devenny,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+216,Romain Esse,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+217,Matheus França de Oliveira,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+218,Cheick Doucouré,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+219,Jesurun Rak-Sakyi,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+220,Rio Cardines,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+221,Joél Drakes-Thomas,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+222,Jørgen Strand Larsen,FWD,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+223,Jean-Philippe Mateta,FWD,Crystal Palace,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Sunderland
+224,Eddie Nketiah,FWD,Crystal Palace,160,2026-12-20T14:00:00Z,1.0,0.0,0.0,0.0,,False,16,Sunderland
+225,Christantus Uche,FWD,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+226,Jordan Pickford,GKP,Everton,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Nott'm Forest
+227,Mark Travers,GKP,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+228,Tom King,GKP,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+229,James Tarkowski,DEF,Everton,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Nott'm Forest
+230,Jarrad Branthwaite,DEF,Everton,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Nott'm Forest
+231,Michael Keane,DEF,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+232,Jake O'Brien,DEF,Everton,159,2026-12-20T14:00:00Z,45.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+233,Vitalii Mykolenko,DEF,Everton,159,2026-12-20T14:00:00Z,83.0,1.0,0.0,0.0,,False,16,Nott'm Forest
+234,Nathan Patterson,DEF,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+235,Adam Aznou,DEF,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+236,Kiernan Dewsbury-Hall,MID,Everton,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.09,,False,16,Nott'm Forest
+237,Iliman Ndiaye,MID,Man City,158,2026-12-19T15:00:00Z,77.0,1.0,0.0,0.28,,True,16,Hull City
+238,Jack Grealish,MID,Everton,159,2026-12-20T14:00:00Z,45.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+239,James Garner,MID,Everton,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.13,,False,16,Nott'm Forest
+240,Tim Iroegbunam,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+241,Dwight McNeil,MID,Crystal Palace,160,2026-12-20T14:00:00Z,45.0,0.0,0.0,0.0,,False,16,Sunderland
+242,Tyrique George,MID,Everton,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.05,,False,16,Nott'm Forest
+243,Carlos Alcaraz Durán,MID,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+244,Harrison Armstrong,MID,Everton,159,2026-12-20T14:00:00Z,45.0,0.0,1.0,0.25,,False,16,Nott'm Forest
+245,Tyler Dibling,MID,Everton,159,2026-12-20T14:00:00Z,45.0,1.0,0.0,0.0,,False,16,Nott'm Forest
+246,Merlin Röhl,MID,Everton,159,2026-12-20T14:00:00Z,45.0,1.0,0.0,0.0,,False,16,Nott'm Forest
+247,Hayden Hackney,MID,Everton,159,2026-12-20T14:00:00Z,45.0,1.0,0.0,0.06,,False,16,Nott'm Forest
+248,Norberto Bercique Gomes Betuncal,FWD,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+249,Thierno Barry,FWD,Everton,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.11,,False,16,Nott'm Forest
+250,Bernd Leno,GKP,Fulham,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Leeds
+251,Benjamin Lecomte,GKP,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+252,Alfie McNally,GKP,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+253,Joachim Andersen,DEF,Fulham,156,2026-12-19T15:00:00Z,22.0,0.0,0.0,0.04,,False,16,Leeds
+254,Antonee Robinson,DEF,Fulham,156,2026-12-19T15:00:00Z,48.0,1.0,0.0,0.04,,False,16,Leeds
+255,Jorge Cuenca Barreno,DEF,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+256,Kenny Tete,DEF,Fulham,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Leeds
+257,Calvin Bassey,DEF,Fulham,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Leeds
+258,Timothy Castagne,DEF,Fulham,156,2026-12-19T15:00:00Z,81.0,1.0,0.0,0.0,,False,16,Leeds
+259,Issa Diop,DEF,Ipswich Town,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.46,,False,16,Brighton
+260,Harry Wilson,MID,Leeds,156,2026-12-19T15:00:00Z,87.0,1.0,0.0,0.2,,True,16,Fulham
+261,Alex Iwobi,MID,Fulham,156,2026-12-19T15:00:00Z,67.0,1.0,0.0,0.0,,False,16,Leeds
+262,Emile Smith Rowe,MID,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+263,Kevin Santos Lopes de Macedo,MID,Fulham,156,2026-12-19T15:00:00Z,8.0,0.0,0.0,0.0,,False,16,Leeds
+264,Oscar Bobb,MID,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+265,Sander Berge,MID,Fulham,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.17,,False,16,Leeds
+266,Tom Cairney,MID,Fulham,156,2026-12-19T15:00:00Z,45.0,1.0,0.0,0.0,,False,16,Leeds
+267,Saša Lukić,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+268,Josh King,MID,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+269,Ryan Sessegnon,DEF,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+270,Harrison Reed,MID,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+271,Rodrigo Muniz Carvalho,FWD,Fulham,156,2026-12-19T15:00:00Z,67.0,1.0,0.0,0.04,,False,16,Leeds
+272,Jonah Kusi-Asare,FWD,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+273,Dillon Phillips,GKP,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+274,Jack Butland,GKP,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+275,Harvey Cartwright,GKP,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+276,Thimothée Lo-Tutala,GKP,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+277,John Egan,DEF,Hull City,158,2026-12-19T15:00:00Z,82.0,1.0,0.0,0.0,,False,16,Man City
+278,Charlie Hughes,DEF,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+279,Semi Ajayi,DEF,Hull City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Man City
+280,Lewie Coyle,DEF,Hull City,158,2026-12-19T15:00:00Z,45.0,1.0,0.0,0.0,,False,16,Man City
+281,Cody Drameh,DEF,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+282,Ryan Giles,DEF,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+283,Matty Jacob,DEF,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+284,Cathal McCarthy,DEF,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+285,Paddy McNair,DEF,Hull City,158,2026-12-19T15:00:00Z,7.0,0.0,0.0,0.0,,False,16,Man City
+286,Mohamed Belloumi,MID,Hull City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.19,,False,16,Man City
+287,Liam Millar,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+288,Kieran Dowell,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+289,Matt Crooks,MID,Hull City,158,2026-12-19T15:00:00Z,73.0,1.0,0.0,0.0,,False,16,Man City
+290,Regan Slater,MID,Hull City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Man City
+291,Eliot Matazo,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+292,Abdülkadir Ömür,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+293,Abu Kamara,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+294,Óscar Zambrano,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+295,Oli McBurnie,FWD,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+296,David Akintola,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+297,Darko Gyabi,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+298,Enis Destan,FWD,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+299,Mason Burstow,FWD,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+300,Christian Walton,GKP,Ipswich Town,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Brighton
+301,Alex Palmer,GKP,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+302,David Button,GKP,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+303,Cédric Kipré,DEF,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+304,Dara O'Shea,DEF,Ipswich Town,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Brighton
+305,Leif Davis,DEF,Ipswich Town,154,2026-12-20T14:00:00Z,19.0,1.0,0.0,0.0,,False,16,Brighton
+306,Jacob Greaves,DEF,Ipswich Town,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Brighton
+307,Ben Johnson,DEF,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+308,Darnell Furlong,DEF,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+309,Marcelino Núñez,MID,Ipswich Town,154,2026-12-20T14:00:00Z,10.0,0.0,0.0,0.0,,False,16,Brighton
+310,Azor Matusiwa,MID,Ipswich Town,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,False,16,Brighton
+311,Wes Burns,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+312,Jack Taylor,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+313,Jack Clarke,MID,Ipswich Town,154,2026-12-20T14:00:00Z,28.0,0.0,0.0,0.0,,False,16,Brighton
+314,Chiedozie Ogbene,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+315,Abdul Fatawu,MID,Ipswich Town,154,2026-12-20T14:00:00Z,70.0,0.0,0.0,0.11,,False,16,Brighton
+316,Emersonn Correia da Silva,FWD,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+317,George Hirst,FWD,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+318,Jaden Philogene,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+319,Sam Szmodics,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+320,Chuba Akpom,FWD,Ipswich Town,154,2026-12-20T14:00:00Z,27.0,0.0,0.0,0.1,,False,16,Brighton
+321,Sindre Walle Egeli,FWD,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+322,Ali Al-Hamadi,FWD,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+323,Kasey McAteer,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+324,Anis Mehmeti,MID,Ipswich Town,154,2026-12-20T14:00:00Z,10.0,0.0,0.0,0.1,,False,16,Brighton
+325,Karl Darlow,GKP,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+326,Lucas Estella Perri,GKP,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+327,Jaka Bijol,DEF,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+328,Pascal Struijk,DEF,Brighton,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.34,,True,16,Ipswich Town
+329,Joe Rodon,DEF,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+330,Jayden Bogle,DEF,Leeds,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.3,,True,16,Fulham
+331,Gabriel Gudmundsson,DEF,Leeds,156,2026-12-19T15:00:00Z,61.0,1.0,0.0,0.0,,True,16,Fulham
+332,James Justin,DEF,Leeds,156,2026-12-19T15:00:00Z,61.0,1.0,0.0,0.0,,True,16,Fulham
+333,Sebastiaan Bornauw,DEF,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+334,Tarik Muharemović,DEF,Leeds,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.02,,True,16,Fulham
+335,Anton Stach,MID,Leeds,156,2026-12-19T15:00:00Z,28.0,0.0,0.0,0.08,,True,16,Fulham
+336,Noah Okafor,MID,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+337,Brenden Aaronson,MID,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+338,Ethan Ampadu,MID,Leeds,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.02,,True,16,Fulham
+339,Sean Longstaff,MID,Leeds,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,True,16,Fulham
+340,Joe Gelhardt,MID,Hull City,158,2026-12-19T15:00:00Z,7.0,0.0,0.0,0.0,,False,16,Man City
+341,Wilfried Gnonto,MID,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+342,Jack Harrison,MID,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+343,Daniel James,MID,Leeds,156,2026-12-19T15:00:00Z,28.0,0.0,1.0,0.58,,True,16,Fulham
+344,Ilia Gruev,MID,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+345,Tanaka Ao,MID,Leeds,156,2026-12-19T15:00:00Z,61.0,1.0,0.0,0.08,,True,16,Fulham
+346,Dominic Calvert-Lewin,FWD,Leeds,156,2026-12-19T15:00:00Z,90.0,1.0,2.0,2.56,,True,16,Fulham
+347,Lukas Nmecha,FWD,Leeds,156,2026-12-19T15:00:00Z,2.0,0.0,0.0,0.0,,True,16,Fulham
+348,Joël Piroe,FWD,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+349,Mateo Joseph Fernández-Regatillo,FWD,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+350,Alisson Becker,GKP,Liverpool,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.0,,True,16,Spurs
+351,Giorgi Mamardashvili,GKP,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+352,Freddie Woodman,GKP,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+353,Armin Pecsi,GKP,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+354,Vitezslav Jaros,GKP,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+355,Harvey Davies,GKP,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+356,Virgil van Dijk,DEF,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+357,Jeremie Frimpong,DEF,Liverpool,157,2026-12-19T17:30:00Z,12.0,0.0,0.0,0.05,,True,16,Spurs
+358,Milos Kerkez,DEF,Liverpool,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.0,,True,16,Spurs
+359,Joe Gomez,DEF,Liverpool,157,2026-12-19T17:30:00Z,2.0,0.0,0.0,0.0,,True,16,Spurs
+360,Conor Bradley,DEF,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+361,Wellity Lucky,DEF,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+362,Jeremy Jacquet,DEF,Liverpool,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.05,,True,16,Spurs
+363,Giovanni Leoni,DEF,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+364,Kostas Tsimikas,DEF,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+365,Calvin Ramsay,DEF,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+366,Florian Wirtz,MID,Liverpool,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.24,,True,16,Spurs
+367,Cody Gakpo,MID,Liverpool,157,2026-12-19T17:30:00Z,87.0,1.0,2.0,0.47,,True,16,Spurs
+368,Dominik Szoboszlai,MID,Liverpool,157,2026-12-19T17:30:00Z,77.0,1.0,0.0,0.01,,True,16,Spurs
+369,Rio Ngumoha,MID,Liverpool,157,2026-12-19T17:30:00Z,2.0,0.0,0.0,0.0,,True,16,Spurs
+370,Federico Chiesa,MID,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+371,Ryan Gravenberch,MID,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+372,Alexis Mac Allister,MID,Liverpool,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.25,,True,16,Spurs
+373,Curtis Jones,MID,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+374,Endo Wataru,MID,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+375,Trey Nyoni,MID,Liverpool,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.0,,True,16,Spurs
+376,Stefan Bajčetić Maquieira,MID,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+377,Victor Munoz,MID,Liverpool,157,2026-12-19T17:30:00Z,13.0,0.0,0.0,0.0,,True,16,Spurs
+378,James McConnell,MID,Liverpool,157,2026-12-19T17:30:00Z,1.0,0.0,0.0,0.0,,True,16,Spurs
+379,Alexander Isak,FWD,Liverpool,157,2026-12-19T17:30:00Z,76.0,1.0,0.0,0.51,,True,16,Spurs
+380,Hugo Ekitiké,FWD,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+381,Lewis Koumas,MID,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+382,Jayden Danns,FWD,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+383,Harvey Elliott,MID,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+384,Gianluigi Donnarumma,GKP,Man City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,True,16,Hull City
+385,James Trafford,GKP,Leeds,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,True,16,Fulham
+386,Marcus Bettinelli,GKP,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+387,Nico O'Reilly,DEF,Man City,158,2026-12-19T15:00:00Z,12.0,0.0,0.0,0.0,,True,16,Hull City
+388,Marc Guéhi,DEF,Man City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,True,16,Hull City
+389,Matheus Nunes,DEF,Man City,158,2026-12-19T15:00:00Z,7.0,0.0,0.0,0.0,,True,16,Hull City
+390,Rúben dos Santos Gato Alves Dias,DEF,Man City,158,2026-12-19T15:00:00Z,82.0,1.0,0.0,0.0,,True,16,Hull City
+391,Joško Gvardiol,DEF,Man City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.23,,True,16,Hull City
+392,Rayan Aït-Nouri,DEF,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+393,Abdukodir Khusanov,DEF,Man City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.01,,True,16,Hull City
+394,Max Alleyne,DEF,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+395,Rico Lewis,DEF,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+396,Vitor de Oliveira Nunes dos Reis,DEF,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+397,Antoine Semenyo,MID,Man City,158,2026-12-19T15:00:00Z,12.0,0.0,0.0,0.09,,True,16,Hull City
+398,Phil Foden,MID,Man City,158,2026-12-19T15:00:00Z,6.0,0.0,0.0,0.0,,True,16,Hull City
+399,Rayan Cherki,MID,Man City,158,2026-12-19T15:00:00Z,83.0,1.0,0.0,0.17,,True,16,Hull City
+400,Jérémy Doku,MID,Man City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.05,,True,16,Hull City
+401,Omar Marmoush,FWD,Spurs,157,2026-12-19T17:30:00Z,19.0,0.0,0.0,0.11,,False,16,Liverpool
+402,Rodrigo 'Rodri' Hernandez Cascante,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+403,Sávio Moreira de Oliveira,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+404,Tijjani Reijnders,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+405,Nico González Iglesias,MID,Newcastle,153,2026-12-19T12:30:00Z,75.0,1.0,0.0,0.0,,False,16,Brentford
+406,Mateo Kovačić,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+407,Claudio Echeverri,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+408,Kalvin Phillips,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+409,Divine Mukasa,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+410,Jeremy Monga,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+411,Erling Haaland,FWD,Man City,158,2026-12-19T15:00:00Z,90.0,1.0,2.0,1.17,,True,16,Hull City
+412,Senne Lammens,GKP,Man Utd,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.0,,False,16,Arsenal
+413,Altay Bayındır,GKP,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+414,Tom Heaton,GKP,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+415,Patrick Dorgu,MID,Man Utd,151,2026-12-20T16:30:00Z,45.0,0.0,0.0,0.0,,False,16,Arsenal
+416,Matthijs de Ligt,DEF,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+417,Diogo Dalot Teixeira,DEF,Man Utd,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.25,,False,16,Arsenal
+418,Harry Maguire,DEF,Man Utd,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.0,,False,16,Arsenal
+419,Lisandro Martínez,DEF,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+420,Leny Yoro,DEF,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+421,Ayden Heaven,DEF,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+422,Noussair Mazraoui,DEF,Man Utd,151,2026-12-20T16:30:00Z,88.0,1.0,0.0,0.0,,False,16,Arsenal
+423,Luke Shaw,DEF,Man Utd,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.0,,False,16,Arsenal
+424,Harry Amass,DEF,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+425,Tyler Fredricson,DEF,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+426,Bruno Borges Fernandes,MID,Man Utd,151,2026-12-20T16:30:00Z,90.0,1.0,2.0,1.35,,False,16,Arsenal
+427,Bryan Mbeumo,MID,Man Utd,151,2026-12-20T16:30:00Z,78.0,1.0,0.0,0.18,,False,16,Arsenal
+428,Matheus Santos Carneiro da Cunha,MID,Man Utd,151,2026-12-20T16:30:00Z,11.0,0.0,0.0,0.0,,False,16,Arsenal
+429,Marcus Rashford,MID,Man Utd,151,2026-12-20T16:30:00Z,90.0,1.0,0.0,0.54,,False,16,Arsenal
+430,Mason Mount,MID,Man Utd,151,2026-12-20T16:30:00Z,45.0,1.0,0.0,0.35,,False,16,Arsenal
+431,Amad Diallo,MID,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+432,Kobbie Mainoo,MID,Man Utd,151,2026-12-20T16:30:00Z,78.0,1.0,0.0,0.18,,False,16,Arsenal
+433,Manuel Ugarte Ribeiro,MID,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+434,Jack Fletcher,MID,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+435,Shea Lacey,MID,Man Utd,151,2026-12-20T16:30:00Z,12.0,0.0,0.0,0.0,,False,16,Arsenal
+436,Toby Collyer,MID,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+437,Bendito Mantato,MID,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+438,Tyler Fletcher,MID,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+439,Benjamin Sesko,FWD,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+440,Joshua Zirkzee,FWD,Man Utd,151,2026-12-20T16:30:00Z,1.0,0.0,0.0,0.0,,False,16,Arsenal
+441,Chido Obi,FWD,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+442,Nick Pope,GKP,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+443,Mark Gillespie,GKP,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+444,Ewen Jaouen,GKP,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+445,Malick Thiaw,DEF,Newcastle,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.0,,False,16,Brentford
+446,Fabian Schär,DEF,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+447,Sven Botman,DEF,Newcastle,153,2026-12-19T12:30:00Z,31.0,0.0,0.0,0.03,,False,16,Brentford
+448,Dan Burn,DEF,Newcastle,153,2026-12-19T12:30:00Z,58.0,1.0,0.0,0.0,,False,16,Brentford
+449,Lewis Hall,DEF,Newcastle,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.0,,False,16,Brentford
+450,Tino Livramento,DEF,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+451,Alex Murphy,DEF,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+452,Bruno Guimarães Rodriguez Moura,MID,Arsenal,151,2026-12-20T16:30:00Z,82.0,1.0,0.0,0.1,,True,16,Man Utd
+453,Harvey Barnes,MID,Newcastle,153,2026-12-19T12:30:00Z,90.0,1.0,2.0,0.47,,False,16,Brentford
+454,Anthony Elanga,MID,Newcastle,153,2026-12-19T12:30:00Z,7.0,0.0,0.0,0.0,,False,16,Brentford
+455,Sandro Tonali,MID,Spurs,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.07,,False,16,Liverpool
+456,Jacob Ramsey,MID,Newcastle,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.04,,False,16,Brentford
+457,Jacob Murphy,MID,Newcastle,153,2026-12-19T12:30:00Z,82.0,1.0,0.0,0.18,,False,16,Brentford
+458,Joelinton Cássio Apolinário de Lira,MID,Newcastle,153,2026-12-19T12:30:00Z,58.0,1.0,1.0,0.22,,False,16,Brentford
+459,Lewis Miley,MID,Newcastle,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.23,,False,16,Brentford
+460,Joe Willock,MID,Newcastle,153,2026-12-19T12:30:00Z,31.0,0.0,0.0,0.2,,False,16,Brentford
+461,Bazoumana Touré,MID,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+462,Sean Steur,MID,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+463,Nick Woltemade,FWD,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+464,Yoane Wissa,FWD,Newcastle,153,2026-12-19T12:30:00Z,13.0,0.0,0.0,0.03,,False,16,Brentford
+465,William Osula,FWD,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+466,Sean Neave,FWD,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+467,Matz Sels,GKP,Nott'm Forest,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,True,16,Everton
+468,John Victor Maciel Furtado,GKP,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+469,Neco Williams,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,6.0,0.0,0.0,0.0,,True,16,Everton
+470,Felipe Rodrigues da Silva,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+471,Nikola Milenković,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.32,,True,16,Everton
+472,Murillo Costa dos Santos,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+473,Ola Aina,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+474,Jair Paula da Cunha Filho,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.1,,True,16,Everton
+475,Nicolò Savona,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+476,Omar Richards,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+477,Zach Abbott,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+478,Luca Netz,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,83.0,1.0,0.0,0.08,,True,16,Everton
+479,Tyler Bindon,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+480,Morgan Gibbs-White,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.06,,True,16,Everton
+481,Elliot Anderson,MID,Man City,158,2026-12-19T15:00:00Z,82.0,1.0,0.0,0.06,,True,16,Hull City
+482,Callum Hudson-Odoi,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,13.0,0.0,0.0,0.0,,True,16,Everton
+483,Dan Ndoye,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,76.0,1.0,1.0,0.92,,True,16,Everton
+484,Omari Hutchinson,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+485,Dilane Bakwa,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+486,James McAtee,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+487,Nicolás Domínguez,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+488,Ibrahim Sangaré,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,True,16,Everton
+489,Ryan Yates,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,12.0,0.0,0.0,0.0,,True,16,Everton
+490,Chris Wood,FWD,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+491,Igor Jesus Maciel da Cruz,FWD,Nott'm Forest,159,2026-12-20T14:00:00Z,22.0,0.0,0.0,0.0,,True,16,Everton
+492,Taiwo Awoniyi,FWD,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+493,Arnaud Kalimuendo,FWD,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+494,Guglielmo Vicario,GKP,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+495,Brandon Austin,GKP,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+496,Antonín Kinský,GKP,Spurs,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.0,,False,16,Liverpool
+497,Martin Dubravka,GKP,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+498,Marcos Senesi Barón,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+499,Pedro Porro Sauceda,DEF,Spurs,157,2026-12-19T17:30:00Z,88.0,1.0,0.0,0.06,,False,16,Liverpool
+500,Cristian Romero,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+501,Kevin Danso,DEF,Sunderland,160,2026-12-20T14:00:00Z,90.0,1.0,1.0,0.27,,True,16,Crystal Palace
+502,Andrew Robertson,DEF,Spurs,157,2026-12-19T17:30:00Z,70.0,1.0,0.0,0.0,,False,16,Liverpool
+503,Micky van de Ven,DEF,Spurs,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.0,,False,16,Liverpool
+504,Luka Vušković,DEF,Brighton,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,True,16,Ipswich Town
+505,Djed Spence,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+506,Destiny Udogie,DEF,Spurs,157,2026-12-19T17:30:00Z,19.0,0.0,0.0,0.0,,False,16,Liverpool
+507,Ashley Phillips,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+508,Ben Davies,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+509,Jun'ai Byfield,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+510,James Rowswell,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+511,João Victor de Souza Menezes,DEF,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+512,Mohammed Kudus,MID,Spurs,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.12,,False,16,Liverpool
+513,Xavi Simons,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+514,Mathys Tel,MID,Spurs,157,2026-12-19T17:30:00Z,70.0,1.0,0.0,0.03,,False,16,Liverpool
+515,James Maddison,MID,Spurs,157,2026-12-19T17:30:00Z,90.0,1.0,1.0,0.13,,False,16,Liverpool
+516,Rodrigo Bentancur,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+517,Wilson Odobert,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+518,Pape Matar Sarr,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+519,Conor Gallagher,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+520,Lucas Bergvall,MID,Spurs,157,2026-12-19T17:30:00Z,1.0,0.0,0.0,0.0,,False,16,Liverpool
+521,Dejan Kulusevski,MID,Spurs,157,2026-12-19T17:30:00Z,1.0,0.0,0.0,0.0,,False,16,Liverpool
+522,Archie Gray,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+523,Mikey Moore,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+524,Callum Olusesi,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+525,Mateus Fernandes,MID,Spurs,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.0,,False,16,Liverpool
+526,Dominic Solanke-Mitchell,FWD,Spurs,157,2026-12-19T17:30:00Z,88.0,1.0,0.0,0.65,,False,16,Liverpool
+527,Richarlison de Andrade,FWD,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+528,Dane Scarlett,FWD,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+529,Robin Roefs,GKP,Sunderland,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,True,16,Crystal Palace
+530,Anthony Patterson,GKP,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+531,Melker Ellborg,GKP,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+532,Daniel Ballard,DEF,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+533,Nordi Mukiele,DEF,Sunderland,160,2026-12-20T14:00:00Z,90.0,1.0,1.0,0.17,,True,16,Crystal Palace
+534,Trai Hume,DEF,Sunderland,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.31,,True,16,Crystal Palace
+535,Omar Alderete,DEF,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+536,Reinildo Mandava,DEF,Sunderland,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.09,,True,16,Crystal Palace
+537,Jenson Seelt,DEF,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+538,Leo Fuhr Hjelde,DEF,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+539,Luke O'Nien,DEF,Sunderland,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,True,16,Crystal Palace
+540,Arthur Masuaku,DEF,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+541,Thomas Meunier,DEF,Sunderland,160,2026-12-20T14:00:00Z,89.0,1.0,0.0,0.01,,True,16,Crystal Palace
+542,Enzo Le Fée,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+543,Habib Diarra,MID,Sunderland,160,2026-12-20T14:00:00Z,76.0,1.0,0.0,0.17,,True,16,Crystal Palace
+544,Granit Xhaka,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+545,Noah Sadiki,MID,Sunderland,160,2026-12-20T14:00:00Z,27.0,0.0,0.0,0.05,,True,16,Crystal Palace
+546,Simon Adingra,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+547,Romaine Mundle,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+548,Chris Rigg,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+549,Chemsdine Talbi,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+550,Djiamgone Jocelin Ta Bi,MID,Sunderland,160,2026-12-20T14:00:00Z,13.0,0.0,0.0,0.0,,True,16,Crystal Palace
+551,Nilson Angulo,MID,Sunderland,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.04,,True,16,Crystal Palace
+552,Brian Brobbey,FWD,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+553,Wilson Isidor,FWD,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+554,Kayne van Oevelen,GKP,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+555,Remi Matthews,GKP,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+556,Matt Targett,DEF,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+557,Christos Tzolis,MID,Arsenal,151,2026-12-20T16:30:00Z,90.0,1.0,1.0,0.08,,True,16,Man Utd
+558,Xaver Schlager,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,77.0,1.0,0.0,0.12,,True,16,Everton
+559,Aladji Bamba,MID,Newcastle,153,2026-12-19T12:30:00Z,14.0,0.0,0.0,0.05,,False,16,Brentford
+560,Mike Penders,GKP,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+561,Aaron Anselmino,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+562,Daizen Maeda,MID,Ipswich Town,154,2026-12-20T14:00:00Z,61.0,1.0,0.0,0.58,,False,16,Brighton
+563,Hidemasa Morita,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+564,Kjell Scherpen,GKP,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+565,Mamadou Sangaré,MID,Brentford,153,2026-12-19T12:30:00Z,62.0,1.0,0.0,0.0,,True,16,Newcastle
+566,António João Pereira de Albuquerque Tavares da Silva,DEF,Bournemouth,152,2026-12-19T15:00:00Z,90.0,1.0,1.0,0.93,,True,16,Coventry City
+567,Lukás Hornícek,GKP,Newcastle,153,2026-12-19T12:30:00Z,90.0,1.0,0.0,0.0,,False,16,Brentford
+568,Valentín Barco,MID,Chelsea,155,2026-12-21T20:00:00Z,10.0,0.0,0.0,0.29,,True,16,Aston Villa
+569,Gonzalo García,FWD,Fulham,156,2026-12-19T15:00:00Z,45.0,0.0,0.0,0.0,,False,16,Leeds
+570,César Palacios,MID,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+571,Florentino Ibrain Morris Luís,MID,Ipswich Town,154,2026-12-20T14:00:00Z,79.0,1.0,0.0,0.0,,False,16,Brighton
+572,Konstantinos Tzolakis,GKP,Hull City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Man City
+573,Juanlu Sánchez,DEF,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+574,Jens Hjertø-Dahl,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+575,Caleb Yirenkyi,MID,Coventry City,152,2026-12-19T15:00:00Z,45.0,1.0,0.0,0.0,,False,16,Bournemouth
+576,Elliot Stroud,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+577,Takehiro Tomiyasu,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+578,Mykhailo Mudryk,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+579,Ronald Araujo,DEF,Liverpool,157,2026-12-19T17:30:00Z,90.0,1.0,0.0,0.0,,True,16,Spurs
+580,Shea Charles,MID,Fulham,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Leeds
+581,Ousmane Diomande,DEF,Nott'm Forest,159,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.4,,True,16,Everton
+582,Brian Madjo,FWD,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+583,Pep Chavarría,DEF,Chelsea,155,2026-12-21T20:00:00Z,79.0,1.0,0.0,0.04,,True,16,Aston Villa
+584,Gustavo Hamer,MID,Coventry City,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.02,,False,16,Bournemouth
+585,Lucas Herrington,DEF,Hull City,158,2026-12-19T15:00:00Z,45.0,0.0,0.0,0.0,,False,16,Man City
+586,Nobel Mendy,DEF,Hull City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.01,,False,16,Man City
+587,Gerónimo Rulli,GKP,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+588,Anan Khalaili,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,10.0,0.0,0.0,0.0,,False,16,Sunderland
+589,Lucas Gourna-Douath,MID,Hull City,158,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.0,,False,16,Man City
+590,Steven Benda,GKP,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+591,Julio Enciso,MID,Ipswich Town,154,2026-12-20T14:00:00Z,79.0,1.0,0.0,0.0,,False,16,Brighton
+592,Abdoul Ouattara,DEF,Ipswich Town,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.04,,False,16,Brighton
+593,Amar Dedic,DEF,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+594,Promise David,FWD,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+595,Zavier Gozo,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+596,Matteo Ruggeri,DEF,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+597,Zion Suzuki,GKP,Aston Villa,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.0,,False,16,Chelsea
+598,Nico Elvedi,DEF,Leeds,156,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.09,,True,16,Fulham
+599,Sidiki Cherif,FWD,Coventry City,152,2026-12-19T15:00:00Z,26.0,0.0,0.0,0.0,,False,16,Bournemouth
+600,Ibrahim Osman,MID,Brighton,154,2026-12-20T14:00:00Z,3.0,0.0,0.0,0.0,,True,16,Ipswich Town
+601,Luca Williams-Barnett,MID,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+602,Cameron Humphreys,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+603,Jayden Lienou,DEF,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+604,Alfie Cresswell,MID,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+605,Malick Yalcouyé,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+606,Triston Rowe,DEF,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+607,Luka Lynch,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+608,Daniel Jebbison,FWD,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+609,Leo Shahar,DEF,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+610,Luc De Fougerolles,DEF,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+611,Aaron Wan-Bissaka,DEF,Aston Villa,155,2026-12-21T20:00:00Z,2.0,0.0,0.0,0.0,,False,16,Chelsea
+612,Dayann Méthalie,DEF,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+613,Jules Ahoka,MID,Sunderland,160,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.01,,True,16,Crystal Palace
+614,Jaouen Hadjam,DEF,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+615,Michele Di Gregorio,GKP,Bournemouth,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Coventry City
+616,Ayyoub Bouaddi,MID,Man City,158,2026-12-19T15:00:00Z,7.0,0.0,0.0,0.0,,True,16,Hull City
+617,Mohamed-Ali Cho,MID,Hull City,158,2026-12-19T15:00:00Z,16.0,0.0,0.0,0.0,,False,16,Man City
+618,Leon Goretzka,MID,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+619,Exequiel Palacios,MID,Ipswich Town,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Brighton
+620,El Hadji Malick Diouf,DEF,Brentford,153,2026-12-19T12:30:00Z,27.0,0.0,0.0,0.04,,True,16,Newcastle
+621,Ryan McAidoo,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+622,Kaden Braithwaite,DEF,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+623,Dan Bentley,GKP,Coventry City,152,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Bournemouth
+624,Amario Cozier-Duberry,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+625,Alex Cairns,GKP,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+626,Macaulay Zepa,MID,Fulham,156,2026-12-19T15:00:00Z,8.0,0.0,0.0,0.03,,False,16,Leeds
+627,Bradley Barcola,MID,Liverpool,157,2026-12-19T17:30:00Z,88.0,1.0,0.0,0.07,,True,16,Spurs
+628,Allan Andrade Elias,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+629,Michael Zetterer,GKP,Leeds,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Fulham
+630,Taylor Harwood-Bellis,DEF,Aston Villa,155,2026-12-21T20:00:00Z,90.0,1.0,0.0,0.0,,False,16,Chelsea
+631,Ibrahim Mbaye,MID,Aston Villa,155,2026-12-21T20:00:00Z,17.0,0.0,0.0,0.0,,False,16,Chelsea
+632,Ilyas Ansah,FWD,Hull City,158,2026-12-19T15:00:00Z,45.0,0.0,1.0,0.21,,False,16,Man City
+633,Honest Ahanor,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+634,Matias Fernandez-Pardo,FWD,Newcastle,153,2026-12-19T12:30:00Z,76.0,1.0,1.0,0.19,,False,16,Brentford
+635,Hugo Larsson,MID,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+636,Manuel Ángel Morán Ibáñez,MID,Fulham,156,2026-12-19T15:00:00Z,22.0,0.0,0.0,0.0,,False,16,Leeds
+637,Robinio Vaz,FWD,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+638,Brooke Norton-Cuffy,DEF,Hull City,158,2026-12-19T15:00:00Z,82.0,1.0,0.0,0.0,,False,16,Man City
+639,José María Andrés Baixauli,MID,Brighton,154,2026-12-20T14:00:00Z,90.0,1.0,0.0,0.0,,True,16,Ipswich Town
+640,Zian Flemming,FWD,Ipswich Town,154,2026-12-20T14:00:00Z,62.0,1.0,0.0,0.0,,False,16,Brighton
+641,Melvin Bard,DEF,Leeds,156,2026-12-19T15:00:00Z,28.0,0.0,0.0,0.0,,True,16,Fulham
+642,Sorba Thomas,MID,Hull City,158,2026-12-19T15:00:00Z,45.0,1.0,0.0,0.0,,False,16,Man City
+643,Ben Chilwell,DEF,Crystal Palace,160,2026-12-20T14:00:00Z,79.0,1.0,0.0,0.0,,False,16,Sunderland
+644,Quinten Timber,MID,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
+645,Christos Mouzakitis,MID,Hull City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Man City
+646,Malick Fofana,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+647,Darío Osorio,MID,Crystal Palace,160,2026-12-20T14:00:00Z,45.0,1.0,2.0,0.55,,False,16,Sunderland
+648,Jean-Mattéo Bahoya,MID,Leeds,156,2026-12-19T15:00:00Z,1.0,0.0,0.0,0.0,,True,16,Fulham
+649,Ainsley Maitland-Niles,DEF,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+650,David Affengruber,DEF,Fulham,156,2026-12-19T15:00:00Z,81.0,1.0,0.0,0.0,,False,16,Leeds
+651,Juan Angulo,FWD,Sunderland,160,2026-12-20T14:00:00Z,1.0,0.0,0.0,0.0,,True,16,Crystal Palace
+652,Femi Azeez,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+653,Floyd Samba,MID,Man City,158,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,True,16,Hull City
+654,Braiden Graham,MID,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+655,Yann Gboho,MID,Coventry City,152,2026-12-19T15:00:00Z,9.0,0.0,0.0,0.06,,False,16,Bournemouth
+656,Stephen Mfuni,DEF,Coventry City,152,2026-12-19T15:00:00Z,90.0,1.0,0.0,0.12,,False,16,Bournemouth
+657,Gustavo Nunes Fernandes Gomes,MID,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+658,Younes Ibrahim,MID,Brighton,154,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Ipswich Town
+659,Mason Miley,MID,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+660,Benjamin Fredrick,DEF,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+661,Ellery Balcombe,GKP,Brentford,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,True,16,Newcastle
+662,Mahdi Nicoll-Jazuli,MID,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+663,Miodrag Pivas,DEF,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+664,Vakhtang Salia,FWD,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+665,Michael Mills,MID,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+666,Kyran Thompson,MID,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+667,James Wright,GKP,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+668,Tymur Tutierov,MID,Sunderland,160,2026-12-20T14:00:00Z,62.0,1.0,0.0,0.06,,True,16,Crystal Palace
+669,Teddy Sharman-Lowe,GKP,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+670,Olutayo Subuloye,DEF,Chelsea,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,True,16,Aston Villa
+671,Luca Gunter,GKP,Spurs,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,False,16,Liverpool
+672,Modou Kéba Cissé,DEF,Aston Villa,155,2026-12-21T20:00:00Z,0.0,0.0,0.0,0.0,,False,16,Chelsea
+673,Alan Browne,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+674,Dino Kaiser,GKP,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+675,Tom Proctor,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+676,George Pickford,GKP,Everton,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Nott'm Forest
+677,Jenson Jones,DEF,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+678,Luke Chambers,DEF,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+679,Grady McDonnell,MID,Nott'm Forest,159,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Everton
+680,Dan Casey,MID,Fulham,156,2026-12-19T15:00:00Z,0.0,0.0,0.0,0.0,,False,16,Leeds
+681,Afner Bernardinho Cá,FWD,Newcastle,153,2026-12-19T12:30:00Z,0.0,0.0,0.0,0.0,,False,16,Brentford
+682,Talla Ndiaye,DEF,Liverpool,157,2026-12-19T17:30:00Z,0.0,0.0,0.0,0.0,,True,16,Spurs
+683,Daniel Armer,DEF,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+684,Reece Munro,DEF,Man Utd,151,2026-12-20T16:30:00Z,0.0,0.0,0.0,0.0,,False,16,Arsenal
+685,Jack Whittaker,MID,Sunderland,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,True,16,Crystal Palace
+686,Lucca Benetton,GKP,Crystal Palace,160,2026-12-20T14:00:00Z,0.0,0.0,0.0,0.0,,False,16,Sunderland
