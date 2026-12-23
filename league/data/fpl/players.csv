@@ -334,9 +334,9 @@ element,name,web,team,position,status,chance,news
 277,John Egan,Egan,Hull City,DEF,a,,
 278,Charlie Hughes,Hughes,Hull City,DEF,a,100.0,
 279,Semi Ajayi,Ajayi,Hull City,DEF,a,100.0,
-280,Lewie Coyle,Coyle,Hull City,DEF,a,100.0,
+280,Lewie Coyle,Coyle,Hull City,DEF,i,0.0,Concussion - Expected back 29 Dec
 281,Cody Drameh,Drameh,Hull City,DEF,u,0.0,Has joined Genoa permanently
-282,Ryan Giles,Giles,Hull City,DEF,i,0.0,Calf injury - Expected back 26 Dec
+282,Ryan Giles,Giles,Hull City,DEF,d,50.0,Calf injury - 50% chance of playing
 283,Matty Jacob,Jacob,Hull City,DEF,u,0.0,Has joined Newport County on loan until January
 284,Cathal McCarthy,McCarthy,Hull City,DEF,a,,
 285,Paddy McNair,McNair,Hull City,DEF,a,100.0,
@@ -610,7 +610,7 @@ element,name,web,team,position,status,chance,news
 590,Steven Benda,Benda,Nott'm Forest,GKP,a,,
 679,Grady McDonnell,McDonnell,Nott'm Forest,MID,a,,
 112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,a,100.0,
-147,Tosin Adarabioyo,Tosin,Spurs,DEF,i,0.0,Calf injury - Unknown return date
+147,Tosin Adarabioyo,Tosin,Spurs,DEF,i,0.0,Calf injury - Expected back 6 Jan
 401,Omar Marmoush,Marmoush,Spurs,FWD,a,100.0,
 403,Sávio Moreira de Oliveira,Sávio,Spurs,MID,i,0.0,Hamstring injury - Unknown return date
 455,Sandro Tonali,Tonali,Spurs,MID,a,100.0,
@@ -648,7 +648,7 @@ element,name,web,team,position,status,chance,news
 527,Richarlison de Andrade,Richarlison,Spurs,FWD,u,0.0,not included in squad.
 528,Dane Scarlett,Scarlett,Spurs,FWD,u,0.0,Has joined Leyton Orient permanently
 578,Mykhailo Mudryk,Mudryk,Spurs,MID,i,0.0,Ankle injury - Unknown return date
-601,Luca Williams-Barnett,Williams-Barnett,Spurs,MID,i,0.0,Fatigue - Expected back 26 Dec
+601,Luca Williams-Barnett,Williams-Barnett,Spurs,MID,a,100.0,
 671,Luca Gunter,Gunter,Spurs,GKP,a,,
 501,Kevin Danso,Danso,Sunderland,DEF,a,100.0,
 529,Robin Roefs,Roefs,Sunderland,GKP,a,,
