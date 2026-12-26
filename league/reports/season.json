@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-26",
- "made_at": "2026-12-26T11:44:00+00:00",
+ "made_at": "2026-12-26T19:27:52+00:00",
  "version": "0.9.1",
  "sims": 10000,
  "leagues": [
@@ -680,76 +680,76 @@
      "team": "Manchester City FC",
      "goals": 15,
      "exp_goals": 30.6,
-     "top_scorer": 0.9891
+     "top_scorer": 0.9802
+    },
+    {
+     "player": "Nicolas Jackson",
+     "team": "Aston Villa FC",
+     "goals": 10,
+     "exp_goals": 19.3,
+     "top_scorer": 0.0109
     },
     {
      "player": "Dominic Calvert-Lewin",
      "team": "Leeds United FC",
      "goals": 9,
      "exp_goals": 18.1,
-     "top_scorer": 0.0053
-    },
-    {
-     "player": "Nicolas Jackson",
-     "team": "Aston Villa FC",
-     "goals": 9,
-     "exp_goals": 17.5,
-     "top_scorer": 0.0026
+     "top_scorer": 0.0041
     },
     {
      "player": "Harvey Barnes",
      "team": "Newcastle United FC",
      "goals": 8,
      "exp_goals": 16.3,
-     "top_scorer": 0.0012
+     "top_scorer": 0.0017
+    },
+    {
+     "player": "Alexander Isak",
+     "team": "Liverpool FC",
+     "goals": 7,
+     "exp_goals": 16.2,
+     "top_scorer": 0.0014
     },
     {
      "player": "Bruno Fernandes",
      "team": "Manchester United FC",
      "goals": 7,
      "exp_goals": 15.6,
-     "top_scorer": 0.0007
-    },
-    {
-     "player": "Alexander Isak",
-     "team": "Liverpool FC",
-     "goals": 7,
-     "exp_goals": 15.6,
-     "top_scorer": 0.0007
+     "top_scorer": 0.0009
     },
     {
      "player": "Alysson",
      "team": "Aston Villa FC",
      "goals": 8,
-     "exp_goals": 15.2,
-     "top_scorer": 0.0003
+     "exp_goals": 15.1,
+     "top_scorer": 0.0002
     },
     {
      "player": "Thierno Barry",
      "team": "Everton FC",
      "goals": 7,
      "exp_goals": 14.5,
-     "top_scorer": 0.0
+     "top_scorer": 0.0002
     },
     {
      "player": "Kai Havertz",
      "team": "Arsenal FC",
      "goals": 6,
      "exp_goals": 13.7,
+     "top_scorer": 0.0002
+    },
+    {
+     "player": "Evanilson",
+     "team": "AFC Bournemouth",
+     "goals": 6,
+     "exp_goals": 13.2,
      "top_scorer": 0.0001
     },
     {
      "player": "Marcus Tavernier",
      "team": "AFC Bournemouth",
      "goals": 6,
-     "exp_goals": 13.1,
-     "top_scorer": 0.0
-    },
-    {
-     "player": "Evanilson",
-     "team": "AFC Bournemouth",
-     "goals": 6,
-     "exp_goals": 13.1,
+     "exp_goals": 13.2,
      "top_scorer": 0.0001
     },
     {
@@ -757,14 +757,14 @@
      "team": "Hull City AFC",
      "goals": 7,
      "exp_goals": 12.9,
-     "top_scorer": 0.0
+     "top_scorer": 0.0001
     },
     {
      "player": "Morgan Rogers",
      "team": "Chelsea FC",
      "goals": 6,
      "exp_goals": 12.4,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Pascal Groß",
@@ -788,6 +788,13 @@
      "top_scorer": 0.0
     },
     {
+     "player": "Rayan Cherki",
+     "team": "Manchester City FC",
+     "goals": 5,
+     "exp_goals": 11.0,
+     "top_scorer": 0.0
+    },
+    {
      "player": "Liam Delap",
      "team": "Nottingham Forest FC",
      "goals": 5,
@@ -795,10 +802,10 @@
      "top_scorer": 0.0
     },
     {
-     "player": "Rayan Cherki",
-     "team": "Manchester City FC",
+     "player": "James Maddison",
+     "team": "Tottenham Hotspur FC",
      "goals": 5,
-     "exp_goals": 10.6,
+     "exp_goals": 10.5,
      "top_scorer": 0.0
     },
     {
@@ -806,13 +813,6 @@
      "team": "Brentford FC",
      "goals": 5,
      "exp_goals": 10.3,
-     "top_scorer": 0.0
-    },
-    {
-     "player": "Dan Ndoye",
-     "team": "Nottingham Forest FC",
-     "goals": 4,
-     "exp_goals": 9.4,
      "top_scorer": 0.0
     }
    ]
@@ -3872,28 +3872,28 @@
    "team": "FC Barcelona",
    "league": "La Liga",
    "exp_goals": 39.7,
-   "win": 0.8779
+   "win": 0.8783
   },
   {
    "player": "Kylian Mbappé",
    "team": "Real Madrid CF",
    "league": "La Liga",
    "exp_goals": 31.8,
-   "win": 0.0674
+   "win": 0.0681
   },
   {
    "player": "Erling Haaland",
    "team": "Manchester City FC",
    "league": "Premier League",
    "exp_goals": 30.6,
-   "win": 0.0441
+   "win": 0.0423
   },
   {
    "player": "Patrik Schick",
    "team": "Bayer 04 Leverkusen",
    "league": "Bundesliga",
    "exp_goals": 27.5,
-   "win": 0.0092
+   "win": 0.01
   },
   {
    "player": "Donyell Malen",
@@ -3907,7 +3907,7 @@
    "team": "Real Racing Club de Santander",
    "league": "La Liga",
    "exp_goals": 23.3,
-   "win": 0.0004
+   "win": 0.0003
   },
   {
    "player": "Gustavo Varela",
@@ -3952,6 +3952,13 @@
    "win": 0.0
   },
   {
+   "player": "Nicolas Jackson",
+   "team": "Aston Villa FC",
+   "league": "Premier League",
+   "exp_goals": 19.3,
+   "win": 0.0
+  },
+  {
    "player": "Lamine Yamal",
    "team": "FC Barcelona",
    "league": "La Liga",
@@ -3963,13 +3970,6 @@
    "team": "FC Internazionale Milano",
    "league": "Serie A",
    "exp_goals": 18.9,
-   "win": 0.0
-  },
-  {
-   "player": "Lassine Sinayoko",
-   "team": "Paris FC",
-   "league": "Ligue 1",
-   "exp_goals": 18.4,
    "win": 0.0
   }
  ],

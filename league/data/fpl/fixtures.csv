@@ -159,12 +159,12 @@ fixture,gw,kickoff_time,home,away,finished,hg,ag
 160,16,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,True,2.0,2.0
 151,16,2026-12-20T16:30:00Z,Arsenal,Man Utd,True,3.0,2.0
 155,16,2026-12-21T20:00:00Z,Chelsea,Aston Villa,True,0.0,2.0
-161,17,2026-12-26T12:30:00Z,Aston Villa,Leeds,False,,
-164,17,2026-12-26T15:00:00Z,Everton,Sunderland,False,,
-165,17,2026-12-26T15:00:00Z,Fulham,Brighton,False,,
-167,17,2026-12-26T15:00:00Z,Ipswich Town,Brentford,False,,
-170,17,2026-12-26T15:00:00Z,Spurs,Bournemouth,False,,
-166,17,2026-12-26T17:30:00Z,Hull City,Liverpool,False,,
+161,17,2026-12-26T12:30:00Z,Aston Villa,Leeds,False,2.0,0.0
+164,17,2026-12-26T15:00:00Z,Everton,Sunderland,False,0.0,2.0
+165,17,2026-12-26T15:00:00Z,Fulham,Brighton,False,0.0,4.0
+167,17,2026-12-26T15:00:00Z,Ipswich Town,Brentford,False,0.0,0.0
+170,17,2026-12-26T15:00:00Z,Spurs,Bournemouth,False,1.0,0.0
+166,17,2026-12-26T17:30:00Z,Hull City,Liverpool,False,1.0,1.0
 169,17,2026-12-26T20:00:00Z,Newcastle,Man City,False,,
 162,17,2026-12-27T14:00:00Z,Coventry City,Chelsea,False,,
 168,17,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest,False,,
