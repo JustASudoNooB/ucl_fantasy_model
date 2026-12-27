@@ -290,3 +290,7 @@ matching them is the realistic target. The compounding edge in Fantasy comes fro
   re-estimated from your uploaded results.
 - Unknown rule details are listed in `config/rules_2026_27.yaml` → `unknowns`, with the default
   the engine assumes for each.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). Data and fonts made by others keep their own terms.
