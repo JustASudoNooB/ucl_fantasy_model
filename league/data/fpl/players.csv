@@ -283,7 +283,7 @@ element,name,web,team,position,status,chance,news
 234,Nathan Patterson,Patterson,Everton,DEF,u,0.0,Has joined Torino permanently
 235,Adam Aznou,Aznou,Everton,DEF,u,0.0,Has joined Malaga on loan for the rest of the season
 236,Kiernan Dewsbury-Hall,Dewsbury-Hall,Everton,MID,a,,
-238,Jack Grealish,Grealish,Everton,MID,a,100.0,
+238,Jack Grealish,Grealish,Everton,MID,n,0.0,Ineligible to face parent club - Expected back 1 Jan
 239,James Garner,Garner,Everton,MID,a,100.0,
 242,Tyrique George,George,Everton,MID,a,,
 243,Carlos Alcaraz Durán,Alcaraz,Everton,MID,a,,
@@ -362,7 +362,7 @@ element,name,web,team,position,status,chance,news
 576,Elliot Stroud,Stroud,Hull City,MID,i,0.0,Calf injury - Unknown return date
 585,Lucas Herrington,Herrington,Hull City,DEF,a,,
 586,Nobel Mendy,Mendy,Hull City,DEF,d,75.0,Thigh injury - 75% chance of playing
-589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,a,100.0,
+589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,s,0.0,Suspended until 2 Jan
 617,Mohamed-Ali Cho,Cho,Hull City,MID,a,100.0,
 632,Ilyas Ansah,Ansah,Hull City,FWD,a,100.0,
 637,Robinio Vaz,Vaz,Hull City,FWD,a,100.0,
@@ -387,7 +387,7 @@ element,name,web,team,position,status,chance,news
 313,Jack Clarke,Clarke,Ipswich Town,MID,a,,
 314,Chiedozie Ogbene,Ogbene,Ipswich Town,MID,u,0.0,Has joined Lincoln City on loan until January
 315,Abdul Fatawu,Fatawu,Ipswich Town,MID,a,100.0,
-316,Emersonn Correia da Silva,Emersonn,Ipswich Town,FWD,a,100.0,
+316,Emersonn Correia da Silva,Emersonn,Ipswich Town,FWD,d,75.0,Unspecified injury - 75% chance of playing
 317,George Hirst,Hirst,Ipswich Town,FWD,u,0.0,Has joined Stoke City permanently
 318,Jaden Philogene,Philogene,Ipswich Town,MID,a,100.0,
 319,Sam Szmodics,Szmodics,Ipswich Town,MID,u,0.0,Has joined Derby County on loan for the rest of the season
@@ -436,6 +436,7 @@ element,name,web,team,position,status,chance,news
 629,Michael Zetterer,Zetterer,Leeds,GKP,a,,
 641,Melvin Bard,Bard,Leeds,DEF,a,,
 648,Jean-Mattéo Bahoya,Bahoya,Leeds,MID,a,100.0,
+687,Callum Mills,Mills,Leeds,MID,a,,
 350,Alisson Becker,A.Becker,Liverpool,GKP,a,,
 351,Giorgi Mamardashvili,Mamardashvili,Liverpool,GKP,a,,
 352,Freddie Woodman,Woodman,Liverpool,GKP,a,,
@@ -444,7 +445,7 @@ element,name,web,team,position,status,chance,news
 355,Harvey Davies,Davies,Liverpool,GKP,a,,
 356,Virgil van Dijk,Virgil,Liverpool,DEF,d,25.0,Knee injury - 25% chance of playing
 357,Jeremie Frimpong,Frimpong,Liverpool,DEF,a,100.0,
-358,Milos Kerkez,Kerkez,Liverpool,DEF,a,,
+358,Milos Kerkez,Kerkez,Liverpool,DEF,s,0.0,Suspended until 2 Jan
 359,Joe Gomez,Gomez,Liverpool,DEF,a,100.0,
 360,Conor Bradley,Bradley,Liverpool,DEF,i,0.0,Knee injury - Unknown return date
 361,Wellity Lucky,Lucky,Liverpool,DEF,a,,
@@ -470,10 +471,11 @@ element,name,web,team,position,status,chance,news
 381,Lewis Koumas,Koumas,Liverpool,MID,a,,
 382,Jayden Danns,Danns,Liverpool,FWD,a,100.0,
 383,Harvey Elliott,Elliott,Liverpool,MID,u,0.0,Has joined Valencia on loan for the rest of the season
-579,Ronald Araujo,Araujo,Liverpool,DEF,s,0.0,Suspended until 30 Dec
+579,Ronald Araujo,Araujo,Liverpool,DEF,a,100.0,
 627,Bradley Barcola,Barcola,Liverpool,MID,d,75.0,Unspecified injury - 75% chance of playing
 678,Luke Chambers,Chambers,Liverpool,DEF,a,,
 682,Talla Ndiaye,Ndiaye,Liverpool,DEF,a,,
+688,Will Wright,Wright,Liverpool,FWD,a,,
 155,Enzo Fernández,Enzo,Man City,MID,a,,
 237,Iliman Ndiaye,Ndiaye,Man City,MID,a,,
 384,Gianluigi Donnarumma,Donnarumma,Man City,GKP,a,,
@@ -515,7 +517,7 @@ element,name,web,team,position,status,chance,news
 413,Altay Bayındır,Bayindir,Man Utd,GKP,u,0.0,Has joined Celta Vigo on loan for the rest of the season
 414,Tom Heaton,Heaton,Man Utd,GKP,a,100.0,
 415,Patrick Dorgu,Dorgu,Man Utd,MID,a,100.0,
-416,Matthijs de Ligt,De Ligt,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
+416,Matthijs de Ligt,De Ligt,Man Utd,DEF,d,25.0,Unspecified injury - 25% chance of playing
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
 418,Harry Maguire,Maguire,Man Utd,DEF,a,100.0,
 419,Lisandro Martínez,Martinez,Man Utd,DEF,d,50.0,Unspecified injury - 50% chance of playing
@@ -547,7 +549,7 @@ element,name,web,team,position,status,chance,news
 442,Nick Pope,Pope,Newcastle,GKP,a,,
 443,Mark Gillespie,Gillespie,Newcastle,GKP,a,,
 444,Ewen Jaouen,Jaouen,Newcastle,GKP,i,0.0,Hamstring injury - Unknown return date
-445,Malick Thiaw,Thiaw,Newcastle,DEF,a,,
+445,Malick Thiaw,Thiaw,Newcastle,DEF,d,75.0,Head injury - 75% chance of playing
 446,Fabian Schär,Schär,Newcastle,DEF,a,100.0,
 447,Sven Botman,Botman,Newcastle,DEF,a,100.0,
 448,Dan Burn,Burn,Newcastle,DEF,a,100.0,
@@ -564,7 +566,7 @@ element,name,web,team,position,status,chance,news
 461,Bazoumana Touré,Touré,Newcastle,MID,a,100.0,
 462,Sean Steur,Steur,Newcastle,MID,a,100.0,
 463,Nick Woltemade,Woltemade,Newcastle,FWD,u,0.0,Has joined Juventus on loan for the rest of the season
-464,Yoane Wissa,Wissa,Newcastle,FWD,s,0.0,Suspended until 30 Dec
+464,Yoane Wissa,Wissa,Newcastle,FWD,a,100.0,
 465,William Osula,Osula,Newcastle,FWD,a,100.0,
 466,Sean Neave,Neave,Newcastle,FWD,u,0.0,Has joined Wolves on loan for the rest of the season
 559,Aladji Bamba,Bamba,Newcastle,MID,a,,
@@ -650,6 +652,7 @@ element,name,web,team,position,status,chance,news
 578,Mykhailo Mudryk,Mudryk,Spurs,MID,i,0.0,Ankle injury - Unknown return date
 601,Luca Williams-Barnett,Williams-Barnett,Spurs,MID,a,100.0,
 671,Luca Gunter,Gunter,Spurs,GKP,a,,
+689,Jacob Knightbridge,Knightbridge,Spurs,GKP,a,,
 501,Kevin Danso,Danso,Sunderland,DEF,a,100.0,
 529,Robin Roefs,Roefs,Sunderland,GKP,a,,
 530,Anthony Patterson,Patterson,Sunderland,GKP,u,0.0,Has joined Wrexham permanently
@@ -663,7 +666,7 @@ element,name,web,team,position,status,chance,news
 538,Leo Fuhr Hjelde,Hjelde,Sunderland,DEF,u,0.0,Has joined KV Mechelen on loan for the rest of the season
 539,Luke O'Nien,O'Nien,Sunderland,DEF,a,,
 540,Arthur Masuaku,Masuaku,Sunderland,DEF,u,0.0,Has joined Konyaspor permanently
-541,Thomas Meunier,Meunier,Sunderland,DEF,a,100.0,
+541,Thomas Meunier,Meunier,Sunderland,DEF,d,25.0,Muscular injury - 25% chance of playing
 542,Enzo Le Fée,E.Le Fée,Sunderland,MID,d,50.0,Knee injury - 50% chance of playing
 543,Habib Diarra,Diarra,Sunderland,MID,a,100.0,
 544,Granit Xhaka,Xhaka,Sunderland,MID,i,0.0,Calf injury - Unknown return date

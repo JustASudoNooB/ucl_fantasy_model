@@ -543,3 +543,11 @@ en.1|2026-12-26|Ipswich Town FC|Brentford FC,en.1,2026-12-26,Ipswich Town FC,Bre
 en.1|2026-12-26|Ipswich Town FC|Brentford FC,en.1,2026-12-26,Ipswich Town FC,Brentford FC,trees,0-0,D,A,0.0,0.2354,0.17420954000000005,1.4464690841559606,0.93303224,miss,0.0,0.0,0.0
 en.1|2026-12-26|Ipswich Town FC|Brentford FC,en.1,2026-12-26,Ipswich Town FC,Brentford FC,combined,0-0,D,A,0.0,0.2217,0.18687578500000002,1.5064301623598713,0.9795024600000001,miss,0.0,0.0,0.0
 en.1|2026-12-26|Ipswich Town FC|Brentford FC,en.1,2026-12-26,Ipswich Town FC,Brentford FC,market,0-0,D,A,0.0,0.2303,0.178612145,1.4683724721554976,0.94955049,miss,,,
+en.1|2026-12-26|Hull City AFC|Liverpool FC,en.1,2026-12-26,Hull City AFC,Liverpool FC,model,1-1,D,A,0.0,0.2731,0.138032605,1.2979172505024776,0.80444882,miss,0.0,1.0,1.0
+en.1|2026-12-26|Hull City AFC|Liverpool FC,en.1,2026-12-26,Hull City AFC,Liverpool FC,trees,1-1,D,A,0.0,0.2339,0.17914530499999995,1.4528616053920038,0.94519982,miss,0.0,1.0,1.0
+en.1|2026-12-26|Hull City AFC|Liverpool FC,en.1,2026-12-26,Hull City AFC,Liverpool FC,combined,1-1,D,A,0.0,0.2015,0.21611598499999998,1.6019658975953994,1.06983422,miss,0.0,1.0,0.0
+en.1|2026-12-26|Hull City AFC|Liverpool FC,en.1,2026-12-26,Hull City AFC,Liverpool FC,market,1-1,D,A,0.0,0.2118,0.20459881,1.552112845814831,1.03033365,miss,,,
+en.1|2026-12-26|Newcastle United FC|Manchester City FC,en.1,2026-12-26,Newcastle United FC,Manchester City FC,model,1-2,A,A,1.0,0.4781,0.17170206500000001,0.7379353633500794,0.40858451000000007,hit,1.0,1.0,0.0
+en.1|2026-12-26|Newcastle United FC|Manchester City FC,en.1,2026-12-26,Newcastle United FC,Manchester City FC,trees,1-2,A,A,1.0,0.5164,0.147612125,0.6608736200096497,0.35087306000000007,hit,1.0,1.0,0.0
+en.1|2026-12-26|Newcastle United FC|Manchester City FC,en.1,2026-12-26,Newcastle United FC,Manchester City FC,combined,1-2,A,A,1.0,0.5242,0.143278865,0.645881988092831,0.33968798,hit,1.0,1.0,0.0
+en.1|2026-12-26|Newcastle United FC|Manchester City FC,en.1,2026-12-26,Newcastle United FC,Manchester City FC,market,1-2,A,A,1.0,0.5098,0.15192522499999997,0.673736787040122,0.36054205999999994,hit,,,
