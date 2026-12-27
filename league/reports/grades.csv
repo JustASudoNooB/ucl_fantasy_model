@@ -551,3 +551,11 @@ en.1|2026-12-26|Newcastle United FC|Manchester City FC,en.1,2026-12-26,Newcastle
 en.1|2026-12-26|Newcastle United FC|Manchester City FC,en.1,2026-12-26,Newcastle United FC,Manchester City FC,trees,1-2,A,A,1.0,0.5164,0.147612125,0.6608736200096497,0.35087306000000007,hit,1.0,1.0,0.0
 en.1|2026-12-26|Newcastle United FC|Manchester City FC,en.1,2026-12-26,Newcastle United FC,Manchester City FC,combined,1-2,A,A,1.0,0.5242,0.143278865,0.645881988092831,0.33968798,hit,1.0,1.0,0.0
 en.1|2026-12-26|Newcastle United FC|Manchester City FC,en.1,2026-12-26,Newcastle United FC,Manchester City FC,market,1-2,A,A,1.0,0.5098,0.15192522499999997,0.673736787040122,0.36054205999999994,hit,,,
+en.1|2026-12-27|Coventry City FC|Chelsea FC,en.1,2026-12-27,Coventry City FC,Chelsea FC,model,1-3,A,A,1.0,0.5775,0.10836325,0.5490468365861885,0.2682555,hit,1.0,1.0,0.0
+en.1|2026-12-27|Coventry City FC|Chelsea FC,en.1,2026-12-27,Coventry City FC,Chelsea FC,trees,1-3,A,A,1.0,0.553,0.12436922,0.5923972774598022,0.29972407999999995,hit,1.0,1.0,0.0
+en.1|2026-12-27|Coventry City FC|Chelsea FC,en.1,2026-12-27,Coventry City FC,Chelsea FC,combined,1-3,A,A,1.0,0.5956,0.10051016,0.5181859781722831,0.24545696,hit,1.0,1.0,0.0
+en.1|2026-12-27|Coventry City FC|Chelsea FC,en.1,2026-12-27,Coventry City FC,Chelsea FC,market,1-3,A,A,1.0,0.5765,0.110361905,0.5507799392730233,0.26916782,hit,,,
+en.1|2026-12-27|Manchester United FC|Nottingham Forest FC,en.1,2026-12-27,Manchester United FC,Nottingham Forest FC,model,2-0,H,H,1.0,0.4551,0.18833288499999998,0.7872381039595407,0.44557201999999996,hit,0.0,0.0,0.0
+en.1|2026-12-27|Manchester United FC|Nottingham Forest FC,en.1,2026-12-27,Manchester United FC,Nottingham Forest FC,trees,2-0,H,H,1.0,0.5105,0.15120530500000004,0.6723646413774169,0.35948382000000006,hit,0.0,0.0,0.0
+en.1|2026-12-27|Manchester United FC|Nottingham Forest FC,en.1,2026-12-27,Manchester United FC,Nottingham Forest FC,combined,2-0,H,H,1.0,0.4794,0.17258582499999997,0.735219956981853,0.40677009,hit,0.0,0.0,0.0
+en.1|2026-12-27|Manchester United FC|Nottingham Forest FC,en.1,2026-12-27,Manchester United FC,Nottingham Forest FC,market,2-0,H,H,1.0,0.4683,0.17977236500000002,0.758646162792641,0.42425955000000004,hit,,,

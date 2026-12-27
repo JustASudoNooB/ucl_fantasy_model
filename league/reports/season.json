@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-27",
- "made_at": "2026-12-27T11:50:32+00:00",
+ "made_at": "2026-12-27T19:49:15+00:00",
  "version": "0.9.1",
  "sims": 10000,
  "leagues": [
@@ -680,42 +680,42 @@
      "team": "Manchester City FC",
      "goals": 16,
      "exp_goals": 31.1,
-     "top_scorer": 0.9941
+     "top_scorer": 0.993
     },
     {
      "player": "Nicolas Jackson",
      "team": "Aston Villa FC",
      "goals": 10,
      "exp_goals": 18.1,
-     "top_scorer": 0.0022
+     "top_scorer": 0.0026
     },
     {
      "player": "Dominic Calvert-Lewin",
      "team": "Leeds United FC",
      "goals": 9,
      "exp_goals": 17.5,
-     "top_scorer": 0.0021
+     "top_scorer": 0.0031
     },
     {
      "player": "Harvey Barnes",
      "team": "Newcastle United FC",
      "goals": 8,
      "exp_goals": 15.7,
-     "top_scorer": 0.0004
+     "top_scorer": 0.0006
     },
     {
      "player": "Bruno Fernandes",
      "team": "Manchester United FC",
      "goals": 7,
-     "exp_goals": 15.7,
-     "top_scorer": 0.0007
+     "exp_goals": 15.6,
+     "top_scorer": 0.0006
     },
     {
      "player": "Alexander Isak",
      "team": "Liverpool FC",
      "goals": 7,
      "exp_goals": 15.0,
-     "top_scorer": 0.0003
+     "top_scorer": 0.0001
     },
     {
      "player": "Alysson",
@@ -767,6 +767,13 @@
      "top_scorer": 0.0
     },
     {
+     "player": "João Pedro",
+     "team": "Chelsea FC",
+     "goals": 8,
+     "exp_goals": 12.1,
+     "top_scorer": 0.0
+    },
+    {
      "player": "Martin Ødegaard",
      "team": "Arsenal FC",
      "goals": 5,
@@ -791,7 +798,7 @@
      "player": "Liam Delap",
      "team": "Nottingham Forest FC",
      "goals": 5,
-     "exp_goals": 10.6,
+     "exp_goals": 11.0,
      "top_scorer": 0.0
     },
     {
@@ -806,13 +813,6 @@
      "team": "Brentford FC",
      "goals": 5,
      "exp_goals": 9.8,
-     "top_scorer": 0.0
-    },
-    {
-     "player": "James Maddison",
-     "team": "Tottenham Hotspur FC",
-     "goals": 5,
-     "exp_goals": 9.7,
      "top_scorer": 0.0
     }
    ]
@@ -3872,7 +3872,7 @@
    "team": "FC Barcelona",
    "league": "La Liga",
    "exp_goals": 39.7,
-   "win": 0.8646
+   "win": 0.8709
   },
   {
    "player": "Kylian Mbappé",
@@ -3886,14 +3886,14 @@
    "team": "Manchester City FC",
    "league": "Premier League",
    "exp_goals": 31.1,
-   "win": 0.0579
+   "win": 0.0508
   },
   {
    "player": "Patrik Schick",
    "team": "Bayer 04 Leverkusen",
    "league": "Bundesliga",
    "exp_goals": 27.5,
-   "win": 0.0094
+   "win": 0.0098
   },
   {
    "player": "Donyell Malen",
@@ -3907,7 +3907,7 @@
    "team": "Real Racing Club de Santander",
    "league": "La Liga",
    "exp_goals": 23.3,
-   "win": 0.0001
+   "win": 0.0003
   },
   {
    "player": "Gustavo Varela",

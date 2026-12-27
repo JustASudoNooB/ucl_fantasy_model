@@ -172,19 +172,19 @@ element,name,web,team,position,status,chance,news
 145,Wesley Fofana,Fofana,Chelsea,DEF,a,100.0,
 146,Benoît Badiashile Mukinayi,B.Badiashile,Chelsea,DEF,u,0.0,Has joined Napoli on loan for the rest of the season
 148,Jorrel Hato,Hato,Chelsea,DEF,i,0.0,Back injury - Unknown return date
-149,Levi Samuels Colwill,Colwill,Chelsea,DEF,s,0.0,Suspended until 30 Dec
+149,Levi Samuels Colwill,Colwill,Chelsea,DEF,a,100.0,
 150,Mamadou Sarr,M.Sarr,Chelsea,DEF,u,0.0,Has joined Real Sociedad on loan for the rest of the season
 151,Josh Acheampong,Acheampong,Chelsea,DEF,a,100.0,
 152,Marco Palestra,Palestra,Chelsea,DEF,a,100.0,
 154,Cole Palmer,Palmer,Chelsea,MID,a,100.0,
 156,Pedro Lomba Neto,Neto,Chelsea,MID,a,,
 157,Estêvão Almeida de Oliveira Gonçalves,Estêvão,Chelsea,MID,a,,
-158,Jamie Bynoe-Gittens,Gittens,Chelsea,MID,d,75.0,Unspecified injury - 75% chance of playing
+158,Jamie Bynoe-Gittens,Gittens,Chelsea,MID,a,100.0,
 159,Moisés Caicedo Corozo,Caicedo,Chelsea,MID,a,100.0,
 161,Roméo Lavia,Lavia,Chelsea,MID,a,,
 163,Dário Luís Essugo,D.Essugo,Chelsea,MID,u,0.0,Has joined RC Strasbourg on loan for the rest of the season
 164,Geovany Quenda,Quenda,Chelsea,MID,a,100.0,
-165,João Pedro Junqueira de Jesus,João Pedro,Chelsea,FWD,a,100.0,
+165,João Pedro Junqueira de Jesus,João Pedro,Chelsea,FWD,d,75.0,Knee injury - 75% chance of playing
 168,Marc Guiu Paz,Marc Guiu,Chelsea,FWD,u,0.0,Has joined RB Leipzig permanently
 169,Shumaira Mheuka,Mheuka,Chelsea,FWD,a,,
 170,Emmanuel Emegha,Emegha,Chelsea,FWD,i,0.0,Hamstring injury - Unknown return date
@@ -211,7 +211,7 @@ element,name,web,team,position,status,chance,news
 180,Luke Woolfenden,Woolfenden,Coventry City,DEF,i,0.0,Knee injury - Unknown return date
 181,Miguel Brau,Brau,Coventry City,DEF,u,0.0,Has joined Academico de Viseu on loan for the rest of the season
 182,Aurèle Amenda,Amenda,Coventry City,DEF,a,100.0,
-183,Jack Rudoni,Rudoni,Coventry City,MID,d,75.0,Shoulder injury - 75% chance of playing
+183,Jack Rudoni,Rudoni,Coventry City,MID,a,100.0,
 184,Matt Grimes,Grimes,Coventry City,MID,a,,
 185,Tatsuhiro Sakamoto,Sakamoto,Coventry City,MID,a,,
 186,Ephron Mason-Clark,Mason-Clark,Coventry City,MID,a,100.0,
@@ -227,7 +227,7 @@ element,name,web,team,position,status,chance,news
 196,Jahnoah Markelo,Markelo,Coventry City,FWD,u,0.0,Has joined Shabab Al-Ahli Dubai permanently
 197,Norman Bassette,Bassette,Coventry City,FWD,u,0.0,Has joined KVC Westerlo on loan for the rest of the season
 492,Taiwo Awoniyi,Awoniyi,Coventry City,FWD,i,0.0,Ankle injury - Unknown return date
-575,Caleb Yirenkyi,Yirenkyi,Coventry City,MID,a,100.0,
+575,Caleb Yirenkyi,Yirenkyi,Coventry City,MID,s,0.0,Suspended until 2 Jan
 584,Gustavo Hamer,Hamer,Coventry City,MID,a,,
 599,Sidiki Cherif,Cherif,Coventry City,FWD,a,,
 623,Dan Bentley,Bentley,Coventry City,GKP,a,,
@@ -239,7 +239,7 @@ element,name,web,team,position,status,chance,news
 199,Walter Benítez,Benitez,Crystal Palace,GKP,a,,
 202,Chris Richards,Richards,Crystal Palace,DEF,a,,
 203,Jaydee Canvot,Canvot,Crystal Palace,DEF,a,100.0,
-204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,d,50.0,Knee injury - 50% chance of playing
+204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,a,100.0,
 205,Borna Sosa,Sosa,Crystal Palace,DEF,u,0.0,Has joined FC Cologne on loan for the rest of the season
 206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,i,0.0,Knee injury - Unknown return date
 207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,a,100.0,
@@ -256,7 +256,7 @@ element,name,web,team,position,status,chance,news
 219,Jesurun Rak-Sakyi,J.Rak-Sakyi,Crystal Palace,MID,u,0.0,has joined  Kasimpasa on loan for the rest of the seaon.
 220,Rio Cardines,Cardines,Crystal Palace,DEF,u,0.0,Has joined Bristol City on loan for the rest of the season
 221,Joél Drakes-Thomas,Drakes-Thomas,Crystal Palace,MID,a,,
-222,Jørgen Strand Larsen,Strand Larsen,Crystal Palace,FWD,d,75.0,Ankle injury - 75% chance of playing
+222,Jørgen Strand Larsen,Strand Larsen,Crystal Palace,FWD,a,100.0,
 223,Jean-Philippe Mateta,Mateta,Crystal Palace,FWD,i,0.0,Hamstring injury - Unknown return date
 224,Eddie Nketiah,Nketiah,Crystal Palace,FWD,a,100.0,
 225,Christantus Uche,Uche,Crystal Palace,FWD,u,0.0,has returned to Getafe CF
@@ -529,7 +529,7 @@ element,name,web,team,position,status,chance,news
 425,Tyler Fredricson,Fredricson,Man Utd,DEF,u,0.0,Has joined Lausanne-Sport permanently
 426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,a,100.0,
 427,Bryan Mbeumo,Mbeumo,Man Utd,MID,a,,
-428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,a,100.0,
+428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,d,75.0,Unspecified injury - 75% chance of playing
 429,Marcus Rashford,Rashford,Man Utd,MID,a,100.0,
 430,Mason Mount,Mount,Man Utd,MID,a,100.0,
 431,Amad Diallo,Amad,Man Utd,MID,a,100.0,
@@ -600,7 +600,7 @@ element,name,web,team,position,status,chance,news
 483,Dan Ndoye,Ndoye,Nott'm Forest,MID,a,100.0,
 484,Omari Hutchinson,Hutchinson,Nott'm Forest,MID,u,0.0,Has joined AC Milan on loan for the rest of the season
 485,Dilane Bakwa,Bakwa,Nott'm Forest,MID,u,0.0,Has joined Lille on loan for the rest of the season
-486,James McAtee,McAtee,Nott'm Forest,MID,d,75.0,Hamstring injury - 75% chance of playing
+486,James McAtee,McAtee,Nott'm Forest,MID,a,100.0,
 487,Nicolás Domínguez,Dominguez,Nott'm Forest,MID,d,75.0,Muscular injury - 75% chance of playing
 488,Ibrahim Sangaré,I.Sangaré,Nott'm Forest,MID,a,100.0,
 489,Ryan Yates,Yates,Nott'm Forest,MID,a,100.0,
