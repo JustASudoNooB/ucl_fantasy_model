@@ -1,0 +1,21 @@
+# Both test suites on every code change. The scheduled jobs commit data several times a day;
+# those commits touch only the folders ignored here.
+name: tests
+on:
+  push:
+    paths-ignore: ["**.md", "data/**", "docs/**", "league/data/**", "league/ledger/**", "league/models/**", "league/picks/**", "league/reports/**", "league/site/**"]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: "**/requirements.txt" }
+      - run: pip install -r requirements.txt -r league/requirements.txt
+      - name: Champions League Fantasy engine
+        run: python -m pytest -q
+      - name: Top-5 leagues predictor
+        run: python -m pytest -q
+        working-directory: league

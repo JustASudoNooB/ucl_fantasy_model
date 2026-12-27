@@ -15,6 +15,7 @@ free data sources, no API keys, the free GitHub Actions allowance.
    match kicking off in the next 30 hours: home/draw/away probabilities, expected goals, over 2.5,
    both teams to score, most likely score. The market's prices at that moment are recorded beside it.
 3. `python -m elp grade` scores every finished match and writes `reports/summary.md`.
+   `python -m elp scoreboard` compares the model with the bookmakers (`reports/scoreboard.md`).
    `python -m elp season` simulates the rest of each season 10,000 times: each club's chance of the title,
    the Champions League places and relegation, each scorer's chance of the league's top-scorer prize and
    a Golden Shoe race across the five leagues (`reports/season.json`; a frozen copy every Monday).
@@ -93,6 +94,9 @@ average), margin removed, on the same matches. `python -m elp backtest` writes `
 |---|---|---|---|---|---|---|---|
 | 2025-26 | 1,752 (full season) | 0.2024 | 0.1979 | 0.0045 | 0.9926 | 52.1% | 0.2293 |
 | 2026-27 | 596 (to 30 Nov) | 0.1999 | 0.1961 | 0.0038 | 0.9689 | 54.0% | 0.2342 |
+
+The current record, with the season held out of tuning and an error range on the gap, is in
+[`reports/scoreboard.md`](reports/scoreboard.md) (`python -m elp scoreboard`).
 
 Goal markets over both seasons (lower is better): over 2.5 goals, Brier 0.2424 against 0.2375 for the
 closing over/under prices and 0.2470 for the league's base rate; both teams to score, 0.2453 against

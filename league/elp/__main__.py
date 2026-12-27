@@ -1,10 +1,10 @@
-"""python -m elp sync [--history] | learn [--force|--rebuild] | predict [--hours 30] | grade | backtest | season-backtest [--sims] | season [--freeze] | history | site | daily
+"""python -m elp sync [--history] | learn [--force|--rebuild] | predict [--hours 30] | grade | scoreboard | backtest | season-backtest [--sims] | season [--freeze] | history | site | daily
                 | trivia [--days 7] [--dry-run] [--show]"""
 from __future__ import annotations
 
 import argparse
 
-from . import backtest, ensemble, evaluate, grade, history, predict, season, site, sync, trivia
+from . import backtest, ensemble, evaluate, grade, history, predict, scoreboard, season, site, sync, trivia
 
 
 def main() -> None:
@@ -13,6 +13,7 @@ def main() -> None:
     s = sub.add_parser("sync"); s.add_argument("--history", action="store_true")
     p = sub.add_parser("predict"); p.add_argument("--hours", type=int, default=30)
     sub.add_parser("grade")
+    sub.add_parser("scoreboard", help="the model against the bookmakers, with an error range")
     sub.add_parser("fpl-sync", help="Premier League player data: FPL archive and live API (GitHub Actions)")
     le = sub.add_parser("learn", help="after new results: extend the out-of-sample record, refit weights, retrain trees")
     le.add_argument("--force", action="store_true"); le.add_argument("--rebuild", action="store_true")
@@ -40,6 +41,8 @@ def main() -> None:
         print(ensemble.learn_run(force=a.force or a.rebuild))
     elif a.cmd == "grade":
         print(grade.run())
+    elif a.cmd == "scoreboard":
+        print(scoreboard.run())
     elif a.cmd == "season":
         print(season.run(n=a.sims, freeze=True if a.freeze else None))
     elif a.cmd == "backtest":

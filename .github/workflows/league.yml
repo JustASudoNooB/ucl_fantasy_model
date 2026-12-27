@@ -44,6 +44,9 @@ jobs:
       - name: Backtest (Mondays, or when past odds were fetched)
         run: |
           if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.history }}" = "true" ]; then python -m elp backtest; fi
+      - name: Scoreboard against the bookmakers
+        run: python -m elp scoreboard
+        continue-on-error: true
       - name: Weekly history (adds any Monday not yet recorded)
         run: python -m elp history
       - name: Web app

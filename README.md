@@ -1,7 +1,45 @@
-# UCL Fantasy Engine
+# Zero xG
 
-A personal decision engine for UEFA Champions League Fantasy 2026/27. It predicts every
-match, every player's points distribution, line-ups, scorers and Player of the Match, then
+Football forecasts saved before kick-off and graded after the final whistle: every match in Europe's
+top five leagues, and a decision engine for UEFA Champions League Fantasy 2026/27.
+
+[Open the site](https://justasudonoob.github.io/ucl_fantasy_model/) (works on a phone, nothing to install)
+
+## How good is it
+
+| Forecasts | Matches | Zero xG | Bookmakers | Base rates |
+|---|---|---|---|---|
+| Top five leagues, 2024-25, never used for tuning | 1,752 | 0.200 | 0.193 | 0.233 |
+| Top five leagues, Aug 2025 to 21 Dec 2026, used for tuning | 2,496 | 0.202 | 0.198 | 0.230 |
+| Top five leagues, live, 2 to 26 Dec 2026 | 141 | 0.210 | 0.212 | |
+| Champions League, 2024/25, used for tuning | 189 | 0.198 | | 0.240 |
+| Champions League, 2025/26, used for tuning | 189 | 0.194 | | 0.235 |
+
+The score is RPS (ranked probability score) on win, draw and loss chances. Lower is better.
+
+The bookmakers are ahead. On the season the model was never tuned on, their closing prices beat it by 0.0068
+(95% range 0.0042 to 0.0093), and it gets 83% of the way from base rates to them. The live record is level with them so
+far, but 141 matches cannot tell the two apart (range -0.0078 to 0.0070).
+
+Every past match is forecast by a model that has seen only earlier ones. Every live forecast is written to
+[`league/ledger/predictions.csv`](league/ledger/predictions.csv) before kick-off, and the git history shows when.
+`cd league && python -m elp scoreboard` rebuilds the first three rows, and [the current version](league/reports/scoreboard.md)
+is refreshed twice a day.
+
+## What is in here
+
+| Part | What it does |
+|---|---|
+| [Top five leagues](https://justasudonoob.github.io/ucl_fantasy_model/league/), in `league/` | Results, goals and scorers for every match, plus the title, Champions League and relegation races |
+| [Champions League Fantasy](https://justasudonoob.github.io/ucl_fantasy_model/ucl/), in `ufe/` | Points forecasts for every player, turned into a squad, line-up, captain, transfers and chips |
+| [Daily trivia](https://justasudonoob.github.io/ucl_fantasy_model/trivia/) | Three questions a day built from the match data |
+
+117 tests: `python -m pytest` for the Fantasy engine (79) and `cd league && python -m pytest` for the leagues (38).
+The rest of this page is about the Fantasy engine. The leagues have [their own README](league/README.md).
+
+## The Fantasy engine
+
+It predicts every match, every player's points distribution, line-ups, scorers and Player of the Match, then
 turns those predictions into decisions: squad, starting XI, captain, transfers, chips, and
 what to change after each day of a matchday. It runs on a laptop CPU, uses only free data,
 and improves after every matchday from the results you feed back.
