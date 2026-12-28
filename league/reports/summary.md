@@ -1,23 +1,23 @@
 # Graded predictions
 
-145 model forecasts graded, last result 2026-12-27.
+146 model forecasts graded, last result 2026-12-27.
 Lower is better for RPS, log loss and Brier; hit columns are shares (0-1).
 
 ## By source
 
 | source   |   n |   hit |   rps |   logloss |   brier |   over_hit |   btts_hit |   score_hit |
 |:---------|----:|------:|------:|----------:|--------:|-----------:|-----------:|------------:|
-| combined | 135 | 0.489 | 0.216 |     1.021 |   0.612 |      0.6   |      0.585 |       0.067 |
-| market   | 145 | 0.497 | 0.21  |     1.012 |   0.605 |    nan     |    nan     |     nan     |
-| model    | 145 | 0.51  | 0.209 |     1.006 |   0.601 |      0.593 |      0.593 |       0.103 |
-| trees    | 135 | 0.504 | 0.217 |     1.025 |   0.614 |      0.637 |      0.607 |       0.096 |
+| combined | 136 | 0.485 | 0.216 |     1.026 |   0.616 |      0.596 |      0.581 |       0.066 |
+| market   | 146 | 0.493 | 0.21  |     1.016 |   0.608 |    nan     |    nan     |     nan     |
+| model    | 146 | 0.507 | 0.209 |     1.01  |   0.604 |      0.589 |      0.596 |       0.103 |
+| trees    | 136 | 0.5   | 0.217 |     1.029 |   0.618 |      0.632 |      0.61  |       0.096 |
 
 ## Model by league
 
 | league         |   hit |   rps |   logloss |   brier |   over_hit |   btts_hit |   score_hit |
 |:---------------|------:|------:|----------:|--------:|-----------:|-----------:|------------:|
 | Bundesliga     | 0.538 | 0.212 |     0.939 |   0.555 |      0.731 |      0.846 |       0.038 |
-| Premier League | 0.51  | 0.184 |     0.985 |   0.589 |      0.51  |      0.551 |       0.122 |
+| Premier League | 0.5   | 0.184 |     0.995 |   0.597 |      0.5   |      0.56  |       0.12  |
 | La Liga        | 0.593 | 0.172 |     0.905 |   0.534 |      0.667 |      0.556 |       0.148 |
 | Ligue 1        | 0.529 | 0.258 |     1.052 |   0.633 |      0.412 |      0.353 |       0.059 |
 | Serie A        | 0.385 | 0.259 |     1.189 |   0.718 |      0.654 |      0.615 |       0.115 |
@@ -30,7 +30,7 @@ hit: the favourite won. close: lost, but the result had 30% or more. miss: 20-30
 |:----------|----------:|
 | hit       |        74 |
 | close     |        16 |
-| miss      |        42 |
+| miss      |        43 |
 | upset     |        13 |
 
 ## Biggest upsets (lowest probability given to what happened)
@@ -48,13 +48,13 @@ hit: the favourite won. close: lost, but the result had 30% or more. miss: 20-30
 
 ## Goalscorer forecasts
 
-1395 player forecasts in 91 matches: 149 scored against 176.4 expected. Brier 0.0897 (season-rate baseline 0.092).
+1597 player forecasts in 94 matches: 159 scored against 190.8 expected. Brier 0.0836 (season-rate baseline 0.086).
 
 | band    |   n |   predicted |   observed |
 |:--------|----:|------------:|-----------:|
-| 0-10%   | 708 |       0.054 |      0.047 |
-| 10-20%  | 410 |       0.147 |      0.129 |
-| 20-30%  | 201 |       0.242 |      0.169 |
-| 30-40%  |  53 |       0.348 |      0.358 |
-| 40-50%  |  19 |       0.443 |      0.316 |
-| 50-100% |   4 |       0.578 |      1     |
+| 0-10%   | 874 |       0.052 |      0.043 |
+| 10-20%  | 436 |       0.147 |      0.126 |
+| 20-30%  | 207 |       0.242 |      0.164 |
+| 30-40%  |  55 |       0.348 |      0.364 |
+| 40-50%  |  20 |       0.442 |      0.35  |
+| 50-100% |   5 |       0.581 |      1     |

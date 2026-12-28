@@ -159,16 +159,16 @@ fixture,gw,kickoff_time,home,away,finished,hg,ag
 160,16,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,True,2.0,2.0
 151,16,2026-12-20T16:30:00Z,Arsenal,Man Utd,True,3.0,2.0
 155,16,2026-12-21T20:00:00Z,Chelsea,Aston Villa,True,0.0,2.0
-161,17,2026-12-26T12:30:00Z,Aston Villa,Leeds,False,2.0,0.0
-164,17,2026-12-26T15:00:00Z,Everton,Sunderland,False,0.0,2.0
-165,17,2026-12-26T15:00:00Z,Fulham,Brighton,False,0.0,4.0
-167,17,2026-12-26T15:00:00Z,Ipswich Town,Brentford,False,0.0,0.0
-170,17,2026-12-26T15:00:00Z,Spurs,Bournemouth,False,1.0,0.0
-166,17,2026-12-26T17:30:00Z,Hull City,Liverpool,False,1.0,1.0
-169,17,2026-12-26T20:00:00Z,Newcastle,Man City,False,1.0,2.0
-162,17,2026-12-27T14:00:00Z,Coventry City,Chelsea,False,1.0,3.0
-168,17,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest,False,2.0,0.0
-163,17,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,False,0.0,0.0
+161,17,2026-12-26T12:30:00Z,Aston Villa,Leeds,True,2.0,0.0
+164,17,2026-12-26T15:00:00Z,Everton,Sunderland,True,0.0,2.0
+165,17,2026-12-26T15:00:00Z,Fulham,Brighton,True,0.0,4.0
+167,17,2026-12-26T15:00:00Z,Ipswich Town,Brentford,True,0.0,0.0
+170,17,2026-12-26T15:00:00Z,Spurs,Bournemouth,True,1.0,0.0
+166,17,2026-12-26T17:30:00Z,Hull City,Liverpool,True,1.0,1.0
+169,17,2026-12-26T20:00:00Z,Newcastle,Man City,True,1.0,2.0
+162,17,2026-12-27T14:00:00Z,Coventry City,Chelsea,True,1.0,3.0
+168,17,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest,True,2.0,0.0
+163,17,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,True,1.0,1.0
 176,18,2026-12-29T19:30:00Z,Hull City,Leeds,False,,
 180,18,2026-12-29T19:30:00Z,Spurs,Brighton,False,,
 174,18,2026-12-29T20:15:00Z,Everton,Man City,False,,

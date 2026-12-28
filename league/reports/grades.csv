@@ -559,3 +559,7 @@ en.1|2026-12-27|Manchester United FC|Nottingham Forest FC,en.1,2026-12-27,Manche
 en.1|2026-12-27|Manchester United FC|Nottingham Forest FC,en.1,2026-12-27,Manchester United FC,Nottingham Forest FC,trees,2-0,H,H,1.0,0.5105,0.15120530500000004,0.6723646413774169,0.35948382000000006,hit,0.0,0.0,0.0
 en.1|2026-12-27|Manchester United FC|Nottingham Forest FC,en.1,2026-12-27,Manchester United FC,Nottingham Forest FC,combined,2-0,H,H,1.0,0.4794,0.17258582499999997,0.735219956981853,0.40677009,hit,0.0,0.0,0.0
 en.1|2026-12-27|Manchester United FC|Nottingham Forest FC,en.1,2026-12-27,Manchester United FC,Nottingham Forest FC,market,2-0,H,H,1.0,0.4683,0.17977236500000002,0.758646162792641,0.42425955000000004,hit,,,
+en.1|2026-12-27|Crystal Palace FC|Arsenal FC,en.1,2026-12-27,Crystal Palace FC,Arsenal FC,model,1-1,D,A,0.0,0.2304,0.20576708,1.4679383501604009,1.0038183200000002,miss,0.0,1.0,0.0
+en.1|2026-12-27|Crystal Palace FC|Arsenal FC,en.1,2026-12-27,Crystal Palace FC,Arsenal FC,trees,1-1,D,A,0.0,0.2038,0.22781049999999997,1.5906161581935125,1.08955544,miss,0.0,1.0,0.0
+en.1|2026-12-27|Crystal Palace FC|Arsenal FC,en.1,2026-12-27,Crystal Palace FC,Arsenal FC,combined,1-1,D,A,0.0,0.1849,0.24418930500000005,1.687940140589058,1.1526292299999998,upset,0.0,0.0,0.0
+en.1|2026-12-27|Crystal Palace FC|Arsenal FC,en.1,2026-12-27,Crystal Palace FC,Arsenal FC,market,1-1,D,A,0.0,0.1966,0.22990212999999998,1.626584071269071,1.10538853,upset,,,

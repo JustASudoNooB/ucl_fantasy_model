@@ -196,6 +196,7 @@ element,name,web,team,position,status,chance,news
 662,Mahdi Nicoll-Jazuli,Nicoll-Jazuli,Chelsea,MID,a,,
 669,Teddy Sharman-Lowe,Sharman-Lowe,Chelsea,GKP,a,,
 670,Olutayo Subuloye,Subuloye,Chelsea,DEF,a,,
+690,Reggie Watson,Watson,Chelsea,MID,a,,
 91,Ethan Pinnock,Pinnock,Coventry City,DEF,a,,
 104,Frank Onyeka,Onyeka,Coventry City,MID,a,100.0,
 110,Carl Rushworth,Rushworth,Coventry City,GKP,a,,
@@ -270,6 +271,7 @@ element,name,web,team,position,status,chance,news
 644,Quinten Timber,Timber,Crystal Palace,MID,i,0.0,Ankle injury - Expected back 2 Jan
 647,Darío Osorio,Osorio,Crystal Palace,MID,a,,
 686,Lucca Benetton,Benetton,Crystal Palace,GKP,a,,
+691,Dean Benamar,Benamar,Crystal Palace,DEF,a,,
 21,Christian Nørgaard,Nørgaard,Everton,MID,i,0.0,Achilles injury - Unknown return date
 209,Brennan Johnson,Johnson,Everton,MID,a,,
 226,Jordan Pickford,Pickford,Everton,GKP,a,,
@@ -334,7 +336,7 @@ element,name,web,team,position,status,chance,news
 277,John Egan,Egan,Hull City,DEF,a,,
 278,Charlie Hughes,Hughes,Hull City,DEF,a,100.0,
 279,Semi Ajayi,Ajayi,Hull City,DEF,a,100.0,
-280,Lewie Coyle,Coyle,Hull City,DEF,i,0.0,Concussion - Expected back 29 Dec
+280,Lewie Coyle,Coyle,Hull City,DEF,d,25.0,Concussion - 25% chance of playing
 281,Cody Drameh,Drameh,Hull City,DEF,u,0.0,Has joined Genoa permanently
 282,Ryan Giles,Giles,Hull City,DEF,d,50.0,Calf injury - 50% chance of playing
 283,Matty Jacob,Jacob,Hull City,DEF,u,0.0,Has joined Newport County on loan until January
@@ -516,7 +518,7 @@ element,name,web,team,position,status,chance,news
 412,Senne Lammens,Lammens,Man Utd,GKP,a,,
 413,Altay Bayındır,Bayindir,Man Utd,GKP,u,0.0,Has joined Celta Vigo on loan for the rest of the season
 414,Tom Heaton,Heaton,Man Utd,GKP,a,100.0,
-415,Patrick Dorgu,Dorgu,Man Utd,MID,a,100.0,
+415,Patrick Dorgu,Dorgu,Man Utd,MID,d,75.0,Knock - 75% chance of playing
 416,Matthijs de Ligt,De Ligt,Man Utd,DEF,d,25.0,Unspecified injury - 25% chance of playing
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
 418,Harry Maguire,Maguire,Man Utd,DEF,a,100.0,
@@ -589,7 +591,7 @@ element,name,web,team,position,status,chance,news
 471,Nikola Milenković,Milenković,Nott'm Forest,DEF,a,100.0,
 472,Murillo Costa dos Santos,Murillo,Nott'm Forest,DEF,a,100.0,
 473,Ola Aina,Aina,Nott'm Forest,DEF,a,,
-474,Jair Paula da Cunha Filho,Jair Cunha,Nott'm Forest,DEF,a,100.0,
+474,Jair Paula da Cunha Filho,Jair Cunha,Nott'm Forest,DEF,d,75.0,Knee injury - 75% chance of playing
 475,Nicolò Savona,Savona,Nott'm Forest,DEF,i,0.0,Knee injury - Unknown return date
 476,Omar Richards,O.Richards,Nott'm Forest,DEF,a,,
 477,Zach Abbott,Abbott,Nott'm Forest,DEF,u,0.0,Has joined Southampton on loan for the rest of the season
