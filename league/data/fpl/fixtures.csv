@@ -169,9 +169,9 @@ fixture,gw,kickoff_time,home,away,finished,hg,ag
 162,17,2026-12-27T14:00:00Z,Coventry City,Chelsea,True,1.0,3.0
 168,17,2026-12-27T16:30:00Z,Man Utd,Nott'm Forest,True,2.0,0.0
 163,17,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,True,1.0,1.0
-176,18,2026-12-29T19:30:00Z,Hull City,Leeds,False,,
-180,18,2026-12-29T19:30:00Z,Spurs,Brighton,False,,
-174,18,2026-12-29T20:15:00Z,Everton,Man City,False,,
+176,18,2026-12-29T19:30:00Z,Hull City,Leeds,False,0.0,5.0
+180,18,2026-12-29T19:30:00Z,Spurs,Brighton,False,1.0,1.0
+174,18,2026-12-29T20:15:00Z,Everton,Man City,False,0.0,0.0
 172,18,2026-12-30T19:30:00Z,Coventry City,Brentford,False,,
 173,18,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth,False,,
 175,18,2026-12-30T19:30:00Z,Fulham,Arsenal,False,,

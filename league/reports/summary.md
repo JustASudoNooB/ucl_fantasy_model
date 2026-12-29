@@ -1,23 +1,23 @@
 # Graded predictions
 
-146 model forecasts graded, last result 2026-12-27.
+148 model forecasts graded, last result 2026-12-29.
 Lower is better for RPS, log loss and Brier; hit columns are shares (0-1).
 
 ## By source
 
 | source   |   n |   hit |   rps |   logloss |   brier |   over_hit |   btts_hit |   score_hit |
 |:---------|----:|------:|------:|----------:|--------:|-----------:|-----------:|------------:|
-| combined | 136 | 0.485 | 0.216 |     1.026 |   0.616 |      0.596 |      0.581 |       0.066 |
-| market   | 146 | 0.493 | 0.21  |     1.016 |   0.608 |    nan     |    nan     |     nan     |
-| model    | 146 | 0.507 | 0.209 |     1.01  |   0.604 |      0.589 |      0.596 |       0.103 |
-| trees    | 136 | 0.5   | 0.217 |     1.029 |   0.618 |      0.632 |      0.61  |       0.096 |
+| combined | 138 | 0.486 | 0.216 |     1.028 |   0.617 |      0.594 |      0.587 |       0.072 |
+| market   | 148 | 0.493 | 0.209 |     1.015 |   0.608 |    nan     |    nan     |     nan     |
+| model    | 148 | 0.5   | 0.209 |     1.012 |   0.606 |      0.581 |      0.595 |       0.108 |
+| trees    | 138 | 0.5   | 0.217 |     1.03  |   0.619 |      0.63  |      0.616 |       0.101 |
 
 ## Model by league
 
 | league         |   hit |   rps |   logloss |   brier |   over_hit |   btts_hit |   score_hit |
 |:---------------|------:|------:|----------:|--------:|-----------:|-----------:|------------:|
 | Bundesliga     | 0.538 | 0.212 |     0.939 |   0.555 |      0.731 |      0.846 |       0.038 |
-| Premier League | 0.5   | 0.184 |     0.995 |   0.597 |      0.5   |      0.56  |       0.12  |
+| Premier League | 0.481 | 0.185 |     1.003 |   0.603 |      0.481 |      0.558 |       0.135 |
 | La Liga        | 0.593 | 0.172 |     0.905 |   0.534 |      0.667 |      0.556 |       0.148 |
 | Ligue 1        | 0.529 | 0.258 |     1.052 |   0.633 |      0.412 |      0.353 |       0.059 |
 | Serie A        | 0.385 | 0.259 |     1.189 |   0.718 |      0.654 |      0.615 |       0.115 |
@@ -29,8 +29,8 @@ hit: the favourite won. close: lost, but the result had 30% or more. miss: 20-30
 | verdict   |   matches |
 |:----------|----------:|
 | hit       |        74 |
-| close     |        16 |
-| miss      |        43 |
+| close     |        17 |
+| miss      |        44 |
 | upset     |        13 |
 
 ## Biggest upsets (lowest probability given to what happened)

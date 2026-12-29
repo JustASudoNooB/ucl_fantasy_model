@@ -35,7 +35,7 @@ element,name,web,team,position,status,chance,news
 34,Pau Torres,Pau,Aston Villa,DEF,a,100.0,
 35,Lamare Bogarde,Bogarde,Aston Villa,MID,a,,
 36,Ian Maatsen,Maatsen,Aston Villa,DEF,a,100.0,
-37,Victor Lindelöf,Lindelöf,Aston Villa,DEF,i,0.0,Hamstring injury - Expected back 2 Jan
+37,Victor Lindelöf,Lindelöf,Aston Villa,DEF,d,50.0,Hamstring injury - 50% chance of playing
 38,Andrés García,A.García,Aston Villa,DEF,u,0.0,Has joined Getafe on loan for the rest of the season
 39,Kosta Nedeljkovic,Nedeljkovic,Aston Villa,DEF,u,0.0,Has joined Rangers on loan for the rest of the season
 41,Emiliano Buendía Stati,Buendía,Aston Villa,MID,a,,
@@ -108,7 +108,7 @@ element,name,web,team,position,status,chance,news
 94,Kevin Schade,Schade,Brentford,MID,a,100.0,
 95,Dango Ouattara,O.Dango,Brentford,MID,a,,
 96,Mikkel Damsgaard,Damsgaard,Brentford,MID,a,100.0,
-97,Mathias Jensen,Jensen,Brentford,MID,a,100.0,
+97,Mathias Jensen,Jensen,Brentford,MID,i,0.0,Knock - Unknown return date
 98,Vitaly Janelt,Janelt,Brentford,MID,a,100.0,
 99,Antoni Milambo,Milambo,Brentford,MID,a,100.0,
 100,Fábio Freitas Gouveia Carvalho,Carvalho,Brentford,MID,a,100.0,
@@ -175,7 +175,7 @@ element,name,web,team,position,status,chance,news
 149,Levi Samuels Colwill,Colwill,Chelsea,DEF,a,100.0,
 150,Mamadou Sarr,M.Sarr,Chelsea,DEF,u,0.0,Has joined Real Sociedad on loan for the rest of the season
 151,Josh Acheampong,Acheampong,Chelsea,DEF,a,100.0,
-152,Marco Palestra,Palestra,Chelsea,DEF,a,100.0,
+152,Marco Palestra,Palestra,Chelsea,DEF,i,0.0,Unspecified injury - Unknown return date
 154,Cole Palmer,Palmer,Chelsea,MID,a,100.0,
 156,Pedro Lomba Neto,Neto,Chelsea,MID,a,,
 157,Estêvão Almeida de Oliveira Gonçalves,Estêvão,Chelsea,MID,a,,
@@ -267,7 +267,7 @@ element,name,web,team,position,status,chance,news
 588,Anan Khalaili,Khalaili,Crystal Palace,DEF,a,100.0,
 595,Zavier Gozo,Gozo,Crystal Palace,MID,a,,
 633,Honest Ahanor,Ahanor,Crystal Palace,DEF,i,0.0,Hamstring injury - Expected back 6 Jan
-643,Ben Chilwell,Chilwell,Crystal Palace,DEF,i,0.0,Calf injury - Unknown return date
+643,Ben Chilwell,Chilwell,Crystal Palace,DEF,d,50.0,Calf injury - 50% chance of playing
 644,Quinten Timber,Timber,Crystal Palace,MID,i,0.0,Ankle injury - Expected back 2 Jan
 647,Darío Osorio,Osorio,Crystal Palace,MID,a,,
 686,Lucca Benetton,Benetton,Crystal Palace,GKP,a,,
@@ -336,9 +336,9 @@ element,name,web,team,position,status,chance,news
 277,John Egan,Egan,Hull City,DEF,a,,
 278,Charlie Hughes,Hughes,Hull City,DEF,a,100.0,
 279,Semi Ajayi,Ajayi,Hull City,DEF,a,100.0,
-280,Lewie Coyle,Coyle,Hull City,DEF,d,25.0,Concussion - 25% chance of playing
+280,Lewie Coyle,Coyle,Hull City,DEF,i,0.0,Concussion - Expected back 2 Jan
 281,Cody Drameh,Drameh,Hull City,DEF,u,0.0,Has joined Genoa permanently
-282,Ryan Giles,Giles,Hull City,DEF,d,50.0,Calf injury - 50% chance of playing
+282,Ryan Giles,Giles,Hull City,DEF,a,100.0,
 283,Matty Jacob,Jacob,Hull City,DEF,u,0.0,Has joined Newport County on loan until January
 284,Cathal McCarthy,McCarthy,Hull City,DEF,a,,
 285,Paddy McNair,McNair,Hull City,DEF,a,100.0,
@@ -364,11 +364,11 @@ element,name,web,team,position,status,chance,news
 576,Elliot Stroud,Stroud,Hull City,MID,i,0.0,Calf injury - Unknown return date
 585,Lucas Herrington,Herrington,Hull City,DEF,a,,
 586,Nobel Mendy,Mendy,Hull City,DEF,d,75.0,Thigh injury - 75% chance of playing
-589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,s,0.0,Suspended until 2 Jan
+589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,a,100.0,
 617,Mohamed-Ali Cho,Cho,Hull City,MID,a,100.0,
 632,Ilyas Ansah,Ansah,Hull City,FWD,a,100.0,
 637,Robinio Vaz,Vaz,Hull City,FWD,a,100.0,
-638,Brooke Norton-Cuffy,Norton-Cuffy,Hull City,DEF,s,0.0,Suspended until 2 Jan
+638,Brooke Norton-Cuffy,Norton-Cuffy,Hull City,DEF,a,100.0,
 642,Sorba Thomas,Thomas,Hull City,MID,a,,
 645,Christos Mouzakitis,Mouzakitis,Hull City,MID,a,,
 259,Issa Diop,Diop,Ipswich Town,DEF,a,,
@@ -389,7 +389,7 @@ element,name,web,team,position,status,chance,news
 313,Jack Clarke,Clarke,Ipswich Town,MID,a,,
 314,Chiedozie Ogbene,Ogbene,Ipswich Town,MID,u,0.0,Has joined Lincoln City on loan until January
 315,Abdul Fatawu,Fatawu,Ipswich Town,MID,a,100.0,
-316,Emersonn Correia da Silva,Emersonn,Ipswich Town,FWD,d,75.0,Unspecified injury - 75% chance of playing
+316,Emersonn Correia da Silva,Emersonn,Ipswich Town,FWD,a,100.0,
 317,George Hirst,Hirst,Ipswich Town,FWD,u,0.0,Has joined Stoke City permanently
 318,Jaden Philogene,Philogene,Ipswich Town,MID,a,100.0,
 319,Sam Szmodics,Szmodics,Ipswich Town,MID,u,0.0,Has joined Derby County on loan for the rest of the season
@@ -412,11 +412,11 @@ element,name,web,team,position,status,chance,news
 327,Jaka Bijol,Bijol,Leeds,DEF,a,,
 329,Joe Rodon,Rodon,Leeds,DEF,a,100.0,
 330,Jayden Bogle,Bogle,Leeds,DEF,a,100.0,
-331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,d,50.0,Groin injury - 50% chance of playing
+331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,a,100.0,
 332,James Justin,Justin,Leeds,DEF,a,100.0,
 333,Sebastiaan Bornauw,Bornauw,Leeds,DEF,u,0.0,Has joined Hamburg SV on loan for the rest of the season
 334,Tarik Muharemović,Muharemović,Leeds,DEF,a,,
-335,Anton Stach,Stach,Leeds,MID,d,50.0,Knock - 50% chance of playing
+335,Anton Stach,Stach,Leeds,MID,a,100.0,
 336,Noah Okafor,Okafor,Leeds,MID,a,100.0,
 337,Brenden Aaronson,Aaronson,Leeds,MID,i,0.0,Foot injury - Unknown return date
 338,Ethan Ampadu,Ampadu,Leeds,MID,a,100.0,
@@ -445,7 +445,7 @@ element,name,web,team,position,status,chance,news
 353,Armin Pecsi,Pecsi,Liverpool,GKP,u,0.0,Has joined TSV Hartberg on loan for the rest of the season
 354,Vitezslav Jaros,Jaros,Liverpool,GKP,i,0.0,Knee injury - Unknown return date
 355,Harvey Davies,Davies,Liverpool,GKP,a,,
-356,Virgil van Dijk,Virgil,Liverpool,DEF,d,25.0,Knee injury - 25% chance of playing
+356,Virgil van Dijk,Virgil,Liverpool,DEF,d,50.0,Knee injury - 50% chance of playing
 357,Jeremie Frimpong,Frimpong,Liverpool,DEF,a,100.0,
 358,Milos Kerkez,Kerkez,Liverpool,DEF,s,0.0,Suspended until 2 Jan
 359,Joe Gomez,Gomez,Liverpool,DEF,a,100.0,
@@ -522,7 +522,7 @@ element,name,web,team,position,status,chance,news
 416,Matthijs de Ligt,De Ligt,Man Utd,DEF,d,25.0,Unspecified injury - 25% chance of playing
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
 418,Harry Maguire,Maguire,Man Utd,DEF,a,100.0,
-419,Lisandro Martínez,Martinez,Man Utd,DEF,d,50.0,Unspecified injury - 50% chance of playing
+419,Lisandro Martínez,Martinez,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
 420,Leny Yoro,Yoro,Man Utd,DEF,i,0.0,Hamstring injury - Unknown return date
 421,Ayden Heaven,Heaven,Man Utd,DEF,a,100.0,
 422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,a,100.0,
@@ -531,9 +531,9 @@ element,name,web,team,position,status,chance,news
 425,Tyler Fredricson,Fredricson,Man Utd,DEF,u,0.0,Has joined Lausanne-Sport permanently
 426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,a,100.0,
 427,Bryan Mbeumo,Mbeumo,Man Utd,MID,a,,
-428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,d,75.0,Unspecified injury - 75% chance of playing
+428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,d,50.0,Unspecified injury - 50% chance of playing
 429,Marcus Rashford,Rashford,Man Utd,MID,a,100.0,
-430,Mason Mount,Mount,Man Utd,MID,a,100.0,
+430,Mason Mount,Mount,Man Utd,MID,d,75.0,Unspecified injury - 75% chance of playing
 431,Amad Diallo,Amad,Man Utd,MID,a,100.0,
 432,Kobbie Mainoo,Mainoo,Man Utd,MID,a,100.0,
 433,Manuel Ugarte Ribeiro,Ugarte,Man Utd,MID,i,0.0,Knee injury - Unknown return date
@@ -543,7 +543,7 @@ element,name,web,team,position,status,chance,news
 437,Bendito Mantato,Bendito Mantato,Man Utd,MID,a,,
 438,Tyler Fletcher,Fletcher,Man Utd,MID,a,,
 439,Benjamin Sesko,Šeško,Man Utd,FWD,i,0.0,Shin injury - Unknown return date
-440,Joshua Zirkzee,Zirkzee,Man Utd,FWD,a,,
+440,Joshua Zirkzee,Zirkzee,Man Utd,FWD,d,75.0,Illness - 75% chance of playing
 441,Chido Obi,Obi,Man Utd,FWD,u,0.0,Has joined Willem II on loan for the rest of the season
 683,Daniel Armer,Armer,Man Utd,DEF,a,,
 684,Reece Munro,Munro,Man Utd,DEF,a,,
@@ -617,9 +617,9 @@ element,name,web,team,position,status,chance,news
 147,Tosin Adarabioyo,Tosin,Spurs,DEF,i,0.0,Calf injury - Expected back 6 Jan
 401,Omar Marmoush,Marmoush,Spurs,FWD,a,100.0,
 403,Sávio Moreira de Oliveira,Sávio,Spurs,MID,i,0.0,Hamstring injury - Unknown return date
-455,Sandro Tonali,Tonali,Spurs,MID,a,100.0,
+455,Sandro Tonali,Tonali,Spurs,MID,d,75.0,Illness - 75% chance of playing
 494,Guglielmo Vicario,Vicario,Spurs,GKP,u,0.0,Has joined Juventus on loan for the rest of the season
-495,Brandon Austin,Austin,Spurs,GKP,a,,
+495,Brandon Austin,Austin,Spurs,GKP,i,0.0,Calf injury - Unknown return date
 496,Antonín Kinský,Kinsky,Spurs,GKP,a,,
 497,Martin Dubravka,Dubravka,Spurs,GKP,i,0.0,Knee injury - Expected back 3 Jan
 498,Marcos Senesi Barón,Senesi,Spurs,DEF,a,,
@@ -634,7 +634,7 @@ element,name,web,team,position,status,chance,news
 509,Jun'ai Byfield,Byfield,Spurs,DEF,a,,
 510,James Rowswell,Rowswell,Spurs,DEF,a,,
 511,João Victor de Souza Menezes,Souza,Spurs,DEF,u,0.0,Has joined FC Porto on loan for the rest of the season
-512,Mohammed Kudus,Kudus,Spurs,MID,a,100.0,
+512,Mohammed Kudus,Kudus,Spurs,MID,d,75.0,Knee injury - 75% chance of playing
 513,Xavi Simons,Xavi,Spurs,MID,i,0.0,Knee injury - Unknown return date
 514,Mathys Tel,Tel,Spurs,MID,a,100.0,
 515,James Maddison,Maddison,Spurs,MID,a,100.0,

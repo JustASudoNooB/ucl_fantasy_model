@@ -563,3 +563,11 @@ en.1|2026-12-27|Crystal Palace FC|Arsenal FC,en.1,2026-12-27,Crystal Palace FC,A
 en.1|2026-12-27|Crystal Palace FC|Arsenal FC,en.1,2026-12-27,Crystal Palace FC,Arsenal FC,trees,1-1,D,A,0.0,0.2038,0.22781049999999997,1.5906161581935125,1.08955544,miss,0.0,1.0,0.0
 en.1|2026-12-27|Crystal Palace FC|Arsenal FC,en.1,2026-12-27,Crystal Palace FC,Arsenal FC,combined,1-1,D,A,0.0,0.1849,0.24418930500000005,1.687940140589058,1.1526292299999998,upset,0.0,0.0,0.0
 en.1|2026-12-27|Crystal Palace FC|Arsenal FC,en.1,2026-12-27,Crystal Palace FC,Arsenal FC,market,1-1,D,A,0.0,0.1966,0.22990212999999998,1.626584071269071,1.10538853,upset,,,
+en.1|2026-12-29|Hull City AFC|Leeds United FC,en.1,2026-12-29,Hull City AFC,Leeds United FC,model,0-5,A,H,0.0,0.3285,0.29409124999999997,1.1132184410574717,0.6787835,close,0.0,0.0,0.0
+en.1|2026-12-29|Hull City AFC|Leeds United FC,en.1,2026-12-29,Hull City AFC,Leeds United FC,trees,0-5,A,A,1.0,0.3866,0.23891462499999996,0.9503647122079065,0.5646773399999999,hit,0.0,1.0,0.0
+en.1|2026-12-29|Hull City AFC|Leeds United FC,en.1,2026-12-29,Hull City AFC,Leeds United FC,combined,0-5,A,A,1.0,0.3799,0.24526660000000006,0.9678472187885572,0.57731621,hit,0.0,1.0,0.0
+en.1|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC,en.1,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,model,1-1,D,A,0.0,0.278,0.13523501000000002,1.2801341652915,0.79175402,miss,0.0,1.0,1.0
+en.1|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC,en.1,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,trees,1-1,D,A,0.0,0.2683,0.14030234500000002,1.3156495215505586,0.81598958,miss,1.0,1.0,1.0
+en.1|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC,en.1,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,combined,1-1,D,A,0.0,0.2677,0.140699925,1.3178883284558303,0.81775267,miss,1.0,1.0,1.0
+en.1|2026-12-29|Hull City AFC|Leeds United FC,en.1,2026-12-29,Hull City AFC,Leeds United FC,market,0-5,A,A,1.0,0.5268,0.13334224000000003,0.640934309113011,0.33765343999999997,hit,,,
+en.1|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC,en.1,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,market,1-1,D,A,0.0,0.2766,0.13458458,1.2851828597514792,0.7924767200000001,miss,,,
