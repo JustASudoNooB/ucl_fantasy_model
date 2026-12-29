@@ -621,7 +621,7 @@ element,name,web,team,position,status,chance,news
 494,Guglielmo Vicario,Vicario,Spurs,GKP,u,0.0,Has joined Juventus on loan for the rest of the season
 495,Brandon Austin,Austin,Spurs,GKP,a,,
 496,Antonín Kinský,Kinsky,Spurs,GKP,a,,
-497,Martin Dubravka,Dubravka,Spurs,GKP,i,0.0,Unspecified injury - Expected back 3 Jan
+497,Martin Dubravka,Dubravka,Spurs,GKP,i,0.0,Knee injury - Expected back 3 Jan
 498,Marcos Senesi Barón,Senesi,Spurs,DEF,a,,
 499,Pedro Porro Sauceda,Pedro Porro,Spurs,DEF,a,100.0,
 500,Cristian Romero,Romero,Spurs,DEF,u,0.0,Has joined Atletico Madrid permanently
@@ -675,7 +675,7 @@ element,name,web,team,position,status,chance,news
 545,Noah Sadiki,Sadiki,Sunderland,MID,a,100.0,
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
 547,Romaine Mundle,Mundle,Sunderland,MID,i,0.0,Knee injury - Expected back 2 Jan
-548,Chris Rigg,Rigg,Sunderland,MID,d,75.0,Unspecified injury - 75% chance of playing
+548,Chris Rigg,Rigg,Sunderland,MID,d,50.0,Unspecified injury - 50% chance of playing
 549,Chemsdine Talbi,Talbi,Sunderland,MID,i,0.0,Hamstring injury - Expected back 16 Jan
 550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,a,,
 551,Nilson Angulo,N.Angulo,Sunderland,MID,s,0.0,Suspended until 2 Jan
