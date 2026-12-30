@@ -569,5 +569,9 @@ en.1|2026-12-29|Hull City AFC|Leeds United FC,en.1,2026-12-29,Hull City AFC,Leed
 en.1|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC,en.1,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,model,1-1,D,A,0.0,0.278,0.13523501000000002,1.2801341652915,0.79175402,miss,0.0,1.0,1.0
 en.1|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC,en.1,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,trees,1-1,D,A,0.0,0.2683,0.14030234500000002,1.3156495215505586,0.81598958,miss,1.0,1.0,1.0
 en.1|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC,en.1,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,combined,1-1,D,A,0.0,0.2677,0.140699925,1.3178883284558303,0.81775267,miss,1.0,1.0,1.0
+en.1|2026-12-29|Everton FC|Manchester City FC,en.1,2026-12-29,Everton FC,Manchester City FC,model,0-0,D,A,0.0,0.2564,0.16740787999999998,1.361016553935622,0.8877567199999999,miss,0.0,0.0,0.0
+en.1|2026-12-29|Everton FC|Manchester City FC,en.1,2026-12-29,Everton FC,Manchester City FC,trees,0-0,D,A,0.0,0.2079,0.21300090500000002,1.57069808411817,1.0534242200000001,miss,0.0,0.0,0.0
+en.1|2026-12-29|Everton FC|Manchester City FC,en.1,2026-12-29,Everton FC,Manchester City FC,combined,0-0,D,A,0.0,0.2103,0.210920225,1.559220196273483,1.04546654,miss,0.0,0.0,0.0
 en.1|2026-12-29|Hull City AFC|Leeds United FC,en.1,2026-12-29,Hull City AFC,Leeds United FC,market,0-5,A,A,1.0,0.5268,0.13334224000000003,0.640934309113011,0.33765343999999997,hit,,,
 en.1|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC,en.1,2026-12-29,Tottenham Hotspur FC,Brighton & Hove Albion FC,market,1-1,D,A,0.0,0.2766,0.13458458,1.2851828597514792,0.7924767200000001,miss,,,
+en.1|2026-12-29|Everton FC|Manchester City FC,en.1,2026-12-29,Everton FC,Manchester City FC,market,0-0,D,A,0.0,0.2218,0.19240506,1.5059792040658704,0.9902870500000001,miss,,,

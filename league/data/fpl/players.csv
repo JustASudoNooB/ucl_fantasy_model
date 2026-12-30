@@ -126,7 +126,7 @@ element,name,web,team,position,status,chance,news
 109,Bart Verbruggen,Verbruggen,Brighton,GKP,a,,
 111,Jason Steele,Steele,Brighton,GKP,a,,
 113,Ferdi Kadıoğlu,F.Kadıoğlu,Brighton,DEF,a,100.0,
-114,Olivier Boscagli,Boscagli,Brighton,DEF,a,100.0,
+114,Olivier Boscagli,Boscagli,Brighton,DEF,d,75.0,Unspecified injury - 75% chance of playing
 115,Maxim De Cuyper,De Cuyper,Brighton,DEF,a,,
 116,Lewis Dunk,Dunk,Brighton,DEF,i,0.0,Hip injury - Unknown return date
 117,Diego Coppola,Coppola,Brighton,DEF,a,,
@@ -285,7 +285,7 @@ element,name,web,team,position,status,chance,news
 234,Nathan Patterson,Patterson,Everton,DEF,u,0.0,Has joined Torino permanently
 235,Adam Aznou,Aznou,Everton,DEF,u,0.0,Has joined Malaga on loan for the rest of the season
 236,Kiernan Dewsbury-Hall,Dewsbury-Hall,Everton,MID,a,,
-238,Jack Grealish,Grealish,Everton,MID,n,0.0,Ineligible to face parent club - Expected back 1 Jan
+238,Jack Grealish,Grealish,Everton,MID,a,100.0,
 239,James Garner,Garner,Everton,MID,a,100.0,
 242,Tyrique George,George,Everton,MID,a,,
 243,Carlos Alcaraz Durán,Alcaraz,Everton,MID,a,,
@@ -371,6 +371,7 @@ element,name,web,team,position,status,chance,news
 638,Brooke Norton-Cuffy,Norton-Cuffy,Hull City,DEF,a,100.0,
 642,Sorba Thomas,Thomas,Hull City,MID,a,,
 645,Christos Mouzakitis,Mouzakitis,Hull City,MID,a,,
+692,Ben Robinson,Robinson,Hull City,DEF,a,,
 259,Issa Diop,Diop,Ipswich Town,DEF,a,,
 267,Saša Lukić,Lukić,Ipswich Town,MID,a,100.0,
 300,Christian Walton,Walton,Ipswich Town,GKP,a,,
@@ -615,7 +616,7 @@ element,name,web,team,position,status,chance,news
 679,Grady McDonnell,McDonnell,Nott'm Forest,MID,a,,
 112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,a,100.0,
 147,Tosin Adarabioyo,Tosin,Spurs,DEF,i,0.0,Calf injury - Expected back 6 Jan
-401,Omar Marmoush,Marmoush,Spurs,FWD,a,100.0,
+401,Omar Marmoush,Marmoush,Spurs,FWD,n,0.0,Ineligible to face parent club - Expected back 6 Jan
 403,Sávio Moreira de Oliveira,Sávio,Spurs,MID,i,0.0,Hamstring injury - Unknown return date
 455,Sandro Tonali,Tonali,Spurs,MID,d,75.0,Illness - 75% chance of playing
 494,Guglielmo Vicario,Vicario,Spurs,GKP,u,0.0,Has joined Juventus on loan for the rest of the season
