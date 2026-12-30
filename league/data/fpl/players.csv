@@ -31,7 +31,7 @@ element,name,web,team,position,status,chance,news
 29,Marco Bizot,M.Bizot,Aston Villa,GKP,a,100.0,
 30,Lucas Digne,Digne,Aston Villa,DEF,u,0.0,Has joined Paris Saint-Germain permanently
 32,Matty Cash,Cash,Aston Villa,DEF,a,100.0,
-33,Tyrone Mings,Mings,Aston Villa,DEF,a,100.0,
+33,Tyrone Mings,Mings,Aston Villa,DEF,s,0.0,Suspended until 16 Jan
 34,Pau Torres,Pau,Aston Villa,DEF,a,100.0,
 35,Lamare Bogarde,Bogarde,Aston Villa,MID,a,,
 36,Ian Maatsen,Maatsen,Aston Villa,DEF,a,100.0,
@@ -47,7 +47,7 @@ element,name,web,team,position,status,chance,news
 49,Samuel Iling-Junior,Iling Jr,Aston Villa,MID,u,0.0,Has joined Bolton Wanderers on loan for the rest of the season
 50,Bradley Burrowes,Burrowes,Aston Villa,MID,a,,
 51,George Hemmings,George Hemmings,Aston Villa,MID,a,100.0,
-52,Alysson Edward Franco da Rocha dos Santos,Alysson,Aston Villa,MID,d,75.0,Unspecified injury - 75% chance of playing
+52,Alysson Edward Franco da Rocha dos Santos,Alysson,Aston Villa,MID,a,100.0,
 53,Johan Manzambi,Manzambi,Aston Villa,MID,a,100.0,
 54,Joao Gomes,Gomes,Aston Villa,MID,s,0.0,Suspended until 2 Jan
 55,Ollie Watkins,Watkins,Aston Villa,FWD,u,0.0,Has joined Al Hilal permanently
@@ -68,7 +68,7 @@ element,name,web,team,position,status,chance,news
 57,Đorđe Petrović,Petrović,Bournemouth,GKP,a,,
 58,Fraser Forster,Forster,Bournemouth,GKP,a,,
 59,Will Dennis,Dennis,Bournemouth,GKP,u,0.0,Has joined MK Dons permanently
-60,James Hill,Hill,Bournemouth,DEF,a,,
+60,James Hill,Hill,Bournemouth,DEF,d,75.0,Head injury - 75% chance of playing
 61,Adrien Truffert,Truffert,Bournemouth,DEF,s,0.0,Suspended until 2 Jan
 62,Bafodé Diakité,Diakité,Bournemouth,DEF,a,,
 63,Veljko Milosavljevic,Milosavljević,Bournemouth,DEF,a,100.0,
@@ -83,7 +83,7 @@ element,name,web,team,position,status,chance,news
 72,Ben Gannon-Doak,Gannon-Doak,Bournemouth,MID,a,100.0,
 73,Tyler Adams,Adams,Bournemouth,MID,a,100.0,
 74,David Brooks,Brooks,Bournemouth,MID,a,100.0,
-75,Ryan Christie,Christie,Bournemouth,MID,a,100.0,
+75,Ryan Christie,Christie,Bournemouth,MID,s,0.0,Suspended until 5 Jan
 76,Alex Tóth,Tóth.A,Bournemouth,MID,i,0.0,Hamstring injury - Unknown return date
 77,Amine Adli,Adli,Bournemouth,MID,a,100.0,
 78,Junior Kroupi,Kroupi.Jr,Bournemouth,MID,a,100.0,
@@ -116,7 +116,7 @@ element,name,web,team,position,status,chance,news
 103,Josh Dasilva,Dasilva,Brentford,MID,a,100.0,
 105,Jaidon Anthony,Anthony,Brentford,MID,a,,
 106,Igor Thiago Nascimento Rodrigues,Thiago,Brentford,FWD,a,100.0,
-107,Kaye Furo,Furo,Brentford,FWD,d,75.0,Foot injury - 75% chance of playing
+107,Kaye Furo,Furo,Brentford,FWD,a,100.0,
 108,Callum Wilson,Wilson,Brentford,FWD,i,0.0,Hamstring injury - Unknown return date
 565,Mamadou Sangaré,M.Sangaré,Brentford,MID,a,,
 620,El Hadji Malick Diouf,Diouf,Brentford,DEF,a,,
@@ -126,7 +126,7 @@ element,name,web,team,position,status,chance,news
 109,Bart Verbruggen,Verbruggen,Brighton,GKP,a,,
 111,Jason Steele,Steele,Brighton,GKP,a,,
 113,Ferdi Kadıoğlu,F.Kadıoğlu,Brighton,DEF,a,100.0,
-114,Olivier Boscagli,Boscagli,Brighton,DEF,d,75.0,Unspecified injury - 75% chance of playing
+114,Olivier Boscagli,Boscagli,Brighton,DEF,a,100.0,
 115,Maxim De Cuyper,De Cuyper,Brighton,DEF,a,,
 116,Lewis Dunk,Dunk,Brighton,DEF,i,0.0,Hip injury - Unknown return date
 117,Diego Coppola,Coppola,Brighton,DEF,a,,
@@ -184,7 +184,7 @@ element,name,web,team,position,status,chance,news
 161,Roméo Lavia,Lavia,Chelsea,MID,a,,
 163,Dário Luís Essugo,D.Essugo,Chelsea,MID,u,0.0,Has joined RC Strasbourg on loan for the rest of the season
 164,Geovany Quenda,Quenda,Chelsea,MID,a,100.0,
-165,João Pedro Junqueira de Jesus,João Pedro,Chelsea,FWD,d,75.0,Knee injury - 75% chance of playing
+165,João Pedro Junqueira de Jesus,João Pedro,Chelsea,FWD,a,100.0,
 168,Marc Guiu Paz,Marc Guiu,Chelsea,FWD,u,0.0,Has joined RB Leipzig permanently
 169,Shumaira Mheuka,Mheuka,Chelsea,FWD,a,,
 170,Emmanuel Emegha,Emegha,Chelsea,FWD,i,0.0,Hamstring injury - Unknown return date
@@ -249,7 +249,7 @@ element,name,web,team,position,status,chance,news
 211,Yéremy Pino Santos,Yeremy,Crystal Palace,MID,a,100.0,
 212,Will Hughes,Hughes,Crystal Palace,MID,a,,
 213,Jefferson Lerma Solís,Lerma,Crystal Palace,MID,a,,
-214,Daichi Kamada,Kamada,Crystal Palace,MID,a,,
+214,Daichi Kamada,Kamada,Crystal Palace,MID,s,0.0,Suspended until 6 Jan
 215,Justin Devenny,Devenny,Crystal Palace,MID,u,0.0,Has joined Stoke City permanently
 216,Romain Esse,Esse,Crystal Palace,MID,u,0.0,Has joined Millwall on loan for the rest of the season
 217,Matheus França de Oliveira,M.França,Crystal Palace,MID,u,0.0,Has joined Alverca on loan for the rest of the season
@@ -467,7 +467,7 @@ element,name,web,team,position,status,chance,news
 374,Endo Wataru,Endo,Liverpool,MID,i,0.0,Muscular injury - Expected back 30 Jan
 375,Trey Nyoni,Nyoni,Liverpool,MID,a,,
 376,Stefan Bajčetić Maquieira,Bajcetic,Liverpool,MID,u,0.0,Has joined Celta Vigo permanently
-377,Victor Munoz,Munoz,Liverpool,MID,a,100.0,
+377,Victor Munoz,Munoz,Liverpool,MID,d,75.0,Illness - 75% chance of playing
 378,James McConnell,McConnell,Liverpool,MID,a,,
 379,Alexander Isak,Isak,Liverpool,FWD,a,100.0,
 380,Hugo Ekitiké,Ekitiké,Liverpool,FWD,i,0.0,Achilles injury - Unknown return date
@@ -475,7 +475,7 @@ element,name,web,team,position,status,chance,news
 382,Jayden Danns,Danns,Liverpool,FWD,a,100.0,
 383,Harvey Elliott,Elliott,Liverpool,MID,u,0.0,Has joined Valencia on loan for the rest of the season
 579,Ronald Araujo,Araujo,Liverpool,DEF,a,100.0,
-627,Bradley Barcola,Barcola,Liverpool,MID,d,75.0,Unspecified injury - 75% chance of playing
+627,Bradley Barcola,Barcola,Liverpool,MID,a,100.0,
 678,Luke Chambers,Chambers,Liverpool,DEF,a,,
 682,Talla Ndiaye,Ndiaye,Liverpool,DEF,a,,
 688,Will Wright,Wright,Liverpool,FWD,a,,
@@ -514,12 +514,12 @@ element,name,web,team,position,status,chance,news
 653,Floyd Samba,Samba,Man City,MID,a,,
 43,Youri Tielemans,Tielemans,Man Utd,MID,a,100.0,
 131,Carlos Baleba,Baleba,Man Utd,MID,i,0.0,Hamstring injury - Expected back 1 Feb
-162,Andrey Nascimento dos Santos,Andrey Santos,Man Utd,MID,a,,
+162,Andrey Nascimento dos Santos,Andrey Santos,Man Utd,MID,s,0.0,Suspended until 7 Jan
 325,Karl Darlow,Darlow,Man Utd,GKP,a,100.0,
 412,Senne Lammens,Lammens,Man Utd,GKP,a,,
 413,Altay Bayındır,Bayindir,Man Utd,GKP,u,0.0,Has joined Celta Vigo on loan for the rest of the season
 414,Tom Heaton,Heaton,Man Utd,GKP,a,100.0,
-415,Patrick Dorgu,Dorgu,Man Utd,MID,d,75.0,Knock - 75% chance of playing
+415,Patrick Dorgu,Dorgu,Man Utd,MID,a,100.0,
 416,Matthijs de Ligt,De Ligt,Man Utd,DEF,d,25.0,Unspecified injury - 25% chance of playing
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
 418,Harry Maguire,Maguire,Man Utd,DEF,a,100.0,
@@ -534,7 +534,7 @@ element,name,web,team,position,status,chance,news
 427,Bryan Mbeumo,Mbeumo,Man Utd,MID,a,,
 428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,d,50.0,Unspecified injury - 50% chance of playing
 429,Marcus Rashford,Rashford,Man Utd,MID,a,100.0,
-430,Mason Mount,Mount,Man Utd,MID,d,75.0,Unspecified injury - 75% chance of playing
+430,Mason Mount,Mount,Man Utd,MID,i,0.0,Unspecified injury - Unknown return date
 431,Amad Diallo,Amad,Man Utd,MID,a,100.0,
 432,Kobbie Mainoo,Mainoo,Man Utd,MID,a,100.0,
 433,Manuel Ugarte Ribeiro,Ugarte,Man Utd,MID,i,0.0,Knee injury - Unknown return date
@@ -544,7 +544,7 @@ element,name,web,team,position,status,chance,news
 437,Bendito Mantato,Bendito Mantato,Man Utd,MID,a,,
 438,Tyler Fletcher,Fletcher,Man Utd,MID,a,,
 439,Benjamin Sesko,Šeško,Man Utd,FWD,i,0.0,Shin injury - Unknown return date
-440,Joshua Zirkzee,Zirkzee,Man Utd,FWD,d,75.0,Illness - 75% chance of playing
+440,Joshua Zirkzee,Zirkzee,Man Utd,FWD,a,100.0,
 441,Chido Obi,Obi,Man Utd,FWD,u,0.0,Has joined Willem II on loan for the rest of the season
 683,Daniel Armer,Armer,Man Utd,DEF,a,,
 684,Reece Munro,Munro,Man Utd,DEF,a,,
@@ -552,7 +552,7 @@ element,name,web,team,position,status,chance,news
 442,Nick Pope,Pope,Newcastle,GKP,a,,
 443,Mark Gillespie,Gillespie,Newcastle,GKP,a,,
 444,Ewen Jaouen,Jaouen,Newcastle,GKP,i,0.0,Hamstring injury - Unknown return date
-445,Malick Thiaw,Thiaw,Newcastle,DEF,d,75.0,Head injury - 75% chance of playing
+445,Malick Thiaw,Thiaw,Newcastle,DEF,a,100.0,
 446,Fabian Schär,Schär,Newcastle,DEF,a,100.0,
 447,Sven Botman,Botman,Newcastle,DEF,a,100.0,
 448,Dan Burn,Burn,Newcastle,DEF,a,100.0,
@@ -592,7 +592,7 @@ element,name,web,team,position,status,chance,news
 471,Nikola Milenković,Milenković,Nott'm Forest,DEF,a,100.0,
 472,Murillo Costa dos Santos,Murillo,Nott'm Forest,DEF,a,100.0,
 473,Ola Aina,Aina,Nott'm Forest,DEF,a,,
-474,Jair Paula da Cunha Filho,Jair Cunha,Nott'm Forest,DEF,d,75.0,Knee injury - 75% chance of playing
+474,Jair Paula da Cunha Filho,Jair Cunha,Nott'm Forest,DEF,a,100.0,
 475,Nicolò Savona,Savona,Nott'm Forest,DEF,i,0.0,Knee injury - Unknown return date
 476,Omar Richards,O.Richards,Nott'm Forest,DEF,a,,
 477,Zach Abbott,Abbott,Nott'm Forest,DEF,u,0.0,Has joined Southampton on loan for the rest of the season
@@ -600,18 +600,18 @@ element,name,web,team,position,status,chance,news
 479,Tyler Bindon,Bindon,Nott'm Forest,DEF,u,0.0,Has joined Charlton Athletic on loan for the rest of the season
 480,Morgan Gibbs-White,Gibbs-White,Nott'm Forest,MID,a,100.0,
 482,Callum Hudson-Odoi,Hudson-Odoi,Nott'm Forest,MID,a,100.0,
-483,Dan Ndoye,Ndoye,Nott'm Forest,MID,a,100.0,
+483,Dan Ndoye,Ndoye,Nott'm Forest,MID,d,75.0,Thigh injury - 75% chance of playing
 484,Omari Hutchinson,Hutchinson,Nott'm Forest,MID,u,0.0,Has joined AC Milan on loan for the rest of the season
 485,Dilane Bakwa,Bakwa,Nott'm Forest,MID,u,0.0,Has joined Lille on loan for the rest of the season
 486,James McAtee,McAtee,Nott'm Forest,MID,a,100.0,
 487,Nicolás Domínguez,Dominguez,Nott'm Forest,MID,a,100.0,
 488,Ibrahim Sangaré,I.Sangaré,Nott'm Forest,MID,a,100.0,
 489,Ryan Yates,Yates,Nott'm Forest,MID,a,100.0,
-490,Chris Wood,Wood,Nott'm Forest,FWD,i,0.0,Hamstring injury - Expected back 5 Jan
+490,Chris Wood,Wood,Nott'm Forest,FWD,a,100.0,
 491,Igor Jesus Maciel da Cruz,Igor Jesus,Nott'm Forest,FWD,a,100.0,
 493,Arnaud Kalimuendo,Kalimuendo,Nott'm Forest,FWD,a,,
-558,Xaver Schlager,Schlager,Nott'm Forest,MID,d,75.0,Knee injury - 75% chance of playing
-581,Ousmane Diomande,Diomande,Nott'm Forest,DEF,a,,
+558,Xaver Schlager,Schlager,Nott'm Forest,MID,a,100.0,
+581,Ousmane Diomande,Diomande,Nott'm Forest,DEF,d,75.0,Illness - 75% chance of playing
 590,Steven Benda,Benda,Nott'm Forest,GKP,a,,
 679,Grady McDonnell,McDonnell,Nott'm Forest,MID,a,,
 112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,a,100.0,
@@ -670,8 +670,8 @@ element,name,web,team,position,status,chance,news
 539,Luke O'Nien,O'Nien,Sunderland,DEF,a,,
 540,Arthur Masuaku,Masuaku,Sunderland,DEF,u,0.0,Has joined Konyaspor permanently
 541,Thomas Meunier,Meunier,Sunderland,DEF,d,25.0,Muscular injury - 25% chance of playing
-542,Enzo Le Fée,E.Le Fée,Sunderland,MID,d,50.0,Knee injury - 50% chance of playing
-543,Habib Diarra,Diarra,Sunderland,MID,a,100.0,
+542,Enzo Le Fée,E.Le Fée,Sunderland,MID,a,100.0,
+543,Habib Diarra,Diarra,Sunderland,MID,d,75.0,Unspecified injury - 75% chance of playing
 544,Granit Xhaka,Xhaka,Sunderland,MID,i,0.0,Calf injury - Unknown return date
 545,Noah Sadiki,Sadiki,Sunderland,MID,a,100.0,
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
