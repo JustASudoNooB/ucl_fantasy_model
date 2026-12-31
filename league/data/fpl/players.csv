@@ -80,7 +80,7 @@ element,name,web,team,position,status,chance,news
 69,Alex Scott,Scott,Bournemouth,MID,a,100.0,
 70,Justin Kluivert,Kluivert,Bournemouth,MID,a,100.0,
 71,Lewis Cook,Cook,Bournemouth,MID,a,,
-72,Ben Gannon-Doak,Gannon-Doak,Bournemouth,MID,a,100.0,
+72,Ben Gannon-Doak,Gannon-Doak,Bournemouth,MID,i,0.0,Concussion - Expected back 5 Jan
 73,Tyler Adams,Adams,Bournemouth,MID,a,100.0,
 74,David Brooks,Brooks,Bournemouth,MID,a,100.0,
 75,Ryan Christie,Christie,Bournemouth,MID,s,0.0,Suspended until 5 Jan
@@ -268,8 +268,8 @@ element,name,web,team,position,status,chance,news
 588,Anan Khalaili,Khalaili,Crystal Palace,DEF,a,100.0,
 595,Zavier Gozo,Gozo,Crystal Palace,MID,a,,
 633,Honest Ahanor,Ahanor,Crystal Palace,DEF,i,0.0,Hamstring injury - Expected back 6 Jan
-643,Ben Chilwell,Chilwell,Crystal Palace,DEF,d,50.0,Calf injury - 50% chance of playing
-644,Quinten Timber,Timber,Crystal Palace,MID,i,0.0,Ankle injury - Expected back 2 Jan
+643,Ben Chilwell,Chilwell,Crystal Palace,DEF,i,0.0,Calf injury - Expected back 24 Jan
+644,Quinten Timber,Timber,Crystal Palace,MID,d,50.0,Ankle injury - 50% chance of playing
 647,Darío Osorio,Osorio,Crystal Palace,MID,a,,
 686,Lucca Benetton,Benetton,Crystal Palace,GKP,a,,
 691,Dean Benamar,Benamar,Crystal Palace,DEF,a,,
@@ -337,7 +337,7 @@ element,name,web,team,position,status,chance,news
 277,John Egan,Egan,Hull City,DEF,a,,
 278,Charlie Hughes,Hughes,Hull City,DEF,a,100.0,
 279,Semi Ajayi,Ajayi,Hull City,DEF,a,100.0,
-280,Lewie Coyle,Coyle,Hull City,DEF,i,0.0,Concussion - Expected back 2 Jan
+280,Lewie Coyle,Coyle,Hull City,DEF,d,75.0,Concussion - 75% chance of playing
 281,Cody Drameh,Drameh,Hull City,DEF,u,0.0,Has joined Genoa permanently
 282,Ryan Giles,Giles,Hull City,DEF,a,100.0,
 283,Matty Jacob,Jacob,Hull City,DEF,u,0.0,Has joined Newport County on loan until January
@@ -590,7 +590,7 @@ element,name,web,team,position,status,chance,news
 468,John Victor Maciel Furtado,John,Nott'm Forest,GKP,a,,
 469,Neco Williams,N.Williams,Nott'm Forest,DEF,a,100.0,
 470,Felipe Rodrigues da Silva,Morato,Nott'm Forest,DEF,u,0.0,Has joined West Ham on loan for the rest of the season
-471,Nikola Milenković,Milenković,Nott'm Forest,DEF,a,100.0,
+471,Nikola Milenković,Milenković,Nott'm Forest,DEF,d,75.0,Ankle injury - 75% chance of playing
 472,Murillo Costa dos Santos,Murillo,Nott'm Forest,DEF,a,100.0,
 473,Ola Aina,Aina,Nott'm Forest,DEF,a,,
 474,Jair Paula da Cunha Filho,Jair Cunha,Nott'm Forest,DEF,a,100.0,
