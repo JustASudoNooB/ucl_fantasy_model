@@ -85,7 +85,7 @@ element,name,web,team,position,status,chance,news
 74,David Brooks,Brooks,Bournemouth,MID,a,100.0,
 75,Ryan Christie,Christie,Bournemouth,MID,s,0.0,Suspended until 5 Jan
 76,Alex Tóth,Tóth.A,Bournemouth,MID,i,0.0,Hamstring injury - Unknown return date
-77,Amine Adli,Adli,Bournemouth,MID,a,100.0,
+77,Amine Adli,Adli,Bournemouth,MID,d,75.0,Illness - 75% chance of playing
 78,Junior Kroupi,Kroupi.Jr,Bournemouth,MID,a,100.0,
 79,Francisco Evanilson de Lima Barbosa,Evanilson,Bournemouth,FWD,a,,
 80,Enes Ünal,Enes Ünal,Bournemouth,FWD,u,0.0,Has joined Getafe permanently
@@ -279,10 +279,10 @@ element,name,web,team,position,status,chance,news
 227,Mark Travers,Travers,Everton,GKP,a,,
 228,Tom King,King,Everton,GKP,a,,
 229,James Tarkowski,Tarkowski,Everton,DEF,a,100.0,
-230,Jarrad Branthwaite,Branthwaite,Everton,DEF,a,100.0,
+230,Jarrad Branthwaite,Branthwaite,Everton,DEF,d,75.0,Leg injury - 75% chance of playing
 231,Michael Keane,Keane,Everton,DEF,a,,
 232,Jake O'Brien,O'Brien,Everton,DEF,a,,
-233,Vitalii Mykolenko,Mykolenko,Everton,DEF,a,100.0,
+233,Vitalii Mykolenko,Mykolenko,Everton,DEF,s,0.0,Suspended until 16 Jan
 234,Nathan Patterson,Patterson,Everton,DEF,u,0.0,Has joined Torino permanently
 235,Adam Aznou,Aznou,Everton,DEF,u,0.0,Has joined Malaga on loan for the rest of the season
 236,Kiernan Dewsbury-Hall,Dewsbury-Hall,Everton,MID,a,,
@@ -337,7 +337,7 @@ element,name,web,team,position,status,chance,news
 277,John Egan,Egan,Hull City,DEF,a,,
 278,Charlie Hughes,Hughes,Hull City,DEF,a,100.0,
 279,Semi Ajayi,Ajayi,Hull City,DEF,a,100.0,
-280,Lewie Coyle,Coyle,Hull City,DEF,d,75.0,Concussion - 75% chance of playing
+280,Lewie Coyle,Coyle,Hull City,DEF,a,100.0,
 281,Cody Drameh,Drameh,Hull City,DEF,u,0.0,Has joined Genoa permanently
 282,Ryan Giles,Giles,Hull City,DEF,a,100.0,
 283,Matty Jacob,Jacob,Hull City,DEF,u,0.0,Has joined Newport County on loan until January
@@ -362,7 +362,7 @@ element,name,web,team,position,status,chance,news
 563,Hidemasa Morita,Morita,Hull City,MID,i,0.0,Groin injury - Unknown return date
 572,Konstantinos Tzolakis,Tzolakis,Hull City,GKP,a,,
 574,Jens Hjertø-Dahl,Hjertø-Dahl,Hull City,MID,a,,
-576,Elliot Stroud,Stroud,Hull City,MID,i,0.0,Calf injury - Unknown return date
+576,Elliot Stroud,Stroud,Hull City,MID,d,50.0,Calf injury - 50% chance of playing
 585,Lucas Herrington,Herrington,Hull City,DEF,a,,
 586,Nobel Mendy,Mendy,Hull City,DEF,i,0.0,Hamstring injury - Expected back 31 Jan
 589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,a,100.0,
@@ -374,7 +374,7 @@ element,name,web,team,position,status,chance,news
 645,Christos Mouzakitis,Mouzakitis,Hull City,MID,a,,
 692,Ben Robinson,Robinson,Hull City,DEF,a,,
 259,Issa Diop,Diop,Ipswich Town,DEF,a,,
-267,Saša Lukić,Lukić,Ipswich Town,MID,d,75.0,Unspecified injury - 75% chance of playing
+267,Saša Lukić,Lukić,Ipswich Town,MID,d,50.0,Hamstring injury - 50% chance of playing
 300,Christian Walton,Walton,Ipswich Town,GKP,a,,
 301,Alex Palmer,Palmer,Ipswich Town,GKP,a,,
 302,David Button,Button,Ipswich Town,GKP,a,,
@@ -447,9 +447,9 @@ element,name,web,team,position,status,chance,news
 353,Armin Pecsi,Pecsi,Liverpool,GKP,u,0.0,Has joined TSV Hartberg on loan for the rest of the season
 354,Vitezslav Jaros,Jaros,Liverpool,GKP,i,0.0,Knee injury - Unknown return date
 355,Harvey Davies,Davies,Liverpool,GKP,a,,
-356,Virgil van Dijk,Virgil,Liverpool,DEF,d,50.0,Knee injury - 50% chance of playing
+356,Virgil van Dijk,Virgil,Liverpool,DEF,d,25.0,Knee injury - 25% chance of playing
 357,Jeremie Frimpong,Frimpong,Liverpool,DEF,a,100.0,
-358,Milos Kerkez,Kerkez,Liverpool,DEF,a,100.0,
+358,Milos Kerkez,Kerkez,Liverpool,DEF,d,75.0,Illness - 75% chance of playing
 359,Joe Gomez,Gomez,Liverpool,DEF,a,100.0,
 360,Conor Bradley,Bradley,Liverpool,DEF,i,0.0,Knee injury - Unknown return date
 361,Wellity Lucky,Lucky,Liverpool,DEF,a,,
@@ -462,7 +462,7 @@ element,name,web,team,position,status,chance,news
 368,Dominik Szoboszlai,Szoboszlai,Liverpool,MID,a,100.0,
 369,Rio Ngumoha,Ngumoha,Liverpool,MID,a,,
 370,Federico Chiesa,Chiesa,Liverpool,MID,a,100.0,
-371,Ryan Gravenberch,Gravenberch,Liverpool,MID,i,0.0,Foot injury - Unknown return date
+371,Ryan Gravenberch,Gravenberch,Liverpool,MID,d,50.0,Foot injury - 50% chance of playing
 372,Alexis Mac Allister,Mac Allister,Liverpool,MID,a,100.0,
 373,Curtis Jones,C.Jones,Liverpool,MID,u,0.0,Has joined Internazionale permanently
 374,Endo Wataru,Endo,Liverpool,MID,i,0.0,Muscular injury - Expected back 30 Jan
@@ -601,7 +601,7 @@ element,name,web,team,position,status,chance,news
 479,Tyler Bindon,Bindon,Nott'm Forest,DEF,u,0.0,Has joined Charlton Athletic on loan for the rest of the season
 480,Morgan Gibbs-White,Gibbs-White,Nott'm Forest,MID,a,100.0,
 482,Callum Hudson-Odoi,Hudson-Odoi,Nott'm Forest,MID,a,100.0,
-483,Dan Ndoye,Ndoye,Nott'm Forest,MID,d,25.0,Thigh injury - 25% chance of playing
+483,Dan Ndoye,Ndoye,Nott'm Forest,MID,d,25.0,Hip injury - 25% chance of playing
 484,Omari Hutchinson,Hutchinson,Nott'm Forest,MID,u,0.0,Has joined AC Milan on loan for the rest of the season
 485,Dilane Bakwa,Bakwa,Nott'm Forest,MID,u,0.0,Has joined Lille on loan for the rest of the season
 486,James McAtee,McAtee,Nott'm Forest,MID,a,100.0,
@@ -670,14 +670,14 @@ element,name,web,team,position,status,chance,news
 538,Leo Fuhr Hjelde,Hjelde,Sunderland,DEF,u,0.0,Has joined KV Mechelen on loan for the rest of the season
 539,Luke O'Nien,O'Nien,Sunderland,DEF,a,,
 540,Arthur Masuaku,Masuaku,Sunderland,DEF,u,0.0,Has joined Konyaspor permanently
-541,Thomas Meunier,Meunier,Sunderland,DEF,d,25.0,Muscular injury - 25% chance of playing
+541,Thomas Meunier,Meunier,Sunderland,DEF,d,50.0,Muscular injury - 50% chance of playing
 542,Enzo Le Fée,E.Le Fée,Sunderland,MID,a,100.0,
 543,Habib Diarra,Diarra,Sunderland,MID,d,50.0,Unspecified injury - 50% chance of playing
 544,Granit Xhaka,Xhaka,Sunderland,MID,i,0.0,Calf injury - Unknown return date
 545,Noah Sadiki,Sadiki,Sunderland,MID,a,100.0,
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
-547,Romaine Mundle,Mundle,Sunderland,MID,i,0.0,Knee injury - Expected back 2 Jan
-548,Chris Rigg,Rigg,Sunderland,MID,d,50.0,Unspecified injury - 50% chance of playing
+547,Romaine Mundle,Mundle,Sunderland,MID,d,50.0,Knee injury - 50% chance of playing
+548,Chris Rigg,Rigg,Sunderland,MID,d,75.0,Unspecified injury - 75% chance of playing
 549,Chemsdine Talbi,Talbi,Sunderland,MID,i,0.0,Hamstring injury - Expected back 16 Jan
 550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,a,,
 551,Nilson Angulo,N.Angulo,Sunderland,MID,a,100.0,

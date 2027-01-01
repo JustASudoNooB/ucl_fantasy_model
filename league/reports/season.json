@@ -1,6 +1,6 @@
 {
  "asof": "2027-01-01",
- "made_at": "2027-01-01T13:41:47+00:00",
+ "made_at": "2027-01-01T21:43:58+00:00",
  "version": "0.9.1",
  "sims": 10000,
  "leagues": [
@@ -680,7 +680,14 @@
      "team": "Manchester City FC",
      "goals": 16,
      "exp_goals": 30.4,
-     "top_scorer": 0.9853
+     "top_scorer": 0.9754
+    },
+    {
+     "player": "Dominic Calvert-Lewin",
+     "team": "Leeds United FC",
+     "goals": 11,
+     "exp_goals": 20.1,
+     "top_scorer": 0.0152
     },
     {
      "player": "Harvey Barnes",
@@ -688,13 +695,6 @@
      "goals": 10,
      "exp_goals": 18.6,
      "top_scorer": 0.0059
-    },
-    {
-     "player": "Dominic Calvert-Lewin",
-     "team": "Leeds United FC",
-     "goals": 10,
-     "exp_goals": 18.3,
-     "top_scorer": 0.0048
     },
     {
      "player": "Nicolas Jackson",
@@ -708,21 +708,21 @@
      "team": "Manchester United FC",
      "goals": 8,
      "exp_goals": 15.9,
-     "top_scorer": 0.001
+     "top_scorer": 0.0007
     },
     {
      "player": "Kai Havertz",
      "team": "Arsenal FC",
      "goals": 7,
      "exp_goals": 14.5,
-     "top_scorer": 0.0003
+     "top_scorer": 0.0006
     },
     {
      "player": "Alexander Isak",
      "team": "Liverpool FC",
      "goals": 7,
      "exp_goals": 14.0,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Alysson",
@@ -736,14 +736,14 @@
      "team": "Everton FC",
      "goals": 7,
      "exp_goals": 13.7,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Morgan Rogers",
      "team": "Chelsea FC",
      "goals": 7,
      "exp_goals": 12.7,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "João Pedro",
@@ -757,7 +757,7 @@
      "team": "AFC Bournemouth",
      "goals": 6,
      "exp_goals": 12.2,
-     "top_scorer": 0.0
+     "top_scorer": 0.0001
     },
     {
      "player": "Marcus Tavernier",
@@ -770,7 +770,7 @@
      "player": "Liam Delap",
      "team": "Nottingham Forest FC",
      "goals": 6,
-     "exp_goals": 11.7,
+     "exp_goals": 11.8,
      "top_scorer": 0.0
     },
     {
@@ -785,7 +785,7 @@
      "team": "Brighton & Hove Albion FC",
      "goals": 6,
      "exp_goals": 11.0,
-     "top_scorer": 0.0001
+     "top_scorer": 0.0
     },
     {
      "player": "Charalampos Kostoulas",
@@ -3872,28 +3872,28 @@
    "team": "FC Barcelona",
    "league": "La Liga",
    "exp_goals": 39.7,
-   "win": 0.8816
+   "win": 0.8852
   },
   {
    "player": "Kylian Mbappé",
    "team": "Real Madrid CF",
    "league": "La Liga",
    "exp_goals": 31.8,
-   "win": 0.0693
+   "win": 0.0697
   },
   {
    "player": "Erling Haaland",
    "team": "Manchester City FC",
    "league": "Premier League",
    "exp_goals": 30.4,
-   "win": 0.0373
+   "win": 0.033
   },
   {
    "player": "Patrik Schick",
    "team": "Bayer 04 Leverkusen",
    "league": "Bundesliga",
    "exp_goals": 27.5,
-   "win": 0.0102
+   "win": 0.0104
   },
   {
    "player": "Donyell Malen",
@@ -3907,21 +3907,21 @@
    "team": "Real Racing Club de Santander",
    "league": "La Liga",
    "exp_goals": 23.3,
-   "win": 0.0003
+   "win": 0.0004
   },
   {
    "player": "Gustavo Varela",
    "team": "AC Monza",
    "league": "Serie A",
    "exp_goals": 22.1,
-   "win": 0.0
+   "win": 0.0001
   },
   {
    "player": "Amine Gouiri",
    "team": "Olympique de Marseille",
    "league": "Ligue 1",
    "exp_goals": 21.7,
-   "win": 0.0001
+   "win": 0.0
   },
   {
    "player": "Nikola Krstović",
@@ -3945,6 +3945,13 @@
    "win": 0.0
   },
   {
+   "player": "Dominic Calvert-Lewin",
+   "team": "Leeds United FC",
+   "league": "Premier League",
+   "exp_goals": 20.1,
+   "win": 0.0
+  },
+  {
    "player": "Ante Budimir",
    "team": "CA Osasuna",
    "league": "La Liga",
@@ -3963,13 +3970,6 @@
    "team": "FC Internazionale Milano",
    "league": "Serie A",
    "exp_goals": 18.9,
-   "win": 0.0
-  },
-  {
-   "player": "Harvey Barnes",
-   "team": "Newcastle United FC",
-   "league": "Premier League",
-   "exp_goals": 18.6,
    "win": 0.0
   }
  ],
