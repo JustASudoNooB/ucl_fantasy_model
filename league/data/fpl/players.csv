@@ -10,7 +10,7 @@ element,name,web,team,position,status,chance,news
 9,Piero Hincapié,Hincapie,Arsenal,DEF,a,100.0,
 10,Benjamin White,White,Arsenal,DEF,a,100.0,
 11,Cristhian Mosquera,Mosquera,Arsenal,DEF,a,100.0,
-12,Bukayo Saka,Saka,Arsenal,MID,i,0.0,Thigh injury - Expected back 2 Jan
+12,Bukayo Saka,Saka,Arsenal,MID,d,50.0,Thigh injury - 50% chance of playing
 13,Declan Rice,Rice,Arsenal,MID,a,100.0,
 14,Eberechi Eze,Eze,Arsenal,MID,a,,
 15,Martin Ødegaard,Ødegaard,Arsenal,MID,a,,
@@ -147,7 +147,7 @@ element,name,web,team,position,status,chance,news
 133,Tom Watson,Watson,Brighton,MID,u,0.0,Has joined Leicester City on loan for the rest of the season
 134,Nehemiah Oriola,Oriola,Brighton,MID,a,,
 135,Zadok Yohanna,Yohanna,Brighton,MID,i,0.0,Unspecified injury - Unknown return date
-137,Stefanos Tzimas,Tzimas,Brighton,FWD,d,50.0,Lack of match fitness - 50% chance of playing
+137,Stefanos Tzimas,Tzimas,Brighton,FWD,i,0.0,Lack of match fitness - Expected back 5 Jan
 138,Charalampos Kostoulas,Kostoulas,Brighton,FWD,a,,
 139,Evan Ferguson,Ferguson,Brighton,FWD,i,0.0,Ankle injury - Unknown return date
 328,Pascal Struijk,Struijk,Brighton,DEF,a,100.0,
@@ -279,7 +279,7 @@ element,name,web,team,position,status,chance,news
 227,Mark Travers,Travers,Everton,GKP,a,,
 228,Tom King,King,Everton,GKP,a,,
 229,James Tarkowski,Tarkowski,Everton,DEF,a,100.0,
-230,Jarrad Branthwaite,Branthwaite,Everton,DEF,d,75.0,Leg injury - 75% chance of playing
+230,Jarrad Branthwaite,Branthwaite,Everton,DEF,d,75.0,Knee injury - 75% chance of playing
 231,Michael Keane,Keane,Everton,DEF,a,,
 232,Jake O'Brien,O'Brien,Everton,DEF,a,,
 233,Vitalii Mykolenko,Mykolenko,Everton,DEF,s,0.0,Suspended until 16 Jan
@@ -290,10 +290,10 @@ element,name,web,team,position,status,chance,news
 239,James Garner,Garner,Everton,MID,a,100.0,
 242,Tyrique George,George,Everton,MID,a,,
 243,Carlos Alcaraz Durán,Alcaraz,Everton,MID,a,,
-244,Harrison Armstrong,Armstrong,Everton,MID,a,100.0,
+244,Harrison Armstrong,Armstrong,Everton,MID,s,0.0,Suspended until 16 Jan
 245,Tyler Dibling,Dibling,Everton,MID,a,,
 246,Merlin Röhl,Röhl,Everton,MID,a,100.0,
-247,Hayden Hackney,Hackney,Everton,MID,a,100.0,
+247,Hayden Hackney,Hackney,Everton,MID,d,75.0,Achilles injury - 75% chance of playing
 248,Norberto Bercique Gomes Betuncal,Beto,Everton,FWD,u,0.0,Has joined Fiorentina permanently
 249,Thierno Barry,Barry,Everton,FWD,a,,
 649,Ainsley Maitland-Niles,Maitland-Niles,Everton,DEF,a,,
@@ -524,7 +524,7 @@ element,name,web,team,position,status,chance,news
 416,Matthijs de Ligt,De Ligt,Man Utd,DEF,d,25.0,Unspecified injury - 25% chance of playing
 417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,a,,
 418,Harry Maguire,Maguire,Man Utd,DEF,a,100.0,
-419,Lisandro Martínez,Martinez,Man Utd,DEF,d,75.0,Unspecified injury - 75% chance of playing
+419,Lisandro Martínez,Martinez,Man Utd,DEF,a,100.0,
 420,Leny Yoro,Yoro,Man Utd,DEF,i,0.0,Hamstring injury - Unknown return date
 421,Ayden Heaven,Heaven,Man Utd,DEF,a,100.0,
 422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,a,100.0,
@@ -672,7 +672,7 @@ element,name,web,team,position,status,chance,news
 540,Arthur Masuaku,Masuaku,Sunderland,DEF,u,0.0,Has joined Konyaspor permanently
 541,Thomas Meunier,Meunier,Sunderland,DEF,d,50.0,Muscular injury - 50% chance of playing
 542,Enzo Le Fée,E.Le Fée,Sunderland,MID,a,100.0,
-543,Habib Diarra,Diarra,Sunderland,MID,d,50.0,Unspecified injury - 50% chance of playing
+543,Habib Diarra,Diarra,Sunderland,MID,i,0.0,Unspecified injury - Unknown return date
 544,Granit Xhaka,Xhaka,Sunderland,MID,i,0.0,Calf injury - Unknown return date
 545,Noah Sadiki,Sadiki,Sunderland,MID,a,100.0,
 546,Simon Adingra,Adingra,Sunderland,MID,u,0.0,Has joined Ajax on loan for the rest of the season
